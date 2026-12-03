@@ -15,15 +15,12 @@ a:focus-visible{outline:2px solid #285249;outline-offset:3px}
 .top{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:14px}
 .mark{display:inline-flex;align-items:center;gap:9px;font-weight:840;letter-spacing:-.03em}.mark img{width:30px;height:30px;border-radius:8px;object-fit:cover}
 .nav{display:flex;gap:12px;flex-wrap:wrap;font-size:.84rem;font-weight:680}.nav a{min-height:36px;display:inline-flex;align-items:center;text-decoration:none}.nav a:hover{text-decoration:underline}
-.mast{display:flex;justify-content:space-between;align-items:end;gap:8px 18px;flex-wrap:wrap;margin:23px 0 17px}
+.workspace{margin-top:19px;padding:18px;background:#e8eee7;border:1px solid #dce5da;border-radius:20px}
+.mast{display:flex;justify-content:space-between;align-items:end;gap:8px 18px;flex-wrap:wrap;margin:0 0 14px}
 .mast h1{margin:0;font-size:clamp(1.9rem,5vw,3rem);line-height:1.04;font-weight:870;letter-spacing:-.065em}
 .mast p{margin:0 0 2px;color:var(--muted);font-size:.875rem}
 .gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
-.app{min-width:0;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--paper);--tint-a:#ded8f2;--tint-b:#f0eefa}
-.app--aprank{--tint-a:#c7e9dc;--tint-b:#e2f4ee}
-.app--witch{--tint-a:#edcbd7;--tint-b:#faeeef}
-.frame{margin:0;display:grid;place-items:center;min-height:229px;padding:13px 10px 0;overflow:hidden;background:radial-gradient(ellipse at top,var(--tint-b),transparent 80%),var(--tint-a);border-bottom:1px solid #27342719}
-.frame img{width:auto;height:215px;max-width:100%;object-fit:contain;filter:drop-shadow(0 6px 12px #2428313a);border-radius:12px 12px 0 0}
+.app{min-width:0;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--paper)}
 .info{flex:1;min-width:0;display:flex;flex-direction:column;padding:14px 13px 13px}
 .app-head{display:flex;align-items:center;gap:8px;min-width:0}
 .app-head img{width:34px;height:34px;border-radius:9px;object-fit:cover;flex:none}
@@ -36,27 +33,24 @@ a.store:hover{background:#356859}
 .store.inactive{background:#f0f2ed;border-color:#e0e5dc;color:#5a625b;cursor:default}
 .foot{margin:14px 0 0;padding-top:10px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:10px 18px;flex-wrap:wrap;color:var(--muted);font-size:.83rem}
 @media(max-width:680px){
-body{padding:14px 13px 20px}.top{align-items:center;padding-bottom:8px}.mast{margin-block:17px 12px}.mast p{display:none}.gallery{grid-template-columns:1fr;gap:9px}
-.app{display:grid;grid-template-columns:clamp(95px,30vw,150px) minmax(0,1fr);border-radius:12px}.frame{min-height:173px;padding:7px 5px 0;border-bottom:0;border-right:1px solid #27342719}.frame img{height:162px}
+body{padding:14px 13px 20px}.top{align-items:center;padding-bottom:8px}.workspace{margin-top:12px;padding:10px;border-radius:14px}.mast{margin-block:3px 11px}.mast p{display:none}.gallery{grid-template-columns:1fr;gap:9px}
+.app{border-radius:12px}
 .info{padding:10px 9px}.app-head img{width:30px;height:30px}.description{margin:8px 0 10px}.stores{gap:4px}.store{padding-inline:7px}.nav{gap:8px}
 }
 </style></head>
 <body><div class="shell">
 <header class="top"><div class="mark"><img src="assets/happy-goat.webp" width="30" height="30" alt="">Happy Goat</div><nav class="nav" aria-label="Страницы разработчика"><a href="https://www.rustore.ru/catalog/developer/qk1e7p">RuStore</a><a href="https://play.google.com/store/apps/dev?id=5971500010617913584">Google Play</a></nav></header>
-<main><div class="mast"><h1>Галерея приложений</h1><p>Для Android</p></div><div class="gallery"><article class="app app--brawl" id="brawl" aria-labelledby="brawl-title">
-  <figure class="frame"><img src="assets/gallery-brawl.webp" width="309" height="550" alt="Скриншот Brawl Puzzle"></figure>
+<main class="workspace"><div class="mast"><h1>Галерея приложений</h1><p>Для Android</p></div><div class="gallery"><article class="app app--brawl" id="brawl" aria-labelledby="brawl-title">
   <div class="info"><header class="app-head"><img src="assets/brawl_puzzle_logo.png" width="34" height="34" alt=""><div><p class="kind">Головоломка</p><h2 id="brawl-title">Brawl Puzzle</h2></div></header>
   <p class="description">Собирай картинки с любимыми героями, пополняй коллекцию и бей собственные рекорды.</p>
   <div class="stores" role="group" aria-label="Магазины: Brawl Puzzle"><a class="store" href="https://www.rustore.ru/catalog/app/com.example.brawlpuzzle" aria-label="Brawl Puzzle в RuStore">RuStore</a><a class="store" href="https://play.google.com/store/apps/details?id=com.happygoat.brawlpuzzle" aria-label="Brawl Puzzle в Google Play">Google Play</a></div></div>
 </article>
 <article class="app app--aprank" id="aprank" aria-labelledby="aprank-title">
-  <figure class="frame"><img src="assets/gallery-aprank.webp" width="330" height="541" alt="Скриншот APrank Pay"></figure>
   <div class="info"><header class="app-head"><img src="assets/aprank-pay.jpg" width="34" height="34" alt=""><div><p class="kind">Развлечения</p><h2 id="aprank-title">APrank Pay</h2></div></header>
   <p class="description">Звуковой пранк с имитацией перевода. Только для развлечения, без настоящих платежей.</p>
   <div class="stores" role="group" aria-label="Магазины: APrank Pay"><a class="store" href="https://www.rustore.ru/catalog/app/com.vkilinn.apayprank" aria-label="APrank Pay в RuStore">RuStore</a><span class="store inactive" aria-disabled="true" aria-label="Google Play: ссылка пока недоступна">Google Play</span></div></div>
 </article>
 <article class="app app--witch" id="witch" aria-labelledby="witch-title">
-  <figure class="frame"><img src="assets/gallery-witch.webp" width="309" height="550" alt="Скриншот Домик Ведьмочки"></figure>
   <div class="info"><header class="app-head"><img src="assets/witch-house.jpg" width="34" height="34" alt=""><div><p class="kind">Кликер</p><h2 id="witch-title">Домик Ведьмочки</h2></div></header>
   <p class="description">Твори волшебство, меняй наряды и интерьер, заводи питомцев и развивай героиню.</p>
   <div class="stores" role="group" aria-label="Магазины: Домик Ведьмочки"><span class="store inactive" aria-disabled="true" aria-label="RuStore: ссылка пока недоступна">RuStore</span><span class="store inactive" aria-disabled="true" aria-label="Google Play: ссылка пока недоступна">Google Play</span></div></div>
