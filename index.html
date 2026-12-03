@@ -1,74 +1,99 @@
 <!doctype html>
 <html lang="ru"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#ffffff"><title>Happy Goat · Игровой журнал</title>
-<meta name="description" content="Игровой журнал Happy Goat. Игры и приложения независимого разработчика для Android.">
-<link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#f5f5f5">
+<meta name="description" content="Игры и приложения для Android от независимого разработчика Happy Goat.">
+<title>Happy Goat · Игры и приложения</title>
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <style>
-:root{color-scheme:light;--ink:#151515;--paper:#f5f5f5;--white:#ffffff;--muted:#444444;--charcoal:#242424;--rule:#b9b9b9}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-img{display:block;max-width:100%;object-fit:cover} a{color:inherit;text-underline-offset:.2em}
-a:focus-visible{outline:3px solid #535353;outline-offset:4px}
-.mast a:focus-visible,.foot a:focus-visible{outline-color:#fff}
-.wrap{width:min(100% - 48px,1180px);margin-inline:auto}
-.mast{border-block-end:1px solid var(--ink);background:var(--ink);color:#fff}
-.mast .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:66px;flex-wrap:wrap}
-.brand{font-weight:900;letter-spacing:-.04em;text-decoration:none;font-size:1.04rem;display:inline-flex;align-items:center;gap:8px;min-height:44px}
-.brand img{width:26px;height:26px;border-radius:4px}
-.mast nav{display:flex;flex-wrap:wrap;column-gap:24px;row-gap:0;font-size:.95rem;font-weight:730}
-.mast nav a{display:flex;align-items:center;min-height:44px;text-decoration:none}.mast nav a:hover{text-decoration:underline}
-.masthead{padding-block:30px 34px;border-bottom:1px solid var(--ink)}
-.kicker{margin:0 0 12px;color:var(--muted);font:750 .825rem/1.3 system-ui,sans-serif;letter-spacing:.135em;text-transform:uppercase}
-.masthead h1{margin:0;font-size:clamp(3.2rem,14vw,11rem);line-height:.82;letter-spacing:-.095em;font-weight:950}
-.masthead p:last-child{margin:24px 0 0;font-size:clamp(1rem,2.2vw,1.3rem);color:var(--muted)}
-main{padding-block:36px 0}
-.cover{display:grid;grid-template-columns:1fr 1.15fr;border:1px solid var(--ink);background:var(--white);box-shadow:6px 6px 0 var(--ink)}
-.cover__body{padding:clamp(22px,5vw,62px);align-self:center}
-.cover h2{margin:0;font-size:clamp(2.2rem,5.7vw,5.25rem);line-height:.92;letter-spacing:-.07em;font-weight:920}
-.cover p:not(.kicker){max-width:35ch;margin:19px 0 24px}
-.cover__art{display:grid;place-items:center;min-height:336px;min-width:0;position:relative;overflow:hidden;padding:38px;background:repeating-linear-gradient(45deg,transparent 0 19px,#ffffff35 20px 21px),var(--charcoal);isolation:isolate;border-left:1px solid var(--ink)}
-.cover__art::before{content:"";position:absolute;z-index:-1;width:90%;aspect-ratio:1;border-radius:50%;background:#d4d4d4;box-shadow:0 0 0 24px #e6e6e680,0 0 0 45px #d8d8d84d}
-.cover__art img{width:min(72%,320px);aspect-ratio:1;border:3px solid var(--ink);border-radius:24px;transform:rotate(-8deg);box-shadow:10px 12px 0 #0b0b0bc2}
-.links{display:flex;flex-wrap:wrap;gap:8px}
-.pill{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 14px;border:1px solid var(--ink);border-radius:100px;font-size:.9rem;font-weight:760;text-decoration:none;background:var(--ink);color:white}
-.pill.alt{background:transparent;color:var(--ink)}
-a.pill:hover{background:white;color:var(--ink)}
-.pill.inactive{background:none;border-color:var(--rule);color:var(--muted);font-weight:600}
-.catalog{margin-top:54px}
-.catalog__heading{margin:0;padding:0 0 12px;border-bottom:1px solid var(--ink);font-size:clamp(2rem,5vw,4.2rem);font-weight:900;letter-spacing:-.065em;line-height:1}
-.entry{display:grid;grid-template-columns:92px minmax(0,1.2fr) minmax(0,.8fr);align-items:center;gap:22px;padding:24px 0;border-bottom:1px solid var(--rule)}
-.entry img{width:88px;height:88px;border-radius:16px;border:1px solid var(--ink)}
-.entry h3{margin:0 0 7px;font-size:clamp(1.3rem,2.8vw,2rem);line-height:1.1;letter-spacing:-.045em}
-.entry p{margin:0;color:var(--muted);max-width:57ch}
-.entry .links{justify-content:flex-end}
-.entry:last-child{border-bottom:0}
-.foot{margin:0;background:#151515;color:#fff;padding:20px 0}
-.foot a{color:var(--white);overflow-wrap:anywhere}
-.foot .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
-#catalog{scroll-margin-top:12px}
-@media(max-width:720px){
-.wrap{width:calc(100% - 36px)} .mast nav{column-gap:14px}
-.cover{grid-template-columns:1fr}.cover__art{grid-row:1;min-height:220px;border-left:0;border-bottom:1px solid var(--ink);padding:30px}.cover__art img{width:min(55%,220px)}
-.entry{grid-template-columns:64px minmax(0,1fr);gap:12px 15px}.entry img{width:64px;height:64px}.entry .links{grid-column:2;justify-content:flex-start}
-}
-@media(max-width:400px){.mast nav{font-size:.875rem;column-gap:10px}.mast .wrap{gap:0 12px}.wrap{width:calc(100% - 30px)}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+:root{color-scheme:light;--surface:#fff;--background:#f5f5f5;--ink:#131313;--text:#454545;--line:#dedede;--raised:#ededed}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var(--background);color:var(--ink);font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+img{display:block;max-width:100%;object-fit:cover}
+a{color:inherit;text-underline-offset:.2em}
+a:focus-visible{outline:2px solid #525252;outline-offset:3px}
+.frame{width:min(1200px,100% - 56px);margin-inline:auto}
+.top{background:var(--surface);border-bottom:1px solid var(--line)}
+.top .frame{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}
+.brand{display:inline-flex;align-items:center;gap:11px;font-size:1.13rem;font-weight:840;letter-spacing:-.04em;text-decoration:none}
+.brand img{width:36px;height:36px;border-radius:10px}
+.profiles{display:flex;gap:16px;flex-wrap:wrap;color:var(--text);font-size:.875rem;font-weight:650}
+.profiles a{text-decoration:none;min-height:44px;display:flex;align-items:center}.profiles a:hover{text-decoration:underline}
+.layout{flex:1;display:grid;grid-template-columns:clamp(204px,23%,270px) minmax(0,1fr);margin-block:0;gap:clamp(20px,4vw,48px)}
+.library{padding-block:52px 32px}.library h1{margin:0;font-size:clamp(1.42rem,2.4vw,2rem);line-height:1.15;letter-spacing:-.055em;font-weight:880}.sub{margin:7px 0 23px;color:var(--text);font-size:.91rem}
+.picker{display:grid;gap:6px}
+.pick{display:flex;align-items:center;gap:11px;padding:9px 10px;border:1px solid transparent;border-radius:12px;min-width:0;font-weight:730;text-decoration:none;line-height:1.25}
+.pick:hover{background:#e8e8e8}.pick img{flex:none;width:44px;height:44px;border-radius:10px}.pick span{min-width:0;overflow-wrap:anywhere}
+.pick small{display:block;margin-top:3px;font-size:.81rem;font-weight:520;color:var(--text)}
+.pick[aria-current="true"]{background:var(--ink);color:#fff}.pick[aria-current="true"] small{color:#d8d8d8}
+.stage{min-width:0;padding-block:38px 32px}
+.detail{min-width:0;display:grid;grid-template-columns:minmax(0,1fr);background:var(--surface);border:1px solid var(--line);border-radius:24px;overflow:hidden}
+.detail+.detail{margin-top:20px}
+.detail:not([hidden]){margin-top:0}
+html:not(.enhanced) .detail+.detail{margin-top:20px}
+.art{display:grid;min-height:288px;place-items:center;position:relative;isolation:isolate;overflow:hidden;padding:32px;background:radial-gradient(ellipse at center,#fbfbfb 0,#eaeaea 69%,#e0e0e0)}
+.art::before{content:"";position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(90deg,transparent 0 39px,#00000010 39px 40px),repeating-linear-gradient(0deg,transparent 0 39px,#00000010 39px 40px);mask-image:radial-gradient(#0000 5%,#000 85%)}
+.art img{width:clamp(155px,28vw,232px);height:auto;aspect-ratio:1;border-radius:23%;box-shadow:0 12px 30px #00000036}
+.detail__body{padding:clamp(20px,4vw,42px)}
+.category{margin:0 0 6px;font-size:.8rem;font-weight:760;text-transform:uppercase;letter-spacing:.11em;color:var(--text)}
+.detail h2{margin:0;font-size:clamp(2rem,4.2vw,3.55rem);line-height:1;letter-spacing:-.065em;font-weight:880}
+.description{margin:14px 0 17px;color:var(--text);max-width:53ch}
+.facts{list-style:none;padding:0;margin:0 0 24px;display:flex;gap:6px;flex-wrap:wrap}
+.facts li{font-size:.84rem;background:var(--raised);border-radius:6px;padding:4px 8px}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+.store{min-height:44px;padding:9px 16px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--ink);border-radius:9px;background:var(--ink);color:#fff;font-size:.9rem;font-weight:730;text-decoration:none}
+.store+a.store{background:white;color:var(--ink)} a.store:hover{background:#4b4b4b;color:#fff;border-color:#4b4b4b}
+.store.inactive{background:#f3f3f3;border-color:var(--line);color:#555;cursor:default}
+.foot{border-top:1px solid var(--line);color:var(--text);background:var(--surface);font-size:.85rem}
+.foot .frame{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 18px;padding-block:14px}.foot a{overflow-wrap:anywhere}
+@media(min-width:1050px){.detail{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);min-height:400px}.detail__body{align-self:center}}
+@media(max-width:700px){.frame{width:calc(100% - 32px)}.top .frame{min-height:62px}.layout{grid-template-columns:minmax(0,1fr);gap:0}.library{padding-block:22px 0}.sub{margin-bottom:14px}.picker{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.pick{padding:7px 3px;text-align:center;flex-direction:column;gap:6px;font-size:.79rem}.pick img{width:35px;height:35px}.pick small{display:none}.stage{padding-block:18px 22px}.art{min-height:194px;padding:20px}.detail{border-radius:18px}.profiles{gap:9px}}
 </style></head>
-<body id="top">
-<header class="mast"><div class="wrap"><a class="brand" href="#top"><img src="assets/happy-goat.webp" width="26" height="26" alt="">Happy Goat</a><nav aria-label="Навигация"><a href="#catalog">Каталог</a><a href="https://www.rustore.ru/catalog/developer/qk1e7p">RuStore</a><a href="https://play.google.com/store/apps/dev?id=5971500010617913584">Google Play</a></nav></div></header>
-<main class="wrap">
-<header class="masthead"><p class="kicker">Независимый разработчик · Android</p><h1>Игровой<br>журнал</h1><p>Игры и приложения от Happy Goat.</p></header>
-<section class="cover" aria-labelledby="cover-title" style="margin-top:34px">
-<div class="cover__body"><p class="kicker">Игра на обложке</p><h2 id="cover-title">Brawl Puzzle</h2><p>Собирай картинки с любимыми героями, пополняй коллекцию и бей собственные рекорды. Три размера поля: 3×3, 4×4 и 5×5.</p><div class="links"><a class="pill" href="https://www.rustore.ru/catalog/app/com.example.brawlpuzzle" aria-label="Brawl Puzzle в RuStore">RuStore</a><a class="pill alt" href="https://play.google.com/store/apps/details?id=com.happygoat.brawlpuzzle" aria-label="Brawl Puzzle в Google Play">Google Play</a></div></div>
-<div class="cover__art"><img src="assets/brawl_puzzle_logo.png" alt="" width="320" height="320"></div>
-</section>
-<section class="catalog" id="catalog" aria-labelledby="catalog-title"><h2 class="catalog__heading" id="catalog-title">Весь каталог</h2>
-<article class="entry"><img src="assets/brawl_puzzle_logo.png" width="88" height="88" alt=""><div><h3>Brawl Puzzle</h3><p>Красочные пятнашки с коллекцией картинок и личными рекордами.</p></div><div class="links"><a class="pill" href="https://www.rustore.ru/catalog/app/com.example.brawlpuzzle" aria-label="Brawl Puzzle в RuStore">RuStore</a><a class="pill alt" href="https://play.google.com/store/apps/details?id=com.happygoat.brawlpuzzle" aria-label="Brawl Puzzle в Google Play">Google Play</a></div></article>
-<article class="entry"><img src="assets/aprank-pay.jpg" width="88" height="88" alt=""><div><h3>APrank Pay</h3><p>Звуковой пранк с имитацией перевода. Только для развлечения, без настоящих платежей.</p></div><div class="links"><a class="pill" href="https://www.rustore.ru/catalog/app/com.vkilinn.apayprank" aria-label="APrank Pay в RuStore">RuStore</a><span class="pill inactive" aria-disabled="true" title="Ссылка на приложение пока не добавлена">Google Play</span></div></article>
-<article class="entry"><img src="assets/witch-house.jpg" width="88" height="88" alt=""><div><h3>Домик Ведьмочки</h3><p>Кликер про магию, наряды и питомцев. Обустраивай домик и развивай героиню.</p></div><div class="links"><span class="pill inactive" aria-disabled="true" title="Ссылка на приложение пока не добавлена">RuStore</span><span class="pill inactive" aria-disabled="true" title="Ссылка на приложение пока недоступна">Google Play</span></div></article>
-</section></main>
-<footer class="foot"><div class="wrap"><span>© 2026 Happy Goat</span><a href="mailto:vkilinn.work@gmail.com">vkilinn.work@gmail.com</a></div></footer>
-</body></html>
+<body>
+<header class="top"><div class="frame"><a class="brand" href="./"><img src="assets/happy-goat.webp" width="36" height="36" alt="">Happy Goat</a><nav class="profiles" aria-label="Страницы разработчика"><a href="https://www.rustore.ru/catalog/developer/qk1e7p">RuStore</a><a href="https://play.google.com/store/apps/dev?id=5971500010617913584">Google Play</a></nav></div></header>
+<main class="frame layout">
+<section class="library" aria-labelledby="library-title"><h1 id="library-title">Библиотека</h1><p class="sub">Игры и приложения для Android</p><nav class="picker" aria-label="Выбор приложения"><a href="#brawl" class="pick"><img width="44" height="44" src="assets/brawl_puzzle_logo.png" alt=""><span>Brawl Puzzle<small>Головоломка</small></span></a>
+<a href="#aprank" class="pick"><img width="44" height="44" src="assets/aprank-pay.jpg" alt=""><span>APrank Pay<small>Развлечения</small></span></a>
+<a href="#witch" class="pick"><img width="44" height="44" src="assets/witch-house.jpg" alt=""><span>Ведьмочка<small>Кликер</small></span></a></nav></section>
+<div class="stage"><article id="brawl" class="detail" aria-labelledby="brawl-title">
+<div class="art"><img src="assets/brawl_puzzle_logo.png" width="240" height="240" alt=""></div>
+<div class="detail__body"><p class="category">Головоломка</p><h2 id="brawl-title">Brawl Puzzle</h2><p class="description">Собирай картинки с любимыми героями, пополняй коллекцию и бей собственные рекорды.</p>
+<ul class="facts"><li>Поля 3×3, 4×4 и 5×5</li><li>Коллекция картинок</li><li>Личные рекорды</li></ul>
+<div class="actions" role="group" aria-label="Магазины: Brawl Puzzle"><a class="store" href="https://www.rustore.ru/catalog/app/com.example.brawlpuzzle" aria-label="Brawl Puzzle в RuStore">RuStore</a><a class="store" href="https://play.google.com/store/apps/details?id=com.happygoat.brawlpuzzle" aria-label="Brawl Puzzle в Google Play">Google Play</a></div></div></article>
+<article id="aprank" class="detail" aria-labelledby="aprank-title">
+<div class="art"><img src="assets/aprank-pay.jpg" width="240" height="240" alt=""></div>
+<div class="detail__body"><p class="category">Развлечения</p><h2 id="aprank-title">APrank Pay</h2><p class="description">Звуковой пранк с имитацией перевода. Только для развлечения, без настоящих платежей.</p>
+<ul class="facts"><li>Звуковой пранк</li><li>Имитация перевода</li></ul>
+<div class="actions" role="group" aria-label="Магазины: APrank Pay"><a class="store" href="https://www.rustore.ru/catalog/app/com.vkilinn.apayprank" aria-label="APrank Pay в RuStore">RuStore</a><span class="store inactive" aria-disabled="true" aria-label="Google Play: ссылка пока недоступна">Google Play</span></div></div></article>
+<article id="witch" class="detail" aria-labelledby="witch-title">
+<div class="art"><img src="assets/witch-house.jpg" width="240" height="240" alt=""></div>
+<div class="detail__body"><p class="category">Кликер</p><h2 id="witch-title">Домик Ведьмочки</h2><p class="description">Твори волшебство, меняй наряды и интерьер, заводи питомцев и развивай героиню.</p>
+<ul class="facts"><li>Наряды и интерьеры</li><li>Питомцы</li><li>Светлый и тёмный режимы</li></ul>
+<div class="actions" role="group" aria-label="Магазины: Домик Ведьмочки"><span class="store inactive" aria-disabled="true" aria-label="RuStore: ссылка пока недоступна">RuStore</span><span class="store inactive" aria-disabled="true" aria-label="Google Play: ссылка пока недоступна">Google Play</span></div></div></article></div>
+</main>
+<footer class="foot"><div class="frame"><span>© 2026 Happy Goat</span><a href="mailto:vkilinn.work@gmail.com">vkilinn.work@gmail.com</a></div></footer>
+<script>
+(() => {
+  const links = [...document.querySelectorAll('.picker .pick')];
+  const panels = links.map(link => document.getElementById(link.hash.slice(1)));
+  function select(index) {
+    if (index < 0) index = 0;
+    links.forEach((link,i) => {
+      if (i===index) link.setAttribute('aria-current','true');
+      else link.removeAttribute('aria-current');
+      panels[i].hidden = i !== index;
+    });
+  }
+  const sync = () => select(links.findIndex(link => link.hash === location.hash));
+  links.forEach((link,index) => link.addEventListener('click', event => {
+    if(event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    if(location.hash !== link.hash) history.pushState(null,'',link.hash);
+    select(index);
+  }));
+  addEventListener('hashchange',sync);
+  addEventListener('popstate',sync);
+  document.documentElement.classList.add('enhanced');
+  sync();
+})();
+</script></body></html>
