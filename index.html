@@ -9,9 +9,24 @@
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css">
+  <style>
+    .app-card:hover { border-color: var(--line); }
+    .app-card__stores { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .app-card__stores .store-link { max-width: 100%; padding-inline: 12px; font-family: inherit; }
+    .app-card__stores .store-link:disabled { background: var(--page); color: var(--muted); border-color: var(--line); cursor: not-allowed; }
+    
+    @media (min-width: 850px) {
+      .site--home {
+        width: min(100% - 64px, 840px);
+        padding: 40px;
+        background: #e9eee6;
+        border-radius: 16px;
+      }
+    }
+  </style>
 </head>
 <body>
-  <main class="site">
+  <main class="site site--home">
     <header class="profile">
       <img class="profile__logo" src="assets/happy-goat.webp" alt="Логотип Happy Goat" width="88" height="88">
       <div>
@@ -28,36 +43,46 @@
     <section class="apps" aria-labelledby="apps-title">
       <h2 id="apps-title">Приложения</h2>
       <ul class="app-list">
-        <!-- Чтобы добавить приложение, скопируй один <li> и замени ссылку, иконку и тексты. -->
+        <!-- Чтобы добавить приложение, скопируй один <li> и замени ссылки магазинов, иконку и тексты. -->
         <li>
-          <a class="app-card" href="https://www.rustore.ru/catalog/app/com.vkilinn.apayprank">
+          <article class="app-card">
             <img class="app-card__icon" src="assets/aprank-pay.jpg" alt="" width="64" height="64">
             <div class="app-card__body">
               <h3>APrank Pay</h3>
               <p>Звуковой пранк с имитацией перевода. Только для развлечения — без настоящих платежей.</p>
-              <span class="app-card__store">Открыть в RuStore</span>
+              <div class="app-card__stores" role="group" aria-label="Магазины: APrank Pay">
+                <a class="store-link" href="https://www.rustore.ru/catalog/app/com.vkilinn.apayprank" aria-label="APrank Pay в RuStore">RuStore</a>
+                <button class="store-link" type="button" disabled title="Ссылка на приложение пока не добавлена">Google Play</button>
+              </div>
             </div>
-          </a>
+          </article>
         </li>
         <li>
-          <a class="app-card" href="https://play.google.com/store/apps/details?id=com.happygoat.brawlpuzzle">
+          <article class="app-card">
             <img class="app-card__icon" src="assets/brawl_puzzle_logo.png" alt="" width="64" height="64">
             <div class="app-card__body">
               <h3>Brawl Puzzle — Пятнашки</h3>
               <p>Пятнашки по мотивам Brawl Stars! 80 картинок, поля 3×3, 4×4 и 5×5, подсказки, коллекция и личные рекорды.</p>
-              <span class="app-card__store">Открыть в Google Play</span>
+              <div class="app-card__stores" role="group" aria-label="Магазины: Brawl Puzzle — Пятнашки">
+                <button class="store-link" type="button" disabled title="Ссылка на приложение пока не добавлена">RuStore</button>
+                <a class="store-link" href="https://play.google.com/store/apps/details?id=com.happygoat.brawlpuzzle" aria-label="Brawl Puzzle — Пятнашки в Google Play">Google Play</a>
+              </div>
             </div>
-          </a>
+          </article>
         </li>
         <li>
-          <a class="app-card" href="https://play.google.com/store/apps/details?id=com.happygoat.witchhouse">
+          <article class="app-card">
             <img class="app-card__icon" src="assets/witch-house.jpg" alt="" width="64" height="64">
             <div class="app-card__body">
               <h3>Домик Ведьмочки</h3>
               <p>Простой кликер в стиле Аниме. Твори волшебство — меняй наряды и интерьер, заводи питомцев и улучшай героиню!</p>
-              <span class="app-card__store">Открыть в Google Play</span>
+              <div class="app-card__stores" role="group" aria-label="Магазины: Домик Ведьмочки">
+                <button class="store-link" type="button" disabled title="Ссылка на приложение пока не добавлена">RuStore</button>
+                <!-- Включить ссылку https://play.google.com/store/apps/details?id=com.happygoat.witchhouse после публикации. -->
+                <button class="store-link" type="button" disabled title="Ссылка на приложение пока недоступна">Google Play</button>
+              </div>
             </div>
-          </a>
+          </article>
         </li>
       </ul>
     </section>
