@@ -4,19 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Приложения и игры независимого Android-разработчика Happy Goat.">
-  <meta name="theme-color" content="#0c0b14">
+  <meta name="theme-color" content="#f4f2f9">
   <title>Happy Goat — приложения для Android</title>
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <style>
     :root {
-      color-scheme: dark;
-      --canvas: #0c0b14;
-      --surface: #181625;
-      --line: #302b43;
-      --text: #faf8ff;
-      --muted: #bdb7ce;
-      --accent: #c9b5ff;
+      color-scheme: light;
+      --canvas: #f4f2f9;
+      --surface: #ffffff;
+      --line: #ddd6ea;
+      --text: #211b33;
+      --muted: #575068;
+      --accent: #5f3d9e;
     }
     *, *::before, *::after { box-sizing: border-box; }
     body {
@@ -28,14 +28,14 @@
       -webkit-text-size-adjust: 100%;
     }
     a { color: inherit; }
-    a:focus-visible { outline: 2px solid #e6d9ff; outline-offset: 4px; }
+    a:focus-visible { outline: 2px solid #633ab2; outline-offset: 4px; }
     img { display: block; max-width: 100%; }
     .site {
       width: min(100%, 1220px);
       min-height: 100vh;
       margin-inline: auto;
       padding-inline: clamp(20px, 5vw, 64px);
-      background: linear-gradient(180deg, #12101d, #100e19);
+      background: linear-gradient(180deg, #fbf9ff, #f8f6fc);
       display: flex;
       flex-direction: column;
     }
@@ -50,7 +50,7 @@
     }
     .wordmark__mark {
       width: 10px; height: 10px; flex: 0 0 10px; border-radius: 50%;
-      background: #d3bcff; box-shadow: 0 0 18px #9861ffb0;
+      background: #754bc5; box-shadow: 0 0 18px #9861ff55;
     }
     .stores { display: flex; flex-wrap: wrap; gap: 4px 18px; }
     .stores a {
@@ -64,9 +64,9 @@
       display: grid; grid-template-columns: minmax(0,1.35fr) minmax(0,1fr);
       align-items: center; gap: 28px;
       min-height: 330px; padding: clamp(28px, 6vw, 68px);
-      border: 1px solid #493b69; border-radius: 28px;
-      background: radial-gradient(ellipse at 87% 24%, #523386 0, transparent 53%),
-                  radial-gradient(ellipse at 72% 112%, #372557 0, transparent 64%), #1a1428;
+      border: 1px solid #dfd2f3; border-radius: 28px;
+      background: radial-gradient(ellipse at 87% 24%, #dfcffc 0, transparent 53%),
+                  radial-gradient(ellipse at 72% 112%, #efe3ff 0, transparent 64%), #f4ecff;
     }
     .profile__content { min-width: 0; }
     .eyebrow {
@@ -74,19 +74,19 @@
       font-size: 11px; font-weight: 780; letter-spacing: .18em; text-transform: uppercase;
     }
     h1 { margin: 0; font-size: clamp(44px, 7.2vw, 88px); font-weight: 850; line-height: .96; letter-spacing: -.07em; }
-    .profile__description { margin: 19px 0 0; color: #e0d7ef; font-size: clamp(15px, 2vw, 18px); }
+    .profile__description { margin: 19px 0 0; color: #4f4267; font-size: clamp(15px, 2vw, 18px); }
     .profile__visual {
       position: relative; display: grid; place-items: center; min-height: 190px;
     }
     .profile__visual::before, .profile__visual::after {
       content: ""; position: absolute; width: min(100%, 270px); aspect-ratio: 1;
-      border: 1px solid #d5bdff40; border-radius: 50%; pointer-events: none;
+      border: 1px solid #8d5bbc46; border-radius: 50%; pointer-events: none;
     }
     .profile__visual::after { width: min(84%, 219px); border-style: dashed; }
     .profile__logo {
       position: relative; z-index: 1; width: clamp(120px, 16vw, 164px); height: auto;
       aspect-ratio: 1; border-radius: 28%; object-fit: cover; transform: rotate(-7deg);
-      box-shadow: 0 18px 48px #0e081d99, 0 0 0 1px #e6d5ff60;
+      box-shadow: 0 18px 48px #71549746, 0 0 0 1px #8d68b45c;
     }
     .apps { margin-block: 40px 42px; }
     .apps__header { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
@@ -95,14 +95,14 @@
     .app-list { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; margin: 0; padding: 0; list-style: none; }
     .app-list > li { display: flex; min-width: 0; }
     .app-card {
-      --card-accent: #d4b8ff;
+      --card-accent: #e6d7fc;
       flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 17px;
       padding: clamp(17px, 2.4vw, 26px); border: 1px solid var(--line); border-radius: 22px;
-      background: radial-gradient(ellipse at 0% 0%, #332344 0, transparent 58%), var(--surface);
+      background: radial-gradient(ellipse at 0% 0%, #f4eaff 0, transparent 58%), var(--surface);
     }
-    .app-list > li:nth-child(2) .app-card { --card-accent: #bdc5ff; background: radial-gradient(ellipse at 0 0, #2a2a4c, transparent 58%), var(--surface); }
-    .app-list > li:nth-child(3) .app-card { --card-accent: #ffc9e6; background: radial-gradient(ellipse at 0 0, #3d2540, transparent 58%), var(--surface); }
-    .app-card__icon { width: 64px; height: 64px; border-radius: 16px; object-fit: cover; box-shadow: 0 0 0 1px #ffffff20; }
+    .app-list > li:nth-child(2) .app-card { --card-accent: #dce2ff; background: radial-gradient(ellipse at 0 0, #edf0ff, transparent 58%), var(--surface); }
+    .app-list > li:nth-child(3) .app-card { --card-accent: #fae0ef; background: radial-gradient(ellipse at 0 0, #ffeff7, transparent 58%), var(--surface); }
+    .app-card__icon { width: 64px; height: 64px; border-radius: 16px; object-fit: cover; box-shadow: 0 0 0 1px #39205225; }
     .app-card__body { flex: 1; display: flex; flex-direction: column; min-width: 0; }
     h3 { margin: 0 0 7px; font-size: 19px; line-height: 1.23; letter-spacing: -.025em; }
     .app-card p { margin: 0 0 18px; color: var(--muted); font-size: 14px; }
@@ -113,8 +113,8 @@
       font: 700 13px/1.2 system-ui, sans-serif; text-decoration: none;
     }
     .app-card__stores a.store-link { border-color: transparent; background: var(--card-accent); color: #1c1329; gap: 5px; }
-    .app-card__stores a.store-link:hover { background: #f3eaff; }
-    .app-card__stores button:disabled { background: #171523; color: #a7a0b7; cursor: not-allowed; }
+    .app-card__stores a.store-link:hover { background: #d4c0f5; }
+    .app-card__stores button:disabled { background: #f4f1f8; color: #615970; cursor: not-allowed; }
     .footer {
       display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px;
       margin-top: auto; padding-block: 20px; border-top: 1px solid var(--line);
@@ -188,7 +188,7 @@
               <h3>Brawl Puzzle — Пятнашки</h3>
               <p>Пятнашки по мотивам Brawl Stars! 80 картинок, поля 3×3, 4×4 и 5×5, подсказки, коллекция и личные рекорды.</p>
               <div class="app-card__stores" role="group" aria-label="Магазины: Brawl Puzzle — Пятнашки">
-                <button class="store-link" type="button" disabled title="Ссылка на приложение пока не добавлена">RuStore</button>
+                <a class="store-link" href="https://www.rustore.ru/catalog/app/com.example.brawlpuzzle" aria-label="Brawl Puzzle — Пятнашки в RuStore">RuStore</a>
                 <a class="store-link" href="https://play.google.com/store/apps/details?id=com.happygoat.brawlpuzzle" aria-label="Brawl Puzzle — Пятнашки в Google Play">Google Play</a>
               </div>
             </div>
