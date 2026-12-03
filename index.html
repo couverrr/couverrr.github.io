@@ -1,220 +1,74 @@
 <!doctype html>
-<html lang="ru">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Приложения и игры независимого Android-разработчика Happy Goat.">
-  <meta name="theme-color" content="#f4f2f9">
-  <title>Happy Goat — приложения для Android</title>
-  <link rel="icon" type="image/png" href="assets/favicon.png">
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <style>
-    :root {
-      color-scheme: light;
-      --canvas: #f4f2f9;
-      --surface: #ffffff;
-      --line: #ddd6ea;
-      --text: #211b33;
-      --muted: #575068;
-      --accent: #5f3d9e;
-    }
-    *, *::before, *::after { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: var(--canvas);
-      color: var(--text);
-      font: 16px/1.55 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      overflow-wrap: anywhere;
-      -webkit-text-size-adjust: 100%;
-    }
-    a { color: inherit; }
-    a:focus-visible { outline: 2px solid #633ab2; outline-offset: 4px; }
-    img { display: block; max-width: 100%; }
-    .site {
-      width: min(100%, 1220px);
-      min-height: 100vh;
-      margin-inline: auto;
-      padding-inline: clamp(20px, 5vw, 64px);
-      background: linear-gradient(180deg, #fbf9ff, #f8f6fc);
-      display: flex;
-      flex-direction: column;
-    }
-    .topbar {
-      display: flex; align-items: center; justify-content: space-between;
-      flex-wrap: wrap; column-gap: 24px; row-gap: 10px;
-      min-height: 76px; padding-block: 12px;
-    }
-    .wordmark {
-      display: inline-flex; align-items: center; gap: 10px;
-      font-size: 15px; font-weight: 780; letter-spacing: -.025em;
-    }
-    .wordmark__mark {
-      width: 10px; height: 10px; flex: 0 0 10px; border-radius: 50%;
-      background: #754bc5; box-shadow: 0 0 18px #9861ff55;
-    }
-    .stores { display: flex; flex-wrap: wrap; gap: 4px 18px; }
-    .stores a {
-      display: inline-flex; align-items: center; min-height: 44px;
-      color: var(--muted); font-size: 14px; font-weight: 650;
-      text-decoration: none; text-underline-offset: .3em;
-    }
-    .stores a:hover { color: var(--text); text-decoration: underline; }
-    .profile {
-      position: relative; isolation: isolate; overflow: hidden;
-      display: grid; grid-template-columns: minmax(0,1.35fr) minmax(0,1fr);
-      align-items: center; gap: 28px;
-      min-height: 330px; padding: clamp(28px, 6vw, 68px);
-      border: 1px solid #dfd2f3; border-radius: 28px;
-      background: radial-gradient(ellipse at 87% 24%, #dfcffc 0, transparent 53%),
-                  radial-gradient(ellipse at 72% 112%, #efe3ff 0, transparent 64%), #f4ecff;
-    }
-    .profile__content { min-width: 0; }
-    .eyebrow {
-      margin: 0 0 12px; color: var(--accent);
-      font-size: 11px; font-weight: 780; letter-spacing: .18em; text-transform: uppercase;
-    }
-    h1 { margin: 0; font-size: clamp(44px, 7.2vw, 88px); font-weight: 850; line-height: .96; letter-spacing: -.07em; }
-    .profile__description { margin: 19px 0 0; color: #4f4267; font-size: clamp(15px, 2vw, 18px); }
-    .profile__visual {
-      position: relative; display: grid; place-items: center; min-height: 190px;
-    }
-    .profile__visual::before, .profile__visual::after {
-      content: ""; position: absolute; width: min(100%, 270px); aspect-ratio: 1;
-      border: 1px solid #8d5bbc46; border-radius: 50%; pointer-events: none;
-    }
-    .profile__visual::after { width: min(84%, 219px); border-style: dashed; }
-    .profile__logo {
-      position: relative; z-index: 1; width: clamp(120px, 16vw, 164px); height: auto;
-      aspect-ratio: 1; border-radius: 28%; object-fit: cover; transform: rotate(-7deg);
-      box-shadow: 0 18px 48px #71549746, 0 0 0 1px #8d68b45c;
-    }
-    .apps { margin-block: 40px 42px; }
-    .apps__header { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
-    h2 { margin: 0; font-size: clamp(23px, 3.2vw, 32px); line-height: 1.2; letter-spacing: -.045em; }
-    .apps__platform { color: var(--muted); font-size: 12px; font-weight: 650; letter-spacing: .12em; }
-    .app-list { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; margin: 0; padding: 0; list-style: none; }
-    .app-list > li { display: flex; min-width: 0; }
-    .app-card {
-      --card-accent: #e6d7fc;
-      flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 17px;
-      padding: clamp(17px, 2.4vw, 26px); border: 1px solid var(--line); border-radius: 22px;
-      background: radial-gradient(ellipse at 0% 0%, #f4eaff 0, transparent 58%), var(--surface);
-    }
-    .app-list > li:nth-child(2) .app-card { --card-accent: #dce2ff; background: radial-gradient(ellipse at 0 0, #edf0ff, transparent 58%), var(--surface); }
-    .app-list > li:nth-child(3) .app-card { --card-accent: #fae0ef; background: radial-gradient(ellipse at 0 0, #ffeff7, transparent 58%), var(--surface); }
-    .app-card__icon { width: 64px; height: 64px; border-radius: 16px; object-fit: cover; box-shadow: 0 0 0 1px #39205225; }
-    .app-card__body { flex: 1; display: flex; flex-direction: column; min-width: 0; }
-    h3 { margin: 0 0 7px; font-size: 19px; line-height: 1.23; letter-spacing: -.025em; }
-    .app-card p { margin: 0 0 18px; color: var(--muted); font-size: 14px; }
-    .app-card__stores { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
-    .app-card__stores .store-link {
-      display: inline-flex; align-items: center; justify-content: center; min-height: 44px;
-      padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px;
-      font: 700 13px/1.2 system-ui, sans-serif; text-decoration: none;
-    }
-    .app-card__stores a.store-link { border-color: transparent; background: var(--card-accent); color: #1c1329; gap: 5px; }
-    .app-card__stores a.store-link:hover { background: #d4c0f5; }
-    .app-card__stores button:disabled { background: #f4f1f8; color: #615970; cursor: not-allowed; }
-    .footer {
-      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px;
-      margin-top: auto; padding-block: 20px; border-top: 1px solid var(--line);
-      color: var(--muted); font-size: 13px;
-    }
-    .footer a { text-underline-offset: .3em; }
-    .footer a:hover { color: var(--text); }
-    @media (max-width: 760px) {
-      .app-list { grid-template-columns: minmax(0,1fr); }
-      .app-card { flex-direction: row; align-items: flex-start; }
-    }
-    @media (max-width: 540px) {
-      .topbar { min-height: 64px; column-gap: 12px; }
-      .stores { column-gap: 12px; }
-      .profile { min-height: 0; grid-template-columns: 1fr; gap: 12px; padding: 26px; border-radius: 22px; }
-      .profile__visual { grid-row: 1; justify-self: start; width: 88px; min-height: 92px; }
-      .profile__visual::before, .profile__visual::after { display: none; }
-      .profile__logo { width: 74px; }
-      .profile__description { margin-top: 12px; }
-      .apps { margin-block: 29px 32px; }
-      .app-card { gap: 13px; border-radius: 18px; }
-      .app-card__icon { width: 52px; height: 52px; border-radius: 13px; }
-    }
-  </style>
-</head>
-<body>
-  <main class="site site--home">
-    <div class="topbar">
-      <span class="wordmark"><span class="wordmark__mark" aria-hidden="true"></span>Happy Goat</span>
-      <nav class="stores" aria-label="Страницы разработчика в магазинах">
-        <a href="https://www.rustore.ru/catalog/developer/qk1e7p">RuStore</a>
-        <a href="https://play.google.com/store/apps/dev?id=5971500010617913584">Google Play</a>
-      </nav>
-    </div>
-
-    <header class="profile">
-      <div class="profile__content">
-        <p class="eyebrow">Инди-разработчик</p>
-        <h1>Happy Goat</h1>
-        <p class="profile__description">Игры и приложения для Android.</p>
-      </div>
-      <div class="profile__visual">
-        <img class="profile__logo" src="assets/happy-goat.webp" alt="" width="164" height="164">
-      </div>
-    </header>
-
-    <section class="apps" aria-labelledby="apps-title">
-      <div class="apps__header">
-        <h2 id="apps-title">Игры и приложения</h2>
-        <span class="apps__platform">ANDROID</span>
-      </div>
-      <ul class="app-list">
-        <!-- Чтобы добавить приложение, скопируй один <li> и замени ссылки магазинов, иконку и тексты. -->
-        <li>
-          <article class="app-card">
-            <img class="app-card__icon" src="assets/aprank-pay.jpg" alt="" width="64" height="64">
-            <div class="app-card__body">
-              <h3>APrank Pay</h3>
-              <p>Звуковой пранк с имитацией перевода. Только для развлечения — без настоящих платежей.</p>
-              <div class="app-card__stores" role="group" aria-label="Магазины: APrank Pay">
-                <a class="store-link" href="https://www.rustore.ru/catalog/app/com.vkilinn.apayprank" aria-label="APrank Pay в RuStore">RuStore</a>
-                <button class="store-link" type="button" disabled title="Ссылка на приложение пока не добавлена">Google Play</button>
-              </div>
-            </div>
-          </article>
-        </li>
-        <li>
-          <article class="app-card">
-            <img class="app-card__icon" src="assets/brawl_puzzle_logo.png" alt="" width="64" height="64">
-            <div class="app-card__body">
-              <h3>Brawl Puzzle — Пятнашки</h3>
-              <p>Пятнашки по мотивам Brawl Stars! 80 картинок, поля 3×3, 4×4 и 5×5, подсказки, коллекция и личные рекорды.</p>
-              <div class="app-card__stores" role="group" aria-label="Магазины: Brawl Puzzle — Пятнашки">
-                <a class="store-link" href="https://www.rustore.ru/catalog/app/com.example.brawlpuzzle" aria-label="Brawl Puzzle — Пятнашки в RuStore">RuStore</a>
-                <a class="store-link" href="https://play.google.com/store/apps/details?id=com.happygoat.brawlpuzzle" aria-label="Brawl Puzzle — Пятнашки в Google Play">Google Play</a>
-              </div>
-            </div>
-          </article>
-        </li>
-        <li>
-          <article class="app-card">
-            <img class="app-card__icon" src="assets/witch-house.jpg" alt="" width="64" height="64">
-            <div class="app-card__body">
-              <h3>Домик Ведьмочки</h3>
-              <p>Простой кликер в стиле Аниме. Твори волшебство — меняй наряды и интерьер, заводи питомцев и улучшай героиню!</p>
-              <div class="app-card__stores" role="group" aria-label="Магазины: Домик Ведьмочки">
-                <button class="store-link" type="button" disabled title="Ссылка на приложение пока не добавлена">RuStore</button>
-                <!-- Включить ссылку https://play.google.com/store/apps/details?id=com.happygoat.witchhouse после публикации. -->
-                <button class="store-link" type="button" disabled title="Ссылка на приложение пока недоступна">Google Play</button>
-              </div>
-            </div>
-          </article>
-        </li>
-      </ul>
-    </section>
-
-    <footer class="footer">
-      <span>© 2026 Happy Goat</span>
-      <a href="mailto:vkilinn.work@gmail.com">vkilinn.work@gmail.com</a>
-    </footer>
-  </main>
-</body>
-</html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff"><title>Happy Goat · Игровой журнал</title>
+<meta name="description" content="Игровой журнал Happy Goat. Игры и приложения независимого разработчика для Android.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<style>
+:root{color-scheme:light;--ink:#151515;--paper:#f5f5f5;--white:#ffffff;--muted:#444444;--charcoal:#242424;--rule:#b9b9b9}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+img{display:block;max-width:100%;object-fit:cover;filter:grayscale(100%)} a{color:inherit;text-underline-offset:.2em}
+a:focus-visible{outline:3px solid #535353;outline-offset:4px}
+.mast a:focus-visible,.foot a:focus-visible{outline-color:#fff}
+.wrap{width:min(100% - 48px,1180px);margin-inline:auto}
+.mast{border-block-end:1px solid var(--ink);background:var(--ink);color:#fff}
+.mast .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:66px;flex-wrap:wrap}
+.brand{font-weight:900;letter-spacing:-.04em;text-decoration:none;font-size:1.04rem;display:inline-flex;align-items:center;gap:8px;min-height:44px}
+.brand img{width:26px;height:26px;border-radius:4px}
+.mast nav{display:flex;flex-wrap:wrap;column-gap:24px;row-gap:0;font-size:.95rem;font-weight:730}
+.mast nav a{display:flex;align-items:center;min-height:44px;text-decoration:none}.mast nav a:hover{text-decoration:underline}
+.masthead{padding-block:30px 34px;border-bottom:1px solid var(--ink)}
+.kicker{margin:0 0 12px;color:var(--muted);font:750 .825rem/1.3 system-ui,sans-serif;letter-spacing:.135em;text-transform:uppercase}
+.masthead h1{margin:0;font-size:clamp(3.2rem,14vw,11rem);line-height:.82;letter-spacing:-.095em;font-weight:950}
+.masthead p:last-child{margin:24px 0 0;font-size:clamp(1rem,2.2vw,1.3rem);color:var(--muted)}
+main{padding-block:36px 0}
+.cover{display:grid;grid-template-columns:1fr 1.15fr;border:1px solid var(--ink);background:var(--white);box-shadow:6px 6px 0 var(--ink)}
+.cover__body{padding:clamp(22px,5vw,62px);align-self:center}
+.cover h2{margin:0;font-size:clamp(2.2rem,5.7vw,5.25rem);line-height:.92;letter-spacing:-.07em;font-weight:920}
+.cover p:not(.kicker){max-width:35ch;margin:19px 0 24px}
+.cover__art{display:grid;place-items:center;min-height:336px;min-width:0;position:relative;overflow:hidden;padding:38px;background:repeating-linear-gradient(45deg,transparent 0 19px,#ffffff35 20px 21px),var(--charcoal);isolation:isolate;border-left:1px solid var(--ink)}
+.cover__art::before{content:"";position:absolute;z-index:-1;width:90%;aspect-ratio:1;border-radius:50%;background:#d4d4d4;box-shadow:0 0 0 24px #e6e6e680,0 0 0 45px #d8d8d84d}
+.cover__art img{width:min(72%,320px);aspect-ratio:1;border:3px solid var(--ink);border-radius:24px;transform:rotate(-8deg);box-shadow:10px 12px 0 #0b0b0bc2}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.pill{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 14px;border:1px solid var(--ink);border-radius:100px;font-size:.9rem;font-weight:760;text-decoration:none;background:var(--ink);color:white}
+.pill.alt{background:transparent;color:var(--ink)}
+a.pill:hover{background:white;color:var(--ink)}
+.pill.inactive{background:none;border-color:var(--rule);color:var(--muted);font-weight:600}
+.catalog{margin-top:54px}
+.catalog__heading{margin:0;padding:0 0 12px;border-bottom:1px solid var(--ink);font-size:clamp(2rem,5vw,4.2rem);font-weight:900;letter-spacing:-.065em;line-height:1}
+.entry{display:grid;grid-template-columns:92px minmax(0,1.2fr) minmax(0,.8fr);align-items:center;gap:22px;padding:24px 0;border-bottom:1px solid var(--rule)}
+.entry img{width:88px;height:88px;border-radius:16px;border:1px solid var(--ink)}
+.entry h3{margin:0 0 7px;font-size:clamp(1.3rem,2.8vw,2rem);line-height:1.1;letter-spacing:-.045em}
+.entry p{margin:0;color:var(--muted);max-width:57ch}
+.entry .links{justify-content:flex-end}
+.entry:last-child{border-bottom:0}
+.foot{margin:0;background:#151515;color:#fff;padding:20px 0}
+.foot a{color:var(--white);overflow-wrap:anywhere}
+.foot .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+#catalog{scroll-margin-top:12px}
+@media(max-width:720px){
+.wrap{width:calc(100% - 36px)} .mast nav{column-gap:14px}
+.cover{grid-template-columns:1fr}.cover__art{grid-row:1;min-height:220px;border-left:0;border-bottom:1px solid var(--ink);padding:30px}.cover__art img{width:min(55%,220px)}
+.entry{grid-template-columns:64px minmax(0,1fr);gap:12px 15px}.entry img{width:64px;height:64px}.entry .links{grid-column:2;justify-content:flex-start}
+}
+@media(max-width:400px){.mast nav{font-size:.875rem;column-gap:10px}.mast .wrap{gap:0 12px}.wrap{width:calc(100% - 30px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head>
+<body id="top">
+<header class="mast"><div class="wrap"><a class="brand" href="#top"><img src="assets/happy-goat.webp" width="26" height="26" alt="">Happy Goat</a><nav aria-label="Навигация"><a href="#catalog">Каталог</a><a href="https://www.rustore.ru/catalog/developer/qk1e7p">RuStore</a><a href="https://play.google.com/store/apps/dev?id=5971500010617913584">Google Play</a></nav></div></header>
+<main class="wrap">
+<header class="masthead"><p class="kicker">Независимый разработчик · Android</p><h1>Игровой<br>журнал</h1><p>Игры и приложения от Happy Goat.</p></header>
+<section class="cover" aria-labelledby="cover-title" style="margin-top:34px">
+<div class="cover__body"><p class="kicker">Игра на обложке</p><h2 id="cover-title">Brawl Puzzle</h2><p>Собирай картинки с любимыми героями, пополняй коллекцию и бей собственные рекорды. Три размера поля: 3×3, 4×4 и 5×5.</p><div class="links"><a class="pill" href="https://www.rustore.ru/catalog/app/com.example.brawlpuzzle" aria-label="Brawl Puzzle в RuStore">RuStore</a><a class="pill alt" href="https://play.google.com/store/apps/details?id=com.happygoat.brawlpuzzle" aria-label="Brawl Puzzle в Google Play">Google Play</a></div></div>
+<div class="cover__art"><img src="assets/brawl_puzzle_logo.png" alt="" width="320" height="320"></div>
+</section>
+<section class="catalog" id="catalog" aria-labelledby="catalog-title"><h2 class="catalog__heading" id="catalog-title">Весь каталог</h2>
+<article class="entry"><img src="assets/brawl_puzzle_logo.png" width="88" height="88" alt=""><div><h3>Brawl Puzzle</h3><p>Красочные пятнашки с коллекцией картинок и личными рекордами.</p></div><div class="links"><a class="pill" href="https://www.rustore.ru/catalog/app/com.example.brawlpuzzle" aria-label="Brawl Puzzle в RuStore">RuStore</a><a class="pill alt" href="https://play.google.com/store/apps/details?id=com.happygoat.brawlpuzzle" aria-label="Brawl Puzzle в Google Play">Google Play</a></div></article>
+<article class="entry"><img src="assets/aprank-pay.jpg" width="88" height="88" alt=""><div><h3>APrank Pay</h3><p>Звуковой пранк с имитацией перевода. Только для развлечения, без настоящих платежей.</p></div><div class="links"><a class="pill" href="https://www.rustore.ru/catalog/app/com.vkilinn.apayprank" aria-label="APrank Pay в RuStore">RuStore</a><span class="pill inactive" aria-disabled="true" title="Ссылка на приложение пока не добавлена">Google Play</span></div></article>
+<article class="entry"><img src="assets/witch-house.jpg" width="88" height="88" alt=""><div><h3>Домик Ведьмочки</h3><p>Кликер про магию, наряды и питомцев. Обустраивай домик и развивай героиню.</p></div><div class="links"><span class="pill inactive" aria-disabled="true" title="Ссылка на приложение пока не добавлена">RuStore</span><span class="pill inactive" aria-disabled="true" title="Ссылка на приложение пока недоступна">Google Play</span></div></article>
+</section></main>
+<footer class="foot"><div class="wrap"><span>© 2026 Happy Goat</span><a href="mailto:vkilinn.work@gmail.com">vkilinn.work@gmail.com</a></div></footer>
+</body></html>
