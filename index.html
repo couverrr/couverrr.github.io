@@ -1,69 +1,100 @@
 <!doctype html>
 <html lang="ru"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#e9edef">
+<meta name="theme-color" content="#ffffff">
 <meta name="description" content="Игры и приложения независимого Android-разработчика Happy Goat.">
-<title>Happy Goat · Игры и приложения</title>
+<title>Happy Goat · Каталог приложений</title>
 <link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <style>
-:root{color-scheme:light;--background:#e9edef;--ink:#172a2a;--muted:#415758;--rule:#d8e3de;--paper:#fff;--accent:#205e55}
-*,*::before,*::after{box-sizing:border-box}
-body{margin:0;padding:clamp(16px,4vw,48px) clamp(18px,5vw,68px) 28px;background:var(--background);color:var(--ink);font:16px/1.53 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+:root{color-scheme:light;--text:#26272a;--sub:#56585f;--border:#e2e3e7;--canvas:#fafafb;--white:#fff;--tile:#f0f1f3;--accent:#41465c}
+*,*::before,*::after{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--canvas);color:var(--text);font:16px/1.53 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 img{display:block;max-width:100%;object-fit:cover}a{color:inherit;text-underline-offset:.2em}
-a:focus-visible{outline:2px solid #25645a;outline-offset:3px}
-.shell{width:min(100%,1120px);margin-inline:auto}
-.workspace{padding:clamp(19px,4vw,42px);border:1px solid #cfddd6;border-radius:28px;background:#f6faf8;box-shadow:0 12px 30px #213d3414}
-.intro{position:relative;display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px 30px;isolation:isolate;overflow:hidden;padding:clamp(20px,4vw,34px);border:1px solid #cadfd4;border-radius:20px;background:linear-gradient(112deg,#eef8ee,#dcf0e5 70%,#d1e9e1)}
-.intro::before,.intro::after{content:"";position:absolute;z-index:-1;right:28px;top:50%;width:320px;aspect-ratio:1;border:1px solid #8ebeb073;transform:translate(20%,-50%) rotate(18deg);border-radius:68px}
-.intro::after{width:242px;transform:translate(10%,-50%) rotate(18deg)}
-.kicker{margin:0 0 7px;color:var(--accent);font-size:.875rem;font-weight:730}
-.intro h1{margin:0;font-size:clamp(2.35rem,6.1vw,4.7rem);line-height:.98;font-weight:900;letter-spacing:-.075em}
-.intro p:last-child{margin:10px 0 0;font-size:clamp(.95rem,2vw,1.15rem);color:var(--muted)}
-.logo{width:clamp(61px,13vw,132px);height:auto;aspect-ratio:1;border-radius:26%;transform:rotate(7deg);box-shadow:0 10px 26px #244e4335;border:1px solid #ffffffa0}
-.heading{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;justify-content:space-between;margin:27px 0 12px}
-.heading h2{margin:0;font-size:clamp(1.46rem,3vw,2.1rem);line-height:1.16;font-weight:850;letter-spacing:-.055em}
-.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.app{min-width:0;display:flex;flex-direction:column;border:1px solid var(--rule);border-radius:17px;overflow:hidden;background:var(--paper);--tint:#ddd2fa;--light:#eee8fa;--shade:#513a85}
-.app--aprank{--tint:#badfd5;--light:#e4f2ee;--shade:#245e55}
-.app--witch{--tint:#f0cadd;--light:#faedf3;--shade:#783b5a}
-.cover{position:relative;isolation:isolate;display:grid;place-items:center;min-height:132px;padding:13px;border-bottom:1px solid #26312315;overflow:hidden;background:linear-gradient(135deg,var(--light),var(--tint))}
-.cover::before,.cover::after{content:"";position:absolute;z-index:-1;width:155px;height:155px;border:1px solid #ffffffbf;border-radius:38px;transform:rotate(35deg)}
-.cover::after{width:190px;height:190px;border-color:#ffffff8a;border-radius:48px}
-.cover img{width:88px;height:88px;border-radius:22px;box-shadow:0 7px 17px #201c3b38}
-.info{flex:1;min-width:0;display:flex;flex-direction:column;padding:17px 18px 18px}
-.kind{margin:0 0 5px;color:var(--shade);font-size:.88rem;font-weight:730;line-height:1.2}
-.app h3{margin:0;font-size:clamp(1.28rem,2vw,1.62rem);line-height:1.12;font-weight:860;letter-spacing:-.04em;overflow-wrap:anywhere}
-.description{margin:9px 0 15px;color:var(--muted);font-size:1rem}
-.stores{display:flex;gap:7px;flex-wrap:wrap;margin-top:auto}
-.store{min-height:44px;display:inline-flex;align-items:center;padding:7px 12px;border:1px solid transparent;border-radius:8px;background:var(--shade);color:#fff;text-decoration:none;font-size:.88rem;font-weight:740}
-a.store:hover{box-shadow:0 0 0 2px var(--tint)}
-.store.inactive{background:#f1f3f2;border-color:#dfe6e2;color:#56625e;cursor:default}
-.foot{margin:17px 2px 0;display:flex;justify-content:space-between;align-items:center;gap:10px 18px;flex-wrap:wrap;color:var(--muted);font-size:.875rem}
-.foot nav{display:flex;gap:13px;flex-wrap:wrap}.foot a{padding:5px 0}
-@media(max-width:820px){.gallery{grid-template-columns:minmax(0,1fr);gap:10px}.app{display:grid;grid-template-columns:clamp(82px,24vw,126px) minmax(0,1fr)}.cover{min-height:0;border-bottom:0;border-right:1px solid #26312315}.cover img{width:58px;height:58px;border-radius:15px}.info{padding:13px}.description{margin:7px 0 10px}}
-@media(max-width:480px){body{padding:14px 12px 18px}.workspace{padding:13px;border-radius:19px}.intro{padding:16px 13px;gap:10px 14px;border-radius:13px}.heading{margin-top:17px}.app{border-radius:12px}.store{padding-inline:7px}.intro::before,.intro::after{right:4px;width:175px}.intro::after{width:140px}}
+button,input{font:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #5364aa;outline-offset:3px}
+.shell{width:min(calc(100% - 64px),1120px);margin-inline:auto}
+.top{display:flex;align-items:center;justify-content:space-between;gap:8px 18px;flex-wrap:wrap;min-height:77px;border-bottom:1px solid var(--border)}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:820;letter-spacing:-.035em;font-size:1.04rem}
+.brand img{width:33px;height:33px;border-radius:9px}
+.nav{display:flex;gap:18px;flex-wrap:wrap;color:var(--sub);font-size:.875rem;font-weight:650}
+.nav a{height:44px;display:inline-flex;align-items:center;text-decoration:none}.nav a:hover{text-decoration:underline}
+.mast{padding:clamp(23px,5vw,47px) 0 22px}
+.mast h1{margin:0;font-size:clamp(2rem,4.7vw,3.55rem);line-height:1;font-weight:850;letter-spacing:-.075em}
+.mast p{margin:9px 0 0;color:var(--sub)}
+.platform{display:inline-block;margin-bottom:12px;padding:4px 9px;border:1px solid var(--border);border-radius:8px;background:var(--white);font-size:.82rem;font-weight:720;color:var(--sub)}
+.workspace{background:var(--white);border:1px solid var(--border);border-radius:18px;padding:20px 21px 23px}
+.tools{display:flex;justify-content:space-between;gap:10px 18px;flex-wrap:wrap;align-items:center;padding-bottom:15px;margin-bottom:17px;border-bottom:1px solid var(--border)}
+.tabs{display:flex;gap:4px;flex-wrap:wrap}
+.tabs button{min-height:44px;padding:6px 12px;color:var(--sub);border:1px solid transparent;border-radius:8px;background:transparent;font-size:.9rem;font-weight:700;cursor:pointer}
+.tabs button:hover{background:#f5f5f7}.tabs button[aria-pressed=true]{color:var(--text);background:var(--tile);border-color:#e4e5e9}
+.search{display:flex;align-items:center;gap:7px;min-height:44px;width:min(100%,264px);padding:0 10px;background:#fafafb;border:1px solid var(--border);border-radius:9px;color:var(--sub)}
+.search svg{flex:none}.search:focus-within{border-color:#707998;outline:1px solid #707998}
+.search input{min-width:0;width:100%;min-height:40px;padding:0 2px;background:none;border:0;color:var(--text);font-size:.875rem}.search input:focus-visible{outline:none}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.app{min-width:0;display:flex;flex-direction:column;scroll-margin-top:12px}
+.app__tile{min-height:169px;display:grid;place-items:center;background:var(--tile);border:1px solid #e8e8ec;border-radius:12px}
+.app__tile img{width:98px;height:98px;border-radius:24px;box-shadow:0 5px 13px #13172425,0 0 0 1px #17182719}
+.app__copy{display:flex;flex:1;flex-direction:column;min-width:0;padding:13px 1px 0}
+.app h2{margin:0;font-size:clamp(1.05rem,2.1vw,1.35rem);line-height:1.16;font-weight:820;letter-spacing:-.032em;overflow-wrap:anywhere}
+.kind{margin:4px 0 0;font-size:.81rem;font-weight:610;color:var(--sub)}
+.description{margin:10px 0 13px;color:var(--sub);font-size:.9rem}
+.stores{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+.store{min-height:44px;display:inline-flex;align-items:center;padding:6px 10px;border:1px solid #d7d9de;border-radius:8px;background:var(--white);color:var(--accent);font-size:.83rem;font-weight:730;text-decoration:none}
+a.store:hover{border-color:#9c9fae;background:#f6f7fa}
+.store.inactive{background:#f5f5f6;border-color:#eeeeef;color:#606168;cursor:default}
+.empty{margin:4px 0;padding:22px;border-radius:10px;text-align:center;background:#f7f7f8;color:var(--sub)}
+.foot{margin:16px 0 24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 18px;color:var(--sub);font-size:.84rem}
+.foot nav{display:flex;gap:13px;flex-wrap:wrap}.foot a{padding:4px 0}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:850px){.shell{width:calc(100% - 36px)}.gallery{gap:12px}.workspace{padding:15px}.app__tile{min-height:145px}}
+@media(max-width:665px){.shell{width:calc(100% - 26px)}.top{min-height:62px}.mast{padding-block:22px 16px}.gallery{grid-template-columns:1fr;gap:0}.workspace{padding:12px;border-radius:13px}.tools{margin-bottom:0;padding-bottom:9px;gap:7px}.search{width:100%}.app{display:grid;grid-template-columns:clamp(72px,23vw,110px) minmax(0,1fr);gap:10px;padding-block:12px}.app+.app{border-top:1px solid var(--border)}.app__tile{align-self:start;min-height:0;aspect-ratio:1}.app__tile img{width:56px;height:56px;border-radius:14px}.app__copy{padding:0}.description{margin:6px 0 8px}.store{padding-inline:7px}.nav{gap:9px}}
 </style></head>
 <body><div class="shell">
-<main class="workspace">
-<header class="intro"><div><p class="kicker">Независимый разработчик</p><h1>Happy Goat</h1><p>Игры и приложения для Android</p></div><img class="logo" src="assets/happy-goat.webp" width="132" height="132" alt=""></header>
-<section aria-labelledby="catalog"><div class="heading"><h2 id="catalog">Каталог приложений</h2></div><div class="gallery"><article class="app app--brawl" id="brawl" aria-labelledby="brawl-title">
-  <div class="cover"><img src="assets/brawl_puzzle_logo.png" width="88" height="88" alt=""></div>
-  <div class="info"><p class="kind">Головоломка</p><h3 id="brawl-title">Brawl Puzzle</h3>
-  <p class="description">Собирай картинки с любимыми героями, пополняй коллекцию и бей собственные рекорды.</p>
+<header class="top"><div class="brand"><img src="assets/happy-goat.webp" width="33" height="33" alt="">Happy Goat</div><nav class="nav" aria-label="Магазины разработчика"><a href="https://www.rustore.ru/catalog/developer/qk1e7p">RuStore</a><a href="https://play.google.com/store/apps/dev?id=5971500010617913584">Google Play</a></nav></header>
+<main><header class="mast"><span class="platform">Android</span><h1>Игры и приложения</h1><p>Каталог независимого разработчика Happy Goat.</p></header>
+<section class="workspace" aria-label="Каталог приложений">
+<div class="tools" hidden><div class="tabs" role="group" aria-label="Категории"><button type="button" data-filter="all" aria-pressed="true">Все</button><button type="button" data-filter="game" aria-pressed="false">Игры</button><button type="button" data-filter="utility" aria-pressed="false">Приложения</button></div>
+<label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><span class="visually-hidden">Поиск по каталогу</span><input type="search" placeholder="Поиск по каталогу"></label></div>
+<div class="gallery"><article class="app" id="brawl" data-type="game" aria-labelledby="brawl-title">
+  <div class="app__tile"><img src="assets/brawl_puzzle_logo.png" width="112" height="112" alt=""></div>
+  <div class="app__copy"><div class="app__heading"><h2 id="brawl-title">Brawl Puzzle</h2><p class="kind">Головоломка</p></div><p class="description">Собирай картинки с любимыми героями, пополняй коллекцию и бей собственные рекорды.</p>
   <div class="stores" role="group" aria-label="Магазины: Brawl Puzzle"><a class="store" href="https://www.rustore.ru/catalog/app/com.example.brawlpuzzle" aria-label="Brawl Puzzle в RuStore">RuStore</a><a class="store" href="https://play.google.com/store/apps/details?id=com.happygoat.brawlpuzzle" aria-label="Brawl Puzzle в Google Play">Google Play</a></div></div>
 </article>
-<article class="app app--aprank" id="aprank" aria-labelledby="aprank-title">
-  <div class="cover"><img src="assets/aprank-pay.jpg" width="88" height="88" alt=""></div>
-  <div class="info"><p class="kind">Развлечения</p><h3 id="aprank-title">APrank Pay</h3>
-  <p class="description">Звуковой пранк с имитацией перевода. Только для развлечения, без настоящих платежей.</p>
+<article class="app" id="aprank" data-type="utility" aria-labelledby="aprank-title">
+  <div class="app__tile"><img src="assets/aprank-pay.jpg" width="112" height="112" alt=""></div>
+  <div class="app__copy"><div class="app__heading"><h2 id="aprank-title">APrank Pay</h2><p class="kind">Развлечения</p></div><p class="description">Звуковой пранк с имитацией перевода. Только для развлечения, без настоящих платежей.</p>
   <div class="stores" role="group" aria-label="Магазины: APrank Pay"><a class="store" href="https://www.rustore.ru/catalog/app/com.vkilinn.apayprank" aria-label="APrank Pay в RuStore">RuStore</a><span class="store inactive" aria-disabled="true" aria-label="Google Play: ссылка пока недоступна">Google Play</span></div></div>
 </article>
-<article class="app app--witch" id="witch" aria-labelledby="witch-title">
-  <div class="cover"><img src="assets/witch-house.jpg" width="88" height="88" alt=""></div>
-  <div class="info"><p class="kind">Кликер</p><h3 id="witch-title">Домик Ведьмочки</h3>
-  <p class="description">Твори волшебство, меняй наряды и интерьер, заводи питомцев и развивай героиню.</p>
+<article class="app" id="witch" data-type="game" aria-labelledby="witch-title">
+  <div class="app__tile"><img src="assets/witch-house.jpg" width="112" height="112" alt=""></div>
+  <div class="app__copy"><div class="app__heading"><h2 id="witch-title">Домик Ведьмочки</h2><p class="kind">Кликер</p></div><p class="description">Твори волшебство, меняй наряды и интерьер, заводи питомцев и развивай героиню.</p>
   <div class="stores" role="group" aria-label="Магазины: Домик Ведьмочки"><span class="store inactive" aria-disabled="true" aria-label="RuStore: ссылка пока недоступна">RuStore</span><span class="store inactive" aria-disabled="true" aria-label="Google Play: ссылка пока недоступна">Google Play</span></div></div>
-</article></div></section>
-</main>
-<footer class="foot"><nav aria-label="Страницы разработчика"><a href="https://www.rustore.ru/catalog/developer/qk1e7p">RuStore</a><a href="https://play.google.com/store/apps/dev?id=5971500010617913584">Google Play</a><a href="mailto:vkilinn.work@gmail.com">Связаться</a></nav><span>© 2026 Happy Goat</span></footer>
-</div></body></html>
+</article></div><p class="empty" role="status" hidden>Ничего не найдено.</p>
+</section></main>
+<footer class="foot"><span>© 2026 Happy Goat</span><nav aria-label="Контакт"><a href="mailto:vkilinn.work@gmail.com">Связаться</a></nav></footer>
+</div><script>
+(() => {
+ const tools = document.querySelector('.tools');
+ const field = tools.querySelector('input');
+ const buttons = [...tools.querySelectorAll('button')];
+ const cards = [...document.querySelectorAll('.app')];
+ const empty = document.querySelector('.empty');
+ let selected = 'all';
+ function render(){
+  const q = field.value.trim().toLocaleLowerCase('ru').replaceAll('ё','е');
+  let visible = 0;
+  cards.forEach(card => {
+   const matches = card.querySelector('.app__heading').textContent.toLocaleLowerCase('ru').replaceAll('ё','е').includes(q);
+   card.hidden = !matches || (selected !== 'all' && card.dataset.type !== selected);
+   if (!card.hidden) visible++;
+  });
+  empty.hidden = visible !== 0;
+ }
+ buttons.forEach(button => button.addEventListener('click', () => {
+  selected = button.dataset.filter;
+  buttons.forEach(choice => choice.setAttribute('aria-pressed',String(choice === button)));
+  render();
+ }));
+ field.addEventListener('input',render);
+ tools.hidden = false;
+})();
+</script></body></html>
