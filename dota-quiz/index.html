@@ -62,6 +62,10 @@ h1,h2{font-size:clamp(27px,4vw,43px);line-height:1.04;letter-spacing:-.05em;marg
 .mode-menu .menu-links .avatar{width:26px;height:26px;flex-shrink:0}
 .mode-menu .menu-links .profile-button>span:last-child{margin-left:auto}
 }
+
+#levelSeriesHint{margin:-4px 0 10px;color:var(--muted);font-size:13px;font-weight:650}
+.answers.level-series .option{font-variant-numeric:tabular-nums}
+#standardStatus{margin:8px 0 0;color:var(--muted);font-size:13px}
 </style>
 </head>
 <body>
@@ -84,8 +88,9 @@ h1,h2{font-size:clamp(27px,4vw,43px);line-height:1.04;letter-spacing:-.05em;marg
 <label><input name="roundTime" type="radio" value="0"><span>Без времени</span></label>
 </div>
 </fieldset>
+<p id="standardStatus" role="status" hidden></p>
 <div class="mode-grid three-modes">
-<button class="mode-card standard-card" id="chooseStandard" type="button"><span class="mode-symbol" aria-hidden="true">A B C</span><strong>Стандартная викторина</strong><span>Герои, способности и характеристики. Три варианта ответа.</span><span class="mode-go">Играть <span aria-hidden="true">↗</span></span></button>
+<button class="mode-card standard-card" id="chooseStandard" type="button"><span class="mode-symbol" aria-hidden="true">A B C</span><strong>Стандартная викторина</strong><span>Герои, способности и предметы. Три варианта ответа.</span><span class="mode-go">Играть <span aria-hidden="true">↗</span></span></button>
 <button class="mode-card truth-card" id="chooseTruth" type="button"><span class="mode-symbol" aria-hidden="true">✓ ×</span><strong>Правда / ложь</strong><span>Оцени утверждение. Правда слева, ложь справа.</span><span class="mode-go">Играть <span aria-hidden="true">↗</span></span></button>
 <button class="mode-card talent-card" id="chooseTalent" type="button"><span class="mode-symbol" aria-hidden="true">❖</span><strong>Дерево талантов</strong><span>Какой из двух талантов принадлежит этому герою?</span><span class="mode-go">Играть <span aria-hidden="true">↗</span></span></button>
 </div>
@@ -124,6 +129,7 @@ h1,h2{font-size:clamp(27px,4vw,43px);line-height:1.04;letter-spacing:-.05em;marg
 <section class="panel" aria-labelledby="question">
 <p class="kicker" id="promptType">Вопрос</p>
 <h1 id="question">Кто изображён на картинке?</h1>
+<p id="levelSeriesHint" hidden>Базовые значения: уровни 1 → 4</p>
 <div id="talentLevel" class="talent-level" hidden><span id="talentLevelText"></span></div>
 <p id="buildHint" class="build-hint" hidden>Выбери все прямые компоненты. Свитки-рецепты не учитываются.</p>
 <div id="invokeControls" hidden>
@@ -139,30 +145,8 @@ h1,h2{font-size:clamp(27px,4vw,43px);line-height:1.04;letter-spacing:-.05em;marg
 </section>
 <footer>Неофициальная фан-викторина · изображения и данные: Valve</footer>
 </main>
+<script src="./standard-quiz.js"></script>
 <script>
-const heroRounds=[
-['juggernaut',['Juggernaut','Phantom Assassin','Ember Spirit'],'Кто использует Blade Fury?',0],
-['invoker',['Rubick','Invoker','Oracle'],'Кто сочетает сферы Quas, Wex и Exort?',1],
-['pudge',['Axe','Slardar','Pudge'],'У кого есть способность Meat Hook?',2],
-['crystal_maiden',['Crystal Maiden','Lina','Winter Wyvern'],'Кто применяет Crystal Nova?',0],
-['shredder',['Clockwerk','Timbersaw','Tinker'],'Кто запускает Chakram?',1],
-['slark',['Slark','Riki','Nyx Assassin'],'Кто использует Pounce?',0]
-].map(([image,options,clue,correctIndex])=>({image,options,clue,answer:options[correctIndex],prompt:'Кто изображён на картинке?',label:'Угадай героя',kind:'hero'}));
-const ability=(image,label,prompt,answer,options,clue)=>({image,label,prompt,answer,options,clue,kind:'ability'});
-const hero=(image,label,prompt,answer,options)=>({image,label,prompt,answer,options,kind:'hero'});
-// Base values from Valve's official hero data feed, checked 2026-12-04.
-const extraRounds=[
- ability('axe_berserkers_call','Название способности','Как называется эта способность Axe?', "Berserker's Call",["Berserker's Call","Battle Hunger","Counter Helix"],'Как называется способность Axe, которая заставляет врагов рядом атаковать его?'),
- ability('lina_dragon_slave','Название способности','Как называется эта способность Lina?','Dragon Slave',['Light Strike Array','Dragon Slave','Laguna Blade'],'Как называется способность Lina, выпускающая огненную волну по прямой?'),
- ability('pudge_meat_hook','Перезарядка','Какая базовая перезарядка Meat Hook на 4-м уровне?','12 сек.',['12 сек.','14 сек.','16 сек.']),
- ability('crystal_maiden_frostbite','Перезарядка','Какая базовая перезарядка Frostbite на 1-м уровне?','9 сек.',['7 сек.','9 сек.','11 сек.']),
- ability('lina_laguna_blade','Манакост','Сколько маны стоит Laguna Blade на 2-м уровне?','300',['150','300','450']),
- ability('crystal_maiden_crystal_nova','Манакост','Сколько маны стоит Crystal Nova на 4-м уровне?','175',['135','155','175']),
- hero('axe','Скорость передвижения','Какая базовая скорость передвижения у Axe?','315',['305','315','325']),
- hero('slark','Скорость передвижения','Какая базовая скорость передвижения у Slark?','300',['290','300','310']),
- hero('juggernaut','Основной атрибут','Какой основной атрибут у Juggernaut?','Ловкость',['Сила','Ловкость','Универсальный']),
- hero('crystal_maiden','Основной атрибут','Какой основной атрибут у Crystal Maiden?','Интеллект',['Ловкость','Интеллект','Универсальный'])
-];
 const ROUND_LIMIT=15;
 function shuffled(items){
  const copy=[...items];
@@ -172,11 +156,7 @@ function shuffled(items){
  }
  return copy;
 }
-function makeParty(){
- const portraits=shuffled(heroRounds).slice(0,ROUND_LIMIT-extraRounds.length);
- const first=portraits.shift();
- return [first,...shuffled([...portraits,...extraRounds])].map(q=>({...q,options:shuffled(q.options)}));
-}
+function makeParty(){return window.DOTA_STANDARD_QUIZ?.makeParty()??[];}
 const statements=[
  ['axe','Базовая скорость передвижения Axe равна 315.','Правда','У Axe базовая скорость 315.'],
  ['axe','На 1-м уровне Battle Hunger стоит 80 маны.','Ложь','На 1-м уровне Battle Hunger стоит 50 маны.'],
@@ -308,9 +288,11 @@ function show(){
  if(talent)$('talentLevelText').textContent='Уровень '+q.level;
  answers.classList.toggle('branches',talent);
  answers.classList.toggle('binary',mode==='truth');
+ $('levelSeriesHint').hidden=!q.levelSeries;
+ answers.classList.toggle('level-series',!!q.levelSeries);
  $('art').classList.toggle('ability',q.kind==='ability');
  $('chapter').textContent=q.label;
- portrait.alt=q.kind==='ability'?'Иконка способности':build?'Иконка целевого предмета':'Портрет героя';
+ portrait.alt=q.kind==='ability'?'Иконка способности':q.kind==='item'?'Иконка предмета':'Портрет героя';
  fallback(false);
  portrait.src=imageFor(q);
  answers.replaceChildren(...q.options.map((name,k)=>{
@@ -456,7 +438,7 @@ function resolve(k){
  if(state!=='active')return;
  if(timed&&Date.now()>=deadline){k=-1;displayTime(0)}
  state='answered';clearInterval(timer);
- const q=questions[i], build=q.kind==='item', invoke=mode==='invoke', good=q.options.indexOf(q.answer);
+ const q=questions[i], build=mode==='build', invoke=mode==='invoke', good=q.options.indexOf(q.answer);
  const right=k>=0&&(invoke?[...chosenOrbs].sort().join('')===[...q.orbs].sort().join(''):build?chosenItems.size===q.parts.length&&q.parts.every(x=>chosenItems.has(x)):k===good);
  if(right)points++;else lives--;
  recordAnswer(right,!lives||i===questions.length-1);
@@ -484,8 +466,15 @@ advance.addEventListener('click',()=>{
  $('resultTitle').focus({preventScroll:true});
 });
 function begin(selected){
+ const next=modeDecks[selected]();
+ $('standardStatus').hidden=true;
+ if(!next.length){
+  $('standardStatus').textContent='Не удалось загрузить вопросы. Обнови страницу и попробуй снова.';
+  $('standardStatus').hidden=false;
+  return;
+ }
  mode=selected;i=0;lives=3;points=0;sec=chosenTime;timed=sec>0;
- questions=modeDecks[mode]();
+ questions=next;
  $('modeMenu').hidden=true;$('profileScreen').hidden=true;$('game').hidden=false;
  $('modeTag').textContent=questions.length+' раундов';
  $('gameMode').textContent=modeNames[mode];
