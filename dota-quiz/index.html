@@ -40,12 +40,25 @@ h1,h2{font-size:clamp(27px,4vw,43px);line-height:1.04;letter-spacing:-.05em;marg
 @media(max-width:680px){.shell{width:calc(100% - 24px);margin:16px auto}.mast{margin:0 2px 10px}.brand{font-size:19px}.tag{font-size:9px}.board{border-radius:18px}.stats{padding:10px 13px}.value{font-size:17px}.play{grid-template-columns:1fr;padding:12px;gap:13px}.art{width:100%;height:clamp(132px,23dvh,218px);aspect-ratio:auto;border-radius:12px}.art img{object-fit:contain;object-position:center}.chapter{left:10px;bottom:10px}.panel{padding:0 2px 3px}h1{margin-bottom:12px}.actions{margin-top:9px}}
 @media(prefers-reduced-motion:reduce){.track b{transition:none}}
 .art.ability{background:radial-gradient(ellipse at 50% 40%,#80503c,#3a2a23 62%,#24201c)}.art.ability img{inset:50% auto auto 50%;transform:translate(-50%,-50%);width:clamp(72px,33%,138px);height:auto;aspect-ratio:1;object-fit:contain;object-position:center;border-radius:12px;box-shadow:0 12px 36px #160f0c77;z-index:1}.chapter{max-width:calc(100% - 30px)}
+.mode-menu{padding:clamp(22px,6vw,54px)}.mode-menu h1{margin-bottom:8px}.menu-intro{color:var(--muted);margin:0 0 24px}.mode-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.mode-card{display:flex;align-items:flex-start;flex-direction:column;gap:9px;text-align:left;padding:clamp(15px,3vw,26px);border:1px solid #e8cabe;background:#fbefe9;color:var(--ink);border-radius:16px;min-height:188px;transition:background .15s,border-color .15s}.mode-card:hover{background:#f6e2d7;border-color:#c99584}.mode-card strong{font-size:clamp(18px,2.4vw,25px);line-height:1.16;letter-spacing:-.03em}.mode-card>span:not(.mode-symbol):not(.mode-go){color:var(--muted);font-size:14px}.truth-card{background:#edf3eb;border-color:#cddcc9}.truth-card:hover{background:#e3eddf;border-color:#8aab83}.mode-symbol{font-size:13px;font-weight:850;letter-spacing:.11em;border-radius:8px;padding:5px 8px;background:#a52f25;color:#fff}.truth-card .mode-symbol{background:#3a633e}.mode-go{margin-top:auto;font-size:13px;font-weight:800}.mode-go span{margin-left:3px}.gamebar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 25px;border-bottom:1px solid var(--line)}.gamebar .label{margin:0;text-align:right}.menu-back{padding:5px 8px;border:0;border-radius:6px;color:var(--ink);background:#f1ece6;font-weight:750;font-size:13px}.menu-back:hover{background:#e8dfd5}.answers.binary{grid-template-columns:1fr 1fr}.binary .option{min-height:64px;justify-content:center;text-align:center}.binary .option:first-child:not(.wrong):not(.correct){background:#edf3eb;border-color:#cddcc9}.binary .option:last-child:not(.wrong):not(.correct){background:#fbefe9;border-color:#e8cabe}.binary .option:first-child .letter{background:#dcebdd;color:#305735}.binary .option:last-child .letter{background:#f4ddd3;color:#8d2d23}.binary .option:not(:disabled):hover{filter:brightness(.95)}
+@media(max-width:570px){.mode-grid{grid-template-columns:1fr;gap:10px}.mode-card{min-height:143px}.menu-intro{margin-bottom:16px}.gamebar{padding:6px 13px}.binary .option{min-height:56px}}
 </style>
 </head>
 <body>
 <main class="shell">
-<header class="mast"><div class="brand"><span class="mark" aria-hidden="true">✦</span>Dota 2 Quiz</div><span class="tag">15 раундов</span></header>
+<header class="mast"><div class="brand"><span class="mark" aria-hidden="true">✦</span>Dota 2 Quiz</div><span class="tag" id="modeTag">Выбор режима</span></header>
 <section class="board" aria-label="Викторина по Dota 2">
+<section class="mode-menu" id="modeMenu" aria-labelledby="menuTitle">
+<p class="kicker">Тренировка знаний</p>
+<h1 id="menuTitle" tabindex="-1">Выбери режим</h1>
+<p class="menu-intro">15 раундов, 3 жизни и 15 секунд на каждый ответ.</p>
+<div class="mode-grid">
+<button class="mode-card standard-card" id="chooseStandard" type="button"><span class="mode-symbol" aria-hidden="true">A B C</span><strong>Стандартная викторина</strong><span>Герои, способности и характеристики. Три варианта ответа.</span><span class="mode-go">Играть <span aria-hidden="true">↗</span></span></button>
+<button class="mode-card truth-card" id="chooseTruth" type="button"><span class="mode-symbol" aria-hidden="true">✓ ×</span><strong>Правда / ложь</strong><span>Оцени утверждение. Правда слева, ложь справа.</span><span class="mode-go">Играть <span aria-hidden="true">↗</span></span></button>
+</div>
+</section>
+<div id="game" hidden>
+<div class="gamebar"><button class="menu-back" id="backToMenu" type="button"><span aria-hidden="true">←</span> Режимы</button><span class="label" id="gameMode"></span></div>
 <div class="stats">
 <div><span class="label">Раунд</span><span class="value" id="round">01 / 15</span></div>
 <div><span class="label">Время</span><span class="value" id="clock">00:15</span></div>
@@ -55,13 +68,14 @@ h1,h2{font-size:clamp(27px,4vw,43px);line-height:1.04;letter-spacing:-.05em;marg
 <div class="play" id="play">
 <figure class="art" id="art"><div class="fallback" id="fallback" hidden></div><img id="portrait" alt="Портрет загаданного героя"><figcaption class="chapter" id="chapter">Герои Dota 2</figcaption></figure>
 <section class="panel" aria-labelledby="question">
-<p class="kicker">Вопрос</p>
+<p class="kicker" id="promptType">Вопрос</p>
 <h1 id="question">Кто изображён на картинке?</h1>
 <div class="answers" id="answers"></div>
 <div class="actions"><p id="notice" role="status">15 секунд на ответ</p><button class="action" id="advance" type="button">Начать</button></div>
 </section>
 </div>
 <section class="result" id="result" hidden><h2 id="resultTitle" tabindex="-1"></h2><p id="score"></p><button type="button" class="action" id="restart">Сыграть заново</button></section>
+</div>
 </section>
 <footer>Неофициальная фан-викторина · изображения и данные: Valve</footer>
 </main>
@@ -103,13 +117,40 @@ function makeParty(){
  const first=portraits.shift();
  return [first,...shuffled([...portraits,...extraRounds])].map(q=>({...q,options:shuffled(q.options)}));
 }
-let questions=makeParty();
+const statements=[
+ ['axe','Базовая скорость передвижения Axe равна 315.','Правда','У Axe базовая скорость 315.'],
+ ['axe','На 1-м уровне Battle Hunger стоит 80 маны.','Ложь','На 1-м уровне Battle Hunger стоит 50 маны.'],
+ ['axe','Основной атрибут Axe — сила.','Правда','Axe — герой силы.'],
+ ['pudge','Базовая перезарядка Meat Hook на 4-м уровне — 16 секунд.','Ложь','На 4-м уровне Meat Hook перезаряжается 12 секунд.'],
+ ['pudge','Meat Hook стоит 120 маны на любом уровне.','Правда','Базовая стоимость Meat Hook — 120 маны.'],
+ ['pudge','Базовая скорость Pudge равна 300.','Ложь','У Pudge базовая скорость 280.'],
+ ['slark','Основной атрибут Slark — ловкость.','Правда','Slark — герой ловкости.'],
+ ['slark','На 1-м уровне Pounce перезаряжается 12 секунд.','Ложь','Базовая перезарядка Pounce на 1-м уровне — 24 секунды.'],
+ ['slark','На 2-м уровне Pounce перезаряжается 20 секунд.','Правда','Базовая перезарядка Pounce на 2-м уровне — 20 секунд.'],
+ ['crystal_maiden','Crystal Maiden — универсальный герой.','Ложь','Основной атрибут Crystal Maiden — интеллект.'],
+ ['crystal_maiden','Crystal Nova стоит 175 маны на 4-м уровне.','Правда','Базовый манакост Crystal Nova на 4-м уровне — 175.'],
+ ['crystal_maiden','Frostbite на 1-м уровне перезаряжается 11 секунд.','Ложь','Базовая перезарядка Frostbite на 1-м уровне — 9 секунд.'],
+ ['lina','Laguna Blade стоит 300 маны на 2-м уровне.','Правда','Базовый манакост Laguna Blade на 2-м уровне — 300.'],
+ ['lina','Базовая скорость передвижения Lina равна 315.','Ложь','У Lina базовая скорость 290.'],
+ ['lina','Начиная с 1-го уровня Dragon Slave требует ману.','Правда','На 1-м уровне Dragon Slave стоит 90 маны.'],
+ ['juggernaut','Основной атрибут Juggernaut — интеллект.','Ложь','Основной атрибут Juggernaut — ловкость.'],
+ ['juggernaut','Базовая скорость передвижения Juggernaut равна 305.','Правда','У Juggernaut базовая скорость 305.'],
+ ['juggernaut','На 4-м уровне Blade Fury перезаряжается 30 секунд.','Ложь','Базовая перезарядка Blade Fury на 4-м уровне — 18 секунд.']
+].map(([image,prompt,answer,explanation])=>({image,prompt,answer,explanation,options:['Правда','Ложь'],label:'Правда / ложь',kind:'hero'}));
+function makeTruthParty(){
+ const yes=shuffled(statements.filter(q=>q.answer==='Правда'));
+ const no=shuffled(statements.filter(q=>q.answer==='Ложь'));
+ const half=Math.floor(ROUND_LIMIT/2), extra=Math.random()<.5?1:0;
+ return shuffled([...yes.slice(0,half+extra),...no.slice(0,ROUND_LIMIT-half-extra)]);
+}
+let mode='standard', questions=[];
+
 const asset='https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/';
 const imageFor=q=>asset+(q.kind==='ability'?'abilities/':'heroes/')+q.image+'.png';
 function preload(){for(const q of questions.slice(1))new Image().src=imageFor(q)}
 const sec=15, $=id=>document.getElementById(id);
 const clock=$('clock'), portrait=$('portrait'), advance=$('advance'), answers=$('answers');
-let i=0, lives=3, points=0, state='idle', timer, deadline;
+let i=0, lives=3, points=0, state='menu', timer, deadline;
 function stats(){
  $('round').textContent=String(i+1).padStart(2,'0')+' / '+String(questions.length).padStart(2,'0');
  $('hearts').textContent='♥'.repeat(lives)+'♡'.repeat(3-lives);
@@ -123,6 +164,7 @@ function displayTime(ms){
 }
 function fallback(on){
  const q=questions[i];
+ if(!q||state==='menu')return;
  portrait.hidden=on;
  $('fallback').hidden=!on;
  $('question').textContent=on?(q.clue||q.prompt):q.prompt;
@@ -133,6 +175,8 @@ function show(){
  $('play').hidden=false; $('result').hidden=true;
  $('notice').textContent='15 секунд на ответ'; advance.hidden=false; advance.textContent='Начать';
  const q=questions[i];
+ $('promptType').textContent=mode==='truth'?'Утверждение':'Вопрос';
+ answers.classList.toggle('binary',mode==='truth');
  $('art').classList.toggle('ability',q.kind==='ability');
  $('chapter').textContent=q.label;
  portrait.alt=q.kind==='ability'?'Иконка способности':'Портрет героя';
@@ -141,7 +185,7 @@ function show(){
  answers.replaceChildren(...q.options.map((name,k)=>{
   const button=document.createElement('button'), letter=document.createElement('span');
   button.type='button';button.className='option';button.disabled=true;
-  letter.className='letter';letter.textContent=String.fromCharCode(65+k);
+  letter.className='letter';letter.textContent=mode==='truth'?(k===0?'✓':'×'):String.fromCharCode(65+k);
   letter.setAttribute('aria-hidden','true');
   button.append(letter,name);button.onclick=()=>resolve(k);return button;
  }));
@@ -152,7 +196,7 @@ function start(){
  state='active';deadline=Date.now()+sec*1000;
  $('notice').textContent='Выбери один вариант';advance.hidden=true;
  for(const b of answers.children)b.disabled=false;
- if(document.activeElement===advance||document.activeElement===document.body)answers.firstElementChild.focus({preventScroll:true});
+ answers.firstElementChild.focus({preventScroll:true});
  timer=setInterval(()=>{
   const left=Math.max(0,deadline-Date.now());displayTime(left);
   if(!left)resolve(-1);
@@ -170,7 +214,8 @@ function resolve(k){
   if(j===good)b.classList.add('correct');
   else if(j===k)b.classList.add('wrong');
  }
- $('notice').textContent=k===good?'Верно!':(k<0?'Время вышло. ':'Неверно. ')+'Ответ: '+q.answer;
+ const verdict=k===good?'Верно!':(k<0?'Время вышло.':'Неверно.');
+ $('notice').textContent=verdict+(q.explanation?' '+q.explanation:(k===good?'':' Ответ: '+q.answer));
  advance.textContent=!lives||i===questions.length-1?'Результат':'Дальше';advance.hidden=false;
  advance.focus({preventScroll:true});
 }
@@ -183,9 +228,24 @@ advance.addEventListener('click',()=>{
  $('score').textContent='Правильных ответов: '+points+' из '+questions.length;
  $('resultTitle').focus({preventScroll:true});
 });
-$('restart').addEventListener('click',()=>{i=0;lives=3;points=0;questions=makeParty();show();preload();advance.focus({preventScroll:true})});
-show();
-preload();
+function begin(selected){
+ mode=selected;i=0;lives=3;points=0;
+ questions=mode==='truth'?makeTruthParty():makeParty();
+ $('modeMenu').hidden=true;$('game').hidden=false;
+ $('modeTag').textContent='15 раундов';
+ $('gameMode').textContent=mode==='truth'?'Правда / ложь':'Стандартная викторина';
+ show();preload();start();
+}
+function menu(){
+ clearInterval(timer);state='menu';
+ $('game').hidden=true;$('modeMenu').hidden=false;
+ $('modeTag').textContent='Выбор режима';
+ $('menuTitle').focus({preventScroll:true});
+}
+$('chooseStandard').addEventListener('click',()=>begin('standard'));
+$('chooseTruth').addEventListener('click',()=>begin('truth'));
+$('backToMenu').addEventListener('click',menu);
+$('restart').addEventListener('click',()=>begin(mode));
 </script>
 </body>
 </html>
