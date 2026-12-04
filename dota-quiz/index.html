@@ -42,6 +42,8 @@ h1,h2{font-size:clamp(27px,4vw,43px);line-height:1.04;letter-spacing:-.05em;marg
 .art.ability{background:radial-gradient(ellipse at 50% 40%,#80503c,#3a2a23 62%,#24201c)}.art.ability img{inset:50% auto auto 50%;transform:translate(-50%,-50%);width:clamp(72px,33%,138px);height:auto;aspect-ratio:1;object-fit:contain;object-position:center;border-radius:12px;box-shadow:0 12px 36px #160f0c77;z-index:1}.chapter{max-width:calc(100% - 30px)}
 .mode-menu{padding:clamp(22px,6vw,54px)}.mode-menu h1{margin-bottom:8px}.menu-intro{color:var(--muted);margin:0 0 24px}.mode-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.mode-card{display:flex;align-items:flex-start;flex-direction:column;gap:9px;text-align:left;padding:clamp(15px,3vw,26px);border:1px solid #e8cabe;background:#fbefe9;color:var(--ink);border-radius:16px;min-height:188px;transition:background .15s,border-color .15s}.mode-card:hover{background:#f6e2d7;border-color:#c99584}.mode-card strong{font-size:clamp(18px,2.4vw,25px);line-height:1.16;letter-spacing:-.03em}.mode-card>span:not(.mode-symbol):not(.mode-go){color:var(--muted);font-size:14px}.truth-card{background:#edf3eb;border-color:#cddcc9}.truth-card:hover{background:#e3eddf;border-color:#8aab83}.mode-symbol{font-size:13px;font-weight:850;letter-spacing:.11em;border-radius:8px;padding:5px 8px;background:#a52f25;color:#fff}.truth-card .mode-symbol{background:#3a633e}.mode-go{margin-top:auto;font-size:13px;font-weight:800}.mode-go span{margin-left:3px}.gamebar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 25px;border-bottom:1px solid var(--line)}.gamebar .label{margin:0;text-align:right}.menu-back{padding:5px 8px;border:0;border-radius:6px;color:var(--ink);background:#f1ece6;font-weight:750;font-size:13px}.menu-back:hover{background:#e8dfd5}.answers.binary{grid-template-columns:1fr 1fr}.binary .option{min-height:64px;justify-content:center;text-align:center}.binary .option:first-child:not(.wrong):not(.correct){background:#edf3eb;border-color:#cddcc9}.binary .option:last-child:not(.wrong):not(.correct){background:#fbefe9;border-color:#e8cabe}.binary .option:first-child .letter{background:#dcebdd;color:#305735}.binary .option:last-child .letter{background:#f4ddd3;color:#8d2d23}.binary .option:not(:disabled):hover{filter:brightness(.95)}
 @media(max-width:570px){.mode-grid{grid-template-columns:1fr;gap:10px}.mode-card{min-height:143px}.menu-intro{margin-bottom:16px}.gamebar{padding:6px 13px}.binary .option{min-height:56px}}
+.mode-grid.three-modes{grid-template-columns:repeat(3,minmax(0,1fr))}.talent-card{background:#f5efd9;border-color:#e3d3a6}.talent-card:hover{background:#f0e5c4;border-color:#bca16a}.talent-card .mode-symbol{background:#695021}.talent-level{position:relative;text-align:center;padding:1px 0 16px}.talent-level span{position:relative;z-index:1;display:inline-block;background:#6c5126;color:#fff4db;border-radius:20px;padding:3px 11px;font-size:12px;font-weight:800}.talent-level:before{content:"";position:absolute;top:17px;left:50%;width:1px;height:13px;background:#a98d54}.talent-level:after{content:"";position:absolute;bottom:0;left:25%;right:25%;height:13px;border:1px solid #a98d54;border-bottom:0;border-radius:10px 10px 0 0}.answers.branches{grid-template-columns:repeat(2,minmax(0,1fr))}.branches .option{align-items:flex-start;flex-direction:column;gap:6px;min-height:75px;overflow-wrap:anywhere;line-height:1.28;font-size:14px}.branches .letter{flex:0 0 auto;height:22px;width:24px;color:#604921;background:#f3e7cb}.branches .option:not(.wrong):not(.correct){background:#fbf4e3;border-color:#e5d6b3}.branches .option:not(:disabled):hover{background:#f5e8ca;border-color:#bca16a}
+@media(max-width:680px){.mode-grid.three-modes{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -52,9 +54,10 @@ h1,h2{font-size:clamp(27px,4vw,43px);line-height:1.04;letter-spacing:-.05em;marg
 <p class="kicker">Тренировка знаний</p>
 <h1 id="menuTitle" tabindex="-1">Выбери режим</h1>
 <p class="menu-intro">15 раундов, 3 жизни и 15 секунд на каждый ответ.</p>
-<div class="mode-grid">
+<div class="mode-grid three-modes">
 <button class="mode-card standard-card" id="chooseStandard" type="button"><span class="mode-symbol" aria-hidden="true">A B C</span><strong>Стандартная викторина</strong><span>Герои, способности и характеристики. Три варианта ответа.</span><span class="mode-go">Играть <span aria-hidden="true">↗</span></span></button>
 <button class="mode-card truth-card" id="chooseTruth" type="button"><span class="mode-symbol" aria-hidden="true">✓ ×</span><strong>Правда / ложь</strong><span>Оцени утверждение. Правда слева, ложь справа.</span><span class="mode-go">Играть <span aria-hidden="true">↗</span></span></button>
+<button class="mode-card talent-card" id="chooseTalent" type="button"><span class="mode-symbol" aria-hidden="true">❖</span><strong>Дерево талантов</strong><span>Какой из двух талантов принадлежит этому герою?</span><span class="mode-go">Играть <span aria-hidden="true">↗</span></span></button>
 </div>
 </section>
 <div id="game" hidden>
@@ -70,6 +73,7 @@ h1,h2{font-size:clamp(27px,4vw,43px);line-height:1.04;letter-spacing:-.05em;marg
 <section class="panel" aria-labelledby="question">
 <p class="kicker" id="promptType">Вопрос</p>
 <h1 id="question">Кто изображён на картинке?</h1>
+<div id="talentLevel" class="talent-level" hidden><span id="talentLevelText"></span></div>
 <div class="answers" id="answers"></div>
 <div class="actions"><p id="notice" role="status">15 секунд на ответ</p><button class="action" id="advance" type="button">Начать</button></div>
 </section>
@@ -143,6 +147,29 @@ function makeTruthParty(){
  const half=Math.floor(ROUND_LIMIT/2), extra=Math.random()<.5?1:0;
  return shuffled([...yes.slice(0,half+extra),...no.slice(0,ROUND_LIMIT-half-extra)]);
 }
+// Official Valve hero talent arrays, low to high, in Russian. Snapshot 2026-12-04.
+const talentHeroes=[["axe","Axe",["+3 сек. ускорения от Culling Blade","+8% к скорости передвижения за эффект Battle Hunger","+8 к урону в секунду от Battle Hunger","+10 к броне от Berserker's Call","+15 к силе","+40 к урону от Counter Helix","+70 к радиусу Berserker's Call","+150 к урону от Culling Blade"]],["crystal_maiden","Crystal Maiden",["+200 к здоровью","+12 к интеллекту","+100 к дальности применения Frostbite","–4,5 сек. перезарядки Crystal Nova","+20% к барьеру от расходуемой маны у Glacial Guard","+45 к урону от Freezing Field","+1 сек. действия Frostbite","+300 к урону от Crystal Nova"]],["juggernaut","Juggernaut",["–12 сек. перезарядки Healing Ward","–1 сек. для получения одного эффекта Bladeform","–15 сек. перезарядки Omnislash","Blade Fury ускоряет передвижение на 45","+15% к критическому урону от Blade Dance","–3 сек. перезарядки Blade Fury","+1 сек. действия Omnislash","40% вампиризма от Blade Dance"]],["pudge","Pudge",["+5 к броне","+10% к замедлению от Rot","+8% к вампиризму заклинаниями","+150 к урону от Meat Hook","+0,75 сек. действия Dismember","–4 сек. перезарядки Meat Hook","Урон/лечение от Dismember умножаются на 1,5","Эффекты Flesh Heap и Meat Shield умножаются на 1,5"]],["lina","Lina",["+100 к дальности применения Light Strike Array","–3 сек. перезарядки Dragon Slave","+30 к урону","+110 к урону от Light Strike Array","–20 сек. перезарядки Laguna Blade","+10/1% ускорения за эффект Fiery Soul","+1 сек. действия Slow Burn","Атаки наносят 150% крит. урона жертвам Slow Burn"]],["slark","Slark",["–0,75 сек. перезарядки Dark Pact","+0,5 сек. действия Pounce","+70 к урону от Dark Pact","+30 здоровья в секунду от Shadow Dance","+20 сек. действия Essence Shift","Shadow Dance даёт +100 к скорости атаки","+1,25 сек. действия Shadow Dance","+1 к краже ловкости за эффект Essence Shift"]]];
+const talentTiers=[10,15,20,25];
+function makeTalentParty(){
+ const picks=[];
+ for(const tier of talentTiers){
+  const pair=(tier-10)/5*2;
+  for(const [image,name,own] of talentHeroes){
+   const answer=own[pair+Math.floor(Math.random()*2)];
+   const distractors=talentHeroes.filter(([other])=>other!==image)
+    .flatMap(([, , talents])=>talents.slice(pair,pair+2))
+    .filter(text=>!own.includes(text));
+   // Prefer another talent of the same kind (e.g. cooldown, damage) when available.
+   const kind=text=>text.match(/перезаряд|урон|скорост|дальност|действия|вампиризм|здоровь/)?.[0];
+   const similar=distractors.filter(text=>kind(answer)&&kind(text)===kind(answer));
+   const wrong=shuffled(similar.length?similar:distractors)[0];
+   picks.push({image,level:tier,prompt:'Какой талант принадлежит '+name+'?',label:name,answer,options:shuffled([answer,wrong]),kind:'hero'});
+  }
+ }
+ return shuffled(picks).slice(0,ROUND_LIMIT);
+}
+const modeNames={standard:'Стандартная викторина',truth:'Правда / ложь',talent:'Дерево талантов'};
+const modeDecks={standard:makeParty,truth:makeTruthParty,talent:makeTalentParty};
 let mode='standard', questions=[];
 
 const asset='https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/';
@@ -175,7 +202,11 @@ function show(){
  $('play').hidden=false; $('result').hidden=true;
  $('notice').textContent='15 секунд на ответ'; advance.hidden=false; advance.textContent='Начать';
  const q=questions[i];
- $('promptType').textContent=mode==='truth'?'Утверждение':'Вопрос';
+ const talent=mode==='talent';
+ $('promptType').textContent=mode==='truth'?'Утверждение':talent?'Дерево талантов':'Вопрос';
+ $('talentLevel').hidden=!talent;
+ if(talent)$('talentLevelText').textContent='Уровень '+q.level;
+ answers.classList.toggle('branches',talent);
  answers.classList.toggle('binary',mode==='truth');
  $('art').classList.toggle('ability',q.kind==='ability');
  $('chapter').textContent=q.label;
@@ -230,10 +261,10 @@ advance.addEventListener('click',()=>{
 });
 function begin(selected){
  mode=selected;i=0;lives=3;points=0;
- questions=mode==='truth'?makeTruthParty():makeParty();
+ questions=modeDecks[mode]();
  $('modeMenu').hidden=true;$('game').hidden=false;
  $('modeTag').textContent='15 раундов';
- $('gameMode').textContent=mode==='truth'?'Правда / ложь':'Стандартная викторина';
+ $('gameMode').textContent=modeNames[mode];
  show();preload();start();
 }
 function menu(){
@@ -244,6 +275,7 @@ function menu(){
 }
 $('chooseStandard').addEventListener('click',()=>begin('standard'));
 $('chooseTruth').addEventListener('click',()=>begin('truth'));
+$('chooseTalent').addEventListener('click',()=>begin('talent'));
 $('backToMenu').addEventListener('click',menu);
 $('restart').addEventListener('click',()=>begin(mode));
 </script>
