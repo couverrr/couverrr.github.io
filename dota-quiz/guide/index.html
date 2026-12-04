@@ -8,6 +8,14 @@
 @media(max-width:570px){.hero{gap:9px;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}.hero p:last-child{grid-column:1 / -1}.hero>img{align-self:start;margin-top:4px}.abilities{grid-template-columns:1fr}.numbers div{padding:6px}.numbers dt{font-size:11px}.talent span{font-size:12px}}
 .hero>img{grid-column:2;grid-row:1 / 3}.hero>p{margin:0;color:var(--muted)}@media(max-width:570px){.hero>img{grid-row:1}}
 .talents{gap:8px}.talent{grid-template-columns:minmax(0,1fr) 36px minmax(0,1fr)}.talent span{min-height:50px;padding:9px 10px;font-size:15px;line-height:1.35}.talent b{width:36px;height:36px;padding:0;display:grid;place-items:center;justify-self:center;border-radius:50%;font-size:14px;line-height:1;font-variant-numeric:tabular-nums}@media(max-width:570px){.talent span{font-size:14px;padding:8px}}
+
+#magic-wand:not(:target){display:none}#magic-wand:target~#directory{display:none}
+.guide-categories{display:inline-flex;gap:4px;padding:4px;margin:0 0 18px;border:1px solid var(--line);border-radius:12px;background:#f2ece4}.guide-categories a{padding:8px 14px;border:1px solid transparent;border-radius:8px;color:var(--muted);font-size:14px;font-weight:760;text-decoration:none}.guide-categories a:hover{color:var(--text);background:#faf7f1}
+#items{display:block;scroll-margin-top:115px}#items:target~.heroes-list,#items:not(:target)~.items-list{display:none}
+#items:not(:target)~.guide-categories [href="#directory"],#items:target~.guide-categories [href="#items"]{background:#fff;border-color:var(--line);color:var(--text)}
+.item-hero{margin-top:12px;display:grid;grid-template-columns:minmax(0,1fr) clamp(73px,22vw,160px);gap:10px 20px;align-items:center;padding:clamp(13px,3vw,23px);border:1px solid var(--line);border-radius:15px;background:#f8f2e9}.item-hero>img{width:100%;height:auto;border-radius:9px;background:#342b25}.item-hero>p{grid-column:1/-1;margin:0;color:var(--muted)}.item-badge{background:#f2e6c6;color:#6b4c23}.item-summary{margin:0 0 12px;color:var(--muted)}.item-example{margin:10px 0 0;padding:9px 11px;border-left:3px solid #c8a590;border-radius:0 8px 8px 0;background:#f8f3ec;font-size:14px}
+.recipe{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;list-style:none;padding:0;margin:0}.recipe li{display:flex;align-items:center;gap:8px;padding:9px;border:1px solid var(--line);border-radius:9px;background:white}.recipe img{width:50px;height:auto;border-radius:5px;background:#342b25}.recipe-name{display:block;font-size:14px}.recipe-cost{display:block;color:var(--muted);font-size:12px}
+@media(max-width:570px){.recipe{grid-template-columns:1fr}.item-hero{gap:7px 10px}.item-hero h1{font-size:clamp(26px,7vw,34px)}}
 </style></head>
 <body><main class="wrap"><nav class="nav" aria-label="Навигация"><a class="back" href="/dota-quiz/">← К викторине</a><b>Dota 2 Quiz</b></nav>
 <section id="sniper" class="sheet" aria-labelledby="sniper-title">
@@ -53,6 +61,28 @@
 <li class="talent"><span>+50 к пассивной дальности Take Aim</span><b aria-label="Уровень 10">10</b><span>+30 к урону Headshot</span></li>
 </ul></section>
 </section>
-<section id="directory" class="sheet" aria-labelledby="directory-title"><p class="eyebrow">База героев</p><h1 id="directory-title">Справочник</h1><p class="intro">Характеристики, способности и таланты героев Dota 2.</p><a class="catalog-card" href="#sniper"><img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/sniper.png" width="75" height="46" alt=""><span><b>Sniper</b><small>Ловкость · дальний бой</small></span><span class="arrow" aria-hidden="true">›</span></a></section>
-<footer>Неофициальный справочник · <a href="https://www.dota2.com/hero/sniper">данные и изображения: Valve</a> · проверено 4 декабря 2026</footer>
+<section id="magic-wand" class="sheet" aria-labelledby="wand-title">
+<a class="back" href="#items">← Все предметы</a>
+<div class="item-hero"><div><p class="eyebrow">Основная лавка · Аксессуары</p><h1 id="wand-title">Magic Wand</h1><span class="badge item-badge">460 золота</span></div><img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/magic_wand.png" width="160" height="116" alt=""><p>Копит заряды, когда враги используют способности поблизости, и мгновенно восстанавливает здоровье и ману.</p></div>
+<section class="part" aria-labelledby="wand-stats"><h2 id="wand-stats">Характеристики</h2><dl class="numbers"><div><dt>Сила</dt><dd>+3</dd></div><div><dt>Ловкость</dt><dd>+3</dd></div><div><dt>Интеллект</dt><dd>+3</dd></div></dl></section>
+<section class="part" aria-labelledby="wand-recipe"><h2 id="wand-recipe">Из чего собирается</h2>
+<ul class="recipe">
+<li><img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/magic_stick.png" width="50" height="36" alt=""><div><b class="recipe-name">Magic Stick</b><span class="recipe-cost">200 золота</span></div></li>
+<li><img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/branches.png" width="50" height="36" alt=""><div><b class="recipe-name">Iron Branch × 2</b><span class="recipe-cost">55 × 2 = 110 золота</span></div></li>
+<li><div><b class="recipe-name">Рецепт Magic Wand</b><span class="recipe-cost">150 золота</span></div></li>
+</ul></section>
+<section class="part" aria-labelledby="energy-charge"><h2 id="energy-charge">Energy Charge</h2>
+<p class="item-summary">Когда видимый враг в радиусе 1200 применяет подходящую способность, предмет получает один заряд. Использование предметов и некоторые способности зарядов не дают. При активации Magic Wand тратит все накопленные заряды и за каждый восстанавливает 15 здоровья и 15 маны.</p>
+<dl class="ability-values"><div><dt>Максимум зарядов</dt><dd>20</dd></div><div><dt>Перезарядка</dt><dd>15 сек.</dd></div><div><dt>Радиус накопления</dt><dd>1200</dd></div><div><dt>Восстановление за заряд</dt><dd>15 здоровья и 15 маны</dd></div></dl>
+<p class="item-example"><strong>Например:</strong> 10 зарядов восстанавливают до 150 здоровья и 150 маны, а 20 зарядов — до 300 каждого.</p>
+</section>
+</section>
+<section id="directory" class="sheet" aria-labelledby="directory-title">
+<p class="eyebrow">Dota 2</p><h1 id="directory-title">Справочник</h1><p class="intro">Способности, таланты и предметы Dota 2.</p>
+<span id="items" aria-hidden="true"></span>
+<nav class="guide-categories" aria-label="Разделы справочника"><a href="#directory">Герои</a><a href="#items">Предметы</a></nav>
+<section class="heroes-list" aria-labelledby="heroes-list-title"><h2 id="heroes-list-title">Герои</h2><a class="catalog-card" href="#sniper"><img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/sniper.png" width="75" height="46" alt=""><span><b>Sniper</b><small>Ловкость · дальний бой</small></span><span class="arrow" aria-hidden="true">›</span></a></section>
+<section class="items-list" aria-labelledby="items-list-title"><h2 id="items-list-title">Предметы</h2><a class="catalog-card" href="#magic-wand"><img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/magic_wand.png" width="75" height="46" alt=""><span><b>Magic Wand</b><small>Аксессуары · 460 золота</small></span><span class="arrow" aria-hidden="true">›</span></a></section>
+</section>
+<footer>Неофициальный справочник · данные Valve: <a href="https://www.dota2.com/hero/sniper">Sniper</a> · <a href="https://www.dota2.com/datafeed/itemdata?item_id=36&amp;language=russian">Magic Wand</a> · проверено 4 декабря 2026</footer>
 </main></body></html>
