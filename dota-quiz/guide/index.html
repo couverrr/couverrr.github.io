@@ -48,6 +48,16 @@
 .item-page-parts a{color:inherit;text-decoration:none}.item-page-parts a:hover{text-decoration:underline}
 .item-page-parts .recipe-name{overflow-wrap:anywhere}
 .item-page-source{margin:19px 0 0;font-size:13px}
+
+#hero-page[hidden],body.hero-view-open #directory{display:none}
+.hero-card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.hero-card-grid .catalog-card{max-width:none;min-width:0;gap:8px}.hero-card-grid .catalog-card img{width:56px;height:34px;flex-shrink:0}.hero-card-copy{min-width:0;overflow-wrap:anywhere;line-height:1.25}.hero-card-copy b{font-size:14px}.hero-card-copy small{margin-top:3px;font-size:12px}
+#hero-page .hero>img{grid-row:1}#hero-page h1{overflow-wrap:anywhere}#hero-page h1:focus{outline:none}
+.hero-attr-0{background:#f0dcd6;color:#762d29}.hero-attr-2{background:#dce7f1;color:#2d4d70}.hero-attr-3{background:#f1e7d2;color:#684e2d}
+.hero-upgrade{margin-top:12px;border-left:3px solid #c8a590;padding-left:9px}.hero-upgrade h3{margin:0 0 6px;font-size:14px}.hero-upgrade p{margin:0 0 6px;color:var(--muted)}
+.hero-catalog-source{font-size:12px;color:var(--muted);margin:18px 0 0}.hero-catalog-source a{color:var(--red)}
+@media(max-width:780px){.hero-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:490px){.hero-card-grid .catalog-card{gap:6px;padding:7px}.hero-card-grid .catalog-card img{width:42px;height:26px}.hero-card-copy b{font-size:13px}.hero-card-grid .arrow{display:none}}
+@media(max-width:345px){.hero-card-grid{grid-template-columns:1fr}}
 </style></head>
 <body><main class="wrap"><nav class="nav" aria-label="Навигация"><a class="back" href="/dota-quiz/">← К викторине</a><b>Dota 2 Quiz</b></nav>
 <section id="sniper" class="sheet" aria-labelledby="sniper-title">
@@ -110,11 +120,17 @@
 </section>
 </section>
 <section id="item-page" class="sheet" hidden aria-labelledby="item-page-title"></section>
+<section id="hero-page" class="sheet" hidden aria-labelledby="hero-page-title"></section>
 <section id="directory" class="sheet" aria-labelledby="directory-title">
 <p class="eyebrow">Dota 2</p><h1 id="directory-title">Справочник</h1><p class="intro">Способности, таланты и предметы Dota 2.</p>
 <span id="items" aria-hidden="true"></span>
 <nav class="guide-categories" aria-label="Разделы справочника"><a href="#directory">Герои</a><a href="#items">Предметы</a></nav>
-<section class="heroes-list" aria-labelledby="heroes-list-title"><h2 id="heroes-list-title">Герои</h2><a class="catalog-card" href="#sniper"><img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/sniper.png" width="75" height="46" alt=""><span><b>Sniper</b><small>Ловкость · дальний бой</small></span><span class="arrow" aria-hidden="true">›</span></a></section>
+<section class="heroes-list" aria-labelledby="heroes-list-title"><h2 id="heroes-list-title">Герои</h2>
+<div class="item-search"><label for="hero-search">Поиск героя</label><input id="hero-search" type="search" placeholder="Например, Invoker" autocomplete="off"></div>
+<div class="item-filters primary" id="hero-attributes" role="group" aria-label="Основной атрибут"></div>
+<p class="item-count" id="hero-count" aria-live="polite"></p>
+<div id="hero-results"><a class="catalog-card" href="#sniper"><img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/sniper.png" width="75" height="46" alt=""><span><b>Sniper</b><small>Ловкость · дальний бой</small></span><span class="arrow" aria-hidden="true">›</span></a><noscript><p>Для полного списка и фильтров включи JavaScript.</p></noscript></div>
+<p class="hero-catalog-source">Список, параметры и таланты по <a href="https://www.dota2.com/heroes">игровым данным Valve</a>.</p></section>
 <section class="items-list" aria-labelledby="items-list-title"><h2 id="items-list-title">Предметы</h2><p class="item-index-intro">191 позиция в лавках, 48 нейтральных предметов и 19 зачарований. Нажми на предмет, чтобы открыть его страницу с характеристиками и сборкой.</p>
 <div id="item-catalog"><div class="item-search"><label for="item-search">Поиск по всему каталогу</label><input id="item-search" type="search" placeholder="Например, Blink Dagger" autocomplete="off"></div>
 <div class="item-filters primary" id="item-kinds" role="group" aria-label="Тип предметов"></div>
@@ -123,4 +139,4 @@
 </div><p class="catalog-source">Игровые предметы актуальной версии, без удалённых предметов и отдельных свитков рецептов. Свитки указаны в сборках. Источники: <a href="https://www.dota2.com/datafeed/itemlist?language=russian">список Valve</a> и <a href="https://github.com/SteamDatabase/GameTracking-Dota2/blob/master/game/dota/pak01_dir/scripts/npc/items.txt">файлы игры</a>.</p></section>
 </section>
 <footer>Неофициальный справочник · данные Valve: <a href="https://www.dota2.com/hero/sniper">Sniper</a> · <a href="https://www.dota2.com/datafeed/itemdata?item_id=36&amp;language=russian">Magic Wand</a> · проверено 4 декабря 2026</footer>
-</main><script src="./items-catalog-pages.js" defer></script></body></html>
+</main><script src="./items-catalog-pages.js" defer></script><script src="./heroes-guide.js" defer></script></body></html>
