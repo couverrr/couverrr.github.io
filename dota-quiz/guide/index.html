@@ -12,7 +12,7 @@
 #magic-wand:not(:target){display:none}#magic-wand:target~#directory{display:none}
 .guide-categories{display:inline-flex;gap:4px;padding:4px;margin:0 0 18px;border:1px solid var(--line);border-radius:12px;background:#f2ece4}.guide-categories a{padding:8px 14px;border:1px solid transparent;border-radius:8px;color:var(--muted);font-size:14px;font-weight:760;text-decoration:none}.guide-categories a:hover{color:var(--text);background:#faf7f1}
 #items{display:block;scroll-margin-top:115px}#items:target~.heroes-list,#items:not(:target)~.items-list{display:none}
-#items:not(:target)~.guide-categories [href="#directory"],#items:target~.guide-categories [href="#items"]{background:#fff;border-color:var(--line);color:var(--text)}
+#creeps:not(:target)~#items:not(:target)~.guide-categories [href="#directory"],#items:target~.guide-categories [href="#items"],#creeps:target~.guide-categories [href="#creeps"]{background:#fff;border-color:var(--line);color:var(--text)}
 .item-hero{margin-top:12px;display:grid;grid-template-columns:minmax(0,1fr) clamp(73px,22vw,160px);gap:10px 20px;align-items:center;padding:clamp(13px,3vw,23px);border:1px solid var(--line);border-radius:15px;background:#f8f2e9}.item-hero>img{width:100%;height:auto;border-radius:9px;background:#342b25}.item-hero>p{grid-column:1/-1;margin:0;color:var(--muted)}.item-badge{background:#f2e6c6;color:#6b4c23}.item-summary{margin:0 0 12px;color:var(--muted)}.item-example{margin:10px 0 0;padding:9px 11px;border-left:3px solid #c8a590;border-radius:0 8px 8px 0;background:#f8f3ec;font-size:14px}
 .recipe{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;list-style:none;padding:0;margin:0}.recipe li{display:flex;align-items:center;gap:8px;padding:9px;border:1px solid var(--line);border-radius:9px;background:white}.recipe img{width:50px;height:auto;border-radius:5px;background:#342b25}.recipe-name{display:block;font-size:14px}.recipe-cost{display:block;color:var(--muted);font-size:12px}
 @media(max-width:570px){.recipe{grid-template-columns:1fr}.item-hero{gap:7px 10px}.item-hero h1{font-size:clamp(26px,7vw,34px)}}
@@ -72,6 +72,14 @@
 .ability-cost-icon{flex:0 0 16px;width:16px;height:16px;display:inline-grid;place-items:center}.ability-cost-icon img{width:16px;height:16px;border-radius:3px;display:block}
 .ability-cost-icon--mana{background:linear-gradient(145deg,#88c9ff,#3175d7 70%);border:1px solid #377ecb;border-radius:2px;box-shadow:inset 0 0 0 1px #bde0ff55}
 @media(max-width:420px){.ability-body .ability-costs{justify-content:flex-start;gap:8px 14px}.ability-cost dd{font-size:13px}}
+
+#creeps{display:block;scroll-margin-top:115px}#creeps:target~.heroes-list,#creeps:not(:target)~.creeps-list{display:none}
+#creep-page[hidden],body.creep-view-open #directory{display:none}#creep-page h1{overflow-wrap:anywhere}#creep-page h1:focus{outline:none}
+.creep-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.creep-card{display:grid;grid-template-columns:42px minmax(0,1fr) 12px;align-items:center;gap:8px;min-height:74px;padding:8px 10px;background:white;border:1px solid var(--line);border-radius:11px;color:inherit;text-decoration:none}.creep-card:hover{border-color:#b2947e;background:#fbf4ec}
+.creep-card-copy{display:grid;gap:2px;line-height:1.22;overflow-wrap:anywhere;font-size:14px}.creep-card-copy small{color:var(--muted);font-size:12px}.creep-card-copy small.creep-card-stats{color:#694a35;font-variant-numeric:tabular-nums}
+.creep-arrow{color:var(--red);font-weight:750}.creep-icon{display:grid;place-items:center;width:42px;height:42px;color:#794737;background:#f1e2d7;border-radius:9px}.creep-icon svg{width:24px;height:24px}.creep-icon--small,.creep-icon--medium,.creep-icon--large{color:#3e644d;background:#e1ecdf}.creep-icon--ancient{background:#eee3f3;color:#704c87}.creep-icon--flood{background:#e2eef2;color:#30637c}
+.creep-header{margin-top:12px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:clamp(13px,3vw,23px);border:1px solid var(--line);border-radius:15px;background:#f8f2e9}.creep-header .creep-icon{width:clamp(52px,13vw,96px);height:auto;aspect-ratio:1}.creep-header .creep-icon svg{width:60%;height:60%}.creep-en,.creep-intro,.creep-guide-note{color:var(--muted)}.creep-en{margin:0 0 7px}.creep-intro{margin:11px 0 0}.creep-guide-note{margin:0 0 8px;font-size:13px}.creep-skills{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0}.creep-skills li{background:#f8f3ec;border:1px solid var(--line);border-radius:8px;padding:6px 9px;font-size:14px}
+@media(max-width:550px){.creep-grid{grid-template-columns:1fr}}
 </style></head>
 <body><main class="wrap"><nav class="nav" aria-label="Навигация"><a class="back" href="/dota-quiz/">← К викторине</a><b>Dota 2 Quiz</b></nav>
 <section id="sniper" class="sheet" aria-labelledby="sniper-title">
@@ -135,10 +143,11 @@
 </section>
 <section id="item-page" class="sheet" hidden aria-labelledby="item-page-title"></section>
 <section id="hero-page" class="sheet" hidden aria-labelledby="hero-page-title"></section>
+<section id="creep-page" class="sheet" hidden aria-labelledby="creep-page-title"></section>
 <section id="directory" class="sheet" aria-labelledby="directory-title">
-<p class="eyebrow">Dota 2</p><h1 id="directory-title">Справочник</h1><p class="intro">Способности, таланты и предметы Dota 2.</p>
-<span id="items" aria-hidden="true"></span>
-<nav class="guide-categories" aria-label="Разделы справочника"><a href="#directory">Герои</a><a href="#items">Предметы</a></nav>
+<p class="eyebrow">Dota 2</p><h1 id="directory-title">Справочник</h1><p class="intro">Герои, предметы и крипы Dota 2.</p>
+<span id="creeps" aria-hidden="true"></span><span id="items" aria-hidden="true"></span>
+<nav class="guide-categories" aria-label="Разделы справочника"><a href="#directory">Герои</a><a href="#items">Предметы</a><a href="#creeps">Крипы</a></nav>
 <section class="heroes-list" aria-labelledby="heroes-list-title"><h2 id="heroes-list-title">Герои</h2>
 <div class="item-search"><label for="hero-search">Поиск героя</label><input id="hero-search" type="search" placeholder="Например, Invoker" autocomplete="off"></div>
 <div class="item-filters primary" id="hero-attributes" role="group" aria-label="Основной атрибут"></div>
@@ -151,6 +160,13 @@
 <div class="item-filters" id="item-subcats" role="group" aria-label="Подкатегории"></div>
 <p class="item-count" id="item-count" aria-live="polite"></p><div id="item-results"><a class="catalog-card" href="#magic-wand"><span><b>Magic Wand</b><small>Аксессуары · 460 золота</small></span><span class="arrow" aria-hidden="true">›</span></a><noscript><p>Для фильтров и полного списка включи JavaScript.</p></noscript></div>
 </div><p class="catalog-source">Игровые предметы актуальной версии, без удалённых предметов и отдельных свитков рецептов. Свитки указаны в сборках. Источники: <a href="https://www.dota2.com/datafeed/itemlist?language=russian">список Valve</a> и <a href="https://github.com/SteamDatabase/GameTracking-Dota2/blob/master/game/dota/pak01_dir/scripts/npc/items.txt">файлы игры</a>.</p></section>
+<section class="creeps-list" aria-labelledby="creep-list-title">
+<h2 id="creep-list-title">Крипы</h2><p class="intro">Линейные и нейтральные крипы Dota 2. Открой карточку, чтобы посмотреть характеристики, награду и способности.</p>
+<div class="item-search"><label for="creep-search">Поиск крипа или лагеря</label><input id="creep-search" type="search" placeholder="Например, кентавр" autocomplete="off"></div>
+<div class="item-filters primary" id="creep-filters" role="group" aria-label="Тип крипов"></div>
+<p class="item-count" id="creep-count" aria-live="polite"></p><div id="creep-results"><noscript><p>Чтобы открыть каталог крипов, включи JavaScript.</p></noscript></div>
+<p class="catalog-source">Данные: <a href="https://www.dota2.com/patches/7.42">изменения 7.42</a>, <a href="https://www.dota2.com/patches/7.42a">7.42a</a> и <a href="https://github.com/SteamDatabase/GameTracking-Dota2/blob/master/game/dota/pak01_dir/scripts/npc/npc_units.txt">игровые параметры</a>. Боевые призывы и временные режимы здесь не учитываются.</p>
+</section>
 </section>
 <footer>Неофициальный справочник · данные Valve: <a href="https://www.dota2.com/hero/sniper">Sniper</a> · <a href="https://www.dota2.com/datafeed/itemdata?item_id=36&amp;language=russian">Magic Wand</a> · проверено 4 декабря 2026</footer>
-</main><script src="./items-catalog-pages.js" defer></script><script src="./heroes-guide.js?v=ability-costs" defer></script></body></html>
+</main><script src="./items-catalog-pages.js" defer></script><script src="./heroes-guide.js?v=ability-costs" defer></script><script src="./creeps-guide.js" defer></script></body></html>
