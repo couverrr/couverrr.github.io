@@ -39,20 +39,21 @@ h1,h2{font-size:clamp(27px,4vw,43px);line-height:1.04;letter-spacing:-.05em;marg
 .action:hover{background:#53423a}.result{text-align:center;padding:clamp(40px,8vw,82px) 25px}.result p{margin:0 0 18px;color:var(--muted)}footer{margin-top:13px;text-align:right;font-size:11px;color:var(--muted)}
 @media(max-width:680px){.shell{width:calc(100% - 24px);margin:16px auto}.mast{margin:0 2px 10px}.brand{font-size:19px}.tag{font-size:9px}.board{border-radius:18px}.stats{padding:10px 13px}.value{font-size:17px}.play{grid-template-columns:1fr;padding:12px;gap:13px}.art{width:100%;height:clamp(132px,23dvh,218px);aspect-ratio:auto;border-radius:12px}.art img{object-fit:contain;object-position:center}.chapter{left:10px;bottom:10px}.panel{padding:0 2px 3px}h1{margin-bottom:12px}.actions{margin-top:9px}}
 @media(prefers-reduced-motion:reduce){.track b{transition:none}}
+.art.ability{background:radial-gradient(ellipse at 50% 40%,#80503c,#3a2a23 62%,#24201c)}.art.ability img{inset:50% auto auto 50%;transform:translate(-50%,-50%);width:clamp(72px,33%,138px);height:auto;aspect-ratio:1;object-fit:contain;object-position:center;border-radius:12px;box-shadow:0 12px 36px #160f0c77;z-index:1}.chapter{max-width:calc(100% - 30px)}
 </style>
 </head>
 <body>
 <main class="shell">
-<header class="mast"><div class="brand"><span class="mark" aria-hidden="true">✦</span>Dota 2 Quiz</div><span class="tag">Угадай героя</span></header>
+<header class="mast"><div class="brand"><span class="mark" aria-hidden="true">✦</span>Dota 2 Quiz</div><span class="tag">15 раундов</span></header>
 <section class="board" aria-label="Викторина по Dota 2">
 <div class="stats">
-<div><span class="label">Раунд</span><span class="value" id="round">01 / 06</span></div>
+<div><span class="label">Раунд</span><span class="value" id="round">01 / 15</span></div>
 <div><span class="label">Время</span><span class="value" id="clock">00:15</span></div>
 <div><span class="label">Жизни</span><span class="value hearts" id="hearts" role="img" aria-label="3 из 3 жизней">♥♥♥</span></div>
 </div>
 <div class="track" aria-hidden="true"><b id="fill"></b></div>
 <div class="play" id="play">
-<figure class="art"><div class="fallback" id="fallback" hidden></div><img id="portrait" alt="Портрет загаданного героя"><figcaption class="chapter" id="chapter">Герои Dota 2</figcaption></figure>
+<figure class="art" id="art"><div class="fallback" id="fallback" hidden></div><img id="portrait" alt="Портрет загаданного героя"><figcaption class="chapter" id="chapter">Герои Dota 2</figcaption></figure>
 <section class="panel" aria-labelledby="question">
 <p class="kicker">Вопрос</p>
 <h1 id="question">Кто изображён на картинке?</h1>
@@ -62,18 +63,50 @@ h1,h2{font-size:clamp(27px,4vw,43px);line-height:1.04;letter-spacing:-.05em;marg
 </div>
 <section class="result" id="result" hidden><h2 id="resultTitle" tabindex="-1"></h2><p id="score"></p><button type="button" class="action" id="restart">Сыграть заново</button></section>
 </section>
-<footer>Неофициальная фан-викторина · изображения героев: Valve</footer>
+<footer>Неофициальная фан-викторина · изображения и данные: Valve</footer>
 </main>
 <script>
-const questions=[
+const heroRounds=[
 ['juggernaut',['Juggernaut','Phantom Assassin','Ember Spirit'],'Кто использует Blade Fury?',0],
 ['invoker',['Rubick','Invoker','Oracle'],'Кто сочетает сферы Quas, Wex и Exort?',1],
 ['pudge',['Axe','Slardar','Pudge'],'У кого есть способность Meat Hook?',2],
 ['crystal_maiden',['Crystal Maiden','Lina','Winter Wyvern'],'Кто применяет Crystal Nova?',0],
 ['shredder',['Clockwerk','Timbersaw','Tinker'],'Кто запускает Chakram?',1],
 ['slark',['Slark','Riki','Nyx Assassin'],'Кто использует Pounce?',0]
+].map(([image,options,clue,correctIndex])=>({image,options,clue,answer:options[correctIndex],prompt:'Кто изображён на картинке?',label:'Угадай героя',kind:'hero'}));
+const ability=(image,label,prompt,answer,options,clue)=>({image,label,prompt,answer,options,clue,kind:'ability'});
+const hero=(image,label,prompt,answer,options)=>({image,label,prompt,answer,options,kind:'hero'});
+// Base values from Valve's official hero data feed, checked 2026-12-04.
+const extraRounds=[
+ ability('axe_berserkers_call','Название способности','Как называется эта способность Axe?', "Berserker's Call",["Berserker's Call","Battle Hunger","Counter Helix"],'Как называется способность Axe, которая заставляет врагов рядом атаковать его?'),
+ ability('lina_dragon_slave','Название способности','Как называется эта способность Lina?','Dragon Slave',['Light Strike Array','Dragon Slave','Laguna Blade'],'Как называется способность Lina, выпускающая огненную волну по прямой?'),
+ ability('pudge_meat_hook','Перезарядка','Какая базовая перезарядка Meat Hook на 4-м уровне?','12 сек.',['12 сек.','14 сек.','16 сек.']),
+ ability('crystal_maiden_frostbite','Перезарядка','Какая базовая перезарядка Frostbite на 1-м уровне?','9 сек.',['7 сек.','9 сек.','11 сек.']),
+ ability('lina_laguna_blade','Манакост','Сколько маны стоит Laguna Blade на 2-м уровне?','300',['150','300','450']),
+ ability('crystal_maiden_crystal_nova','Манакост','Сколько маны стоит Crystal Nova на 4-м уровне?','175',['135','155','175']),
+ hero('axe','Скорость передвижения','Какая базовая скорость передвижения у Axe?','315',['305','315','325']),
+ hero('slark','Скорость передвижения','Какая базовая скорость передвижения у Slark?','300',['290','300','310']),
+ hero('juggernaut','Основной атрибут','Какой основной атрибут у Juggernaut?','Ловкость',['Сила','Ловкость','Универсальный']),
+ hero('crystal_maiden','Основной атрибут','Какой основной атрибут у Crystal Maiden?','Интеллект',['Ловкость','Интеллект','Универсальный'])
 ];
-const asset='https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/';
+const ROUND_LIMIT=15;
+function shuffled(items){
+ const copy=[...items];
+ for(let j=copy.length-1;j>0;j--){
+  const k=Math.floor(Math.random()*(j+1));
+  [copy[j],copy[k]]=[copy[k],copy[j]];
+ }
+ return copy;
+}
+function makeParty(){
+ const portraits=shuffled(heroRounds).slice(0,ROUND_LIMIT-extraRounds.length);
+ const first=portraits.shift();
+ return [first,...shuffled([...portraits,...extraRounds])].map(q=>({...q,options:shuffled(q.options)}));
+}
+let questions=makeParty();
+const asset='https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/';
+const imageFor=q=>asset+(q.kind==='ability'?'abilities/':'heroes/')+q.image+'.png';
+function preload(){for(const q of questions.slice(1))new Image().src=imageFor(q)}
 const sec=15, $=id=>document.getElementById(id);
 const clock=$('clock'), portrait=$('portrait'), advance=$('advance'), answers=$('answers');
 let i=0, lives=3, points=0, state='idle', timer, deadline;
@@ -89,18 +122,23 @@ function displayTime(ms){
  $('fill').style.transform='scaleX('+ms/(sec*1000)+')';
 }
 function fallback(on){
+ const q=questions[i];
  portrait.hidden=on;
  $('fallback').hidden=!on;
- $('question').textContent=on?questions[i][2]:'Кто изображён на картинке?';
- $('fallback').textContent=on?'Портрет недоступен. Ответь по способности героя.':'';
+ $('question').textContent=on?(q.clue||q.prompt):q.prompt;
+ $('fallback').textContent=on?'Изображение недоступно. Можно ответить по тексту.':'';
 }
 function show(){
  clearInterval(timer); state='idle'; stats(); displayTime(sec*1000);
  $('play').hidden=false; $('result').hidden=true;
  $('notice').textContent='15 секунд на ответ'; advance.hidden=false; advance.textContent='Начать';
+ const q=questions[i];
+ $('art').classList.toggle('ability',q.kind==='ability');
+ $('chapter').textContent=q.label;
+ portrait.alt=q.kind==='ability'?'Иконка способности':'Портрет героя';
  fallback(false);
- portrait.src=asset+questions[i][0]+'.png';
- answers.replaceChildren(...questions[i][1].map((name,k)=>{
+ portrait.src=imageFor(q);
+ answers.replaceChildren(...q.options.map((name,k)=>{
   const button=document.createElement('button'), letter=document.createElement('span');
   button.type='button';button.className='option';button.disabled=true;
   letter.className='letter';letter.textContent=String.fromCharCode(65+k);
@@ -124,7 +162,7 @@ function resolve(k){
  if(state!=='active')return;
  if(Date.now()>=deadline){k=-1;displayTime(0)}
  state='answered';clearInterval(timer);
- const good=questions[i][3];
+ const q=questions[i], good=q.options.indexOf(q.answer);
  if(k===good)points++;else lives--;
  stats();
  for(const [j,b] of [...answers.children].entries()){
@@ -132,7 +170,7 @@ function resolve(k){
   if(j===good)b.classList.add('correct');
   else if(j===k)b.classList.add('wrong');
  }
- $('notice').textContent=k===good?'Верно!':(k<0?'Время вышло. ':'Неверно. ')+'Ответ: '+questions[i][1][good];
+ $('notice').textContent=k===good?'Верно!':(k<0?'Время вышло. ':'Неверно. ')+'Ответ: '+q.answer;
  advance.textContent=!lives||i===questions.length-1?'Результат':'Дальше';advance.hidden=false;
  advance.focus({preventScroll:true});
 }
@@ -145,9 +183,9 @@ advance.addEventListener('click',()=>{
  $('score').textContent='Правильных ответов: '+points+' из '+questions.length;
  $('resultTitle').focus({preventScroll:true});
 });
-$('restart').addEventListener('click',()=>{i=0;lives=3;points=0;show();advance.focus({preventScroll:true})});
+$('restart').addEventListener('click',()=>{i=0;lives=3;points=0;questions=makeParty();show();preload();advance.focus({preventScroll:true})});
 show();
-for(const q of questions.slice(1))new Image().src=asset+q[0]+'.png';
+preload();
 </script>
 </body>
 </html>
