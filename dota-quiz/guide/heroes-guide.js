@@ -59,6 +59,32 @@ function values(list,css="ability-values"){
  for(const [label,value] of list){const cell=el("div");cell.append(el("dt","",label),el("dd","",value));dl.append(cell);}
  return dl;
 }
+
+const abilityCostLabels={"Расход маны":["mana","Мана"],"Расход маны в секунду":["mana","Мана в секунду"],"Расход текущей маны":["mana","Расход текущей маны"],"Перезарядка (сек.)":["cooldown","Перезарядка"],"Перезарядка":["cooldown","Перезарядка"],"Восстановление заряда (сек.)":["cooldown","Восстановление заряда"],"Восстановление одного заряда":["cooldown","Восстановление заряда"]};
+function abilityCostParts(stats){
+ const rest=[], costs=new Map();
+ for(const [key,value] of stats){
+  const mapping=abilityCostLabels[key];
+  if(!mapping){rest.push([key,value]);continue;}
+  const [type,label]=mapping;
+  if(!costs.has(label)) costs.set(label,[type,label,type==="cooldown"&&!/сек\.?$/.test(value)?value+" сек.":value]);
+ }
+ return {rest, costs:[...costs.values()].sort((a,b)=>Number(b[0]==="mana")-Number(a[0]==="mana"))};
+}
+function costBar(costs){
+ const dl=el("dl","ability-costs");
+ for(const [type,label,value] of costs){
+  const item=el("div","ability-cost"), icon=el("span","ability-cost-icon ability-cost-icon--"+type);
+  icon.setAttribute("aria-hidden","true");
+  if(type==="cooldown")icon.append(img("icons","cooldown",16,16));
+  const dd=el("dd");dd.append(icon,el("span","",value));item.append(el("dt","",label),dd);dl.append(item);
+ }
+ return dl;
+}
+function innateFirst(abilities){
+ return [...abilities.filter(a=>a[2]==="Врождённая"),...abilities.filter(a=>a[2]!=="Врождённая")];
+}
+
 function ability(a,hero){
  const [slug,name,category,summary,stats,...upgrades]=a;
  const card=el("details","ability"), toggle=el("summary","ability-toggle");
@@ -69,15 +95,19 @@ function ability(a,hero){
  const tip=el("span","ability-chevron");tip.setAttribute("aria-hidden","true");toggle.append(art,caption,tip);
  const body=el("div","ability-body"), facts=summary.join(". ")+".";
  body.append(el("p","",facts));
- if(stats.length)body.append(values(stats));
+ const split=abilityCostParts(stats);
+ if(split.rest.length)body.append(values(split.rest));
  for(const [label,hints,metrics] of upgrades){
   const block=el("div","hero-upgrade"), title=el("h3","",label);
   block.append(title);
   if(hints)block.append(el("p","","Связанные эффекты: "+hints+"."));
-  if(metrics.length)block.append(values(metrics));
+  const extra=abilityCostParts(metrics);
+  if(extra.rest.length)block.append(values(extra.rest));
+  if(extra.costs.length)block.append(costBar(extra.costs));
   if(!hints&&!metrics.length)block.append(el("p","","Меняет механику способности. Подробности есть в игровых данных Valve ниже."));
   body.append(block);
  }
+ if(split.costs.length)body.append(costBar(split.costs));
  card.append(toggle,body);return card;
 }
 function heroContent(entry,record,title){
@@ -91,7 +121,7 @@ function heroContent(entry,record,title){
  const characteristics=part("Характеристики","generic-hero-stats");
  characteristics.append(values([["Сила",format(s[0])+" + "+format(s[1])],["Ловкость",format(s[2])+" + "+format(s[3])],["Интеллект",format(s[4])+" + "+format(s[5])],["Скорость",format(s[6])],["Дальность атаки",format(s[7])],["Броня",format(s[8])]],"numbers"));page.append(characteristics);
  const section=part("Способности","generic-hero-abilities"), grid=el("div","abilities");
- for(const data of abilities)grid.append(ability(data,slug));
+ for(const data of innateFirst(abilities))grid.append(ability(data,slug));
  section.append(grid);page.append(section);
  const tree=part("Дерево талантов","generic-hero-talents"), rows=el("ul","talents");
  for(let i=3;i>=0;i--){
