@@ -46,8 +46,10 @@ h1,h2{font-size:clamp(27px,4vw,43px);line-height:1.04;letter-spacing:-.05em;marg
 @media(max-width:680px){.mode-grid.three-modes{grid-template-columns:1fr}}
 .menu-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.profile-button{display:flex;align-items:center;gap:8px;white-space:nowrap;border:1px solid var(--line);border-radius:11px;background:#fff;color:var(--ink);padding:6px 9px;font-size:13px}.profile-button:hover{background:#f6eee7;border-color:#bc9f8c}.avatar{display:grid;place-items:center;flex:none;width:29px;height:29px;border-radius:8px;color:#fff4ec;background:#813f2e;font-weight:850;font-size:13px}.daily{margin-top:24px;padding-top:22px;border-top:1px solid var(--line)}.subhead{display:flex;align-items:center;justify-content:space-between;gap:10px}.daily h2,.records h2{font-size:clamp(20px,3vw,26px);line-height:1.15;margin:0;letter-spacing:-.03em}.summary{font-size:12px;font-weight:800;white-space:nowrap;color:#59432e;background:#f1e7db;border-radius:12px;padding:4px 9px}.subcopy{font-size:13px;color:var(--muted);margin:7px 0 13px}.quest-list{list-style:none;padding:0;margin:0;display:grid;gap:7px}.quest{display:grid;grid-template-columns:1fr auto;gap:5px 9px;border:1px solid var(--line);border-radius:10px;padding:9px 11px;background:#fff}.quest strong,.quest-count{font-size:13px}.quest-count{white-space:nowrap;color:var(--muted);font-variant-numeric:tabular-nums}.quest.done .quest-count{color:#2e6038;font-weight:800}.quest progress{grid-column:1 / -1;width:100%;height:6px;border:0;border-radius:10px;overflow:hidden;background:#ece4dc;accent-color:#87563d}.quest progress::-webkit-progress-bar{background:#ece4dc}.quest progress::-webkit-progress-value{background:#87563d}.quest.done progress::-webkit-progress-value{background:#4b8157}.profile{padding:clamp(20px,5vw,45px)}.profile-heading{display:flex;align-items:center;gap:14px;margin:22px 0 16px}.big-avatar{width:53px;height:53px;border-radius:13px;font-size:23px}.profile-heading h1{margin:0;overflow-wrap:anywhere}.name-form label{display:block;color:var(--muted);font-size:13px;font-weight:700;margin-bottom:4px}.name-form>div{display:flex;gap:8px;align-items:center}.name-form input{font:inherit;min-width:0;width:min(100%,290px);border:1px solid #d5c6b8;border-radius:9px;padding:7px 10px;color:var(--ink);background:#fff}.name-form [role=status]{margin:4px 0 12px;color:#35623c;font-size:12px;min-height:18px}.stats-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.stats-grid>div{background:#f6efe6;border-radius:10px;padding:10px;display:grid;gap:1px}.stats-grid strong{font-size:21px;font-variant-numeric:tabular-nums}.stats-grid span{font-size:12px;color:var(--muted)}.records{margin-top:24px}.records dl{margin:8px 0}.records dl>div{display:flex;justify-content:space-between;gap:8px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}.records dd{margin:0;white-space:nowrap;font-weight:750}.profile>.subcopy{margin:14px 0 0}.profile :focus-visible{outline-offset:3px}
 @media(max-width:570px){.menu-heading{gap:8px}.profile-button{gap:5px;padding:4px 6px;font-size:12px}.profile-button .avatar{width:22px;height:22px}.daily{margin-top:19px;padding-top:16px}.stats-grid>div{padding:7px}}
-.workshop{margin-top:22px;border-top:1px solid var(--line);padding-top:17px}.build-card{width:100%;display:grid;grid-template-columns:auto 1fr auto;align-items:center;min-height:0;gap:3px 12px;background:#edf2f7;border-color:#d2dde9;padding:14px}.build-card:hover{background:#e4edf6;border-color:#9bb2cb}.build-card .mode-symbol{grid-row:span 2;background:#395c81}.build-card strong{grid-column:2}.build-card>span:nth-child(3){grid-column:2}.build-card .mode-go{grid-column:3;grid-row:1 / 3;margin:0;white-space:nowrap}.build-play .art{aspect-ratio:auto;height:100%;min-height:205px;background:radial-gradient(ellipse at 56% 40%,#4a6779,#293747 68%,#242c37)}.build-play .art img{inset:50% auto auto 50%;transform:translate(-50%,-50%);width:clamp(75px,42%,166px);height:auto;object-fit:contain;object-position:center;border-radius:10px;box-shadow:0 12px 30px #0e162866;z-index:1}.build-play h1{margin-bottom:6px}.build-hint{margin:0 0 12px;font-size:13px;color:var(--muted)}.answers.item-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.item-choice{gap:7px;min-height:42px;padding:4px 6px;font-size:13px;line-height:1.16;overflow-wrap:anywhere}.item-choice img{width:29px;height:22px;object-fit:contain;flex:0 0 29px;border-radius:3px;background:#333d48}.item-choice[aria-pressed=true]:not(.correct):not(.wrong){background:#e6f0fb;border-color:#769abd;box-shadow:inset 0 0 0 1px #769abd}.action:disabled{opacity:.52;cursor:default}
-@media(max-width:680px){.build-play .art{min-height:0;height:88px}.build-play .art img{width:75px}.build-play .chapter{bottom:8px;left:8px;font-size:9px}.build-card{gap:4px 8px;padding:11px}.build-card strong{font-size:19px}.build-card .mode-go{font-size:12px}.build-card>span:nth-child(3){font-size:12px}.item-choice{font-size:12px}.item-choice img{width:24px;flex-basis:24px}}
+.workshop{margin-top:22px;border-top:1px solid var(--line);padding-top:17px}.build-card:hover{background:#e4edf6;border-color:#9bb2cb}.build-play .art{aspect-ratio:auto;height:100%;min-height:205px;background:radial-gradient(ellipse at 56% 40%,#4a6779,#293747 68%,#242c37)}.build-play .art img{inset:50% auto auto 50%;transform:translate(-50%,-50%);width:clamp(75px,42%,166px);height:auto;object-fit:contain;object-position:center;border-radius:10px;box-shadow:0 12px 30px #0e162866;z-index:1}.build-play h1{margin-bottom:6px}.build-hint{margin:0 0 12px;font-size:13px;color:var(--muted)}.answers.item-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.item-choice{gap:7px;min-height:42px;padding:4px 6px;font-size:13px;line-height:1.16;overflow-wrap:anywhere}.item-choice img{width:29px;height:22px;object-fit:contain;flex:0 0 29px;border-radius:3px;background:#333d48}.item-choice[aria-pressed=true]:not(.correct):not(.wrong){background:#e6f0fb;border-color:#769abd;box-shadow:inset 0 0 0 1px #769abd}.action:disabled{opacity:.52;cursor:default}
+@media(max-width:680px){.build-play .art{min-height:0;height:88px}.build-play .art img{width:75px}.build-play .chapter{bottom:8px;left:8px;font-size:9px}.item-choice{font-size:12px}.item-choice img{width:24px;flex-basis:24px}}
+.build-card{background:#edf2f7;border-color:#d2dde9}.build-card .mode-symbol{background:#395c81}.invoke-card{background:#f1edf8;border-color:#ded5ec}.invoke-card:hover{background:#eae0f5;border-color:#a88dc2}.invoke-card .mode-symbol{background:#5e427c}.orb-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 11px}.orb-slots{display:flex;gap:7px}.orb-slot,.orb-gem{display:grid;place-items:center;border-radius:50%;font-weight:900}.orb-slot{width:37px;height:37px;border:1px dashed #b6a8a0;background:#f3eee9;color:#746760}.orb-slot.filled{border-style:solid}.orb-gem{width:24px;height:24px;flex:0 0 24px;font-size:12px}.orb-Q{background:#dceffc;color:#175681;border-color:#98c4de}.orb-W{background:#eee3fc;color:#61438b;border-color:#c3a9df}.orb-E{background:#fae3d5;color:#8a391f;border-color:#d8aa97}.answers.orb-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.orb-option{justify-content:center;flex-direction:column;gap:4px;padding:5px 3px;min-height:57px;font-size:12px}.orb-option:disabled:not(.correct):not(.wrong),#undoOrb:disabled{opacity:.57}.orb-slots.correct .orb-slot{box-shadow:0 0 0 1px #61876a}.orb-slots.wrong .orb-slot{box-shadow:0 0 0 1px #bb6b60}
+@media(max-width:680px){.mode-grid.workshop{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -58,7 +60,7 @@ h1,h2{font-size:clamp(27px,4vw,43px);line-height:1.04;letter-spacing:-.05em;marg
 <div class="menu-heading"><div>
 <p class="kicker">Тренировка знаний</p>
 <h1 id="menuTitle" tabindex="-1">Выбери режим</h1>
-<p class="menu-intro">15 раундов, 3 жизни и 15 секунд на каждый ответ.</p>
+<p class="menu-intro">До 15 раундов, 3 жизни и 15 секунд на каждый ответ.</p>
 </div><button class="profile-button" id="openProfile" type="button"><span class="avatar" id="menuAvatar" aria-hidden="true">И</span><strong>Профиль</strong><span aria-hidden="true">›</span></button></div>
 <div class="mode-grid three-modes">
 <button class="mode-card standard-card" id="chooseStandard" type="button"><span class="mode-symbol" aria-hidden="true">A B C</span><strong>Стандартная викторина</strong><span>Герои, способности и характеристики. Три варианта ответа.</span><span class="mode-go">Играть <span aria-hidden="true">↗</span></span></button>
@@ -70,8 +72,9 @@ h1,h2{font-size:clamp(27px,4vw,43px);line-height:1.04;letter-spacing:-.05em;marg
 <p class="subcopy">Прогресс обновляется в полночь по местному времени.</p>
 <ul class="quest-list" id="dailyList"></ul>
 </section>
-<div class="workshop">
+<div class="mode-grid workshop">
 <button class="mode-card build-card" id="chooseBuild" type="button"><span class="mode-symbol" aria-hidden="true">▦</span><strong>Сборка предметов</strong><span>Отметь нужные компоненты из 10 предметов.</span><span class="mode-go">Играть <span aria-hidden="true">↗</span></span></button>
+<button class="mode-card invoke-card" id="chooseInvoke" type="button"><span class="mode-symbol" aria-hidden="true">Q W E</span><strong>Invoke</strong><span>Собери заклинание Инвокера из трёх сфер.</span><span class="mode-go">Играть <span aria-hidden="true">↗</span></span></button>
 </div>
 </section>
 <section class="profile" id="profileScreen" aria-labelledby="profileTitle" hidden>
@@ -101,8 +104,12 @@ h1,h2{font-size:clamp(27px,4vw,43px);line-height:1.04;letter-spacing:-.05em;marg
 <h1 id="question">Кто изображён на картинке?</h1>
 <div id="talentLevel" class="talent-level" hidden><span id="talentLevelText"></span></div>
 <p id="buildHint" class="build-hint" hidden>Выбери все прямые компоненты. Свитки-рецепты не учитываются.</p>
+<div id="invokeControls" hidden>
+<p class="build-hint">Выбери три сферы. Порядок не важен.</p>
+<div class="orb-bar"><div class="orb-slots" id="orbSlots" role="group" aria-label="Выбранные сферы"></div><button class="menu-back" id="undoOrb" type="button" disabled>Убрать последнюю</button></div>
+</div>
 <div class="answers" id="answers"></div>
-<div class="actions"><p id="notice" role="status">15 секунд на ответ</p><button class="action" id="checkBuild" type="button" disabled hidden>Проверить сборку</button><button class="action" id="advance" type="button">Начать</button></div>
+<div class="actions"><p id="notice" role="status">15 секунд на ответ</p><button class="action" id="checkBuild" type="button" disabled hidden>Проверить сборку</button><button class="action" id="castInvoke" type="button" disabled hidden>Вызвать</button><button class="action" id="advance" type="button">Начать</button></div>
 </section>
 </div>
 <section class="result" id="result" hidden><h2 id="resultTitle" tabindex="-1"></h2><p id="score"></p><button type="button" class="action" id="restart">Сыграть заново</button></section>
@@ -211,9 +218,22 @@ function makeBuildParty(){
   return {image,parts,options:shuffled(options),kind:'item',label:'Целевой предмет',prompt:itemNames[image]};
  });
 }
-const modeNames={standard:'Стандартная викторина',truth:'Правда / ложь',talent:'Дерево талантов',build:'Сборка предметов'};
-const modeDecks={standard:makeParty,truth:makeTruthParty,talent:makeTalentParty,build:makeBuildParty};
-let mode='standard', questions=[], chosenItems=new Set();
+const orbNames={Q:'Quas',W:'Wex',E:'Exort'};
+// Each unique three-orb recipe for Invoker; press order is irrelevant.
+const invokeSpells=[
+ ['cold_snap','Cold Snap','QQQ'],['ghost_walk','Ghost Walk','QQW'],
+ ['ice_wall','Ice Wall','QQE'],['tornado','Tornado','QWW'],
+ ['deafening_blast','Deafening Blast','QWE'],['forge_spirit','Forge Spirit','QEE'],
+ ['emp','E.M.P.','WWW'],['alacrity','Alacrity','WWE'],
+ ['chaos_meteor','Chaos Meteor','WEE'],['sun_strike','Sun Strike','EEE']
+];
+function makeInvokeParty(){
+ return shuffled(invokeSpells).map(([id,prompt,orbs])=>({image:'invoker_'+id,prompt,orbs,options:Object.keys(orbNames),kind:'ability',label:'Заклинание Инвокера'}));
+}
+const modeRoundLimit=key=>key==='invoke'?invokeSpells.length:ROUND_LIMIT;
+const modeNames={standard:'Стандартная викторина',truth:'Правда / ложь',talent:'Дерево талантов',build:'Сборка предметов',invoke:'Invoke'};
+const modeDecks={standard:makeParty,truth:makeTruthParty,talent:makeTalentParty,build:makeBuildParty,invoke:makeInvokeParty};
+let mode='standard', questions=[], chosenItems=new Set(), chosenOrbs=[];
 
 const asset='https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/';
 const itemImage=id=>asset+'items/'+id+'.png';
@@ -246,13 +266,18 @@ function show(){
  $('play').hidden=false; $('result').hidden=true;
  $('notice').textContent='15 секунд на ответ'; advance.hidden=false; advance.textContent='Начать';
  const q=questions[i];
- const talent=mode==='talent', build=mode==='build';
- chosenItems=new Set();
+ const talent=mode==='talent', build=mode==='build', invoke=mode==='invoke';
+ chosenItems=new Set();chosenOrbs=[];
+ $('invokeControls').hidden=!invoke;
+ $('castInvoke').hidden=true;$('castInvoke').disabled=true;
+ $('orbSlots').classList.remove('correct','wrong');
+ answers.classList.toggle('orb-grid',invoke);
+ if(invoke)renderOrbs();
  $('play').classList.toggle('build-play',build);
  $('buildHint').hidden=!build;
  $('checkBuild').hidden=true;$('checkBuild').disabled=true;
  answers.classList.toggle('item-grid',build);
- $('promptType').textContent=mode==='truth'?'Утверждение':talent?'Дерево талантов':build?'Из чего собирается?':'Вопрос';
+ $('promptType').textContent=mode==='truth'?'Утверждение':talent?'Дерево талантов':build?'Из чего собирается?':invoke?'Какие сферы вызывают?':'Вопрос';
  $('talentLevel').hidden=!talent;
  if(talent)$('talentLevelText').textContent='Уровень '+q.level;
  answers.classList.toggle('branches',talent);
@@ -265,6 +290,10 @@ function show(){
  answers.replaceChildren(...q.options.map((name,k)=>{
   const button=document.createElement('button'), letter=document.createElement('span');
   button.type='button';button.className='option';button.disabled=true;
+  if(invoke){
+   const gem=document.createElement('span');gem.className='orb-gem orb-'+name;gem.textContent=name;gem.setAttribute('aria-hidden','true');
+   button.className='option orb-option';button.append(gem,orbNames[name]);button.onclick=()=>addOrb(name);return button;
+  }
   if(build){
    const icon=document.createElement('img');icon.src=itemImage(name);icon.alt='';
    const caption=document.createElement('span');caption.textContent=itemNames[name];
@@ -285,10 +314,29 @@ function show(){
 }
 portrait.addEventListener('error',()=>fallback(true));
 portrait.addEventListener('load',()=>fallback(false));
+function renderOrbs(){
+ $('orbSlots').replaceChildren(...Array.from({length:3},(_,n)=>{
+  const key=chosenOrbs[n],slot=document.createElement('span');
+  slot.className=key?'orb-slot filled orb-'+key:'orb-slot';slot.textContent=key||'·';
+  slot.setAttribute('aria-label',key?orbNames[key]:'Пусто');return slot;
+ }));
+ const full=chosenOrbs.length===3;
+ $('castInvoke').disabled=!full;$('undoOrb').disabled=!chosenOrbs.length;
+ if(state==='active'){
+  for(const button of answers.children)button.disabled=full;
+  $('notice').textContent='Сфер выбрано: '+chosenOrbs.length+' / 3';
+ }
+}
+function addOrb(key){
+ if(mode!=='invoke'||state!=='active'||chosenOrbs.length>=3)return;
+ chosenOrbs.push(key);renderOrbs();
+ if(chosenOrbs.length===3)$('castInvoke').focus({preventScroll:true});
+}
 function start(){
  state='active';deadline=Date.now()+sec*1000;
- $('notice').textContent=mode==='build'?'Выбрано: 0':'Выбери один вариант';advance.hidden=true;
+ $('notice').textContent=mode==='build'?'Выбрано: 0':mode==='invoke'?'Сфер выбрано: 0 / 3':'Выбери один вариант';advance.hidden=true;
  $('checkBuild').hidden=mode!=='build';
+ $('castInvoke').hidden=mode!=='invoke';
  for(const b of answers.children)b.disabled=false;
  answers.firstElementChild.focus({preventScroll:true});
  timer=setInterval(()=>{
@@ -304,7 +352,7 @@ function selectedDailyMode(day){
  return ['standard','truth','talent'][Math.floor(Date.parse(day+'T00:00:00Z')/86400000)%3];
 }
 function newDay(date){return {date,finished:0,correct:0,modeCorrect:0}}
-const freshPlayer=()=>({name:'Игрок',played:0,correct:0,best:{standard:0,truth:0,talent:0,build:0},daily:newDay(localDay())});
+const freshPlayer=()=>({name:'Игрок',played:0,correct:0,best:{standard:0,truth:0,talent:0,build:0,invoke:0},daily:newDay(localDay())});
 function readPlayer(){
  const base=freshPlayer();
  try{
@@ -313,7 +361,7 @@ function readPlayer(){
   const count=x=>Number.isSafeInteger(x)&&x>=0?x:0;
   base.name=typeof a.name==='string'?a.name.trim().slice(0,24)||base.name:base.name;
   base.played=count(a.played);base.correct=count(a.correct);
-  for(const key of Object.keys(base.best))base.best[key]=Math.min(ROUND_LIMIT,count(a.best?.[key]));
+  for(const key of Object.keys(base.best))base.best[key]=Math.min(modeRoundLimit(key),count(a.best?.[key]));
   if(a.daily?.date===base.daily.date){
    for(const key of ['finished','correct','modeCorrect'])base.daily[key]=count(a.daily[key]);
   }
@@ -367,7 +415,7 @@ function paintProfile(){
  $('playedTotal').textContent=player.played;
  $('correctTotal').textContent=player.correct;
  $('bestScores').replaceChildren(...Object.entries(modeNames).map(([key,title])=>{
-  const row=element('div');row.append(element('dt',title),element('dd',player.best[key]+' / '+ROUND_LIMIT));return row;
+  const row=element('div');row.append(element('dt',title),element('dd',player.best[key]+' / '+modeRoundLimit(key)));return row;
  }));
 }
 function openProfile(){
@@ -381,19 +429,21 @@ function resolve(k){
  if(state!=='active')return;
  if(Date.now()>=deadline){k=-1;displayTime(0)}
  state='answered';clearInterval(timer);
- const q=questions[i], build=q.kind==='item', good=q.options.indexOf(q.answer);
- const right=build?k>=0&&chosenItems.size===q.parts.length&&q.parts.every(x=>chosenItems.has(x)):k>=0&&k===good;
+ const q=questions[i], build=q.kind==='item', invoke=mode==='invoke', good=q.options.indexOf(q.answer);
+ const right=k>=0&&(invoke?[...chosenOrbs].sort().join('')===[...q.orbs].sort().join(''):build?chosenItems.size===q.parts.length&&q.parts.every(x=>chosenItems.has(x)):k===good);
  if(right)points++;else lives--;
  recordAnswer(right,!lives||i===questions.length-1);
  stats();
  for(const [j,b] of [...answers.children].entries()){
   b.disabled=true;
+  if(invoke)continue;
   if(build?q.parts.includes(q.options[j]):j===good)b.classList.add('correct');
   else if(build?chosenItems.has(q.options[j]):j===k)b.classList.add('wrong');
  }
  const verdict=right?'Верно!':(k<0?'Время вышло.':'Неверно.');
- $('checkBuild').hidden=true;
- $('notice').textContent=verdict+(build?' Компоненты: '+q.parts.map(x=>itemNames[x]).join(', ')+'.':q.explanation?' '+q.explanation:(right?'':' Ответ: '+q.answer));
+ $('checkBuild').hidden=true;$('castInvoke').hidden=true;$('undoOrb').disabled=true;
+ if(invoke)$('orbSlots').classList.add(right?'correct':'wrong');
+ $('notice').textContent=verdict+(invoke?' Комбинация: '+[...q.orbs].map(x=>orbNames[x]).join(' · ')+'.':build?' Компоненты: '+q.parts.map(x=>itemNames[x]).join(', ')+'.':q.explanation?' '+q.explanation:(right?'':' Ответ: '+q.answer));
  advance.textContent=!lives||i===questions.length-1?'Результат':'Дальше';advance.hidden=false;
  advance.focus({preventScroll:true});
 }
@@ -410,7 +460,7 @@ function begin(selected){
  mode=selected;i=0;lives=3;points=0;
  questions=modeDecks[mode]();
  $('modeMenu').hidden=true;$('profileScreen').hidden=true;$('game').hidden=false;
- $('modeTag').textContent='15 раундов';
+ $('modeTag').textContent=questions.length+' раундов';
  $('gameMode').textContent=modeNames[mode];
  show();preload();start();
 }
@@ -425,6 +475,12 @@ $('chooseStandard').addEventListener('click',()=>begin('standard'));
 $('chooseTruth').addEventListener('click',()=>begin('truth'));
 $('chooseTalent').addEventListener('click',()=>begin('talent'));
 $('chooseBuild').addEventListener('click',()=>begin('build'));
+$('chooseInvoke').addEventListener('click',()=>begin('invoke'));
+$('undoOrb').addEventListener('click',()=>{
+ if(mode!=='invoke'||state!=='active'||!chosenOrbs.length)return;
+ chosenOrbs.pop();renderOrbs();answers.firstElementChild.focus({preventScroll:true});
+});
+$('castInvoke').addEventListener('click',()=>{if(mode==='invoke'&&chosenOrbs.length===3)resolve(0)});
 $('checkBuild').addEventListener('click',()=>{if(mode==='build'&&chosenItems.size)resolve(0)});
 $('backToMenu').addEventListener('click',menu);
 $('restart').addEventListener('click',()=>begin(mode));
