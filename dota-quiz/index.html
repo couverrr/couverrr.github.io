@@ -51,7 +51,8 @@ h1,h2{font-size:clamp(27px,4vw,43px);line-height:1.04;letter-spacing:-.05em;marg
 .build-card{background:#edf2f7;border-color:#d2dde9}.build-card .mode-symbol{background:#395c81}.invoke-card{background:#f1edf8;border-color:#ded5ec}.invoke-card:hover{background:#eae0f5;border-color:#a88dc2}.invoke-card .mode-symbol{background:#5e427c}.orb-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 11px}.orb-slots{display:flex;gap:7px}.orb-slot,.orb-gem{display:grid;place-items:center;border-radius:50%;font-weight:900}.orb-slot{width:37px;height:37px;border:1px dashed #b6a8a0;background:#f3eee9;color:#746760}.orb-slot.filled{border-style:solid}.orb-gem{width:24px;height:24px;flex:0 0 24px;font-size:12px}.orb-Q{background:#dceffc;color:#175681;border-color:#98c4de}.orb-W{background:#eee3fc;color:#61438b;border-color:#c3a9df}.orb-E{background:#fae3d5;color:#8a391f;border-color:#d8aa97}.answers.orb-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.orb-option{justify-content:center;flex-direction:column;gap:4px;padding:5px 3px;min-height:57px;font-size:12px}.orb-option:disabled:not(.correct):not(.wrong),#undoOrb:disabled{opacity:.57}.orb-slots.correct .orb-slot{box-shadow:0 0 0 1px #61876a}.orb-slots.wrong .orb-slot{box-shadow:0 0 0 1px #bb6b60}
 @media(max-width:680px){.mode-grid.workshop{grid-template-columns:1fr}}
 .brand .mark{flex:none;width:36px;height:36px;background:none;border-radius:0}.brand .mark svg{display:block;width:100%;height:100%}
-.timer-setting{display:inline-flex;align-items:center;gap:10px;max-width:100%;margin:0 0 15px;padding:8px 11px;background:#fff;border:1px solid var(--line);border-radius:11px;cursor:pointer}.timer-setting:hover{border-color:#ba9d89}.timer-setting input{width:18px;height:18px;flex:none;margin:0;accent-color:var(--red)}.timer-setting:focus-within{outline:2px solid #375da8;outline-offset:2px}.timer-setting strong,.timer-setting small{display:block;line-height:1.25}.timer-setting strong{font-size:14px}.timer-setting small{margin-top:3px;color:var(--muted);font-size:12px}
+
+.time-picker{border:0;padding:0;min-width:0;margin:0 0 15px}.time-picker legend{padding:0;margin-bottom:6px;color:var(--muted);font-size:13px;font-weight:750}.time-options{display:flex;flex-wrap:wrap;gap:5px}.time-options label{position:relative;cursor:pointer}.time-options input{position:absolute;width:1px;height:1px;opacity:0}.time-options span{display:grid;place-items:center;min-height:44px;padding:5px 9px;border-radius:8px;border:1px solid var(--line);background:#fff;font-size:13px;font-weight:700;white-space:nowrap}.time-options label:hover span{border-color:#b58d7b}.time-options input:checked+span{color:#fff;background:var(--red);border-color:var(--red)}.time-options input:focus-visible+span{outline:2px solid #375da8;outline-offset:2px}
 </style>
 </head>
 <body>
@@ -64,7 +65,16 @@ h1,h2{font-size:clamp(27px,4vw,43px);line-height:1.04;letter-spacing:-.05em;marg
 <h1 id="menuTitle" tabindex="-1">Выбери режим</h1>
 <p class="menu-intro">До 15 раундов и 3 жизни.</p>
 </div><button class="profile-button" id="openProfile" type="button"><span class="avatar" id="menuAvatar" aria-hidden="true">И</span><strong>Профиль</strong><span aria-hidden="true">›</span></button></div>
-<label class="timer-setting"><input id="timedPlay" type="checkbox" checked aria-describedby="timerSettingHint"><span><strong>Играть на время</strong><small id="timerSettingHint">15 секунд на ответ</small></span></label>
+<fieldset class="time-picker">
+<legend>Время на ответ</legend>
+<div class="time-options">
+<label><input name="roundTime" type="radio" value="15" checked><span>15 сек.</span></label>
+<label><input name="roundTime" type="radio" value="20"><span>20 сек.</span></label>
+<label><input name="roundTime" type="radio" value="25"><span>25 сек.</span></label>
+<label><input name="roundTime" type="radio" value="30"><span>30 сек.</span></label>
+<label><input name="roundTime" type="radio" value="0"><span>Без времени</span></label>
+</div>
+</fieldset>
 <div class="mode-grid three-modes">
 <button class="mode-card standard-card" id="chooseStandard" type="button"><span class="mode-symbol" aria-hidden="true">A B C</span><strong>Стандартная викторина</strong><span>Герои, способности и характеристики. Три варианта ответа.</span><span class="mode-go">Играть <span aria-hidden="true">↗</span></span></button>
 <button class="mode-card truth-card" id="chooseTruth" type="button"><span class="mode-symbol" aria-hidden="true">✓ ×</span><strong>Правда / ложь</strong><span>Оцени утверждение. Правда слева, ложь справа.</span><span class="mode-go">Играть <span aria-hidden="true">↗</span></span></button>
@@ -242,7 +252,8 @@ const asset='https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react
 const itemImage=id=>asset+'items/'+id+'.png';
 const imageFor=q=>q.kind==='item'?itemImage(q.image):asset+(q.kind==='ability'?'abilities/':'heroes/')+q.image+'.png';
 function preload(){for(const q of questions.slice(1))new Image().src=imageFor(q)}
-const sec=15, $=id=>document.getElementById(id);
+const $=id=>document.getElementById(id);
+let sec=15;
 const clock=$('clock'), portrait=$('portrait'), advance=$('advance'), answers=$('answers');
 let i=0, lives=3, points=0, state='menu', timer, deadline, timed=true;
 function stats(){
@@ -270,7 +281,7 @@ function show(){
  if(timed){clock.removeAttribute('aria-label');displayTime(sec*1000)}
  else{clock.textContent='∞';clock.setAttribute('aria-label','Без ограничения по времени');clock.classList.toggle('warn',false)}
  $('play').hidden=false; $('result').hidden=true;
- $('notice').textContent='15 секунд на ответ'; advance.hidden=false; advance.textContent='Начать';
+ $('notice').textContent=timed?sec+' сек. на ответ':'Без ограничения по времени'; advance.hidden=false; advance.textContent='Начать';
  const q=questions[i];
  const talent=mode==='talent', build=mode==='build', invoke=mode==='invoke';
  chosenItems=new Set();chosenOrbs=[];
@@ -464,7 +475,7 @@ advance.addEventListener('click',()=>{
  $('resultTitle').focus({preventScroll:true});
 });
 function begin(selected){
- mode=selected;i=0;lives=3;points=0;timed=$('timedPlay').checked;
+ mode=selected;i=0;lives=3;points=0;sec=chosenTime;timed=sec>0;
  questions=modeDecks[mode]();
  $('modeMenu').hidden=true;$('profileScreen').hidden=true;$('game').hidden=false;
  $('modeTag').textContent=questions.length+' раундов';
@@ -500,16 +511,22 @@ $('nameForm').addEventListener('submit',event=>{
  $('nameStatus').textContent=savePlayer()?'Никнейм сохранён.':'Не удалось сохранить никнейм в этом браузере.';
 });
 const TIMER_KEY='happyGoat.dotaQuiz.timer.v1';
-const timerControl=$('timedPlay');
-function showTimerSetting(){
- $('timerSettingHint').textContent=timerControl.checked?'15 секунд на ответ':'Без ограничения по времени';
+const timeButtons=[...document.querySelectorAll('input[name="roundTime"]')];
+const timeValues=[15,20,25,30,0];
+let chosenTime=15;
+try{
+ const saved=localStorage.getItem(TIMER_KEY);
+ if(saved==='off')chosenTime=0;
+ else if(saved!==null&&saved!==''&&timeValues.includes(Number(saved)))chosenTime=Number(saved);
+}catch{}
+for(const button of timeButtons){
+ button.checked=Number(button.value)===chosenTime;
+ button.addEventListener('change',()=>{
+  if(!button.checked)return;
+  chosenTime=Number(button.value);
+  try{localStorage.setItem(TIMER_KEY,String(chosenTime))}catch{}
+ });
 }
-try{timerControl.checked=localStorage.getItem(TIMER_KEY)!=='off'}catch{timerControl.checked=true}
-timerControl.addEventListener('change',()=>{
- showTimerSetting();
- try{localStorage.setItem(TIMER_KEY,timerControl.checked?'on':'off')}catch{}
-});
-showTimerSetting();
 document.addEventListener('visibilitychange',()=>{
  if(document.hidden)return;
  if(state==='menu')renderDaily();
