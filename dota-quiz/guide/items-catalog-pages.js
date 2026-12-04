@@ -75,6 +75,59 @@ function itemSection(title,id){
  const h=e("h2","",title);h.id=id;section.append(h);
  return section;
 }
+
+const usedIn=new Map();
+for(const target of byName.values()){
+ for(const parts of target.row[4]){
+  for(const [name] of parts){
+   const part=recordLabel.get(name);
+   if(!part||part===target)continue;
+   const slug=part.row[0];
+   if(!usedIn.has(slug))usedIn.set(slug,new Set());
+   usedIn.get(slug).add(target);
+  }
+ }
+}
+function recipeList(parts){
+ const ul=e("ul","recipe item-page-parts");
+ for(const [name,count,cost] of parts){
+  const related=recordLabel.get(name);
+  // The two newest recipe scrolls have no localized name in the catalog.
+  const label=(!name||name.startsWith("Рецепт:")?"Рецепт":name)+(count>1?" × "+count:"");
+  const li=e("li"), text=e("div");
+  const nameEl=e(related?"a":"b","recipe-name",label);
+  if(related){
+   nameEl.href=itemHref(related.row[0]);
+   li.append(icon(related.row[0],name));
+  }
+  text.append(nameEl);
+  if(cost!==null&&cost!==undefined)text.append(e("span","recipe-cost",coins(cost*count)));
+  li.append(text);ul.append(li);
+ }
+ return ul;
+}
+function recipeSections(record,idPrefix){
+ const [slug,,, ,recipes]=record.row;
+ const from=itemSection("Из чего собирается",idPrefix+"-recipe");
+ if(!recipes.length){
+  from.append(e("p","item-no-recipe",record.group==="Нейтральные"?"У этого предмета нет рецепта сборки.":"Получается готовым, без рецепта."));
+ }
+ recipes.forEach((parts,i)=>{
+  if(recipes.length>1)from.append(e("p","eyebrow","Вариант "+(i+1)));
+  from.append(recipeList(parts));
+ });
+ const into=itemSection("Во что собирается",idPrefix+"-builds-into");
+ const result=[...(usedIn.get(slug)||[])].sort((a,b)=>a.row[1].localeCompare(b.row[1],"ru"));
+ if(result.length)into.append(recipeList(result.map(({row})=>[row[1],1,row[2]])));
+ else into.append(e("p","item-no-recipe","Не входит в рецепты других предметов."));
+ return [from,into];
+}
+function linkWandRecipes(){
+ const old=document.getElementById("wand-recipe")?.closest("section");
+ const wand=byName.get("magic_wand");
+ if(old&&wand)old.replaceWith(...recipeSections(wand,"wand"));
+}
+
 function showItem(record){
  const back=e("a","back","← Все предметы");back.href="#items";
  page.replaceChildren(back);
@@ -84,7 +137,7 @@ function showItem(record){
   page.append(title,e("p","item-summary","Открой каталог, чтобы найти нужный предмет."));
  }else{
   const {group,category,row}=record;
-  const [slug,label,price,values,recipes,id,tiers]=row;
+  const [slug,label,price,values,,id,tiers]=row;
   const hero=e("div","item-hero"),head=e("div"),art=icon(slug,label);
   art.classList.add("item-art");
   const priceLabel=price===null?(tiers.length?"Уровни: "+tiers.join(", "):"Не продаётся"):coins(price);
@@ -96,26 +149,7 @@ function showItem(record){
    for(const [label,val] of values){const box=e("div");box.append(e("dt","",label),e("dd","",val));dl.append(box);}
    section.append(dl);page.append(section);
   }
-  if(recipes.length){
-   const section=itemSection(recipes.length===1?"Из чего собирается":"Варианты сборки","item-page-recipe");
-   for(const parts of recipes){
-    const ul=e("ul","recipe item-page-parts");
-    for(const [name,count,cost] of parts){
-     const isRecipe=name.startsWith("Рецепт:");
-     const record=recordLabel.get(name);
-     const li=e("li");const text=e("div");
-     const label=(isRecipe?"Рецепт":name)+(count>1?" × "+count:"");
-     const nameEl=e(record?"a":"b","recipe-name",label);
-     if(record)nameEl.href=itemHref(record.row[0]);
-     if(record)li.append(icon(record.row[0],name));
-     text.append(nameEl);
-     if(cost)text.append(e("span","recipe-cost",coins(cost*count)));
-     li.append(text);ul.append(li);
-    }
-    section.append(ul);
-   }
-   page.append(section);
-  }else if(price!==null){page.append(e("p","part item-no-recipe","Покупается готовым."));}
+  page.append(...recipeSections(record,"item-page"));
   const link=e("a","item-source","Игровые данные Valve ↗");
   link.href="https://www.dota2.com/datafeed/itemdata?item_id="+String(id)+"&language=russian";
   link.target="_blank";link.rel="noopener noreferrer";
@@ -165,6 +199,7 @@ function route(event){
   requestAnimationFrame(()=>{if(location.hash!=="#items")return;if(link?.isConnected)link.focus({preventScroll:true});window.scrollTo(0,y);});
  }
 }
+linkWandRecipes();
 window.addEventListener("hashchange",route);route();
 
 })();
