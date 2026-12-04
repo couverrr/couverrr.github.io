@@ -46,6 +46,8 @@ h1,h2{font-size:clamp(27px,4vw,43px);line-height:1.04;letter-spacing:-.05em;marg
 @media(max-width:680px){.mode-grid.three-modes{grid-template-columns:1fr}}
 .menu-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.profile-button{display:flex;align-items:center;gap:8px;white-space:nowrap;border:1px solid var(--line);border-radius:11px;background:#fff;color:var(--ink);padding:6px 9px;font-size:13px}.profile-button:hover{background:#f6eee7;border-color:#bc9f8c}.avatar{display:grid;place-items:center;flex:none;width:29px;height:29px;border-radius:8px;color:#fff4ec;background:#813f2e;font-weight:850;font-size:13px}.daily{margin-top:24px;padding-top:22px;border-top:1px solid var(--line)}.subhead{display:flex;align-items:center;justify-content:space-between;gap:10px}.daily h2,.records h2{font-size:clamp(20px,3vw,26px);line-height:1.15;margin:0;letter-spacing:-.03em}.summary{font-size:12px;font-weight:800;white-space:nowrap;color:#59432e;background:#f1e7db;border-radius:12px;padding:4px 9px}.subcopy{font-size:13px;color:var(--muted);margin:7px 0 13px}.quest-list{list-style:none;padding:0;margin:0;display:grid;gap:7px}.quest{display:grid;grid-template-columns:1fr auto;gap:5px 9px;border:1px solid var(--line);border-radius:10px;padding:9px 11px;background:#fff}.quest strong,.quest-count{font-size:13px}.quest-count{white-space:nowrap;color:var(--muted);font-variant-numeric:tabular-nums}.quest.done .quest-count{color:#2e6038;font-weight:800}.quest progress{grid-column:1 / -1;width:100%;height:6px;border:0;border-radius:10px;overflow:hidden;background:#ece4dc;accent-color:#87563d}.quest progress::-webkit-progress-bar{background:#ece4dc}.quest progress::-webkit-progress-value{background:#87563d}.quest.done progress::-webkit-progress-value{background:#4b8157}.profile{padding:clamp(20px,5vw,45px)}.profile-heading{display:flex;align-items:center;gap:14px;margin:22px 0 16px}.big-avatar{width:53px;height:53px;border-radius:13px;font-size:23px}.profile-heading h1{margin:0;overflow-wrap:anywhere}.name-form label{display:block;color:var(--muted);font-size:13px;font-weight:700;margin-bottom:4px}.name-form>div{display:flex;gap:8px;align-items:center}.name-form input{font:inherit;min-width:0;width:min(100%,290px);border:1px solid #d5c6b8;border-radius:9px;padding:7px 10px;color:var(--ink);background:#fff}.name-form [role=status]{margin:4px 0 12px;color:#35623c;font-size:12px;min-height:18px}.stats-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.stats-grid>div{background:#f6efe6;border-radius:10px;padding:10px;display:grid;gap:1px}.stats-grid strong{font-size:21px;font-variant-numeric:tabular-nums}.stats-grid span{font-size:12px;color:var(--muted)}.records{margin-top:24px}.records dl{margin:8px 0}.records dl>div{display:flex;justify-content:space-between;gap:8px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}.records dd{margin:0;white-space:nowrap;font-weight:750}.profile>.subcopy{margin:14px 0 0}.profile :focus-visible{outline-offset:3px}
 @media(max-width:570px){.menu-heading{gap:8px}.profile-button{gap:5px;padding:4px 6px;font-size:12px}.profile-button .avatar{width:22px;height:22px}.daily{margin-top:19px;padding-top:16px}.stats-grid>div{padding:7px}}
+.workshop{margin-top:22px;border-top:1px solid var(--line);padding-top:17px}.build-card{width:100%;display:grid;grid-template-columns:auto 1fr auto;align-items:center;min-height:0;gap:3px 12px;background:#edf2f7;border-color:#d2dde9;padding:14px}.build-card:hover{background:#e4edf6;border-color:#9bb2cb}.build-card .mode-symbol{grid-row:span 2;background:#395c81}.build-card strong{grid-column:2}.build-card>span:nth-child(3){grid-column:2}.build-card .mode-go{grid-column:3;grid-row:1 / 3;margin:0;white-space:nowrap}.build-play .art{aspect-ratio:auto;height:100%;min-height:205px;background:radial-gradient(ellipse at 56% 40%,#4a6779,#293747 68%,#242c37)}.build-play .art img{inset:50% auto auto 50%;transform:translate(-50%,-50%);width:clamp(75px,42%,166px);height:auto;object-fit:contain;object-position:center;border-radius:10px;box-shadow:0 12px 30px #0e162866;z-index:1}.build-play h1{margin-bottom:6px}.build-hint{margin:0 0 12px;font-size:13px;color:var(--muted)}.answers.item-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.item-choice{gap:7px;min-height:42px;padding:4px 6px;font-size:13px;line-height:1.16;overflow-wrap:anywhere}.item-choice img{width:29px;height:22px;object-fit:contain;flex:0 0 29px;border-radius:3px;background:#333d48}.item-choice[aria-pressed=true]:not(.correct):not(.wrong){background:#e6f0fb;border-color:#769abd;box-shadow:inset 0 0 0 1px #769abd}.action:disabled{opacity:.52;cursor:default}
+@media(max-width:680px){.build-play .art{min-height:0;height:88px}.build-play .art img{width:75px}.build-play .chapter{bottom:8px;left:8px;font-size:9px}.build-card{gap:4px 8px;padding:11px}.build-card strong{font-size:19px}.build-card .mode-go{font-size:12px}.build-card>span:nth-child(3){font-size:12px}.item-choice{font-size:12px}.item-choice img{width:24px;flex-basis:24px}}
 </style>
 </head>
 <body>
@@ -68,6 +70,9 @@ h1,h2{font-size:clamp(27px,4vw,43px);line-height:1.04;letter-spacing:-.05em;marg
 <p class="subcopy">Прогресс обновляется в полночь по местному времени.</p>
 <ul class="quest-list" id="dailyList"></ul>
 </section>
+<div class="workshop">
+<button class="mode-card build-card" id="chooseBuild" type="button"><span class="mode-symbol" aria-hidden="true">▦</span><strong>Сборка предметов</strong><span>Отметь нужные компоненты из 10 предметов.</span><span class="mode-go">Играть <span aria-hidden="true">↗</span></span></button>
+</div>
 </section>
 <section class="profile" id="profileScreen" aria-labelledby="profileTitle" hidden>
 <button class="menu-back" id="closeProfile" type="button"><span aria-hidden="true">←</span> В меню</button>
@@ -95,8 +100,9 @@ h1,h2{font-size:clamp(27px,4vw,43px);line-height:1.04;letter-spacing:-.05em;marg
 <p class="kicker" id="promptType">Вопрос</p>
 <h1 id="question">Кто изображён на картинке?</h1>
 <div id="talentLevel" class="talent-level" hidden><span id="talentLevelText"></span></div>
+<p id="buildHint" class="build-hint" hidden>Выбери все прямые компоненты. Свитки-рецепты не учитываются.</p>
 <div class="answers" id="answers"></div>
-<div class="actions"><p id="notice" role="status">15 секунд на ответ</p><button class="action" id="advance" type="button">Начать</button></div>
+<div class="actions"><p id="notice" role="status">15 секунд на ответ</p><button class="action" id="checkBuild" type="button" disabled hidden>Проверить сборку</button><button class="action" id="advance" type="button">Начать</button></div>
 </section>
 </div>
 <section class="result" id="result" hidden><h2 id="resultTitle" tabindex="-1"></h2><p id="score"></p><button type="button" class="action" id="restart">Сыграть заново</button></section>
@@ -189,12 +195,29 @@ function makeTalentParty(){
  }
  return shuffled(picks).slice(0,ROUND_LIMIT);
 }
-const modeNames={standard:'Стандартная викторина',truth:'Правда / ложь',talent:'Дерево талантов'};
-const modeDecks={standard:makeParty,truth:makeTruthParty,talent:makeTalentParty};
-let mode='standard', questions=[];
+// Direct components from Valve's item feed, checked 2026-12-04; recipe scrolls omitted.
+const itemNames={"bracer":"Bracer","circlet":"Circlet","gauntlets":"Gauntlets of Strength","wraith_band":"Wraith Band","slippers":"Slippers of Agility","null_talisman":"Null Talisman","mantle":"Mantle of Intelligence","phase_boots":"Phase Boots","boots":"Boots of Speed","chainmail":"Chainmail","blades_of_attack":"Blades of Attack","arcane_boots":"Arcane Boots","ring_of_basilius":"Ring of Basilius","wizard_hat":"Wizard Hat","tranquil_boots":"Tranquil Boots","wind_lace":"Wind Lace","ring_of_regen":"Ring of Regen","spirit_vessel":"Spirit Vessel","urn_of_shadows":"Urn of Shadows","diadem":"Diadem","force_staff":"Force Staff","staff_of_wizardry":"Staff of Wizardry","fluffy_hat":"Fluffy Hat","hurricane_pike":"Hurricane Pike","dragon_lance":"Dragon Lance","lotus_orb":"Lotus Orb","pers":"Perseverance","platemail":"Platemail","energy_booster":"Energy Booster","black_king_bar":"Black King Bar","mithril_hammer":"Mithril Hammer","ogre_axe":"Ogre Axe","manta":"Manta Style","yasha":"Yasha","sphere":"Linken's Sphere","ultimate_orb":"Ultimate Orb","sange":"Sange","belt_of_strength":"Belt of Strength","blade_of_alacrity":"Blade of Alacrity","boots_of_elves":"Band of Elvenskin","kaya":"Kaya","robe":"Robe of the Magi","cyclone":"Eul's Scepter of Divinity","void_stone":"Void Stone","ultimate_scepter":"Aghanim's Scepter","point_booster":"Point Booster","aether_lens":"Aether Lens","veil_of_discord":"Veil of Discord","voodoo_mask":"Voodoo Mask","blade_mail":"Blade Mail","broadsword":"Broadsword","splintmail":"Splintmail","maelstrom":"Maelstrom","gloves":"Gloves of Haste","mjollnir":"Mjollnir","hyperstone":"Hyperstone","radiance":"Radiance","relic":"Sacred Relic","talisman_of_evasion":"Talisman of Evasion","vladmir":"Vladmir's Offering","buckler":"Buckler","lifesteal":"Morbid Mask","assault":"Assault Cuirass","heart":"Heart of Tarrasque","reaver":"Reaver","ring_of_tarrasque":"Ring of Tarrasque","sheepstick":"Scythe of Vyse","mystic_staff":"Mystic Staff","tiara_of_selemene":"Tiara of Selemene","orchid":"Orchid Malevolence","oblivion_staff":"Oblivion Staff","claymore":"Claymore"};
+const itemRecipes=[["bracer",["circlet","gauntlets"]],["wraith_band",["circlet","slippers"]],["null_talisman",["circlet","mantle"]],["phase_boots",["boots","chainmail","blades_of_attack"]],["arcane_boots",["boots","ring_of_basilius","wizard_hat"]],["tranquil_boots",["boots","wind_lace","ring_of_regen"]],["spirit_vessel",["urn_of_shadows","diadem"]],["force_staff",["staff_of_wizardry","fluffy_hat"]],["hurricane_pike",["force_staff","dragon_lance"]],["lotus_orb",["pers","platemail","energy_booster"]],["black_king_bar",["mithril_hammer","ogre_axe"]],["manta",["yasha","diadem"]],["sphere",["pers","ultimate_orb"]],["sange",["ogre_axe","belt_of_strength"]],["yasha",["blade_of_alacrity","boots_of_elves"]],["kaya",["staff_of_wizardry","robe"]],["cyclone",["staff_of_wizardry","void_stone","wind_lace"]],["ultimate_scepter",["point_booster","staff_of_wizardry","ogre_axe","blade_of_alacrity"]],["dragon_lance",["blade_of_alacrity","belt_of_strength"]],["aether_lens",["energy_booster","void_stone"]],["veil_of_discord",["voodoo_mask","robe","fluffy_hat"]],["blade_mail",["broadsword","splintmail"]],["maelstrom",["mithril_hammer","gloves"]],["mjollnir",["maelstrom","hyperstone"]],["radiance",["relic","talisman_of_evasion"]],["vladmir",["buckler","ring_of_basilius","lifesteal","blades_of_attack"]],["assault",["buckler","hyperstone","platemail"]],["heart",["reaver","ring_of_tarrasque"]],["sheepstick",["mystic_staff","tiara_of_selemene"]],["orchid",["oblivion_staff","claymore"]]];
+const componentPool=[...new Set(itemRecipes.flatMap(([,parts])=>parts))];
+const itemAnswerCount=10;
+function makeBuildParty(){
+ return shuffled(itemRecipes).slice(0,ROUND_LIMIT).map(([image,parts])=>{
+  const decoys=shuffled(componentPool.filter(x=>x!==image&&!parts.includes(x)&&itemNames[x]!==itemNames[image]&&!parts.some(y=>itemNames[y]===itemNames[x])));
+  const options=[...parts];
+  for(const decoy of decoys){
+   if(options.length===itemAnswerCount)break;
+   if(!options.some(x=>itemNames[x]===itemNames[decoy]))options.push(decoy);
+  }
+  return {image,parts,options:shuffled(options),kind:'item',label:'Целевой предмет',prompt:itemNames[image]};
+ });
+}
+const modeNames={standard:'Стандартная викторина',truth:'Правда / ложь',talent:'Дерево талантов',build:'Сборка предметов'};
+const modeDecks={standard:makeParty,truth:makeTruthParty,talent:makeTalentParty,build:makeBuildParty};
+let mode='standard', questions=[], chosenItems=new Set();
 
 const asset='https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/';
-const imageFor=q=>asset+(q.kind==='ability'?'abilities/':'heroes/')+q.image+'.png';
+const itemImage=id=>asset+'items/'+id+'.png';
+const imageFor=q=>q.kind==='item'?itemImage(q.image):asset+(q.kind==='ability'?'abilities/':'heroes/')+q.image+'.png';
 function preload(){for(const q of questions.slice(1))new Image().src=imageFor(q)}
 const sec=15, $=id=>document.getElementById(id);
 const clock=$('clock'), portrait=$('portrait'), advance=$('advance'), answers=$('answers');
@@ -223,20 +246,38 @@ function show(){
  $('play').hidden=false; $('result').hidden=true;
  $('notice').textContent='15 секунд на ответ'; advance.hidden=false; advance.textContent='Начать';
  const q=questions[i];
- const talent=mode==='talent';
- $('promptType').textContent=mode==='truth'?'Утверждение':talent?'Дерево талантов':'Вопрос';
+ const talent=mode==='talent', build=mode==='build';
+ chosenItems=new Set();
+ $('play').classList.toggle('build-play',build);
+ $('buildHint').hidden=!build;
+ $('checkBuild').hidden=true;$('checkBuild').disabled=true;
+ answers.classList.toggle('item-grid',build);
+ $('promptType').textContent=mode==='truth'?'Утверждение':talent?'Дерево талантов':build?'Из чего собирается?':'Вопрос';
  $('talentLevel').hidden=!talent;
  if(talent)$('talentLevelText').textContent='Уровень '+q.level;
  answers.classList.toggle('branches',talent);
  answers.classList.toggle('binary',mode==='truth');
  $('art').classList.toggle('ability',q.kind==='ability');
  $('chapter').textContent=q.label;
- portrait.alt=q.kind==='ability'?'Иконка способности':'Портрет героя';
+ portrait.alt=q.kind==='ability'?'Иконка способности':build?'Иконка целевого предмета':'Портрет героя';
  fallback(false);
  portrait.src=imageFor(q);
  answers.replaceChildren(...q.options.map((name,k)=>{
   const button=document.createElement('button'), letter=document.createElement('span');
   button.type='button';button.className='option';button.disabled=true;
+  if(build){
+   const icon=document.createElement('img');icon.src=itemImage(name);icon.alt='';
+   const caption=document.createElement('span');caption.textContent=itemNames[name];
+   button.className='option item-choice';button.setAttribute('aria-pressed','false');
+   button.append(icon,caption);button.onclick=()=>{
+    if(state!=='active')return;
+    if(chosenItems.has(name))chosenItems.delete(name);else chosenItems.add(name);
+    button.setAttribute('aria-pressed',String(chosenItems.has(name)));
+    $('checkBuild').disabled=!chosenItems.size;
+    $('notice').textContent='Выбрано: '+chosenItems.size;
+   };
+   return button;
+  }
   letter.className='letter';letter.textContent=mode==='truth'?(k===0?'✓':'×'):String.fromCharCode(65+k);
   letter.setAttribute('aria-hidden','true');
   button.append(letter,name);button.onclick=()=>resolve(k);return button;
@@ -246,7 +287,8 @@ portrait.addEventListener('error',()=>fallback(true));
 portrait.addEventListener('load',()=>fallback(false));
 function start(){
  state='active';deadline=Date.now()+sec*1000;
- $('notice').textContent='Выбери один вариант';advance.hidden=true;
+ $('notice').textContent=mode==='build'?'Выбрано: 0':'Выбери один вариант';advance.hidden=true;
+ $('checkBuild').hidden=mode!=='build';
  for(const b of answers.children)b.disabled=false;
  answers.firstElementChild.focus({preventScroll:true});
  timer=setInterval(()=>{
@@ -262,7 +304,7 @@ function selectedDailyMode(day){
  return ['standard','truth','talent'][Math.floor(Date.parse(day+'T00:00:00Z')/86400000)%3];
 }
 function newDay(date){return {date,finished:0,correct:0,modeCorrect:0}}
-const freshPlayer=()=>({name:'Игрок',played:0,correct:0,best:{standard:0,truth:0,talent:0},daily:newDay(localDay())});
+const freshPlayer=()=>({name:'Игрок',played:0,correct:0,best:{standard:0,truth:0,talent:0,build:0},daily:newDay(localDay())});
 function readPlayer(){
  const base=freshPlayer();
  try{
@@ -339,17 +381,19 @@ function resolve(k){
  if(state!=='active')return;
  if(Date.now()>=deadline){k=-1;displayTime(0)}
  state='answered';clearInterval(timer);
- const q=questions[i], good=q.options.indexOf(q.answer);
- if(k===good)points++;else lives--;
- recordAnswer(k===good,!lives||i===questions.length-1);
+ const q=questions[i], build=q.kind==='item', good=q.options.indexOf(q.answer);
+ const right=build?k>=0&&chosenItems.size===q.parts.length&&q.parts.every(x=>chosenItems.has(x)):k>=0&&k===good;
+ if(right)points++;else lives--;
+ recordAnswer(right,!lives||i===questions.length-1);
  stats();
  for(const [j,b] of [...answers.children].entries()){
   b.disabled=true;
-  if(j===good)b.classList.add('correct');
-  else if(j===k)b.classList.add('wrong');
+  if(build?q.parts.includes(q.options[j]):j===good)b.classList.add('correct');
+  else if(build?chosenItems.has(q.options[j]):j===k)b.classList.add('wrong');
  }
- const verdict=k===good?'Верно!':(k<0?'Время вышло.':'Неверно.');
- $('notice').textContent=verdict+(q.explanation?' '+q.explanation:(k===good?'':' Ответ: '+q.answer));
+ const verdict=right?'Верно!':(k<0?'Время вышло.':'Неверно.');
+ $('checkBuild').hidden=true;
+ $('notice').textContent=verdict+(build?' Компоненты: '+q.parts.map(x=>itemNames[x]).join(', ')+'.':q.explanation?' '+q.explanation:(right?'':' Ответ: '+q.answer));
  advance.textContent=!lives||i===questions.length-1?'Результат':'Дальше';advance.hidden=false;
  advance.focus({preventScroll:true});
 }
@@ -380,6 +424,8 @@ function menu(){
 $('chooseStandard').addEventListener('click',()=>begin('standard'));
 $('chooseTruth').addEventListener('click',()=>begin('truth'));
 $('chooseTalent').addEventListener('click',()=>begin('talent'));
+$('chooseBuild').addEventListener('click',()=>begin('build'));
+$('checkBuild').addEventListener('click',()=>{if(mode==='build'&&chosenItems.size)resolve(0)});
 $('backToMenu').addEventListener('click',menu);
 $('restart').addEventListener('click',()=>begin(mode));
 $('openProfile').addEventListener('click',openProfile);
