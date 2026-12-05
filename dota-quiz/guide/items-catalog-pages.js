@@ -123,22 +123,37 @@ function recipeSections(record,idPrefix){
  return [from,into];
 }
 const effectTypes={active:"Активная",passive:"Пассивная",use:"Использование",toggle:"Переключаемая",aura:"Пассивная аура",effect:"Эффект"};
-function effectsSection(slug,idPrefix){
- const record=window.DOTA_ITEM_ABILITIES?.[slug];
- if(!record?.[0]?.length)return null;
- const [effects,cooldown,mana,health,notes]=record;
+const cooldownLabel="Перезарядка (сек.)";
+const additionalCooldowns={
+ sphere:{"Spellblock":"14"},
+ harpoon:{"Echo Strike":"5"},
+ caduceus:{"Empower Spell":"8"}
+};
+const hasActivation=type=>["active","use","toggle"].includes(type);
+function effectsSection(slug,idPrefix,values=[]){
+ const [entries,baseCooldown,mana,health,notes]=window.DOTA_ITEM_ABILITIES?.[slug]||[];
+ const cooldown=values.find(([label])=>label===cooldownLabel)?.[1]||baseCooldown;
+ if(!entries?.length&&!cooldown)return null;
+ const effects=entries?.length?entries:[["effect","Эффект предмета",""]];
+ // Item-level cooldown belongs to the activation, or to the passive proc
+ // when the item has no activation. Devastator's first passive is Witch Blade.
+ const activeIndex=effects.findIndex(([type])=>hasActivation(type));
+ const cooldownIndex=activeIndex<0?0:activeIndex;
  const section=itemSection("Способности",idPrefix+"-abilities");
  const stack=e("div","item-effect-stack");
- for(const [type,name,body] of effects){
+ for(const [index,[type,name,body]] of effects.entries()){
   const passive=type==="passive"||type==="aura";
   const card=e("div","item-effect"+(passive?" item-effect--passive":""));
   card.append(e("span","item-effect-type",effectTypes[type]||effectTypes.effect));
   if(name)card.append(e("h3","",name));
   if(body)card.append(e("p","",body));
-  if(["active","use","toggle"].includes(type)&&(cooldown||mana||health)){
+  const recharge=additionalCooldowns[slug]?.[name]||(index===cooldownIndex?cooldown:null);
+  const manaCost=index===activeIndex?mana:null;
+  const healthCost=index===activeIndex?health:null;
+  if(recharge||manaCost||healthCost){
    card.classList.add("ability-body");
    const dl=e("dl","ability-costs");
-   const costs=[["Мана",mana,"mana"],["Здоровье",health,"health"],["Перезарядка",cooldown,"cooldown"]];
+   const costs=[["Мана",manaCost,"mana"],["Здоровье",healthCost,"health"],["Перезарядка",recharge,"cooldown"]];
    for(const [label,value,key] of costs){
     if(!value)continue;
     const box=e("div","ability-cost"),dd=e("dd");
@@ -162,7 +177,7 @@ function linkWandRecipes(){
  const wand=byName.get("magic_wand");
  if(old&&wand)old.replaceWith(...recipeSections(wand,"wand"));
  const staticAbility=document.getElementById("energy-charge")?.closest("section");
- const newAbility=effectsSection("magic_wand","wand");
+ const newAbility=effectsSection("magic_wand","wand",wand?.row[3]);
  if(staticAbility&&newAbility){
   const stats=document.getElementById("wand-stats")?.closest("section"); 
   staticAbility.replaceWith(newAbility);if(stats)stats.after(newAbility);
@@ -184,9 +199,11 @@ function showItem(record){
   const priceLabel=price===null?(tiers.length?"Уровни: "+tiers.join(", "):"Не продаётся"):coins(price);
   const place=group==="Нейтральные"?group:category==="Потайная лавка"?category:"Основная лавка · "+category;
   head.append(e("p","eyebrow",place),title,e("span","badge item-badge",priceLabel));hero.append(head,art);page.append(hero);
-  const effects=effectsSection(slug,"item-page");
+  const effects=effectsSection(slug,"item-page",values);
   if(effects)page.append(effects);
-  const stats=effects?.querySelector(".ability-costs")?values.filter(([label])=>!["Перезарядка (сек.)","Расход маны","Расход здоровья"].includes(label)):values;
+  const hasManaCost=effects?.querySelector(".ability-cost-icon--mana");
+  const hasHealthCost=window.DOTA_ITEM_ABILITIES?.[slug]?.[3]&&window.DOTA_ITEM_ABILITIES[slug][0].some(([type])=>hasActivation(type));
+  const stats=values.filter(([label])=>label!==cooldownLabel&&!(label==="Расход маны"&&hasManaCost)&&!(label==="Расход здоровья"&&hasHealthCost));
   if(stats.length){
    const section=itemSection("Характеристики","item-page-facts");
    const dl=e("dl","ability-values");
