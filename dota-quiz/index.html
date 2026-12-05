@@ -72,6 +72,8 @@ h1,h2{font-size:clamp(27px,4vw,43px);line-height:1.04;letter-spacing:-.05em;marg
 @media (any-pointer: coarse) {
  #game, #game button { touch-action: manipulation; }
 }
+.question-symbol{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);z-index:1;display:grid;place-items:center;width:clamp(74px,12vw,98px);aspect-ratio:1;border:1px solid #f3cda87a;border-radius:20px;background:#1f1316aa;color:#ffe4ad;font-size:clamp(38px,7vw,53px);line-height:1;text-shadow:0 3px 12px #29171299}
+.option .price-option-icon{width:37px;height:28px;flex:0 0 37px;border-radius:4px;object-fit:cover}
 </style>
 </head>
 <body>
@@ -131,7 +133,7 @@ h1,h2{font-size:clamp(27px,4vw,43px);line-height:1.04;letter-spacing:-.05em;marg
 </div>
 <div class="track" id="timerTrack" aria-hidden="true"><b id="fill"></b></div>
 <div class="play" id="play">
-<figure class="art" id="art"><div class="fallback" id="fallback" hidden></div><img id="portrait" alt="Портрет загаданного героя"><figcaption class="chapter" id="chapter">Герои Dota 2</figcaption></figure>
+<figure class="art" id="art"><div class="fallback" id="fallback" hidden></div><span id="questionSymbol" class="question-symbol" aria-hidden="true" hidden></span><img id="portrait" alt="Портрет загаданного героя"><figcaption class="chapter" id="chapter">Герои Dota 2</figcaption></figure>
 <section class="panel" aria-labelledby="question">
 <p class="kicker" id="promptType">Вопрос</p>
 <h1 id="question">Кто изображён на картинке?</h1>
@@ -154,7 +156,8 @@ h1,h2{font-size:clamp(27px,4vw,43px);line-height:1.04;letter-spacing:-.05em;marg
 <script src="./item-abilities.js?v=1"></script>
 <script src="./guide/items-en.js?v=1"></script>
 <script src="./quiz-data-en.js?v=1"></script>
-<script src="./standard-quiz.js?v=i18n"></script>
+<script src="./standard-extra.js?v=1"></script>
+<script src="./standard-quiz.js?v=extra-questions"></script>
 <script>
 const L=window.DOTA_LOCALE;
 const {t}=L;
@@ -255,7 +258,9 @@ let mode='standard', questions=[], chosenItems=new Set(), chosenOrbs=[];
 const asset='https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/';
 const itemImage=id=>asset+'items/'+id+'.png';
 const imageFor=q=>q.kind==='item'?itemImage(q.image):asset+(q.kind==='ability'?'abilities/':'heroes/')+q.image+'.png';
-function preload(){for(const q of questions.slice(1))new Image().src=imageFor(q)}
+const innateIcon=asset+'icons/innate_icon.png';
+const innateIds=new Set(Object.values(window.DOTA_QUIZ_EXTRA?.innates||{}).flat().map(x=>x[0]));
+function preload(){for(const q of questions.slice(1))if(q.kind!=='symbol')new Image().src=imageFor(q)}
 const $=id=>document.getElementById(id);
 let sec=15;
 const clock=$('clock'), portrait=$('portrait'), advance=$('advance'), answers=$('answers');
@@ -274,8 +279,11 @@ function displayTime(ms){
 function fallback(on){
  const q=questions[i];
  if(!q||state==='menu')return;
- portrait.hidden=on;
- $('fallback').hidden=!on;
+ const symbol=q.kind==='symbol';
+ portrait.hidden=on||symbol;
+ $('questionSymbol').hidden=!symbol;
+ $('questionSymbol').textContent=symbol?q.image:'';
+ $('fallback').hidden=!on||symbol;
  $('question').textContent=on?(q.clue||q.prompt):q.prompt;
  $('fallback').textContent=on?t("Изображение недоступно. Можно ответить по тексту.","Image unavailable. You can answer using the text clue."):'';
 }
@@ -309,7 +317,7 @@ function show(){
  $('chapter').textContent=q.label;
  portrait.alt=q.kind==='ability'?t("Иконка способности","Ability icon"):q.kind==='item'?t("Иконка предмета","Item icon"):t("Портрет героя","Hero portrait");
  fallback(false);
- portrait.src=imageFor(q);
+ if(q.kind==='symbol')portrait.removeAttribute('src');else portrait.src=imageFor(q);
  answers.replaceChildren(...q.options.map((name,k)=>{
   const button=document.createElement('button'), letter=document.createElement('span');
   button.type='button';button.className='option';button.disabled=true;
@@ -332,10 +340,22 @@ function show(){
   }
   letter.className='letter';letter.textContent=mode==='truth'?(k===0?'✓':'×'):String.fromCharCode(65+k);
   letter.setAttribute('aria-hidden','true');
-  button.append(letter,name);button.onclick=()=>resolve(k);return button;
+  button.append(letter);
+  if(q.optionItems?.[name]){
+   const icon=document.createElement('img');icon.src=itemImage(q.optionItems[name]);icon.alt='';icon.className='price-option-icon';
+   icon.onerror=()=>icon.remove();button.append(icon);
+  }
+  button.append(name);button.onclick=()=>resolve(k);return button;
  }));
 }
-portrait.addEventListener('error',()=>fallback(true));
+portrait.addEventListener('error',()=>{
+ const q=questions[i];
+ if(!q||q.kind==='symbol'||state==='menu')return;
+ if(q.kind==='ability'&&(q.innate||innateIds.has(q.image))&&portrait.src!==innateIcon){
+  portrait.src=innateIcon;return;
+ }
+ fallback(true);
+});
 portrait.addEventListener('load',()=>fallback(false));
 function renderOrbs(){
  $('orbSlots').replaceChildren(...Array.from({length:3},(_,n)=>{

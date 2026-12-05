@@ -104,7 +104,7 @@ function ability(a,hero,localized,metricLabels){
  const localizedStats=(data,labels)=>data.map(([label,value])=>[translateMetric(label,labels||metricLabels),translateValue(value)]);
  const card=el("details","ability"), toggle=el("summary","ability-toggle");
  const art=img("abilities",slug,48,48);
- art.onerror=()=>{art.onerror=null;art.src=cdn+"heroes/"+hero+".png";};
+ art.onerror=()=>{art.onerror=null;art.src=cdn+(category==="Врождённая"?"icons/innate_icon.png":"heroes/"+hero+".png");};
  const caption=el("span","ability-title");
  const strip=value=>value.trim().replace(/[.!?]+$/,"").toLowerCase();
  const sentences=new Set((text||"").split(/\n+|(?<=[.!?])\s+/).filter(Boolean).map(strip));
