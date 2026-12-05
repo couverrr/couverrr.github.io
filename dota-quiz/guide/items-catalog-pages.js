@@ -68,7 +68,7 @@ function card({category,row}){
  link.href=itemHref(slug);
  link.append(icon(slug,label));
  const txt=e("span","item-entry-name");
- const note=price==null?(tiers.length?t("Ур. ","Tier ")+tiers.join(", "):categoryName(category)):coins(price);
+ const note=price==null?(tiers.length?t("Ур. ","Tier ")+[...new Set(tiers)].join(", "):categoryName(category)):coins(price);
  txt.append(e("b","",label),e("small","",note));
  const chev=e("span","item-chevron","›");chev.setAttribute("aria-hidden","true");link.append(txt,chev);
  return link;
@@ -181,6 +181,27 @@ function effectsSection(slug,idPrefix,values=[]){
  if(notes?.length){const list=e("ul","item-effect-notes");for(const line of notes)list.append(e("li","",line));section.append(list);}
  return section;
 }
+const enchantmentData={"enhancement_alert":[{"1":[["Скорость атаки","Attack speed",8,false]],"2":[["Скорость атаки","Attack speed",18,false],["Ночной обзор","Night vision",150,false]],"3":[["Скорость атаки","Attack speed",28,false],["Ночной обзор","Night vision",200,false],["Дальность атаки (дальний бой)","Attack range (ranged)",80,false],["Дальность атаки (ближний бой)","Attack range (melee)",40,false]]},null],"enhancement_audacious":[{"4":[["Скорость атаки","Attack speed",100,false],["Магический урон от атак","Magical attack damage",80,false],["Получаемый урон","Incoming damage",10,true]]},null],"enhancement_brawny":[{"1":[["Максимальный запас здоровья","Max health",110,false]],"2":[["Максимальный запас здоровья","Max health",170,false],["Восстановление здоровья в секунду","Health regeneration per second",4,false]],"3":[["Максимальный запас здоровья","Max health",230,false],["Восстановление здоровья в секунду","Health regeneration per second",8,false],["Вампиризм от атак","Attack lifesteal",16,true]]},null],"enhancement_crude":[{"2":[["Усиление восстановления здоровья","Health restoration amplification",10,true],["Базовое время атаки","Base attack time",-7,true],["Интеллект","Intelligence",-9,true]],"3":[["Усиление восстановления здоровья","Health restoration amplification",15,true],["Базовое время атаки","Base attack time",-12,true],["Интеллект","Intelligence",-9,true]]},null],"enhancement_evolved":[{"4":[["Эффективность предметов","Item potency",20,true],["Основной атрибут (кроме универсальных героев)","Primary attribute (non-Universal heroes)",20,false],["Каждый атрибут у универсальных героев","Each attribute for Universal heroes",12,false]]},null],"enhancement_feverish":[{"4":[["Сокращение перезарядки","Cooldown reduction",15,true],["Максимальный запас маны","Max mana",-20,true]]},null],"enhancement_fleetfooted":[{"4":[["Скорость передвижения","Movement speed",115,false]]},["Бонус к скорости передвижения не складывается с бонусом от обуви.","Does not stack with movement speed bonuses from boots."]],"enhancement_greedy":[{"3":[["Золото в минуту","Gold per minute",80,false],["Максимальный запас маны","Max mana",200,false],["Урон от атак","Attack damage",-70,false]]},null],"enhancement_hulking":[{"4":[["Максимальный запас здоровья","Max health",5,true],["Доп. регенерация от максимального здоровья в секунду","Extra regeneration from max health per second",1.5,true],["Скорость атаки","Attack speed",-30,true]]},null],"enhancement_keen_eyed":[{"2":[["Дальность применения","Cast range",100,false],["Восстановление маны в секунду","Mana regeneration per second",1,false],["Максимальный запас маны","Max mana",-10,true]],"3":[["Дальность применения","Cast range",120,false],["Восстановление маны в секунду","Mana regeneration per second",2,false],["Максимальный запас маны","Max mana",-14,true]]},null],"enhancement_manic":[{"4":[["Базовое время атаки","Base attack time",-18,true],["Скорость применения способностей","Cast speed",20,true],["Обзор","Vision",-20,true]]},null],"enhancement_mystical":[{"1":[["Восстановление маны в секунду","Mana regeneration per second",0.8,false]],"2":[["Восстановление маны в секунду","Mana regeneration per second",2,false],["Сопротивление магии","Magic resistance",12,true]],"3":[["Восстановление маны в секунду","Mana regeneration per second",3.2,false],["Сопротивление магии","Magic resistance",15,true],["Снижение расхода и потери маны","Mana cost and mana loss reduction",15,true]]},null],"enhancement_nimble":[{"2":[["Скорость передвижения","Movement speed",6,true],["Урон от атак","Attack damage",12,false],["Восстановление здоровья в секунду","Health regeneration per second",-2,false]],"3":[["Скорость передвижения","Movement speed",8,true],["Урон от атак","Attack damage",18,false],["Восстановление здоровья в секунду","Health regeneration per second",-3,false]]},["Зачарование не может снизить восстановление здоровья ниже нуля.","This enchantment cannot reduce health regeneration below zero."]],"enhancement_quickened":[{"1":[["Скорость передвижения","Movement speed",14,false]],"2":[["Скорость передвижения","Movement speed",22,false],["Максимальный запас маны","Max mana",130,false]],"3":[["Скорость передвижения","Movement speed",30,false],["Максимальный запас маны","Max mana",200,false],["Уклонение","Evasion",15,true]]},null],"enhancement_timeless":[{"4":[["Длительность накладываемых отрицательных эффектов","Outgoing debuff duration",15,true],["Усиление способностей","Spell amplification",10,true]]},null],"enhancement_titanic":[{"2":[["Базовый урон от атак","Base attack damage",10,true],["Сопротивление эффектам","Status resistance",11,true],["Скорость атаки","Attack speed",-9,true]],"3":[["Базовый урон от атак","Base attack damage",15,true],["Сопротивление эффектам","Status resistance",13,true],["Скорость атаки","Attack speed",-9,true]]},null],"enhancement_tough":[{"1":[["Урон от атак","Attack damage",6,false]],"2":[["Урон от атак","Attack damage",11,false],["Броня","Armor",5,false]],"3":[["Урон от атак","Attack damage",16,false],["Броня","Armor",7,false],["Сопротивление отталкиванию","Knockback resistance",40,true]]},null],"enhancement_vampiric":[{"4":[["Вампиризм от атак","Attack lifesteal",30,true],["Вампиризм от заклинаний","Spell lifesteal",20,true],["Ночной обзор","Night vision",300,false]]},null],"enhancement_vital":[{"1":[["Восстановление здоровья в секунду","Health regeneration per second",2.25,false]],"2":[["Восстановление здоровья в секунду","Health regeneration per second",3,false],["Восстановление маны в секунду","Mana regeneration per second",0.8,false]]},null]};
+function enchantmentSection(slug){
+ const [cards,notes]=enchantmentData[slug];
+ const section=itemSection(t("Описание зачарования","Enchantment Effect"),"item-page-enchantment");
+ section.classList.add("item-enchantment","item-description");
+ const loc=new Intl.NumberFormat(lang,{maximumFractionDigits:2});
+ for(const [tier,stats] of Object.entries(cards)){
+  const card=e("div","item-effect item-effect--passive");
+  card.dataset.tier=tier;
+  card.append(e("h3","",t("Уровень ","Tier ")+tier));
+  const dl=e("dl","ability-values");
+  for(const [ruLabel,enLabel,value,percent] of stats){
+   const box=e("div");
+   box.append(e("dt","",t(ruLabel,enLabel)),e("dd","",(value<0?"−":"+")+loc.format(Math.abs(value))+(percent?"%":"")));
+   dl.append(box);
+  }
+  card.append(dl);section.append(card);
+ }
+ if(notes)section.append(e("p","item-description-text",t(...notes)));
+ return section;
+}
 function showItem(record){
  const back=e("a","back",t("← Все предметы","← All items"));back.href="#items";
  page.replaceChildren(back);
@@ -194,27 +215,30 @@ function showItem(record){
   const label=itemName(slug,ru);
   const hero=e("div","item-hero"),head=e("div"),art=icon(slug,label);
   art.classList.add("item-art");
-  const priceLabel=price===null?(tiers.length?t("Уровни: ","Tiers: ")+tiers.join(", "):t("Не продаётся","Not sold")):coins(price);
+  const priceLabel=price===null?(tiers.length?t("Уровни: ","Tiers: ")+[...new Set(tiers)].join(", "):t("Не продаётся","Not sold")):coins(price);
   const place=group==="Нейтральные"?categoryName(group):category==="Потайная лавка"?categoryName(category):t("Основная лавка · ","Main Shop · ")+categoryName(category);
   head.append(e("p","eyebrow",place),title,e("span","badge item-badge",priceLabel));hero.append(head,art);page.append(hero);
-  const effects=effectsSection(slug,"item-page",values);
+  const enchantment=enchantmentData[slug];
+  const effects=enchantment?null:effectsSection(slug,"item-page",values);
   if(effects)page.append(effects);
   const hasManaCost=effects?.querySelector(".ability-cost-icon--mana");
   const hasHealthCost=itemPowers(slug)?.[3]&&itemPowers(slug)[0].some(([type])=>hasActivation(type));
   const stats=values.filter(([label])=>label!==cooldownLabel&&!(label==="Расход маны"&&hasManaCost)&&!(label==="Расход здоровья"&&hasHealthCost));
-  if(stats.length){
+  if(!enchantment&&stats.length){
    const section=itemSection(t("Характеристики","Stats"),"item-page-facts");
    const dl=e("dl","ability-values");
    for(const [label,val] of stats){const box=e("div");box.append(e("dt","",en?(locale?.labels?.[label]||label):label),e("dd","",formatValue(val)));dl.append(box);}
    section.append(dl);page.append(section);
   }
   page.append(...recipeSections(record,"item-page"));
+  if(enchantment){page.append(enchantmentSection(slug));}else{
   const description=itemSection(t("Описание","Description"),"item-page-description");
   description.classList.add("item-description");
   const flavor=window.DOTA_ITEM_DESCRIPTIONS?.[slug];
   if(flavor?.lore)description.prepend(e("p","eyebrow",t("Из игры","In-game lore")));
   description.append(e("p","item-description-text",flavor?.[lang]||t("Не удалось загрузить описание.","Could not load the description.")));
   page.append(description);
+  }
   const link=e("a","item-source",t("Игровые данные Valve ↗","Valve game data ↗"));
   link.href="https://www.dota2.com/datafeed/itemdata?item_id="+String(id)+"&language="+t("russian","english");
   link.target="_blank";link.rel="noopener noreferrer";
