@@ -68,6 +68,10 @@ h1,h2{font-size:clamp(27px,4vw,43px);line-height:1.04;letter-spacing:-.05em;marg
 .answers.level-series .option{font-variant-numeric:tabular-nums}
 #standardStatus{margin:8px 0 0;color:var(--muted);font-size:13px}
 .mast-aside{display:flex;align-items:center;gap:8px;flex-shrink:0}@media(max-width:480px){.mast-aside .tag{display:none}}
+/* During a touch game, keep scroll and pinch zoom but suppress double-tap zoom. */
+@media (any-pointer: coarse) {
+ #game, #game button { touch-action: manipulation; }
+}
 </style>
 </head>
 <body>
