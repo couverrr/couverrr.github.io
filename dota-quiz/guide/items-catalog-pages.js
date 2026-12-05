@@ -209,6 +209,12 @@ function showItem(record){
    section.append(dl);page.append(section);
   }
   page.append(...recipeSections(record,"item-page"));
+  const description=itemSection(t("Описание","Description"),"item-page-description");
+  description.classList.add("item-description");
+  const flavor=window.DOTA_ITEM_DESCRIPTIONS?.[slug];
+  if(flavor?.lore)description.prepend(e("p","eyebrow",t("Из игры","In-game lore")));
+  description.append(e("p","item-description-text",flavor?.[lang]||t("Не удалось загрузить описание.","Could not load the description.")));
+  page.append(description);
   const link=e("a","item-source",t("Игровые данные Valve ↗","Valve game data ↗"));
   link.href="https://www.dota2.com/datafeed/itemdata?item_id="+String(id)+"&language="+t("russian","english");
   link.target="_blank";link.rel="noopener noreferrer";
