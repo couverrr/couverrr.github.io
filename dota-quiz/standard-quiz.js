@@ -110,7 +110,95 @@ function priceComparison(used){
  const prices=chosen.map(([,name,n])=>name+': '+visibleMagnitude(n)+tr(' золота',' gold')).join(' · ');
  return question('comparePrice','symbol','◈',tr('Какой из этих предметов стоит дороже всего?','Which of these items costs the most?'),tr('Сравнение цен','Compare Item Prices'),winner[1],others.map(row=>row[1]),{subject:'compare:'+winner[0],optionItems:Object.fromEntries(chosen.map(([id,name])=>[name,id])),explanation:prices+'.'});
 }
-function makeParty(){
+const catalog=window.DOTA_QUIZ_ITEM_META||{};
+const meta=catalog.items||{}, catNames=catalog.labels||{};
+const slugRows=new Map([...shop,...neutral].map(row=>[row[0],row]));
+const items=[...slugRows.values()], neutralOnly=neutral.filter(row=>Number.isInteger(row[2]));
+const nameOf=id=>slugRows.get(id)?.[1];
+const categoryOf=([group,cat])=>[group,cat].map(k=>L.isEnglish?(catNames[k]||k):k).join(' → ');
+const nameKey=s=>s.toLowerCase();
+const byAbility=new Map(), bySpellName=new Map();
+for(const [hero,name,,, spells] of heroes)for(const [id,spell] of spells){
+ if(!byAbility.has(id))byAbility.set(id,new Set());
+ byAbility.get(id).add(hero);
+ if(!bySpellName.has(nameKey(spell)))bySpellName.set(nameKey(spell),new Set());
+ bySpellName.get(nameKey(spell)).add(hero);
+}
+const sphereSpells=[
+ ['Cold Snap','QQQ'],['Ghost Walk','QQW'],['Ice Wall','QQE'],['Tornado','QWW'],['Deafening Blast','QWE'],
+ ['Forge Spirit','QEE'],['E.M.P.','WWW'],['Alacrity','WWE'],['Chaos Meteor','WEE'],['Sun Strike','EEE']
+];
+const orbs={Q:'Quas',W:'Wex',E:'Exort'};
+const invalidPic=/^(item_recipe_|recipe_)/;
+const artItems=items.filter(([id])=>!invalidPic.test(id)&&meta[id]);
+function addedQuestions(exclude){
+ const added=[];
+ function take(pool,factory){
+  for(const entry of shuffled(pool)){
+   const slug=entry[0];if(exclude.has(slug))continue;
+   const q=factory(entry);if(!q||q.options.length!==3||new Set(q.options.map(nameKey)).size!==3)continue;
+   exclude.add(slug);added.push({...q,subject:slug});return;
+  }
+ }
+ take(heroes,([slug,name,,,spells])=>{
+  const uniqueOwner=shuffled(spells.filter(([id,spell])=>byAbility.get(id)?.size===1&&bySpellName.get(nameKey(spell))?.size===1))[0];
+  if(!uniqueOwner)return null;
+  const [id,spell]=uniqueOwner;
+  return question('abilityOwner','ability',id,tr(`Какому герою принадлежит способность «${spell}»?`,`Which hero has the ability “${spell}”?`),tr('Принадлежность способности','Ability Owner'),name,twoOther(name,heroes.map(h=>h[1])));
+ });
+ take(heroes,([slug,name,,,spells])=>{
+  // A shared innate badge isn't unique enough for an image-recognition question.
+  const innate=new Set((extra.innates?.[slug]||[]).map(r=>r[0]));
+  const chosen=shuffled(spells.filter(([id])=>!innate.has(id)))[0];
+  if(!chosen)return null;
+  const [id,answer]=chosen,own=new Set(spells.map(row=>nameKey(row[1])));
+  const wrong=shuffled(unique(spellNames.filter(n=>!own.has(nameKey(n))))).slice(0,2);
+  return question('picturedAbility','ability',id,tr('Как называется способность на картинке?','What is the ability shown in the picture?'),tr('Угадай способность','Guess the Ability'),answer,wrong,{clue:tr(`Какая из этих способностей принадлежит герою ${name}?`,`Which of these abilities belongs to ${name}?`)});
+ });
+ take(shop.filter(([id])=>meta[id]),([id,name,price])=>{
+  const [group,cat]=meta[id], category=categoryOf([group,cat]);
+  const wrong=twoOther(name,shop.filter(([other,,cost])=>cost!==price&&other!==id&&itemFamily(other)!==itemFamily(id)).map(row=>row[1]));
+  const gold=visibleMagnitude(price);
+  const clue=tr(`Какой из этих предметов стоит ${gold} золота и относится к разделу «${category}»?`,`Which of these items costs ${gold} gold and is in “${category}”?`);
+  return question('picturedItem','item',id,tr('Как называется предмет на картинке?','What is the item shown in the picture?'),tr('Угадай предмет','Guess the Item'),name,wrong,{clue});
+ });
+ for(const isMana of [true,false]){
+  const i=isMana?3:4,typ=isMana?'itemMana':'itemCooldown';
+  const display=n=>visibleMagnitude(n)+(isMana?tr(' маны',' mana'):tr(' сек.',' sec.'));
+  const pool=artItems.filter(([id])=>Number.isFinite(meta[id][i]));
+  take(pool,([id,name])=>{
+   const n=meta[id][i],answer=display(n);
+   const nearby=unique(pool.map(([v])=>meta[v][i])).filter(x=>x!==n).sort((a,b)=>Math.abs(a-n)-Math.abs(b-n)).slice(0,6);
+   const label=isMana?tr('Манакост предмета','Item Mana Cost'):tr('Перезарядка предмета','Item Cooldown');
+   const prompt=isMana?tr(`Сколько маны нужно для применения «${name}»?`,`How much mana does ${name} cost to use?`):tr(`Сколько секунд составляет базовая перезарядка «${name}»?`,`What is the base cooldown of ${name}?`);
+   return question(typ,'item',id,prompt,label,answer,shuffled(nearby).slice(0,2).map(display));
+  });
+ }
+ take(shop.filter(([id])=>meta[id]),([id,name])=>{
+  const entry=meta[id], answer=categoryOf(entry);
+  const wrong=twoOther(answer,shop.filter(([i])=>meta[i]?.[0]===entry[0]).map(([i])=>categoryOf(meta[i])));
+  return question('itemSubcategory','item',id,tr(`В какой подкатегории магазина находится «${name}»?`,`Which shop subcategory contains ${name}?`),tr('Подкатегория предмета','Item Subcategory'),answer,wrong);
+ });
+ take(shop.filter(([id])=>meta[id]?.[5].some(nameOf)),([id,name])=>{
+  const parts=meta[id][5].filter(nameOf), correct=shuffled(parts)[0];
+  if(!correct)return null;
+  const answer=nameOf(correct), used=new Set(parts.map(x=>nameKey(nameOf(x))));
+  const wrong=[];
+  for(const [key,value] of shuffled(shop)){
+   if(key===id||parts.includes(key)||used.has(nameKey(value))||itemFamily(key)===itemFamily(id))continue;
+   used.add(nameKey(value));wrong.push([key,value]);if(wrong.length===2)break;
+  }
+  return question('itemComponent','item',id,tr(`Какой из этих предметов входит в рецепт «${name}»?`,`Which of these items is a direct component of ${name}?`),tr('Компонент рецепта','Recipe Component'),answer,wrong.map(r=>r[1]),{optionItems:Object.fromEntries([[answer,correct],...wrong.map(([key,value])=>[value,key])])});
+ });
+ take(neutralOnly,([id,name,tier])=>{
+  const wrong=twoOther(name,neutralOnly.filter(row=>row[2]!==tier).map(row=>row[1]));
+  return question('picturedNeutral','item',id,tr('Как называется нейтральный предмет на картинке?','What is the neutral item shown in the picture?'),tr('Угадай нейтральный предмет','Guess the Neutral Item'),name,wrong,{clue:tr(`Какой из этих нейтральных предметов относится к уровню ${tier}?`,`Which of these neutral items belongs to Tier ${tier}?`)});
+ });
+ const [spell,keys]=shuffled(sphereSpells)[0], names=Array.from(keys,k=>orbs[k]).join(' + ');
+ added.push(question('invokeFromOrbs','symbol','',tr(`Какая способность Инвокера вызывается сферами ${names}?`,`Which Invoker ability is invoked with ${names}?`),tr('Сферы Инвокера','Invoker’s Orbs'),spell,twoOther(spell,sphereSpells.map(r=>r[0])),{subject:'invoke:'+keys,orbsVisual:keys}));
+ return added;
+}
+function legacyParty(){
  const used=new Set(),usedItems=new Set();
  const powers=[itemPower('active',usedItems),itemPower('passive',usedItems)].filter(Boolean);
  const pick=(count,type,factory)=>{
@@ -180,6 +268,12 @@ function makeParty(){
  // If a supporting asset could not load, keep the full game playable.
  if(deck.length<15)deck.push(...metric('cooldown',2,15-deck.length));
  return shuffled(deck);
+}
+function makeParty(){
+ const original=legacyParty();
+ const added=addedQuestions(new Set(original.map(q=>q.subject)));
+ const old=shuffled(original);
+ return shuffled([...added,...old.slice(0,15-added.length)]);
 }
 window.DOTA_STANDARD_QUIZ={makeParty};
 
