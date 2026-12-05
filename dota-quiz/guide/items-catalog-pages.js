@@ -122,10 +122,51 @@ function recipeSections(record,idPrefix){
  else into.append(e("p","item-no-recipe","Не входит в рецепты других предметов."));
  return [from,into];
 }
+const effectTypes={active:"Активная",passive:"Пассивная",use:"Использование",toggle:"Переключаемая",aura:"Пассивная аура",effect:"Эффект"};
+function effectsSection(slug,idPrefix){
+ const record=window.DOTA_ITEM_ABILITIES?.[slug];
+ if(!record?.[0]?.length)return null;
+ const [effects,cooldown,mana,health,notes]=record;
+ const section=itemSection("Способности",idPrefix+"-abilities");
+ const stack=e("div","item-effect-stack");
+ for(const [type,name,body] of effects){
+  const passive=type==="passive"||type==="aura";
+  const card=e("div","item-effect"+(passive?" item-effect--passive":""));
+  card.append(e("span","item-effect-type",effectTypes[type]||effectTypes.effect));
+  if(name)card.append(e("h3","",name));
+  if(body)card.append(e("p","",body));
+  if(["active","use","toggle"].includes(type)&&(cooldown||mana||health)){
+   card.classList.add("ability-body");
+   const dl=e("dl","ability-costs");
+   const costs=[["Мана",mana,"mana"],["Здоровье",health,"health"],["Перезарядка",cooldown,"cooldown"]];
+   for(const [label,value,key] of costs){
+    if(!value)continue;
+    const box=e("div","ability-cost"),dd=e("dd");
+    if(key!=="health"){
+     const icon=e("span","ability-cost-icon ability-cost-icon--"+key);icon.setAttribute("aria-hidden","true");
+     if(key==="cooldown"){const img=e("img");img.src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/icons/cooldown.png";img.alt="";img.width=16;img.height=16;icon.append(img);}
+     dd.append(icon);
+    }
+    dd.append(e("span","",value+(key==="cooldown"?" сек.":"")));box.append(e("dt","",label),dd);dl.append(box);
+   }
+   card.append(dl);
+  }
+  stack.append(card);
+ }
+ section.append(stack);
+ if(notes?.length){const list=e("ul","item-effect-notes");for(const line of notes)list.append(e("li","",line));section.append(list);}
+ return section;
+}
 function linkWandRecipes(){
  const old=document.getElementById("wand-recipe")?.closest("section");
  const wand=byName.get("magic_wand");
  if(old&&wand)old.replaceWith(...recipeSections(wand,"wand"));
+ const staticAbility=document.getElementById("energy-charge")?.closest("section");
+ const newAbility=effectsSection("magic_wand","wand");
+ if(staticAbility&&newAbility){
+  const stats=document.getElementById("wand-stats")?.closest("section"); 
+  staticAbility.replaceWith(newAbility);if(stats)stats.after(newAbility);
+ }
 }
 
 function showItem(record){
@@ -143,10 +184,13 @@ function showItem(record){
   const priceLabel=price===null?(tiers.length?"Уровни: "+tiers.join(", "):"Не продаётся"):coins(price);
   const place=group==="Нейтральные"?group:category==="Потайная лавка"?category:"Основная лавка · "+category;
   head.append(e("p","eyebrow",place),title,e("span","badge item-badge",priceLabel));hero.append(head,art);page.append(hero);
-  if(values.length){
+  const effects=effectsSection(slug,"item-page");
+  if(effects)page.append(effects);
+  const stats=effects?.querySelector(".ability-costs")?values.filter(([label])=>!["Перезарядка (сек.)","Расход маны","Расход здоровья"].includes(label)):values;
+  if(stats.length){
    const section=itemSection("Характеристики","item-page-facts");
    const dl=e("dl","ability-values");
-   for(const [label,val] of values){const box=e("div");box.append(e("dt","",label),e("dd","",val));dl.append(box);}
+   for(const [label,val] of stats){const box=e("div");box.append(e("dt","",label),e("dd","",val));dl.append(box);}
    section.append(dl);page.append(section);
   }
   page.append(...recipeSections(record,"item-page"));

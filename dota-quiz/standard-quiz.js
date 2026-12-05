@@ -38,8 +38,32 @@ function sequenceChoices(values,isMana){
 const spellNames=unique(heroes.flatMap(r=>r[4].map(a=>a[1])));
 const shopPrices=unique(shop.map(x=>x[2]));
 const tierSets=unique(neutral.filter(x=>Array.isArray(x[2])).map(x=>x[2].join(', ')));
+const itemPowers={active:[],passive:[]};
+for(const [id,name] of [...shop,...neutral]){
+ const effects=window.DOTA_ITEM_ABILITIES?.[id]?.[0]||[];
+ for(const [type,power,body] of effects){
+  const group=["active","use","toggle"].includes(type)?"active":["passive","aura"].includes(type)?"passive":null;
+  if(group&&power&&body&&power!=="Накопление зарядов")itemPowers[group].push({id,name,power,body,type,own:new Set(effects.map(e=>e[1].toLowerCase()))});
+ }
+}
+function itemPower(group,used){
+ for(const {id,name,power,body,type,own} of shuffled(itemPowers[group])){
+  if(used.has(id))continue;
+  const wrong=shuffled(unique(itemPowers[group].map(e=>e.power)).filter(n=>!own.has(n.toLowerCase()))).slice(0,2);
+  if(wrong.length!==2)continue;
+  used.add(id);
+  const active=group==='active';
+  const label=active?'Активная способность предмета':'Пассивная способность предмета';
+  const prompt=type==='toggle'?'Какой эффект можно включить и выключить у предмета «'+name+'»?'
+   :type==='use'?'Какая способность срабатывает при использовании предмета «'+name+'»?'
+   :'Какая из этих способностей предмета «'+name+'» '+(active?'активная':'пассивная')+'?';
+  return question(active?'itemActive':'itemPassive','item',id,prompt,label,power,wrong,{subject:id,explanation:power+' · '+body.split(/\n|(?<=[.!?])\s/)[0].replace(/[.!?]$/,'')+'.'});
+ }
+ return null;
+}
 function makeParty(){
- const used=new Set();
+ const used=new Set(),usedItems=new Set();
+ const powers=[itemPower('active',usedItems),itemPower('passive',usedItems)].filter(Boolean);
  const pick=(count,type,factory)=>{
   const out=[];
   for(const row of shuffled(heroes)){
@@ -49,11 +73,11 @@ function makeParty(){
   }
   return out;
  };
- const portraits=pick(2,'hero',([slug,name,attr,speed],t)=>{
+ const portraits=pick(powers.length>=1?1:2,'hero',([slug,name,attr,speed],t)=>{
   const decoys=shuffled(heroes.filter(h=>h[1]!==name&&(h[2]!==attr||h[3]!==speed))).slice(0,2).map(h=>h[1]);
   return question(t,'hero',slug,'Кто изображён на картинке?','Угадай героя',name,decoys,{clue:'У кого из этих героев базовая скорость '+speed+' и основной атрибут «'+ATTRS[attr]+'»?'});
  });
- const speed=pick(2,'speed',([slug,name,_,ms],t)=>{
+ const speed=pick(powers.length===2?1:2,'speed',([slug,name,_,ms],t)=>{
   const answer=visibleMagnitude(ms);
   return question(t,'hero',slug,'Какая базовая скорость передвижения у героя '+name+'?','Скорость передвижения',answer,twoOther(answer,[ms-10,ms-5,ms+5,ms+10].map(visibleMagnitude)));
  });
@@ -76,17 +100,17 @@ function makeParty(){
   });
  };
  const cooldown=metric('cooldown',2),mana=metric('mana',3);
- const fromShop=shuffled(shop).slice(0,2).map(([id,name,price])=>{
+ const fromShop=shuffled(shop.filter(([id])=>!usedItems.has(id))).slice(0,2).map(([id,name,price])=>{
   const answer=visibleMagnitude(price)+' золота';
   const near=shopPrices.filter(n=>n!==price).sort((a,b)=>Math.abs(a-price)-Math.abs(b-price)).slice(0,7);
   const wrong=shuffled(near).slice(0,2).map(n=>visibleMagnitude(n)+' золота');
   return question('shop','item',id,'Сколько золота стоит «'+name+'»?','Цена предмета',answer,wrong,{subject:id});
  });
- const [id,name,tier]=shuffled(neutral)[0];
+ const [id,name,tier]=shuffled(neutral.filter(([id])=>!usedItems.has(id)))[0];
  const nonShop=Array.isArray(tier)
   ?question('enchantment','item',id,'На каких уровнях нейтральных предметов доступно зачарование «'+name+'»?','Зачарование',tier.join(', '),twoOther(tier.join(', '),tierSets),{subject:id})
   :question('neutral','item',id,'К какому уровню относится «'+name+'»?','Нейтральный предмет','Уровень '+tier,twoOther('Уровень '+tier,[1,2,3,4].map(n=>'Уровень '+n)),{subject:id});
- return shuffled([...portraits,...speed,...attributes,...names,...cooldown,...mana,...fromShop,nonShop]);
+ return shuffled([...portraits,...speed,...attributes,...names,...cooldown,...mana,...fromShop,nonShop,...powers]);
 }
 window.DOTA_STANDARD_QUIZ={makeParty};
 

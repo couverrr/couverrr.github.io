@@ -72,6 +72,14 @@
 .creep-arrow{color:var(--red);font-weight:750}.creep-icon{display:grid;place-items:center;width:42px;height:42px;color:#794737;background:#f1e2d7;border-radius:9px}.creep-icon svg{width:24px;height:24px}.creep-icon--small,.creep-icon--medium,.creep-icon--large{color:#3e644d;background:#e1ecdf}.creep-icon--ancient{background:#eee3f3;color:#704c87}.creep-icon--flood{background:#e2eef2;color:#30637c}
 .creep-header{margin-top:12px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:clamp(13px,3vw,23px);border:1px solid var(--line);border-radius:15px;background:#f8f2e9}.creep-header .creep-icon{width:clamp(52px,13vw,96px);height:auto;aspect-ratio:1}.creep-header .creep-icon svg{width:60%;height:60%}.creep-en,.creep-intro,.creep-guide-note{color:var(--muted)}.creep-en{margin:0 0 7px}.creep-intro{margin:11px 0 0}.creep-guide-note{margin:0 0 8px;font-size:13px}.creep-skills{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0}.creep-skills li{background:#f8f3ec;border:1px solid var(--line);border-radius:8px;padding:6px 9px;font-size:14px}
 @media(max-width:550px){.creep-grid{grid-template-columns:1fr}}
+.item-effect-stack{display:grid;gap:12px}
+.item-effect{border:1px solid var(--line);border-radius:14px;padding:14px;min-width:0;overflow-wrap:anywhere}
+.item-effect-type{display:inline-block;font-size:12px;font-weight:700;color:#20534b;background:#e6f3ef;padding:2px 9px;border-radius:20px;margin-bottom:5px}
+.item-effect--passive .item-effect-type{color:#5d456c;background:#f1eaf5}
+.item-effect h3{margin:0 0 5px;font-size:17px}
+.item-effect p{margin:0;color:var(--text);font-size:14px;line-height:1.55;white-space:pre-line}
+.item-effect p+p{margin-top:7px}
+.item-effect .item-effect-notes{color:var(--muted)}
 </style></head>
 <body><main class="wrap"><nav class="nav" aria-label="Навигация"><a class="back" href="/dota-quiz/">← К викторине</a><b>Dota 2 Quiz</b></nav>
 <section id="sniper" class="sheet" aria-labelledby="sniper-title">
@@ -161,4 +169,4 @@
 </section>
 </section>
 <footer>Неофициальный справочник · данные Valve: <a href="https://www.dota2.com/hero/sniper">Sniper</a> · <a href="https://www.dota2.com/datafeed/itemdata?item_id=36&amp;language=russian">Magic Wand</a> · проверено 4 декабря 2026</footer>
-</main><script src="./items-catalog-pages.js?v=recipe-relations" defer></script><script src="./heroes-guide.js?v=ability-costs" defer></script><script src="./creeps-guide.js" defer></script></body></html>
+</main><script src="../item-abilities.js?v=1" defer></script><script src="./items-catalog-pages.js?v=item-abilities" defer></script><script src="./heroes-guide.js?v=ability-costs" defer></script><script src="./creeps-guide.js" defer></script></body></html>
