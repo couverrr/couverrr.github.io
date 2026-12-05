@@ -39,6 +39,7 @@ button,input{font:inherit}a:focus-visible,button:focus-visible,input:focus-visib
 .description{margin:10px 0 13px;color:var(--sub);font-size:.9rem}
 .stores{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
 .store{min-height:44px;display:inline-flex;align-items:center;padding:6px 10px;border:1px solid #d7d9de;border-radius:8px;background:var(--white);color:var(--accent);font-size:.83rem;font-weight:730;text-decoration:none}
+.coming-soon{display:inline-flex;align-items:center;min-height:28px;padding:3px 11px;border:1px solid #e8def4;border-radius:999px;background:#f6effc;color:#644382;font-size:.81rem;font-weight:730}
 a.store:hover{border-color:#9c9fae;background:#f6f7fa}
 .store.inactive{background:#f5f5f6;border-color:#eeeeef;color:#606168;cursor:default}
 .empty{margin:4px 0;padding:22px;border-radius:10px;text-align:center;background:#f7f7f8;color:var(--sub)}
@@ -67,7 +68,7 @@ a.store:hover{border-color:#9c9fae;background:#f6f7fa}
 <article class="app" id="witch" data-type="game" aria-labelledby="witch-title">
   <div class="app__tile"><img src="assets/witch-house.jpg" width="112" height="112" alt=""></div>
   <div class="app__copy"><div class="app__heading"><h2 id="witch-title">Домик Ведьмочки</h2><p class="kind">Кликер</p></div><p class="description">Твори волшебство, меняй наряды и интерьер, заводи питомцев и развивай героиню.</p>
-  <div class="stores" role="group" aria-label="Магазины: Домик Ведьмочки"><span class="store inactive" aria-disabled="true" aria-label="RuStore: ссылка пока недоступна">RuStore</span><span class="store inactive" aria-disabled="true" aria-label="Google Play: ссылка пока недоступна">Google Play</span></div></div>
+  <div class="stores"><span class="coming-soon">Скоро</span></div></div>
 </article></div><p class="empty" role="status" hidden>Ничего не найдено.</p>
 </section></main>
 <footer class="foot"><span>© 2026 Happy Goat</span><nav aria-label="Контакт"><a href="mailto:vkilinn.work@gmail.com">Связаться</a></nav></footer>
