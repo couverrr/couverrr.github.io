@@ -1,0 +1,1141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="hero_antimage_a0_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Связанные эффекты: замедление"</item>
+    </string-array>
+    <string-array name="hero_antimage_a1_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Физический урон"</item>
+        <item>"Связанные эффекты: сжигание маны, урон"</item>
+    </string-array>
+    <string-array name="hero_antimage_a2_mechanics">
+        <item>"На выбранную точку"</item>
+    </string-array>
+    <string-array name="hero_antimage_a3_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_antimage_a4_mechanics">
+        <item>"На выбранную цель"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: оглушение, урон"</item>
+    </string-array>
+    <string-array name="talents_antimage">
+        <item>"Заклинания, отражённые Counterspell, действуют на 25% дольше"</item>
+        <item>"+10% к урону от сожжённой маны у Mana Break"</item>
+        <item>"+9/18% к мин./макс. замедлению от Persecutor"</item>
+        <item>"+10% к сопротивлению магии от Counterspell"</item>
+        <item>"+125 к дальности Blink"</item>
+        <item>"+0,8 сек. оглушения от Mana Void"</item>
+        <item>"–1 сек. перезарядки Blink"</item>
+        <item>"–50 сек. перезарядки Mana Void"</item>
+    </string-array>
+    <string-array name="hero_bloodseeker_a0_mechanics">
+        <item>"Действует пассивно"</item>
+    </string-array>
+    <string-array name="hero_bloodseeker_a1_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_bloodseeker_a2_mechanics">
+        <item>"На выбранную точку"</item>
+        <item>"Чистый урон"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_bloodseeker_a3_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Связанные эффекты: невидимость"</item>
+    </string-array>
+    <string-array name="hero_bloodseeker_a4_mechanics">
+        <item>"На выбранную цель"</item>
+        <item>"Чистый урон"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="talents_bloodseeker">
+        <item>"+200 к здоровью"</item>
+        <item>"+30 к скорости атаки от Bloodrage"</item>
+        <item>"–0,7% потери макс. здоровья от Bloodrage"</item>
+        <item>"+100 к урону от Blood Rite"</item>
+        <item>"+400 к дальности применения Rupture"</item>
+        <item>"+15 к ловкости"</item>
+        <item>"+3 сек. безмолвия от Blood Rite"</item>
+        <item>"+15% к макс. скорости передвижения за героя у Thirst"</item>
+    </string-array>
+    <string-array name="hero_bounty_hunter_a0_mechanics">
+        <item>"Действует пассивно"</item>
+    </string-array>
+    <string-array name="hero_bounty_hunter_a1_mechanics">
+        <item>"На выбранную цель"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: замедление, урон"</item>
+    </string-array>
+    <string-array name="hero_bounty_hunter_a2_mechanics">
+        <item>"На выбранную цель"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_bounty_hunter_a3_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Связанные эффекты: оглушение, невидимость"</item>
+    </string-array>
+    <string-array name="hero_bounty_hunter_a4_mechanics">
+        <item>"На выбранную цель"</item>
+        <item>"Связанные эффекты: невидимость"</item>
+    </string-array>
+    <string-array name="hero_bounty_hunter_a5_mechanics">
+        <item>"На выбранную цель"</item>
+        <item>"Связанные эффекты: невидимость, урон"</item>
+    </string-array>
+    <string-array name="talents_bounty_hunter">
+        <item>"+0,35 сек. замедления от Shuriken Toss"</item>
+        <item>"+30 к урону"</item>
+        <item>"Shadow Walk снижает получаемый урон на 20%"</item>
+        <item>"+50 к золоту от Track"</item>
+        <item>"+160 к урону от Shuriken Toss"</item>
+        <item>"+50 к похищению золота у Jinada"</item>
+        <item>"Жертвы Track делятся своим обзором"</item>
+        <item>"Jinada без перезарядки"</item>
+    </string-array>
+    <string-array name="hero_broodmother_a0_mechanics">
+        <item>"Действует пассивно"</item>
+    </string-array>
+    <string-array name="hero_broodmother_a1_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_broodmother_a2_mechanics">
+        <item>"На выбранную точку"</item>
+    </string-array>
+    <string-array name="hero_broodmother_a3_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Связанные эффекты: замедление, урон"</item>
+    </string-array>
+    <string-array name="hero_broodmother_a4_mechanics">
+        <item>"На выбранную точку"</item>
+        <item>"Нужно поддерживать"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: невидимость, урон"</item>
+    </string-array>
+    <string-array name="hero_broodmother_a5_mechanics">
+        <item>"На выбранную цель"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: замедление, урон"</item>
+    </string-array>
+    <string-array name="talents_broodmother">
+        <item>"+80 к урону от Spawn Spiderlings"</item>
+        <item>"+20% к вампиризму от Insatiable Hunger"</item>
+        <item>"+5 к доп. урону от атак у Incapacitating Bite"</item>
+        <item>"+15% к замедл. и промахам от Incapacitating Bite"</item>
+        <item>"–6 сек. восстановления заряда Spin Web"</item>
+        <item>"+350 к здоровью паучков"</item>
+        <item>"Insatiable Hunger снижает интервал атак на 0,15 сек."</item>
+        <item>"+7% к доп. скорости от Spin Web и снятие лимита на скорость"</item>
+    </string-array>
+    <string-array name="hero_clinkz_a0_mechanics">
+        <item>"Действует пассивно"</item>
+    </string-array>
+    <string-array name="hero_clinkz_a1_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Связанные эффекты: невидимость"</item>
+    </string-array>
+    <string-array name="hero_clinkz_a2_mechanics">
+        <item>"На выбранную цель"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_clinkz_a3_mechanics">
+        <item>"На выбранную цель"</item>
+        <item>"Связанные эффекты: невидимость"</item>
+    </string-array>
+    <string-array name="hero_clinkz_a4_mechanics">
+        <item>"На выбранную точку"</item>
+        <item>"Нужно поддерживать"</item>
+        <item>"Физический урон"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_clinkz_a5_mechanics">
+        <item>"На выбранную точку"</item>
+        <item>"Связанные эффекты: призыв"</item>
+    </string-array>
+    <string-array name="hero_clinkz_a6_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Связанные эффекты: невидимость, урон"</item>
+    </string-array>
+    <string-array name="talents_clinkz">
+        <item>"+1 сек. действия Strafe"</item>
+        <item>"–4 сек. перезарядки Skeleton Walk"</item>
+        <item>"+50 к дальности атаки"</item>
+        <item>"+300 к доп. здоровью от Death Pact"</item>
+        <item>"+40 к скорости атаки от Strafe"</item>
+        <item>"+2 к числу скелетов от Skeleton Walk"</item>
+        <item>"–9 сек. перезарядки Strafe"</item>
+        <item>"Две цели Searing Arrows"</item>
+    </string-array>
+    <string-array name="hero_drow_ranger_a0_mechanics">
+        <item>"Действует пассивно"</item>
+    </string-array>
+    <string-array name="hero_drow_ranger_a1_mechanics">
+        <item>"На выбранную цель"</item>
+        <item>"Связанные эффекты: замедление, урон"</item>
+    </string-array>
+    <string-array name="hero_drow_ranger_a2_mechanics">
+        <item>"На выбранную точку"</item>
+        <item>"Связанные эффекты: отталкивание, невидимость"</item>
+    </string-array>
+    <string-array name="hero_drow_ranger_a3_mechanics">
+        <item>"На выбранную точку"</item>
+        <item>"Нужно поддерживать"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_drow_ranger_a4_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Связанные эффекты: отталкивание, урон"</item>
+    </string-array>
+    <string-array name="hero_drow_ranger_a5_mechanics">
+        <item>"Действует пассивно"</item>
+    </string-array>
+    <string-array name="talents_drow_ranger">
+        <item>"–18% расхода маны на Frost Arrows"</item>
+        <item>"+1 к числу стрел в волне у Multishot"</item>
+        <item>"+75 к дальности атаки"</item>
+        <item>"–6 сек. перезарядки Multishot"</item>
+        <item>"50% к доп. скорости передвижения от Gust"</item>
+        <item>"+25% к урону от Multishot"</item>
+        <item>"+8% к шансу у Marksmanship"</item>
+        <item>"+2 к числу волн у Multishot"</item>
+    </string-array>
+    <string-array name="hero_ember_spirit_a0_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_ember_spirit_a1_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_ember_spirit_a2_mechanics">
+        <item>"На выбранную точку"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_ember_spirit_a3_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_ember_spirit_a4_mechanics">
+        <item>"На выбранную точку"</item>
+        <item>"Магический урон"</item>
+    </string-array>
+    <string-array name="hero_ember_spirit_a5_mechanics">
+        <item>"На выбранную точку"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="talents_ember_spirit">
+        <item>"+12 к урону"</item>
+        <item>"+165 к здоровью барьера от Flame Guard"</item>
+        <item>"+70% к урону в секунду от Flame Guard"</item>
+        <item>"+0,8 сек. действия Searing Chains"</item>
+        <item>"+45 к доп. урону героям от Sleight of Fist"</item>
+        <item>"+50 к урону от Searing Chains"</item>
+        <item>"2 заряда Sleight of Fist"</item>
+        <item>"–12 сек. восстановления заряда Fire Remnant"</item>
+    </string-array>
+    <string-array name="hero_faceless_void_a0_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Связанные эффекты: замедление"</item>
+    </string-array>
+    <string-array name="hero_faceless_void_a1_mechanics">
+        <item>"На выбранную точку"</item>
+        <item>"Связанные эффекты: восстановление здоровья"</item>
+    </string-array>
+    <string-array name="hero_faceless_void_a2_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: замедление, урон"</item>
+    </string-array>
+    <string-array name="hero_faceless_void_a3_mechanics">
+        <item>"Действует пассивно"</item>
+    </string-array>
+    <string-array name="hero_faceless_void_a4_mechanics">
+        <item>"Не требует выбора цели"</item>
+    </string-array>
+    <string-array name="hero_faceless_void_a5_mechanics">
+        <item>"На выбранную точку"</item>
+        <item>"Связанные эффекты: невидимость"</item>
+    </string-array>
+    <string-array name="talents_faceless_void">
+        <item>"+6 к урону в секунду за эффект у Time Dilation"</item>
+        <item>"+0,5 сек. ко времени отмены урона у Time Walk"</item>
+        <item>"+35 к урону от Time Lock"</item>
+        <item>"+125 к дальности Time Walk"</item>
+        <item>"+80 к скорости атаки под действием Chronosphere"</item>
+        <item>"–1 сек. перезарядки Time Walk"</item>
+        <item>"Универсальное уклонение с шансом в 20%"</item>
+        <item>"+125 к радиусу Chronosphere"</item>
+    </string-array>
+    <string-array name="hero_gyrocopter_a0_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_gyrocopter_a1_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Магический урон"</item>
+    </string-array>
+    <string-array name="hero_gyrocopter_a2_mechanics">
+        <item>"На выбранную цель"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: оглушение, урон"</item>
+    </string-array>
+    <string-array name="hero_gyrocopter_a3_mechanics">
+        <item>"Не требует выбора цели"</item>
+    </string-array>
+    <string-array name="hero_gyrocopter_a4_mechanics">
+        <item>"Действует пассивно"</item>
+    </string-array>
+    <string-array name="hero_gyrocopter_a5_mechanics">
+        <item>"На выбранную точку"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: замедление, урон"</item>
+    </string-array>
+    <string-array name="talents_gyrocopter">
+        <item>"+25% к урону от Homing Missile"</item>
+        <item>"+175 к здоровью"</item>
+        <item>"+0,3 сек. оглушения от Homing Missile"</item>
+        <item>"–10 сек. перезарядки Call Down"</item>
+        <item>"+3 к залпам Flak Cannon"</item>
+        <item>"+14 к урону за ракету от Rocket Barrage"</item>
+        <item>"–6 сек. перезарядки Flak Cannon"</item>
+        <item>"Доп. скорость от Afterburner больше в 2 раза"</item>
+    </string-array>
+    <string-array name="hero_hoodwink_a0_mechanics">
+        <item>"Действует пассивно"</item>
+    </string-array>
+    <string-array name="hero_hoodwink_a1_mechanics">
+        <item>"На выбранную цель или точку"</item>
+        <item>"Связанные эффекты: замедление, урон"</item>
+    </string-array>
+    <string-array name="hero_hoodwink_a2_mechanics">
+        <item>"На выбранную точку"</item>
+        <item>"Связанные эффекты: оглушение, урон"</item>
+    </string-array>
+    <string-array name="hero_hoodwink_a3_mechanics">
+        <item>"Не требует выбора цели"</item>
+    </string-array>
+    <string-array name="hero_hoodwink_a4_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Связанные эффекты: невидимость, урон"</item>
+    </string-array>
+    <string-array name="hero_hoodwink_a5_mechanics">
+        <item>"На выбранную цель или точку"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: замедление, урон"</item>
+    </string-array>
+    <string-array name="hero_hoodwink_a6_mechanics">
+        <item>"На выбранную точку"</item>
+        <item>"Связанные эффекты: замедление, отталкивание, урон"</item>
+    </string-array>
+    <string-array name="talents_hoodwink">
+        <item>"+50 к урону от Bushwhack"</item>
+        <item>"+200 к здоровью"</item>
+        <item>"+1 к числу зарядов Scurry"</item>
+        <item>"+15 к ловкости"</item>
+        <item>"Sharpshooter даёт обзор во время подготовки"</item>
+        <item>"+2 к числу отскоков у Acorn Shot"</item>
+        <item>"+350 к макс. урону от Sharpshooter"</item>
+        <item>"2 заряда Acorn Shot"</item>
+    </string-array>
+    <string-array name="hero_juggernaut_a0_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_juggernaut_a1_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: сопротивление магии, урон"</item>
+    </string-array>
+    <string-array name="hero_juggernaut_a2_mechanics">
+        <item>"На выбранную точку"</item>
+        <item>"Связанные эффекты: призыв"</item>
+    </string-array>
+    <string-array name="hero_juggernaut_a3_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_juggernaut_a4_mechanics">
+        <item>"На выбранную цель"</item>
+    </string-array>
+    <string-array name="talents_juggernaut">
+        <item>"–12 сек. перезарядки Healing Ward"</item>
+        <item>"–1 сек. для получения одного эффекта Bladeform"</item>
+        <item>"–15 сек. перезарядки Omnislash"</item>
+        <item>"Blade Fury ускоряет передвижение на 45"</item>
+        <item>"+15% к критическому урону от Blade Dance"</item>
+        <item>"–3 сек. перезарядки Blade Fury"</item>
+        <item>"+1 сек. действия Omnislash"</item>
+        <item>"40% вампиризма от Blade Dance"</item>
+    </string-array>
+    <string-array name="hero_kez_a0_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_kez_a1_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Физический урон"</item>
+        <item>"Связанные эффекты: замедление"</item>
+    </string-array>
+    <string-array name="hero_kez_a2_mechanics">
+        <item>"На выбранную цель"</item>
+        <item>"Связанные эффекты: замедление"</item>
+    </string-array>
+    <string-array name="hero_kez_a3_mechanics">
+        <item>"На выбранную цель"</item>
+        <item>"Физический урон"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_kez_a4_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Физический урон"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_kez_a5_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Связанные эффекты: замедление, урон"</item>
+    </string-array>
+    <string-array name="hero_kez_a6_mechanics">
+        <item>"На выбранную цель"</item>
+        <item>"Физический урон"</item>
+        <item>"Связанные эффекты: безмолвие, урон"</item>
+    </string-array>
+    <string-array name="hero_kez_a7_mechanics">
+        <item>"На выбранную точку"</item>
+        <item>"Связанные эффекты: оглушение, урон"</item>
+    </string-array>
+    <string-array name="hero_kez_a8_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Связанные эффекты: невидимость"</item>
+    </string-array>
+    <string-array name="talents_kez">
+        <item>"+6% к бонусам при смене боевого стиля"</item>
+        <item>"+50 к радиусу Raptor Dance"</item>
+        <item>"+2 сек. действия Falcon Rush"</item>
+        <item>"+1 к числу ударов у Raptor Dance"</item>
+        <item>"+3,5% к урону в секунду от Kazurai Katana"</item>
+        <item>"Falcon Rush даёт +40 к скорости атаки"</item>
+        <item>"+80% к критическому урону от Shodo Sai"</item>
+        <item>"+1 выпад у Echo Slash"</item>
+    </string-array>
+    <string-array name="hero_lone_druid_a0_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Связанные эффекты: призыв, урон"</item>
+    </string-array>
+    <string-array name="hero_lone_druid_a1_mechanics">
+        <item>"На выбранную точку"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_lone_druid_a2_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Связанные эффекты: восстановление здоровья, урон"</item>
+    </string-array>
+    <string-array name="hero_lone_druid_a3_mechanics">
+        <item>"Не требует выбора цели"</item>
+    </string-array>
+    <string-array name="hero_lone_druid_a4_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="talents_lone_druid">
+        <item>"+5 сек. действия True Form"</item>
+        <item>"+20 к урону в секунду от оплетения"</item>
+        <item>"–4 сек. перезарядки Savage Roar"</item>
+        <item>"+12 к ловкости"</item>
+        <item>"+125 к радиусу Savage Roar"</item>
+        <item>"+55 к скорости атаки"</item>
+        <item>"True Form даёт +70% к сопротивлению замедлениям"</item>
+        <item>"+0,6 сек. оцепенения от Entangle"</item>
+    </string-array>
+    <string-array name="hero_luna_a0_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_luna_a1_mechanics">
+        <item>"На выбранную цель"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: оглушение, урон"</item>
+    </string-array>
+    <string-array name="hero_luna_a2_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Физический урон"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_luna_a3_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_luna_a4_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Связанные эффекты: оглушение"</item>
+    </string-array>
+    <string-array name="talents_luna">
+        <item>"–5% снижения урона за отскок у Moon Glaives"</item>
+        <item>"+0,5 сек. оглушения от Lucent Beam"</item>
+        <item>"+1 к числу глеф от Lunar Orbit"</item>
+        <item>"+80 к урону от Lucent Beam"</item>
+        <item>"–40 сек. перезарядки Eclipse"</item>
+        <item>"Скорость вращения и урон глеф от Lunar Orbit умножаются на 1,5"</item>
+        <item>"+50/25 к доп. урону для себя/союзников у Lunar Blessing"</item>
+        <item>"Lucent Beam бьёт по 2 дополнительным жертвам"</item>
+    </string-array>
+    <string-array name="hero_medusa_a0_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_medusa_a1_mechanics">
+        <item>"Переключаемая способность"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_medusa_a2_mechanics">
+        <item>"На выбранную цель"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_medusa_a3_mechanics">
+        <item>"На выбранную точку"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_medusa_a4_mechanics">
+        <item>"Действует пассивно"</item>
+    </string-array>
+    <string-array name="hero_medusa_a5_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Связанные эффекты: оглушение, урон"</item>
+    </string-array>
+    <string-array name="talents_medusa">
+        <item>"+0,4 сек. действия Gorgon\'s Grasp"</item>
+        <item>"+12% к доп. физическому урону у Stone Gaze"</item>
+        <item>"+50 к начальному радиусу Gorgon\'s Grasp"</item>
+        <item>"–4 сек. перезарядки Mystic Snake"</item>
+        <item>"+40% к получению маны и урону от Mystic Snake"</item>
+        <item>"+12% к урону от атаки у Split Shot"</item>
+        <item>"+3 сек. к длительности Stone Gaze"</item>
+        <item>"+40 к интеллекту"</item>
+    </string-array>
+    <string-array name="hero_mirana_a0_mechanics">
+        <item>"На выбранную цель"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_mirana_a1_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: призыв, урон"</item>
+    </string-array>
+    <string-array name="hero_mirana_a2_mechanics">
+        <item>"На выбранную точку"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: оглушение, урон"</item>
+    </string-array>
+    <string-array name="hero_mirana_a3_mechanics">
+        <item>"Не требует выбора цели"</item>
+    </string-array>
+    <string-array name="hero_mirana_a4_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Связанные эффекты: невидимость, урон"</item>
+    </string-array>
+    <string-array name="talents_mirana">
+        <item>"–2 сек. перезарядки Starstorm"</item>
+        <item>"+150 к дальности прыжка у Leap"</item>
+        <item>"Moonlight Shadow даёт +20% к уклонению"</item>
+        <item>"+100 к скорости атаки от Leap"</item>
+        <item>"+150 к урону от Starstorm"</item>
+        <item>"+50 к урону от Celestial Quiver"</item>
+        <item>"+2 стрелы у Sacred Arrow"</item>
+        <item>"–30 сек. перезарядки Moonlight Shadow"</item>
+    </string-array>
+    <string-array name="hero_monkey_king_a0_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_monkey_king_a1_mechanics">
+        <item>"На выбранную точку"</item>
+        <item>"Связанные эффекты: оглушение, урон"</item>
+    </string-array>
+    <string-array name="hero_monkey_king_a2_mechanics">
+        <item>"На выбранную цель"</item>
+        <item>"Связанные эффекты: оглушение, урон"</item>
+    </string-array>
+    <string-array name="hero_monkey_king_a3_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_monkey_king_a4_mechanics">
+        <item>"На выбранную точку"</item>
+    </string-array>
+    <string-array name="hero_monkey_king_a5_mechanics">
+        <item>"На выбранную точку"</item>
+    </string-array>
+    <string-array name="talents_monkey_king">
+        <item>"+200 к дальности применения Tree Dance"</item>
+        <item>"+0,25 сек. оглушения от Boundless Strike"</item>
+        <item>"Primal Spring без перезарядки"</item>
+        <item>"+110 к урону от Jingu Mastery"</item>
+        <item>"Эффект Jingu Mastery нельзя развеять"</item>
+        <item>"+60% к критическому урону от Boundless Strike"</item>
+        <item>"–1 от числа атак для активации Jingu Mastery"</item>
+        <item>"+1 круг солдат от Wukong\'s Command"</item>
+    </string-array>
+    <string-array name="hero_morphling_a0_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Связанные эффекты: замедление"</item>
+    </string-array>
+    <string-array name="hero_morphling_a1_mechanics">
+        <item>"На выбранную точку"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_morphling_a2_mechanics">
+        <item>"На выбранную цель"</item>
+        <item>"Связанные эффекты: оглушение, отталкивание, урон"</item>
+    </string-array>
+    <string-array name="hero_morphling_a3_mechanics">
+        <item>"Переключаемая способность"</item>
+    </string-array>
+    <string-array name="hero_morphling_a4_mechanics">
+        <item>"Переключаемая способность"</item>
+    </string-array>
+    <string-array name="hero_morphling_a5_mechanics">
+        <item>"На выбранную цель"</item>
+    </string-array>
+    <string-array name="talents_morphling">
+        <item>"+15% к сопротивлению магии"</item>
+        <item>"+12 сек. действия Morph"</item>
+        <item>"+250 к дальности Waveform"</item>
+        <item>"+75 к дальности атаки"</item>
+        <item>"–3 сек. перезарядки Adaptive Strike"</item>
+        <item>"+15 к ловкости"</item>
+        <item>"–40% перезарядки Waveform"</item>
+        <item>"+35 к силе"</item>
+    </string-array>
+    <string-array name="hero_naga_siren_a0_mechanics">
+        <item>"Действует пассивно"</item>
+    </string-array>
+    <string-array name="hero_naga_siren_a1_mechanics">
+        <item>"Не требует выбора цели"</item>
+    </string-array>
+    <string-array name="hero_naga_siren_a2_mechanics">
+        <item>"На выбранную цель"</item>
+        <item>"Связанные эффекты: телепортация"</item>
+    </string-array>
+    <string-array name="hero_naga_siren_a3_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_naga_siren_a4_mechanics">
+        <item>"Не требует выбора цели"</item>
+    </string-array>
+    <string-array name="hero_naga_siren_a5_mechanics">
+        <item>"Стягивает пойманных сетью врагов"</item>
+        <item>"При поддержании притягивает к Наге цели под Ensnare"</item>
+    </string-array>
+    <string-array name="talents_naga_siren">
+        <item>"+125 к скорости притягивания у Reel In"</item>
+        <item>"+30% к урону от Rip Tide"</item>
+        <item>"+10% к урону иллюзий от Mirror Image"</item>
+        <item>"+3% к бонусу за нагу от Eelskin"</item>
+        <item>"–25 сек. перезарядки Song of the Siren"</item>
+        <item>"–6 сек. перезарядки Mirror Image"</item>
+        <item>"+1 к числу иллюзий от Mirror Image"</item>
+        <item>"+25 к ловкости"</item>
+    </string-array>
+    <string-array name="hero_phantom_assassin_a0_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Связанные эффекты: невидимость"</item>
+    </string-array>
+    <string-array name="hero_phantom_assassin_a1_mechanics">
+        <item>"На выбранную цель"</item>
+        <item>"Физический урон"</item>
+        <item>"Связанные эффекты: замедление, урон"</item>
+    </string-array>
+    <string-array name="hero_phantom_assassin_a2_mechanics">
+        <item>"На выбранную цель"</item>
+        <item>"Связанные эффекты: телепортация"</item>
+    </string-array>
+    <string-array name="hero_phantom_assassin_a3_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Физический урон"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_phantom_assassin_a4_mechanics">
+        <item>"Действует пассивно"</item>
+    </string-array>
+    <string-array name="hero_phantom_assassin_a5_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="talents_phantom_assassin">
+        <item>"+0,5 сек. действия Phantom Strike"</item>
+        <item>"–2,5 сек. перезарядки Stifling Dagger"</item>
+        <item>"+15% к уклонению от Immaterial"</item>
+        <item>"+20% к урону от атаки у Stifling Dagger"</item>
+        <item>"+200 к дальности применения Phantom Strike"</item>
+        <item>"+60 к скорости атаки от Phantom Strike"</item>
+        <item>"+10% к шансу фокуса у Coup de Grace"</item>
+        <item>"Stifling Dagger по трём целям"</item>
+    </string-array>
+    <string-array name="hero_phantom_lancer_a0_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_phantom_lancer_a1_mechanics">
+        <item>"На выбранную цель"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: замедление, урон"</item>
+    </string-array>
+    <string-array name="hero_phantom_lancer_a2_mechanics">
+        <item>"На выбранную точку"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_phantom_lancer_a3_mechanics">
+        <item>"Переключаемая способность"</item>
+    </string-array>
+    <string-array name="hero_phantom_lancer_a4_mechanics">
+        <item>"Действует пассивно"</item>
+    </string-array>
+    <string-array name="talents_phantom_lancer">
+        <item>"+1 сек. замедления от Spirit Lance"</item>
+        <item>"+125 к дальности применения Doppelganger"</item>
+        <item>"+80 к урону от Spirit Lance"</item>
+        <item>"+4% к шансу срабатывания Juxtapose у иллюзий"</item>
+        <item>"40% урона копьями от Spirit Lance у иллюзий"</item>
+        <item>"–70% урона по иллюзиям от Juxtapose"</item>
+        <item>"–3 сек. перезарядки Doppelganger"</item>
+        <item>"+2 сек. действия Illusory Armaments"</item>
+    </string-array>
+    <string-array name="hero_razor_a0_mechanics">
+        <item>"Действует пассивно"</item>
+    </string-array>
+    <string-array name="hero_razor_a1_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Связанные эффекты: замедление, урон"</item>
+    </string-array>
+    <string-array name="hero_razor_a2_mechanics">
+        <item>"На выбранную цель"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_razor_a3_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: замедление, урон"</item>
+    </string-array>
+    <string-array name="hero_razor_a4_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Физический урон"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="talents_razor">
+        <item>"+0,75 сек. замедления от Plasma Field"</item>
+        <item>"+4 к броне"</item>
+        <item>"+6 к изменению урона в секунду у Static Link"</item>
+        <item>"+12 к силе"</item>
+        <item>"+35% к замедлению и урону от Storm Surge"</item>
+        <item>"–-0,1 сек. интервала разрядов Eye of the Storm"</item>
+        <item>"Вторая волна от Plasma Field через 0,8 сек."</item>
+        <item>"Static Link крадёт скорость атаки"</item>
+    </string-array>
+    <string-array name="hero_riki_a0_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_riki_a1_mechanics">
+        <item>"На выбранную точку"</item>
+    </string-array>
+    <string-array name="hero_riki_a2_mechanics">
+        <item>"На выбранную цель"</item>
+        <item>"Связанные эффекты: замедление, урон"</item>
+    </string-array>
+    <string-array name="hero_riki_a3_mechanics">
+        <item>"На выбранную точку"</item>
+        <item>"Нужно поддерживать"</item>
+        <item>"Физический урон"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_riki_a4_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Связанные эффекты: невидимость"</item>
+    </string-array>
+    <string-array name="talents_riki">
+        <item>"+50 к радиусу Smoke Screen"</item>
+        <item>"+10% к скорости передв. от Cloak and Dagger"</item>
+        <item>"+15% от базового урона атак для Tricks of the Trade"</item>
+        <item>"–3 сек. перезарядки Smoke Screen"</item>
+        <item>"+0,3 к урону за ед. ловкости у Backstab"</item>
+        <item>"–1 сек. перезарядки Blink Strike"</item>
+        <item>"–4 сек. перезарядки Tricks of the Trade"</item>
+        <item>"+500 к дальности применения Blink Strike"</item>
+    </string-array>
+    <string-array name="hero_nevermore_a0_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_nevermore_a1_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_nevermore_a2_mechanics">
+        <item>"Не требует выбора цели"</item>
+    </string-array>
+    <string-array name="hero_nevermore_a3_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Связанные эффекты: сопротивление магии"</item>
+    </string-array>
+    <string-array name="hero_nevermore_a4_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: замедление, урон"</item>
+    </string-array>
+    <string-array name="talents_nevermore">
+        <item>"+30 к доп. урону за попадание у Shadowraze"</item>
+        <item>"+2 к числу душ за героя у Feast of Souls"</item>
+        <item>"+1/2% к снижению брони/сопротивления от Presence of the Dark Lord"</item>
+        <item>"Feast of Souls восстанавливает 25 здоровья за душу"</item>
+        <item>"+5 к максимуму душ у Necromastery"</item>
+        <item>"+0,5 сек. страха и замедления от Requiem of Souls"</item>
+        <item>"Feast of Souls ускоряет заклинания на 30%"</item>
+        <item>"Shadowraze наносит урон от атак"</item>
+    </string-array>
+    <string-array name="hero_slark_a0_mechanics">
+        <item>"Действует пассивно"</item>
+    </string-array>
+    <string-array name="hero_slark_a1_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_slark_a2_mechanics">
+        <item>"Не требует выбора цели"</item>
+    </string-array>
+    <string-array name="hero_slark_a3_mechanics">
+        <item>"На выбранную цель"</item>
+    </string-array>
+    <string-array name="hero_slark_a4_mechanics">
+        <item>"На выбранную точку"</item>
+    </string-array>
+    <string-array name="hero_slark_a5_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Связанные эффекты: невидимость, урон"</item>
+    </string-array>
+    <string-array name="talents_slark">
+        <item>"–0,75 сек. перезарядки Dark Pact"</item>
+        <item>"+0,5 сек. действия Pounce"</item>
+        <item>"+70 к урону от Dark Pact"</item>
+        <item>"+30 здоровья в секунду от Shadow Dance"</item>
+        <item>"+20 сек. действия Essence Shift"</item>
+        <item>"Shadow Dance даёт +100 к скорости атаки"</item>
+        <item>"+1,25 сек. действия Shadow Dance"</item>
+        <item>"+1 к краже ловкости за эффект Essence Shift"</item>
+    </string-array>
+    <string-array name="hero_sniper_a0_mechanics">
+        <item>"Врождённая пассивная способность. Бонус к урону обычной атаки растёт вместе с расстоянием до цели"</item>
+    </string-array>
+    <string-array name="hero_sniper_a1_mechanics">
+        <item>"Тратит один заряд и с задержкой накрывает выбранную область. Урон срабатывает 11 раз: при появлении зоны и затем раз в секунду. Зона раскрывает туман войны, но не повреждает строения"</item>
+    </string-array>
+    <string-array name="hero_sniper_a2_mechanics">
+        <item>"При срабатывании атака наносит дополнительный физический урон и на короткое время замедляет передвижение и атаку цели. Чем ближе враг к Снайперу, тем сильнее отталкивание"</item>
+    </string-array>
+    <string-array name="hero_sniper_a3_mechanics">
+        <item>"Пассивный бонус к дальности действует постоянно. При активации Снайпер стреляет ещё дальше, получает дополнительный обзор и 100% шанс Headshot. Взамен он передвигается на 65% медленнее и видит только в секторе перед собой"</item>
+    </string-array>
+    <string-array name="hero_sniper_a4_mechanics">
+        <item>"После прицеливания Снайпер выпускает снаряд, который наносит базовый магический урон и полный урон обычной атаки. Эффекты предметов на этой атаке усиливаются. Убийство вражеского героя сбрасывает перезарядку. Если цель становится невидимой после выстрела, это не сбивает снаряд"</item>
+    </string-array>
+    <string-array name="hero_sniper_a5_mechanics">
+        <item>"Aghanim’s Shard открывает отдельную способность. Снайпер бросает гранату в выбранную область и отскакивает в противоположную сторону. Враги в зоне взрыва получают магический урон, отлетают от центра, замедляются и временно не могут атаковать"</item>
+    </string-array>
+    <string-array name="talents_sniper">
+        <item>"+50 к пассивной дальности атаки от Take Aim"</item>
+        <item>"+30 к урону от Headshot"</item>
+        <item>"Take Aim даёт +45 к скорости атаки"</item>
+        <item>"+150 к урону от Assassinate"</item>
+        <item>"+2 сек. действия Take Aim"</item>
+        <item>"+30% к урону от Shrapnel"</item>
+        <item>"–30 сек. восстановления заряда Shrapnel"</item>
+        <item>"+50 к макс. дальности отталкивания у Headshot"</item>
+    </string-array>
+    <string-array name="hero_spectre_a0_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Чистый урон"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_spectre_a1_mechanics">
+        <item>"На выбранную цель или точку"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: замедление, урон"</item>
+    </string-array>
+    <string-array name="hero_spectre_a2_mechanics">
+        <item>"На выбранную цель"</item>
+        <item>"Связанные эффекты: телепортация"</item>
+    </string-array>
+    <string-array name="hero_spectre_a3_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_spectre_a4_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Связанные эффекты: телепортация, урон"</item>
+    </string-array>
+    <string-array name="talents_spectre">
+        <item>"–3 сек. перезарядки Spectral Dagger"</item>
+        <item>"+10 к урону от Desolate"</item>
+        <item>"+0,75 сек. действия Shadow Step"</item>
+        <item>"+80 к урону от Spectral Dagger"</item>
+        <item>"+300 к здоровью"</item>
+        <item>"+12% к изменению скорости от Spectral Dagger"</item>
+        <item>"+12% к урону всех иллюзий героя"</item>
+        <item>"+4% к отражаемому урону у Dispersion"</item>
+    </string-array>
+    <string-array name="hero_templar_assassin_a0_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_templar_assassin_a1_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_templar_assassin_a2_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Связанные эффекты: невидимость, урон"</item>
+    </string-array>
+    <string-array name="hero_templar_assassin_a3_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Чистый урон"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_templar_assassin_a4_mechanics">
+        <item>"На выбранную точку"</item>
+        <item>"Нужно поддерживать"</item>
+        <item>"Связанные эффекты: телепортация, невидимость, урон"</item>
+    </string-array>
+    <string-array name="hero_templar_assassin_a5_mechanics">
+        <item>"На выбранную точку"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: замедление, невидимость, урон"</item>
+    </string-array>
+    <string-array name="talents_templar_assassin">
+        <item>"+1,5 сек. снижения брони от Meld"</item>
+        <item>"+15% к замедлению от Psionic Trap"</item>
+        <item>"+225 к дальности атаки от Meld"</item>
+        <item>"+3 к максимуму ловушек от Psionic Trap"</item>
+        <item>"Refraction развеивает отрицательные эффекты"</item>
+        <item>"+4 к снижению брони от Meld"</item>
+        <item>"0,8 сек. оглушения от атаки из Meld"</item>
+        <item>"+4 к числу эффектов Refraction"</item>
+    </string-array>
+    <string-array name="hero_terrorblade_a0_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_terrorblade_a1_mechanics">
+        <item>"На выбранную точку"</item>
+        <item>"Связанные эффекты: замедление"</item>
+    </string-array>
+    <string-array name="hero_terrorblade_a2_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_terrorblade_a3_mechanics">
+        <item>"Не требует выбора цели"</item>
+    </string-array>
+    <string-array name="hero_terrorblade_a4_mechanics">
+        <item>"Не требует выбора цели"</item>
+    </string-array>
+    <string-array name="hero_terrorblade_a5_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_terrorblade_a6_mechanics">
+        <item>"На выбранную цель"</item>
+    </string-array>
+    <string-array name="talents_terrorblade">
+        <item>"+1 сек. действия Reflection"</item>
+        <item>"–2 сек. перезарядки Conjure Image"</item>
+        <item>"–10 сек. перезарядки Metamorphosis"</item>
+        <item>"–25% мин. здоровья после обмена у Sunder"</item>
+        <item>"+10 ко всем атрибутам"</item>
+        <item>"+8 сек. жизни иллюзии от Conjure Image"</item>
+        <item>"–30 сек. перезарядки Sunder"</item>
+        <item>"+30 сек. действия Metamorphosis"</item>
+    </string-array>
+    <string-array name="hero_troll_warlord_a0_mechanics">
+        <item>"Переключаемая способность"</item>
+    </string-array>
+    <string-array name="hero_troll_warlord_a1_mechanics">
+        <item>"На выбранную цель или точку"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: замедление, урон"</item>
+    </string-array>
+    <string-array name="hero_troll_warlord_a2_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_troll_warlord_a3_mechanics">
+        <item>"Действует пассивно"</item>
+    </string-array>
+    <string-array name="hero_troll_warlord_a4_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Физический урон"</item>
+        <item>"Связанные эффекты: замедление, урон"</item>
+    </string-array>
+    <string-array name="hero_troll_warlord_a5_mechanics">
+        <item>"Особая способность"</item>
+        <item>"Связанные эффекты: замедление"</item>
+    </string-array>
+    <string-array name="talents_troll_warlord">
+        <item>"+2,5 сек. к длительности эффекта у Whirling Axes"</item>
+        <item>"+20 к скорости передв. от Berserker\'s Rage"</item>
+        <item>"+4 к скорости атаки за эффект от Fervor"</item>
+        <item>"+1 сек. действия Battle Trance"</item>
+        <item>"Скорость атаки от Battle Trance даётся союзникам"</item>
+        <item>"+160 к урону от Whirling Axes"</item>
+        <item>"Whirling Axes сквозь невоспр. к магии"</item>
+        <item>"Battle Trance применяет сильное развеивание"</item>
+    </string-array>
+    <string-array name="hero_ursa_a0_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_ursa_a1_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: замедление, урон"</item>
+    </string-array>
+    <string-array name="hero_ursa_a2_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Связанные эффекты: замедление"</item>
+    </string-array>
+    <string-array name="hero_ursa_a3_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Физический урон"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_ursa_a4_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="talents_ursa">
+        <item>"+9 сек. действия Fury Swipes"</item>
+        <item>"+1,75 маны в секунду"</item>
+        <item>"+0,5% к урону от здоровья у Maul"</item>
+        <item>"+25% к сопротивлению эффектам от Enrage"</item>
+        <item>"+300 к радиусу Earthshock"</item>
+        <item>"+6 к урону за эффект Fury Swipes"</item>
+        <item>"Перезарядка Earthshock заменяется 2 зарядами"</item>
+        <item>"+3 к числу атак от Overpower"</item>
+    </string-array>
+    <string-array name="hero_vengefulspirit_a0_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_vengefulspirit_a1_mechanics">
+        <item>"На выбранную цель"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: оглушение, урон"</item>
+    </string-array>
+    <string-array name="hero_vengefulspirit_a2_mechanics">
+        <item>"На выбранную точку"</item>
+        <item>"Магический урон"</item>
+    </string-array>
+    <string-array name="hero_vengefulspirit_a3_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_vengefulspirit_a4_mechanics">
+        <item>"На выбранную цель"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="talents_vengefulspirit">
+        <item>"+150 к урону врагам от Nether Swap"</item>
+        <item>"+100 к дальности применения Magic Missile"</item>
+        <item>"+-3 к снижению брони от Wave of Terror"</item>
+        <item>"+0,3 сек. оглушения от Magic Missile"</item>
+        <item>"Wave Of Terror крадёт 25% сниженных урона и брони"</item>
+        <item>"–2 сек. перезарядки Magic Missile"</item>
+        <item>"+16% к базовому урону от Vengeance Aura"</item>
+        <item>"–18 сек. перезарядки Nether Swap"</item>
+    </string-array>
+    <string-array name="hero_viper_a0_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Физический урон"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_viper_a1_mechanics">
+        <item>"На выбранную цель"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: сопротивление магии, урон"</item>
+    </string-array>
+    <string-array name="hero_viper_a2_mechanics">
+        <item>"На выбранную точку"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_viper_a3_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: замедление, урон"</item>
+    </string-array>
+    <string-array name="hero_viper_a4_mechanics">
+        <item>"На выбранную точку"</item>
+    </string-array>
+    <string-array name="hero_viper_a5_mechanics">
+        <item>"На выбранную цель"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: замедление, урон"</item>
+    </string-array>
+    <string-array name="talents_viper">
+        <item>"+1 сек. действия Viper Strike"</item>
+        <item>"+15 к урону в секунду от Corrosive Skin"</item>
+        <item>"+20/50 к мин./макс. урону в секунду от Nethertoxin"</item>
+        <item>"+15% к урону и замедлению от Poison Attack"</item>
+        <item>"+70 к урону в секунду от Viper Strike"</item>
+        <item>"+0,35 к урону за процент здоровья у Predator"</item>
+        <item>"+25 к радиусу Nethertoxin каждые 0,5 сек. действия"</item>
+        <item>"–50% перезарядки и расхода маны у Viper Strike"</item>
+    </string-array>
+    <string-array name="hero_weaver_a0_mechanics">
+        <item>"Действует пассивно"</item>
+        <item>"Связанные эффекты: замедление, урон"</item>
+    </string-array>
+    <string-array name="hero_weaver_a1_mechanics">
+        <item>"На выбранную точку"</item>
+        <item>"Физический урон"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_weaver_a2_mechanics">
+        <item>"Не требует выбора цели"</item>
+        <item>"Магический урон"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_weaver_a3_mechanics">
+        <item>"На выбранную цель"</item>
+        <item>"Связанные эффекты: урон"</item>
+    </string-array>
+    <string-array name="hero_weaver_a4_mechanics">
+        <item>"На выбранную цель"</item>
+    </string-array>
+    <string-array name="hero_weaver_a5_mechanics">
+        <item>"Не требует выбора цели"</item>
+    </string-array>
+    <string-array name="talents_weaver">
+        <item>"+50 к скорости передвижения от Shukuchi"</item>
+        <item>"+5% к доп. урону за нить у Threads of Fate"</item>
+        <item>"+90 к урону от Shukuchi"</item>
+        <item>"+1 к сегментам здоровья у жуков от The Swarm"</item>
+        <item>"+60 к дополнительному урону от Geminate Attack"</item>
+        <item>"+0,5 к снижению брони за атаку у The Swarm"</item>
+        <item>"–3 сек. перезарядки Shukuchi"</item>
+        <item>"+1 к числу атак от Geminate Attack"</item>
+    </string-array>
+</resources>

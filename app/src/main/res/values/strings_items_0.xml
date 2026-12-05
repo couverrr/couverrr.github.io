@@ -1,0 +1,514 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="item_blood_grenade_l0" formatted="false">"Дальность применения"</string>
+    <string name="item_blood_grenade_v0" formatted="false">"900"</string>
+    <string name="item_blood_grenade_l1" formatted="false">"Здоровье"</string>
+    <string name="item_blood_grenade_v1" formatted="false">"50"</string>
+    <string name="item_blood_grenade_l2" formatted="false">"Радиус"</string>
+    <string name="item_blood_grenade_v2" formatted="false">"300"</string>
+    <string name="item_blood_grenade_name" formatted="false">"Blood Grenade"</string>
+    <string name="item_blood_grenade_category" formatted="false">"Расходники"</string>
+    <string name="item_blood_grenade_ru_e0_name" formatted="false">"Throw Grenade"</string>
+    <string name="item_blood_grenade_ru_e0_desc" formatted="false">"Бросает в указанную точку гранату, которая взрывается и наносит 50 урона врагам в радиусе 50. Также в течение 5 сек. после взрыва враги получают 15 урона с интервалом в 1 сек. и передвигаются на -15% медленнее."</string>
+    <string name="item_blood_grenade_en_e0_name" formatted="false">"Throw Grenade"</string>
+    <string name="item_blood_grenade_en_e0_desc" formatted="false">"Бросает в указанную точку гранату, которая взрывается и наносит 50 урона врагам в радиусе 50. Также в течение 5 сек. после взрыва враги получают 15 урона с интервалом в 1 сек. и передвигаются на -15% медленнее."</string>
+    <string name="item_blood_grenade_description" formatted="false">"И охотник, и его жертва обязаны расплатиться кровью."</string>
+    <string name="item_bottle_l0" formatted="false">"Дальность применения"</string>
+    <string name="item_bottle_v0" formatted="false">"350"</string>
+    <string name="item_bottle_l1" formatted="false">"Максимум зарядов"</string>
+    <string name="item_bottle_v1" formatted="false">"3"</string>
+    <string name="item_bottle_l2" formatted="false">"Восстановление маны"</string>
+    <string name="item_bottle_v2" formatted="false">"60"</string>
+    <string name="item_bottle_name" formatted="false">"Bottle"</string>
+    <string name="item_bottle_category" formatted="false">"Расходники"</string>
+    <string name="item_bottle_ru_e0_name" formatted="false">"Regenerate"</string>
+    <string name="item_bottle_ru_e0_desc" formatted="false">"Тратит один заряд, чтобы постепенно восстановить цели 110 здоровья и 60 маны за 2,7 сек. Восстановление прекращается, если получить урон от вражеского героя или Рошана.\nЗаряды можно восполнить возле союзного фонтана.\nМожно применить на союзного героя, зажав клавишу Ctrl."</string>
+    <string name="item_bottle_ru_e1_name" formatted="false">"Store Rune"</string>
+    <string name="item_bottle_ru_e1_desc" formatted="false">"В бутыль можно поместить одну руну, чтобы воспользоваться ей позже. Помещённая в бутыль руна активируется сама спустя 90 секунд.\nРуны полностью наполняют бутыль."</string>
+    <string name="item_bottle_en_e0_name" formatted="false">"Regenerate"</string>
+    <string name="item_bottle_en_e0_desc" formatted="false">"Тратит один заряд, чтобы постепенно восстановить цели 110 здоровья и 60 маны за 2,7 сек. Восстановление прекращается, если получить урон от вражеского героя или Рошана.\nЗаряды можно восполнить возле союзного фонтана.\nМожно применить на союзного героя, зажав клавишу Ctrl."</string>
+    <string name="item_bottle_en_e1_name" formatted="false">"Store Rune"</string>
+    <string name="item_bottle_en_e1_desc" formatted="false">"В бутыль можно поместить одну руну, чтобы воспользоваться ей позже. Помещённая в бутыль руна активируется сама спустя 90 секунд.\nРуны полностью наполняют бутыль."</string>
+    <string name="item_bottle_description" formatted="false">"Старая бутыль, пережившая много веков. Любое её содержимое становится зачарованным."</string>
+    <string name="item_clarity_l0" formatted="false">"Дальность применения"</string>
+    <string name="item_clarity_v0" formatted="false">"250"</string>
+    <string name="item_clarity_l1" formatted="false">"Регенерация маны"</string>
+    <string name="item_clarity_v1" formatted="false">"6"</string>
+    <string name="item_clarity_name" formatted="false">"Clarity"</string>
+    <string name="item_clarity_category" formatted="false">"Расходники"</string>
+    <string name="item_clarity_ru_e0_name" formatted="false">"Replenish"</string>
+    <string name="item_clarity_ru_e0_desc" formatted="false">"Увеличивает восстановление маны выбранного существа на 6. Действует 25 сек.\nВосстановление прекращается, если получить урон от вражеского героя или Рошана."</string>
+    <string name="item_clarity_en_e0_name" formatted="false">"Replenish"</string>
+    <string name="item_clarity_en_e0_desc" formatted="false">"Увеличивает восстановление маны выбранного существа на 6. Действует 25 сек.\nВосстановление прекращается, если получить урон от вражеского героя или Рошана."</string>
+    <string name="item_clarity_description" formatted="false">"Чистая вода, повышающая способность к медитации."</string>
+    <string name="item_dust_l0" formatted="false">"Дальность применения"</string>
+    <string name="item_dust_v0" formatted="false">"1050"</string>
+    <string name="item_dust_l1" formatted="false">"Урон способности"</string>
+    <string name="item_dust_v1" formatted="false">"25"</string>
+    <string name="item_dust_l2" formatted="false">"Длительность (сек.)"</string>
+    <string name="item_dust_v2" formatted="false">"12"</string>
+    <string name="item_dust_l3" formatted="false">"Радиус"</string>
+    <string name="item_dust_v3" formatted="false">"1050"</string>
+    <string name="item_dust_name" formatted="false">"Dust of Appearance"</string>
+    <string name="item_dust_category" formatted="false">"Расходники"</string>
+    <string name="item_dust_ru_e0_name" formatted="false">"Reveal"</string>
+    <string name="item_dust_ru_e0_desc" formatted="false">"На 12 сек. создаёт вокруг точки применения область радиусом 1050, которая раскрывает невидимых героев и замедляет их на -20%. Наносит 25 урона невидимым существам, раскрытым применением этого предмета.\nЭффект остаётся на врагах в течение 8 сек. после того, как они покинули область действия."</string>
+    <string name="item_dust_en_e0_name" formatted="false">"Reveal"</string>
+    <string name="item_dust_en_e0_desc" formatted="false">"На 12 сек. создаёт вокруг точки применения область радиусом 1050, которая раскрывает невидимых героев и замедляет их на -20%. Наносит 25 урона невидимым существам, раскрытым применением этого предмета.\nЭффект остаётся на врагах в течение 8 сек. после того, как они покинули область действия."</string>
+    <string name="item_dust_description" formatted="false">"Как ни прячься, а своей плоти не скрыть."</string>
+    <string name="item_enchanted_mango_l0" formatted="false">"Дальность применения"</string>
+    <string name="item_enchanted_mango_v0" formatted="false">"400"</string>
+    <string name="item_enchanted_mango_name" formatted="false">"Enchanted Mango"</string>
+    <string name="item_enchanted_mango_category" formatted="false">"Расходники"</string>
+    <string name="item_enchanted_mango_ru_e0_name" formatted="false">"Eat Mango"</string>
+    <string name="item_enchanted_mango_ru_e0_desc" formatted="false">"Мгновенно восстанавливает 100 маны."</string>
+    <string name="item_enchanted_mango_en_e0_name" formatted="false">"Eat Mango"</string>
+    <string name="item_enchanted_mango_en_e0_desc" formatted="false">"Мгновенно восстанавливает 100 маны."</string>
+    <string name="item_enchanted_mango_description" formatted="false">"Любимый амфибиями горько-сладкий плод с острова Джиди."</string>
+    <string name="item_faerie_fire_l0" formatted="false">"Урон"</string>
+    <string name="item_faerie_fire_v0" formatted="false">"2"</string>
+    <string name="item_faerie_fire_l1" formatted="false">"Восстановление здоровья"</string>
+    <string name="item_faerie_fire_v1" formatted="false">"85"</string>
+    <string name="item_faerie_fire_name" formatted="false">"Faerie Fire"</string>
+    <string name="item_faerie_fire_category" formatted="false">"Расходники"</string>
+    <string name="item_faerie_fire_ru_e0_name" formatted="false">"Imbue"</string>
+    <string name="item_faerie_fire_ru_e0_desc" formatted="false">"Мгновенно восстанавливает 85 здоровья."</string>
+    <string name="item_faerie_fire_en_e0_name" formatted="false">"Imbue"</string>
+    <string name="item_faerie_fire_en_e0_desc" formatted="false">"Мгновенно восстанавливает 85 здоровья."</string>
+    <string name="item_faerie_fire_description" formatted="false">"Призрачное пламя с незатухающих останков Древа доброты горит в любом мире."</string>
+    <string name="item_flask_l0" formatted="false">"Дальность применения"</string>
+    <string name="item_flask_v0" formatted="false">"250"</string>
+    <string name="item_flask_l1" formatted="false">"Регенерация здоровья"</string>
+    <string name="item_flask_v1" formatted="false">"30"</string>
+    <string name="item_flask_name" formatted="false">"Healing Salve"</string>
+    <string name="item_flask_category" formatted="false">"Расходники"</string>
+    <string name="item_flask_ru_e0_name" formatted="false">"Salve"</string>
+    <string name="item_flask_ru_e0_desc" formatted="false">"Увеличивает восстановление здоровья выбранного существа на 30. Действует 13 сек.\nВосстановление прекращается, если получить урон от вражеского героя или Рошана.\nВосстановление вдвое меньше при применении на союзника."</string>
+    <string name="item_flask_en_e0_name" formatted="false">"Salve"</string>
+    <string name="item_flask_en_e0_desc" formatted="false">"Увеличивает восстановление здоровья выбранного существа на 30. Действует 13 сек.\nВосстановление прекращается, если получить урон от вражеского героя или Рошана.\nВосстановление вдвое меньше при применении на союзника."</string>
+    <string name="item_flask_description" formatted="false">"Магическая мазь, которая может быстро исцелить даже самые глубокие раны."</string>
+    <string name="item_ward_observer_l0" formatted="false">"Дальность применения"</string>
+    <string name="item_ward_observer_v0" formatted="false">"500"</string>
+    <string name="item_ward_observer_name" formatted="false">"Observer Ward"</string>
+    <string name="item_ward_observer_category" formatted="false">"Расходники"</string>
+    <string name="item_ward_observer_ru_e0_name" formatted="false">"Plant"</string>
+    <string name="item_ward_observer_ru_e0_desc" formatted="false">"Устанавливает невидимый тотем наблюдения, который даёт наземный обзор в радиусе 1600. Действует 6 мин.\nМожно передать один вард союзному герою, зажав клавишу Ctrl."</string>
+    <string name="item_ward_observer_en_e0_name" formatted="false">"Plant"</string>
+    <string name="item_ward_observer_en_e0_desc" formatted="false">"Устанавливает невидимый тотем наблюдения, который даёт наземный обзор в радиусе 1600. Действует 6 мин.\nМожно передать один вард союзному герою, зажав клавишу Ctrl."</string>
+    <string name="item_ward_observer_description" formatted="false">"Вид полуразумного растения, который часто разводят начинающие волшебники."</string>
+    <string name="item_ward_sentry_l0" formatted="false">"Дальность применения"</string>
+    <string name="item_ward_sentry_v0" formatted="false">"500"</string>
+    <string name="item_ward_sentry_name" formatted="false">"Sentry Ward"</string>
+    <string name="item_ward_sentry_category" formatted="false">"Расходники"</string>
+    <string name="item_ward_sentry_ru_e0_name" formatted="false">"Plant"</string>
+    <string name="item_ward_sentry_ru_e0_desc" formatted="false">"Устанавливает невидимый тотем всевидения, раскрывающий невидимость вражеских существ и вардов в радиусе 1050, если они в зоне вашей видимости.\nДействует 7 мин.\nНе даёт наземный обзор.\nМожно передать один вард союзному герою, зажав клавишу Ctrl."</string>
+    <string name="item_ward_sentry_en_e0_name" formatted="false">"Plant"</string>
+    <string name="item_ward_sentry_en_e0_desc" formatted="false">"Устанавливает невидимый тотем всевидения, раскрывающий невидимость вражеских существ и вардов в радиусе 1050, если они в зоне вашей видимости.\nДействует 7 мин.\nНе даёт наземный обзор.\nМожно передать один вард союзному герою, зажав клавишу Ctrl."</string>
+    <string name="item_ward_sentry_description" formatted="false">"Вид растения, который когда-то выращивался в саду трусливого короля."</string>
+    <string name="item_smoke_of_deceit_l0" formatted="false">"Дальность применения"</string>
+    <string name="item_smoke_of_deceit_v0" formatted="false">"1200"</string>
+    <string name="item_smoke_of_deceit_l1" formatted="false">"Скорость передвижения"</string>
+    <string name="item_smoke_of_deceit_v1" formatted="false">"25"</string>
+    <string name="item_smoke_of_deceit_l2" formatted="false">"Длительность (сек.)"</string>
+    <string name="item_smoke_of_deceit_v2" formatted="false">"50"</string>
+    <string name="item_smoke_of_deceit_name" formatted="false">"Smoke of Deceit"</string>
+    <string name="item_smoke_of_deceit_category" formatted="false">"Расходники"</string>
+    <string name="item_smoke_of_deceit_ru_e0_name" formatted="false">"Disguise"</string>
+    <string name="item_smoke_of_deceit_ru_e0_desc" formatted="false">"Все подконтрольные игрокам существа и герои в радиусе 1200 на 50 секунд становятся невидимыми, а скорость их передвижения увеличивается на 25%.\nЕсли применивший этот предмет герой всё ещё находится под его эффектом, он также будет накладываться на союзников, оказавшихся в радиусе 300. Эффект от каждого применения срабатывает только один раз.\nЕсли совершить атаку или приблизиться к вражескому герою или башне на расстояние в 1025, то невидимость снимается.\nЭффекты, раскрывающие невидимых существ, не действуют.\nПредмет можно использовать прямо из ранца, а также перемещать в инвентарь и обратно без перезарядки."</string>
+    <string name="item_smoke_of_deceit_en_e0_name" formatted="false">"Disguise"</string>
+    <string name="item_smoke_of_deceit_en_e0_desc" formatted="false">"Все подконтрольные игрокам существа и герои в радиусе 1200 на 50 секунд становятся невидимыми, а скорость их передвижения увеличивается на 25%.\nЕсли применивший этот предмет герой всё ещё находится под его эффектом, он также будет накладываться на союзников, оказавшихся в радиусе 300. Эффект от каждого применения срабатывает только один раз.\nЕсли совершить атаку или приблизиться к вражескому герою или башне на расстояние в 1025, то невидимость снимается.\nЭффекты, раскрывающие невидимых существ, не действуют.\nПредмет можно использовать прямо из ранца, а также перемещать в инвентарь и обратно без перезарядки."</string>
+    <string name="item_smoke_of_deceit_description" formatted="false">"Единственный достойный вклад волшебника-шарлатана Мирддина в колдовское искусство."</string>
+    <string name="item_tango_l0" formatted="false">"Дальность применения"</string>
+    <string name="item_tango_v0" formatted="false">"165"</string>
+    <string name="item_tango_l1" formatted="false">"Регенерация здоровья"</string>
+    <string name="item_tango_v1" formatted="false">"7"</string>
+    <string name="item_tango_name" formatted="false">"Tango"</string>
+    <string name="item_tango_category" formatted="false">"Расходники"</string>
+    <string name="item_tango_ru_e0_name" formatted="false">"Devour"</string>
+    <string name="item_tango_ru_e0_desc" formatted="false">"Съедает дерево, увеличивая восстановление здоровья на 7. Действует 16 сек. Если съесть деревце от Iron Branch, длительность эффекта удвоится.\nИзначально имеет 3 заряда. Можно применить на союзного героя, чтобы дать ему один Tango.\nДальность применения: 165"</string>
+    <string name="item_tango_en_e0_name" formatted="false">"Devour"</string>
+    <string name="item_tango_en_e0_desc" formatted="false">"Съедает дерево, увеличивая восстановление здоровья на 7. Действует 16 сек. Если съесть деревце от Iron Branch, длительность эффекта удвоится.\nИзначально имеет 3 заряда. Можно применить на союзного героя, чтобы дать ему один Tango.\nДальность применения: 165"</string>
+    <string name="item_tango_description" formatted="false">"Натуральная пища для выживания на поле боя."</string>
+    <string name="item_tpscroll_name" formatted="false">"Town Portal Scroll"</string>
+    <string name="item_tpscroll_category" formatted="false">"Расходники"</string>
+    <string name="item_tpscroll_ru_e0_name" formatted="false">"Teleport"</string>
+    <string name="item_tpscroll_ru_e0_desc" formatted="false">"После 3 сек. произнесения заклинания, телепортирует героя к выбранной союзной постройке.\nПри двойном нажатии телепортирует к фонтану своей команды."</string>
+    <string name="item_tpscroll_en_e0_name" formatted="false">"Teleport"</string>
+    <string name="item_tpscroll_en_e0_desc" formatted="false">"После 3 сек. произнесения заклинания, телепортирует героя к выбранной союзной постройке.\nПри двойном нажатии телепортирует к фонтану своей команды."</string>
+    <string name="item_tpscroll_description" formatted="false">"То, что нужно истинному герою."</string>
+    <string name="item_boots_of_elves_l0" formatted="false">"Ловкость"</string>
+    <string name="item_boots_of_elves_v0" formatted="false">"6"</string>
+    <string name="item_boots_of_elves_name" formatted="false">"Band of Elvenskin"</string>
+    <string name="item_boots_of_elves_category" formatted="false">"Атрибуты"</string>
+    <string name="item_boots_of_elves_description" formatted="false">"Эту эластичную ткань часто используют, так как она легка и не сковывает движения."</string>
+    <string name="item_belt_of_strength_l0" formatted="false">"Сила"</string>
+    <string name="item_belt_of_strength_v0" formatted="false">"6"</string>
+    <string name="item_belt_of_strength_name" formatted="false">"Belt of Strength"</string>
+    <string name="item_belt_of_strength_category" formatted="false">"Атрибуты"</string>
+    <string name="item_belt_of_strength_description" formatted="false">"Ценный аксессуар, повышающий живучесть."</string>
+    <string name="item_blade_of_alacrity_l0" formatted="false">"Ловкость"</string>
+    <string name="item_blade_of_alacrity_v0" formatted="false">"10"</string>
+    <string name="item_blade_of_alacrity_name" formatted="false">"Blade of Alacrity"</string>
+    <string name="item_blade_of_alacrity_category" formatted="false">"Атрибуты"</string>
+    <string name="item_blade_of_alacrity_description" formatted="false">"Длинный клинок, насыщенный магией времени."</string>
+    <string name="item_circlet_l0" formatted="false">"Ко всем атрибутам"</string>
+    <string name="item_circlet_v0" formatted="false">"2"</string>
+    <string name="item_circlet_name" formatted="false">"Circlet"</string>
+    <string name="item_circlet_category" formatted="false">"Атрибуты"</string>
+    <string name="item_circlet_description" formatted="false">"Элегантная тиара, предназначенная для человеческих принцесс."</string>
+    <string name="item_crown_l0" formatted="false">"Ко всем атрибутам"</string>
+    <string name="item_crown_v0" formatted="false">"4"</string>
+    <string name="item_crown_name" formatted="false">"Crown"</string>
+    <string name="item_crown_category" formatted="false">"Атрибуты"</string>
+    <string name="item_crown_description" formatted="false">"Величественная корона, созданная для того, чтобы порядочный, но бесталанный наследник мог отбиваться от захватчиков и править твёрдой рукой."</string>
+    <string name="item_diadem_l0" formatted="false">"Ко всем атрибутам"</string>
+    <string name="item_diadem_v0" formatted="false">"6"</string>
+    <string name="item_diadem_name" formatted="false">"Diadem"</string>
+    <string name="item_diadem_category" formatted="false">"Атрибуты"</string>
+    <string name="item_diadem_description" formatted="false">"Корона, которую невозможно снять."</string>
+    <string name="item_gauntlets_l0" formatted="false">"Сила"</string>
+    <string name="item_gauntlets_v0" formatted="false">"3"</string>
+    <string name="item_gauntlets_name" formatted="false">"Gauntlets of Strength"</string>
+    <string name="item_gauntlets_category" formatted="false">"Атрибуты"</string>
+    <string name="item_gauntlets_description" formatted="false">"Укреплённые кожаные перчатки, которые дают грубую силу."</string>
+    <string name="item_branches_l0" formatted="false">"Дальность применения"</string>
+    <string name="item_branches_v0" formatted="false">"400"</string>
+    <string name="item_branches_l1" formatted="false">"Ко всем атрибутам"</string>
+    <string name="item_branches_v1" formatted="false">"1"</string>
+    <string name="item_branches_name" formatted="false">"Iron Branch"</string>
+    <string name="item_branches_category" formatted="false">"Атрибуты"</string>
+    <string name="item_branches_ru_e0_name" formatted="false">"Plant Tree"</string>
+    <string name="item_branches_ru_e0_desc" formatted="false">"Сажает в указанное место маленькое счастливое деревце, которое исчезнет через 20 секунд."</string>
+    <string name="item_branches_en_e0_name" formatted="false">"Plant Tree"</string>
+    <string name="item_branches_en_e0_desc" formatted="false">"Сажает в указанное место маленькое счастливое деревце, которое исчезнет через 20 секунд."</string>
+    <string name="item_branches_description" formatted="false">"Обычная, казалось бы, веточка дарует владельцу стойкость железного дерева, с которого она срублена."</string>
+    <string name="item_mantle_l0" formatted="false">"Интеллект"</string>
+    <string name="item_mantle_v0" formatted="false">"3"</string>
+    <string name="item_mantle_name" formatted="false">"Mantle of Intelligence"</string>
+    <string name="item_mantle_category" formatted="false">"Атрибуты"</string>
+    <string name="item_mantle_description" formatted="false">"Прекрасная сапфировая мантия, которую королевы носили из поколения в поколение."</string>
+    <string name="item_ogre_axe_l0" formatted="false">"Сила"</string>
+    <string name="item_ogre_axe_v0" formatted="false">"10"</string>
+    <string name="item_ogre_axe_name" formatted="false">"Ogre Axe"</string>
+    <string name="item_ogre_axe_category" formatted="false">"Атрибуты"</string>
+    <string name="item_ogre_axe_description" formatted="false">"Сила приходит, если просто подержать его в руках."</string>
+    <string name="item_robe_l0" formatted="false">"Интеллект"</string>
+    <string name="item_robe_v0" formatted="false">"6"</string>
+    <string name="item_robe_name" formatted="false">"Robe of the Magi"</string>
+    <string name="item_robe_category" formatted="false">"Атрибуты"</string>
+    <string name="item_robe_description" formatted="false">"Эта роба пятнает душу владельца, но в обмен дарует мудрость."</string>
+    <string name="item_slippers_l0" formatted="false">"Ловкость"</string>
+    <string name="item_slippers_v0" formatted="false">"3"</string>
+    <string name="item_slippers_name" formatted="false">"Slippers of Agility"</string>
+    <string name="item_slippers_category" formatted="false">"Атрибуты"</string>
+    <string name="item_slippers_description" formatted="false">"Лёгкие ботинки, сделанные из кожи паука, обостряют ваше чутьё."</string>
+    <string name="item_staff_of_wizardry_l0" formatted="false">"Интеллект"</string>
+    <string name="item_staff_of_wizardry_v0" formatted="false">"10"</string>
+    <string name="item_staff_of_wizardry_name" formatted="false">"Staff of Wizardry"</string>
+    <string name="item_staff_of_wizardry_category" formatted="false">"Атрибуты"</string>
+    <string name="item_staff_of_wizardry_description" formatted="false">"Магический посох, которым когда-то владели древние маги."</string>
+    <string name="item_blades_of_attack_l0" formatted="false">"Урон"</string>
+    <string name="item_blades_of_attack_v0" formatted="false">"9"</string>
+    <string name="item_blades_of_attack_name" formatted="false">"Blades of Attack"</string>
+    <string name="item_blades_of_attack_category" formatted="false">"Снаряжение"</string>
+    <string name="item_blades_of_attack_description" formatted="false">"Не стоит недооценивать опасность этих маленьких незаметных клинков."</string>
+    <string name="item_blitz_knuckles_l0" formatted="false">"Скорость атаки"</string>
+    <string name="item_blitz_knuckles_v0" formatted="false">"35"</string>
+    <string name="item_blitz_knuckles_name" formatted="false">"Blitz Knuckles"</string>
+    <string name="item_blitz_knuckles_category" formatted="false">"Снаряжение"</string>
+    <string name="item_blitz_knuckles_description" formatted="false">"Подпольная магическая модификация уличной классики."</string>
+    <string name="item_broadsword_l0" formatted="false">"Урон"</string>
+    <string name="item_broadsword_v0" formatted="false">"15"</string>
+    <string name="item_broadsword_name" formatted="false">"Broadsword"</string>
+    <string name="item_broadsword_category" formatted="false">"Снаряжение"</string>
+    <string name="item_broadsword_description" formatted="false">"Этот прочный клинок, что испокон веков носили рыцари, не подведёт в жестоком бою."</string>
+    <string name="item_chainmail_l0" formatted="false">"Броня"</string>
+    <string name="item_chainmail_v0" formatted="false">"4"</string>
+    <string name="item_chainmail_name" formatted="false">"Chainmail"</string>
+    <string name="item_chainmail_category" formatted="false">"Снаряжение"</string>
+    <string name="item_chainmail_description" formatted="false">"Металлическая кольчуга средней прочности."</string>
+    <string name="item_claymore_l0" formatted="false">"Урон"</string>
+    <string name="item_claymore_v0" formatted="false">"20"</string>
+    <string name="item_claymore_name" formatted="false">"Claymore"</string>
+    <string name="item_claymore_category" formatted="false">"Снаряжение"</string>
+    <string name="item_claymore_description" formatted="false">"Меч, способный пробить броню, — обычный выбор начинающих рыцарей."</string>
+    <string name="item_gloves_l0" formatted="false">"Скорость атаки"</string>
+    <string name="item_gloves_v0" formatted="false">"20"</string>
+    <string name="item_gloves_name" formatted="false">"Gloves of Haste"</string>
+    <string name="item_gloves_category" formatted="false">"Снаряжение"</string>
+    <string name="item_gloves_description" formatted="false">"Пара магических перчаток, в которых оружие кажется лёгким как пёрышко."</string>
+    <string name="item_helm_of_iron_will_l0" formatted="false">"Броня"</string>
+    <string name="item_helm_of_iron_will_v0" formatted="false">"4"</string>
+    <string name="item_helm_of_iron_will_name" formatted="false">"Helm of Iron Will"</string>
+    <string name="item_helm_of_iron_will_category" formatted="false">"Снаряжение"</string>
+    <string name="item_helm_of_iron_will_description" formatted="false">"Шлем легендарного воина, павшего в битве."</string>
+    <string name="item_mithril_hammer_l0" formatted="false">"Урон"</string>
+    <string name="item_mithril_hammer_v0" formatted="false">"24"</string>
+    <string name="item_mithril_hammer_name" formatted="false">"Mithril Hammer"</string>
+    <string name="item_mithril_hammer_category" formatted="false">"Снаряжение"</string>
+    <string name="item_mithril_hammer_description" formatted="false">"Молот, выкованный из чистейшего мифрила."</string>
+    <string name="item_quarterstaff_l0" formatted="false">"Урон"</string>
+    <string name="item_quarterstaff_v0" formatted="false">"10"</string>
+    <string name="item_quarterstaff_name" formatted="false">"Quarterstaff"</string>
+    <string name="item_quarterstaff_category" formatted="false">"Снаряжение"</string>
+    <string name="item_quarterstaff_description" formatted="false">"Обычный посох, позволяющий наносить быстрые удары."</string>
+    <string name="item_quelling_blade_l0" formatted="false">"Дальность применения"</string>
+    <string name="item_quelling_blade_v0" formatted="false">"350"</string>
+    <string name="item_quelling_blade_name" formatted="false">"Quelling Blade"</string>
+    <string name="item_quelling_blade_category" formatted="false">"Снаряжение"</string>
+    <string name="item_quelling_blade_ru_e0_name" formatted="false">"Chop Tree"</string>
+    <string name="item_quelling_blade_ru_e0_desc" formatted="false">"Уничтожает выбранное дерево."</string>
+    <string name="item_quelling_blade_ru_e1_name" formatted="false">"Quell"</string>
+    <string name="item_quelling_blade_ru_e1_desc" formatted="false">"Увеличивает урон от атак по существам, не являющимися героями, на 8 для героев ближнего боя или на 4 — для дальнего."</string>
+    <string name="item_quelling_blade_en_e0_name" formatted="false">"Chop Tree"</string>
+    <string name="item_quelling_blade_en_e0_desc" formatted="false">"Уничтожает выбранное дерево."</string>
+    <string name="item_quelling_blade_en_e1_name" formatted="false">"Quell"</string>
+    <string name="item_quelling_blade_en_e1_desc" formatted="false">"Увеличивает урон от атак по существам, не являющимися героями, на 8 для героев ближнего боя или на 4 — для дальнего."</string>
+    <string name="item_quelling_blade_description" formatted="false">"Топор павшего гнома, позволяющий с лёгкостью продираться сквозь лес."</string>
+    <string name="item_ring_of_protection_l0" formatted="false">"Броня"</string>
+    <string name="item_ring_of_protection_v0" formatted="false">"2"</string>
+    <string name="item_ring_of_protection_name" formatted="false">"Ring of Protection"</string>
+    <string name="item_ring_of_protection_category" formatted="false">"Снаряжение"</string>
+    <string name="item_ring_of_protection_description" formatted="false">"Мерцающее кольцо, защищающее своего носителя."</string>
+    <string name="item_splintmail_l0" formatted="false">"Броня"</string>
+    <string name="item_splintmail_v0" formatted="false">"7"</string>
+    <string name="item_splintmail_name" formatted="false">"Splintmail"</string>
+    <string name="item_splintmail_category" formatted="false">"Снаряжение"</string>
+    <string name="item_splintmail_description" formatted="false">"Тяжёлый доспех для защиты от физического урона. Подходит, когда главная угроза исходит от обычных атак противника."</string>
+    <string name="item_blink_l0" formatted="false">"Дальность применения"</string>
+    <string name="item_blink_v0" formatted="false">"1200"</string>
+    <string name="item_blink_name" formatted="false">"Blink Dagger"</string>
+    <string name="item_blink_category" formatted="false">"Разное"</string>
+    <string name="item_blink_ru_e0_name" formatted="false">"Blink"</string>
+    <string name="item_blink_ru_e0_desc" formatted="false">"Мгновенно перемещает к указанной точке на расстоянии до 1200.\nПредмет нельзя использовать, если в последние 3 сек. его владелец получал урон от вражеских героев или Рошана."</string>
+    <string name="item_blink_en_e0_name" formatted="false">"Blink"</string>
+    <string name="item_blink_en_e0_desc" formatted="false">"Мгновенно перемещает к указанной точке на расстоянии до 1200.\nПредмет нельзя использовать, если в последние 3 сек. его владелец получал урон от вражеских героев или Рошана."</string>
+    <string name="item_blink_description" formatted="false">"Легендарный кинжал, которым когда-то пользовался самый быстрый убийца на свете."</string>
+    <string name="item_boots_l0" formatted="false">"Скорость передвижения"</string>
+    <string name="item_boots_v0" formatted="false">"45"</string>
+    <string name="item_boots_name" formatted="false">"Boots of Speed"</string>
+    <string name="item_boots_category" formatted="false">"Разное"</string>
+    <string name="item_boots_en_e0_name" formatted="false">""</string>
+    <string name="item_boots_en_e0_desc" formatted="false">"Movement speed bonuses from multiple pairs of boots do not stack."</string>
+    <string name="item_boots_description" formatted="false">"Удобная обувь, ускоряющая передвижение."</string>
+    <string name="item_chasm_stone_name" formatted="false">"Chasm Stone"</string>
+    <string name="item_chasm_stone_category" formatted="false">"Разное"</string>
+    <string name="item_chasm_stone_description" formatted="false">"Увеличивает область действия эффектов. Полезен героям, которым важно задеть больше целей одним применением."</string>
+    <string name="item_cloak_l0" formatted="false">"Сопротивление магии (%)"</string>
+    <string name="item_cloak_v0" formatted="false">"18"</string>
+    <string name="item_cloak_name" formatted="false">"Cloak"</string>
+    <string name="item_cloak_category" formatted="false">"Разное"</string>
+    <string name="item_cloak_description" formatted="false">"Мантия, сотканная из магического материала, который развеивает любое заклинание."</string>
+    <string name="item_fluffy_hat_l0" formatted="false">"Здоровье"</string>
+    <string name="item_fluffy_hat_v0" formatted="false">"125"</string>
+    <string name="item_fluffy_hat_name" formatted="false">"Fluffy Hat"</string>
+    <string name="item_fluffy_hat_category" formatted="false">"Разное"</string>
+    <string name="item_fluffy_hat_description" formatted="false">"Мягчайшие меха для модного молодца."</string>
+    <string name="item_gem_l0" formatted="false">"Дальность применения"</string>
+    <string name="item_gem_v0" formatted="false">"300"</string>
+    <string name="item_gem_l1" formatted="false">"Длительность (сек.)"</string>
+    <string name="item_gem_v1" formatted="false">"4"</string>
+    <string name="item_gem_l2" formatted="false">"Радиус"</string>
+    <string name="item_gem_v2" formatted="false">"900"</string>
+    <string name="item_gem_name" formatted="false">"Gem of True Sight"</string>
+    <string name="item_gem_category" formatted="false">"Разное"</string>
+    <string name="item_gem_ru_e0_name" formatted="false">"Reveal"</string>
+    <string name="item_gem_ru_e0_desc" formatted="false">"Раскрывает невидимость в радиусе 300, показывая существ и варды даже в тумане войны."</string>
+    <string name="item_gem_ru_e1_name" formatted="false">"True Sight"</string>
+    <string name="item_gem_ru_e1_desc" formatted="false">"Даёт владельцу и его союзникам возможность видеть невидимых существ и тотемы в радиусе 900."</string>
+    <string name="item_gem_ru_e2_name" formatted="false">"Everlasting"</string>
+    <string name="item_gem_ru_e2_desc" formatted="false">"Предмет выпадает при смерти и не может быть уничтожен."</string>
+    <string name="item_gem_en_e0_name" formatted="false">"Reveal"</string>
+    <string name="item_gem_en_e0_desc" formatted="false">"Раскрывает невидимость в радиусе 300, показывая существ и варды даже в тумане войны."</string>
+    <string name="item_gem_en_e1_name" formatted="false">"True Sight"</string>
+    <string name="item_gem_en_e1_desc" formatted="false">"Даёт владельцу и его союзникам возможность видеть невидимых существ и тотемы в радиусе 900."</string>
+    <string name="item_gem_en_e2_name" formatted="false">"Everlasting"</string>
+    <string name="item_gem_en_e2_desc" formatted="false">"Предмет выпадает при смерти и не может быть уничтожен."</string>
+    <string name="item_gem_description" formatted="false">"Как не сдаётся житель моря,\nКак души утонувших моряков,\nКак Мэльрон не ведает покоя,\nСей камень вечно прослужить готов."</string>
+    <string name="item_ghost_l0" formatted="false">"Ко всем атрибутам"</string>
+    <string name="item_ghost_v0" formatted="false">"5"</string>
+    <string name="item_ghost_l1" formatted="false">"Длительность (сек.)"</string>
+    <string name="item_ghost_v1" formatted="false">"4"</string>
+    <string name="item_ghost_name" formatted="false">"Ghost Scepter"</string>
+    <string name="item_ghost_category" formatted="false">"Разное"</string>
+    <string name="item_ghost_ru_e0_name" formatted="false">"Ghost Form"</string>
+    <string name="item_ghost_ru_e0_desc" formatted="false">"Придаёт владельцу бесплотный облик, который полностью защищает от физического урона, но не позволяет атаковать и увеличивает получаемый магический урон на -30%. Действует 4 сек."</string>
+    <string name="item_ghost_en_e0_name" formatted="false">"Ghost Form"</string>
+    <string name="item_ghost_en_e0_desc" formatted="false">"Придаёт владельцу бесплотный облик, который полностью защищает от физического урона, но не позволяет атаковать и увеличивает получаемый магический урон на -30%. Действует 4 сек."</string>
+    <string name="item_ghost_description" formatted="false">"Переносит сущность владельца в мир духов, защищая от физических атак."</string>
+    <string name="item_infused_raindrop_l0" formatted="false">"Регенерация маны"</string>
+    <string name="item_infused_raindrop_v0" formatted="false">"0,6"</string>
+    <string name="item_infused_raindrop_name" formatted="false">"Infused Raindrops"</string>
+    <string name="item_infused_raindrop_category" formatted="false">"Разное"</string>
+    <string name="item_infused_raindrop_ru_e0_name" formatted="false">"Magical Damage Block"</string>
+    <string name="item_infused_raindrop_ru_e0_desc" formatted="false">"Теряет один заряд и блокирует до 120 магического урона. Срабатывает, только если урон был больше 75.\nИзначально имеет 6 зарядов и пропадает вместе с последним из них."</string>
+    <string name="item_infused_raindrop_en_e0_name" formatted="false">"Magical Damage Block"</string>
+    <string name="item_infused_raindrop_en_e0_desc" formatted="false">"Теряет один заряд и блокирует до 120 магического урона. Срабатывает, только если урон был больше 75.\nИзначально имеет 6 зарядов и пропадает вместе с последним из них."</string>
+    <string name="item_infused_raindrop_description" formatted="false">"Стихийная защита от магических атак."</string>
+    <string name="item_magic_stick_l0" formatted="false">"Максимум зарядов"</string>
+    <string name="item_magic_stick_v0" formatted="false">"10"</string>
+    <string name="item_magic_stick_name" formatted="false">"Magic Stick"</string>
+    <string name="item_magic_stick_category" formatted="false">"Разное"</string>
+    <string name="item_magic_stick_ru_e0_name" formatted="false">"Energy Charge"</string>
+    <string name="item_magic_stick_ru_e0_desc" formatted="false">"Мгновенно восстанавливает 15 здоровья и маны за каждый имеющийся заряд.\nМожет иметь до 10 зарядов."</string>
+    <string name="item_magic_stick_ru_e1_name" formatted="false">"Накопление зарядов"</string>
+    <string name="item_magic_stick_ru_e1_desc" formatted="false">"Получает один заряд каждый раз, когда видимый враг в радиусе 1200 использует способность."</string>
+    <string name="item_magic_stick_en_e0_name" formatted="false">"Energy Charge"</string>
+    <string name="item_magic_stick_en_e0_desc" formatted="false">"Мгновенно восстанавливает 15 здоровья и маны за каждый имеющийся заряд.\nМожет иметь до 10 зарядов."</string>
+    <string name="item_magic_stick_en_e1_name" formatted="false">"Накопление зарядов"</string>
+    <string name="item_magic_stick_en_e1_desc" formatted="false">"Получает один заряд каждый раз, когда видимый враг в радиусе 1200 использует способность."</string>
+    <string name="item_magic_stick_description" formatted="false">"Простая волшебная палочка, в которой концентрируют магическую энергию начинающие волшебники и великие колдуны."</string>
+    <string name="item_lifesteal_name" formatted="false">"Morbid Mask"</string>
+    <string name="item_lifesteal_category" formatted="false">"Разное"</string>
+    <string name="item_lifesteal_ru_e0_name" formatted="false">"Lifesteal"</string>
+    <string name="item_lifesteal_ru_e0_desc" formatted="false">"Излечивает владельца на долю от физического урона, который наносят его атаки."</string>
+    <string name="item_lifesteal_en_e0_name" formatted="false">"Lifesteal"</string>
+    <string name="item_lifesteal_en_e0_desc" formatted="false">"Излечивает владельца на долю от физического урона, который наносят его атаки."</string>
+    <string name="item_lifesteal_description" formatted="false">"Маска, поглощающая энергию тех, кто попался ей на глаза."</string>
+    <string name="item_blight_stone_name" formatted="false">"Orb of Blight"</string>
+    <string name="item_blight_stone_category" formatted="false">"Разное"</string>
+    <string name="item_blight_stone_ru_e0_name" formatted="false">"Lesser Corruption"</string>
+    <string name="item_blight_stone_ru_e0_desc" formatted="false">"Атаки уменьшают броню цели на -2. Эффект длится 3 сек."</string>
+    <string name="item_blight_stone_en_e0_name" formatted="false">"Lesser Corruption"</string>
+    <string name="item_blight_stone_en_e0_desc" formatted="false">"Атаки уменьшают броню цели на -2. Эффект длится 3 сек."</string>
+    <string name="item_blight_stone_description" formatted="false">"Лишающий стойкости камень, обнаруженный на полях Вечной бойни."</string>
+    <string name="item_orb_of_frost_l0" formatted="false">"Длительность (сек.)"</string>
+    <string name="item_orb_of_frost_v0" formatted="false">"3"</string>
+    <string name="item_orb_of_frost_name" formatted="false">"Orb of Frost"</string>
+    <string name="item_orb_of_frost_category" formatted="false">"Разное"</string>
+    <string name="item_orb_of_frost_ru_e0_name" formatted="false">"Frost"</string>
+    <string name="item_orb_of_frost_ru_e0_desc" formatted="false">"Атаки замедляют передвижение цели и уменьшают её пополнение здоровья на 15%. Если жертва сражается в ближнем бою, она замедлится на -6%, а если в дальнем — на -13%. Длительность: 3 сек."</string>
+    <string name="item_orb_of_frost_en_e0_name" formatted="false">"Frost"</string>
+    <string name="item_orb_of_frost_en_e0_desc" formatted="false">"Атаки замедляют передвижение цели и уменьшают её пополнение здоровья на 15%. Если жертва сражается в ближнем бою, она замедлится на -6%, а если в дальнем — на -13%. Длительность: 3 сек."</string>
+    <string name="item_orb_of_frost_description" formatted="false">"Эта сфера неспешно растёт с тех пор, как зародилась Вселенная, и в момент её конца поглотит всё сущее."</string>
+    <string name="item_orb_of_venom_l0" formatted="false">"Урон способности"</string>
+    <string name="item_orb_of_venom_v0" formatted="false">"12"</string>
+    <string name="item_orb_of_venom_name" formatted="false">"Orb of Venom"</string>
+    <string name="item_orb_of_venom_category" formatted="false">"Разное"</string>
+    <string name="item_orb_of_venom_ru_e0_name" formatted="false">"Poison Attack"</string>
+    <string name="item_orb_of_venom_ru_e0_desc" formatted="false">"Атаковав героя, владелец отравит его на 3 сек. Яд наносит 12 магического урона в секунду."</string>
+    <string name="item_orb_of_venom_en_e0_name" formatted="false">"Poison Attack"</string>
+    <string name="item_orb_of_venom_en_e0_desc" formatted="false">"Атаковав героя, владелец отравит его на 3 сек. Яд наносит 12 магического урона в секунду."</string>
+    <string name="item_orb_of_venom_description" formatted="false">"Орошает ваше оружие змеиным ядом."</string>
+    <string name="item_ring_of_regen_l0" formatted="false">"Регенерация здоровья"</string>
+    <string name="item_ring_of_regen_v0" formatted="false">"1,25"</string>
+    <string name="item_ring_of_regen_name" formatted="false">"Ring of Regen"</string>
+    <string name="item_ring_of_regen_category" formatted="false">"Разное"</string>
+    <string name="item_ring_of_regen_description" formatted="false">"Гномы считают, что это кольцо приносит удачу."</string>
+    <string name="item_sobi_mask_l0" formatted="false">"Регенерация маны"</string>
+    <string name="item_sobi_mask_v0" formatted="false">"0,7"</string>
+    <string name="item_sobi_mask_name" formatted="false">"Sage\'s Mask"</string>
+    <string name="item_sobi_mask_category" formatted="false">"Разное"</string>
+    <string name="item_sobi_mask_description" formatted="false">"Маска, которую зачастую используют в своих ритуалах маги и колдуны."</string>
+    <string name="item_shadow_amulet_l0" formatted="false">"Дальность применения"</string>
+    <string name="item_shadow_amulet_v0" formatted="false">"600"</string>
+    <string name="item_shadow_amulet_name" formatted="false">"Shadow Amulet"</string>
+    <string name="item_shadow_amulet_category" formatted="false">"Разное"</string>
+    <string name="item_shadow_amulet_ru_e0_name" formatted="false">"Fade"</string>
+    <string name="item_shadow_amulet_ru_e0_desc" formatted="false">"Накладывает на владельца или выбранного союзника невидимость, которая действует 3,5 сек. и уменьшает его скорость передвижения на 35%."</string>
+    <string name="item_shadow_amulet_en_e0_name" formatted="false">"Fade"</string>
+    <string name="item_shadow_amulet_en_e0_desc" formatted="false">"Накладывает на владельца или выбранного союзника невидимость, которая действует 3,5 сек. и уменьшает его скорость передвижения на 35%."</string>
+    <string name="item_shadow_amulet_description" formatted="false">"Маленький талисман, затеняющий взор ваших врагов, но требующий абсолютной неподвижности."</string>
+    <string name="item_shawl_l0" formatted="false">"Сопротивление магии (%)"</string>
+    <string name="item_shawl_v0" formatted="false">"10"</string>
+    <string name="item_shawl_name" formatted="false">"Shawl"</string>
+    <string name="item_shawl_category" formatted="false">"Разное"</string>
+    <string name="item_shawl_description" formatted="false">"Лёгкая защита от магического урона. Её можно сочетать с другими источниками сопротивления магии."</string>
+    <string name="item_voodoo_mask_name" formatted="false">"Voodoo Mask"</string>
+    <string name="item_voodoo_mask_category" formatted="false">"Разное"</string>
+    <string name="item_voodoo_mask_ru_e0_name" formatted="false">"Spell Lifesteal"</string>
+    <string name="item_voodoo_mask_ru_e0_desc" formatted="false">"Излечивает владельца на долю от урона, который наносят его заклинания."</string>
+    <string name="item_voodoo_mask_en_e0_name" formatted="false">"Spell Lifesteal"</string>
+    <string name="item_voodoo_mask_en_e0_desc" formatted="false">"Излечивает владельца на долю от урона, который наносят его заклинания."</string>
+    <string name="item_voodoo_mask_description" formatted="false">"Маска, отточенная для поглощения магических уз между колдуном и его врагом."</string>
+    <string name="item_wind_lace_name" formatted="false">"Wind Lace"</string>
+    <string name="item_wind_lace_category" formatted="false">"Разное"</string>
+    <string name="item_wind_lace_en_e0_name" formatted="false">""</string>
+    <string name="item_wind_lace_en_e0_desc" formatted="false">"Bonuses from multiple Wind Laces do not stack."</string>
+    <string name="item_wind_lace_description" formatted="false">"Да преисполнится скоростью тот, чьи подошвы ощутили касание ветра."</string>
+    <string name="item_wizard_hat_l0" formatted="false">"Мана"</string>
+    <string name="item_wizard_hat_v0" formatted="false">"125"</string>
+    <string name="item_wizard_hat_name" formatted="false">"Wizard Hat"</string>
+    <string name="item_wizard_hat_category" formatted="false">"Разное"</string>
+    <string name="item_wizard_hat_description" formatted="false">"Добавляет запас маны без других бонусов. Удобен, когда не хватает маны на ещё одно заклинание."</string>
+    <string name="item_demon_edge_l0" formatted="false">"Урон"</string>
+    <string name="item_demon_edge_v0" formatted="false">"40"</string>
+    <string name="item_demon_edge_name" formatted="false">"Demon Edge"</string>
+    <string name="item_demon_edge_category" formatted="false">"Потайная лавка"</string>
+    <string name="item_demon_edge_description" formatted="false">"Один из древнейших клинков, скованных демоном-кузнецом Абзидианом, убил своего создателя, когда тот проверял остроту лезвия."</string>
+    <string name="item_eagle_l0" formatted="false">"Ловкость"</string>
+    <string name="item_eagle_v0" formatted="false">"25"</string>
+    <string name="item_eagle_name" formatted="false">"Eaglesong"</string>
+    <string name="item_eagle_category" formatted="false">"Потайная лавка"</string>
+    <string name="item_eagle_description" formatted="false">"Этот загадочный рог удерживает в себе клич орла: кто услышит его, получит безграничную ловкость."</string>
+    <string name="item_energy_booster_l0" formatted="false">"Мана"</string>
+    <string name="item_energy_booster_v0" formatted="false">"250"</string>
+    <string name="item_energy_booster_name" formatted="false">"Energy Booster"</string>
+    <string name="item_energy_booster_category" formatted="false">"Потайная лавка"</string>
+    <string name="item_energy_booster_description" formatted="false">"Этот лазурит часто можно найти у волшебников, стремящихся дольше сохранять колдовские силы в бою."</string>
+    <string name="item_hyperstone_l0" formatted="false">"Скорость атаки"</string>
+    <string name="item_hyperstone_v0" formatted="false">"60"</string>
+    <string name="item_hyperstone_name" formatted="false">"Hyperstone"</string>
+    <string name="item_hyperstone_category" formatted="false">"Потайная лавка"</string>
+    <string name="item_hyperstone_description" formatted="false">"Загадочный резной камень, который повышает прыть владельца."</string>
+    <string name="item_mystic_staff_l0" formatted="false">"Интеллект"</string>
+    <string name="item_mystic_staff_v0" formatted="false">"25"</string>
+    <string name="item_mystic_staff_name" formatted="false">"Mystic Staff"</string>
+    <string name="item_mystic_staff_category" formatted="false">"Потайная лавка"</string>
+    <string name="item_mystic_staff_description" formatted="false">"Загадочный посох, сделанный исключительно из дорогих кристаллов."</string>
+    <string name="item_platemail_l0" formatted="false">"Броня"</string>
+    <string name="item_platemail_v0" formatted="false">"10"</string>
+    <string name="item_platemail_name" formatted="false">"Platemail"</string>
+    <string name="item_platemail_category" formatted="false">"Потайная лавка"</string>
+    <string name="item_platemail_description" formatted="false">"Толстые металлические пластины, полностью защищающие торс. На ноги не ронять."</string>
+    <string name="item_point_booster_l0" formatted="false">"Здоровье"</string>
+    <string name="item_point_booster_v0" formatted="false">"175"</string>
+    <string name="item_point_booster_l1" formatted="false">"Мана"</string>
+    <string name="item_point_booster_v1" formatted="false">"175"</string>
+    <string name="item_point_booster_name" formatted="false">"Point Booster"</string>
+    <string name="item_point_booster_category" formatted="false">"Потайная лавка"</string>
+    <string name="item_point_booster_description" formatted="false">"Аметист идеальной формы питает и разум, и тело владельца."</string>
+    <string name="item_reaver_l0" formatted="false">"Сила"</string>
+    <string name="item_reaver_v0" formatted="false">"25"</string>
+    <string name="item_reaver_name" formatted="false">"Reaver"</string>
+    <string name="item_reaver_category" formatted="false">"Потайная лавка"</string>
+    <string name="item_reaver_description" formatted="false">"Массивный топор, способный сокрушать даже горы."</string>
+    <string name="item_ring_of_health_l0" formatted="false">"Регенерация здоровья"</string>
+    <string name="item_ring_of_health_v0" formatted="false">"4,5"</string>
+    <string name="item_ring_of_health_name" formatted="false">"Ring of Health"</string>
+    <string name="item_ring_of_health_category" formatted="false">"Потайная лавка"</string>
+    <string name="item_ring_of_health_description" formatted="false">"Блестящее кольцо, найденное под трупом толстого полурослика."</string>
+    <string name="item_ring_of_tarrasque_l0" formatted="false">"Регенерация здоровья"</string>
+    <string name="item_ring_of_tarrasque_v0" formatted="false">"12"</string>
+    <string name="item_ring_of_tarrasque_name" formatted="false">"Ring of Tarrasque"</string>
+    <string name="item_ring_of_tarrasque_category" formatted="false">"Потайная лавка"</string>
+    <string name="item_ring_of_tarrasque_description" formatted="false">"Нестареющее кольцо, выкованное с помощью обычной магии крови, но усиленное могуществом предполагаемого бывшего владельца."</string>
+    <string name="item_relic_l0" formatted="false">"Урон"</string>
+    <string name="item_relic_v0" formatted="false">"55"</string>
+    <string name="item_relic_name" formatted="false">"Sacred Relic"</string>
+    <string name="item_relic_category" formatted="false">"Потайная лавка"</string>
+    <string name="item_relic_description" formatted="false">"Древнее оружие, способное изменить ход битвы."</string>
+    <string name="item_talisman_of_evasion_name" formatted="false">"Talisman of Evasion"</string>
+    <string name="item_talisman_of_evasion_category" formatted="false">"Потайная лавка"</string>
+    <string name="item_talisman_of_evasion_description" formatted="false">"Ожерелье, позволяющее предвидеть вражеские удары."</string>
+    <string name="item_tiara_of_selemene_l0" formatted="false">"Регенерация маны"</string>
+    <string name="item_tiara_of_selemene_v0" formatted="false">"5"</string>
+    <string name="item_tiara_of_selemene_name" formatted="false">"Tiara of Selemene"</string>
+    <string name="item_tiara_of_selemene_category" formatted="false">"Потайная лавка"</string>
+    <string name="item_tiara_of_selemene_description" formatted="false">"Символ благосклонности Селемине, который даруется её верховной жрице."</string>
+    <string name="item_ultimate_orb_l0" formatted="false">"Ко всем атрибутам"</string>
+    <string name="item_ultimate_orb_v0" formatted="false">"15"</string>
+    <string name="item_ultimate_orb_name" formatted="false">"Ultimate Orb"</string>
+    <string name="item_ultimate_orb_category" formatted="false">"Потайная лавка"</string>
+    <string name="item_ultimate_orb_description" formatted="false">"Мистическая сфера, содержащая в себе эссенцию жизни."</string>
+    <string name="item_vitality_booster_l0" formatted="false">"Здоровье"</string>
+    <string name="item_vitality_booster_v0" formatted="false">"250"</string>
+    <string name="item_vitality_booster_name" formatted="false">"Vitality Booster"</string>
+    <string name="item_vitality_booster_category" formatted="false">"Потайная лавка"</string>
+    <string name="item_vitality_booster_description" formatted="false">"Драгоценный рубин, переходящий из поколения в поколение в семьях воинов."</string>
+    <string name="item_void_stone_l0" formatted="false">"Регенерация маны"</string>
+    <string name="item_void_stone_v0" formatted="false">"1,75"</string>
+    <string name="item_void_stone_name" formatted="false">"Void Stone"</string>
+    <string name="item_void_stone_category" formatted="false">"Потайная лавка"</string>
+    <string name="item_void_stone_description" formatted="false">"Это драгоценное кольцо, источающее энергию, раньше использовали для связи с магией Бездны."</string>
+</resources>

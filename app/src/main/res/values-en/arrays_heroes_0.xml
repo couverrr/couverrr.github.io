@@ -1,0 +1,1062 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="hero_alchemist_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_alchemist_a1_mechanics">
+        <item>"Point target"</item>
+        <item>"Physical damage"</item>
+    </string-array>
+    <string-array name="hero_alchemist_a2_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_alchemist_a3_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_alchemist_a4_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_alchemist_a5_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="talents_alchemist">
+        <item>"+1% Corrosive Weaponry Slow / Damage Reduction Per Stack"</item>
+        <item>"+150 Unstable Concoction Radius"</item>
+        <item>"+1 Acid Spray Armor Reduction"</item>
+        <item>"Greevil\'s Greed provides +3 Damage per stack"</item>
+        <item>"-0.1s Chemical Rage Base Attack Time"</item>
+        <item>"+400 Unstable Concoction Max Damage"</item>
+        <item>"+50 Chemical Rage Movement Speed"</item>
+        <item>"+50 Chemical Rage Regeneration"</item>
+    </string-array>
+    <string-array name="hero_axe_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_axe_a1_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_axe_a2_mechanics">
+        <item>"Unit target"</item>
+        <item>"Pure damage"</item>
+    </string-array>
+    <string-array name="hero_axe_a3_mechanics">
+        <item>"Passive"</item>
+        <item>"Pure damage"</item>
+    </string-array>
+    <string-array name="hero_axe_a4_mechanics">
+        <item>"Unit target"</item>
+        <item>"Pure damage"</item>
+    </string-array>
+    <string-array name="talents_axe">
+        <item>"+3s Culling Blade Kill Buff Bonus Duration"</item>
+        <item>"+8% Movement Speed per active Battle Hunger"</item>
+        <item>"+8 Battle Hunger Damage Per Second"</item>
+        <item>"+10 Berserker\'s Call Armor"</item>
+        <item>"+15 Strength"</item>
+        <item>"+40 Counter Helix Damage"</item>
+        <item>"+70 Berserker\'s Call AoE"</item>
+        <item>"+150 Culling Blade Damage"</item>
+    </string-array>
+    <string-array name="hero_bristleback_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_bristleback_a1_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_bristleback_a2_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_bristleback_a3_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_bristleback_a4_mechanics">
+        <item>"Point target"</item>
+    </string-array>
+    <string-array name="hero_bristleback_a5_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="talents_bristleback">
+        <item>"+25 Attack Speed"</item>
+        <item>"+1.5 Mana Regen"</item>
+        <item>"+250 Goo Cast Range"</item>
+        <item>"+8%/4% Bristleback Back/Side Damage Reduction"</item>
+        <item>"+25 Health Regen"</item>
+        <item>"+20 Quill Stack Damage"</item>
+        <item>"-35 Bristleback Damage Threshold"</item>
+        <item>"+18 Warpath Damage Per Stack"</item>
+    </string-array>
+    <string-array name="hero_centaur_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_centaur_a1_mechanics">
+        <item>"No target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_centaur_a2_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_centaur_a3_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_centaur_a4_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_centaur_a5_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="talents_centaur">
+        <item>"+4.5 Health Regen"</item>
+        <item>"+15 Movement Speed"</item>
+        <item>"+10 Strength"</item>
+        <item>"+25% Double Edge Strength Damage"</item>
+        <item>"+45 Retaliate Damage"</item>
+        <item>"-30s Stampede Cooldown"</item>
+        <item>"Gains Retaliate Aura"</item>
+        <item>"+1s Hoof Stomp Duration"</item>
+    </string-array>
+    <string-array name="hero_chaos_knight_a0_mechanics">
+        <item>"Point target"</item>
+    </string-array>
+    <string-array name="hero_chaos_knight_a1_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_chaos_knight_a2_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_chaos_knight_a3_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_chaos_knight_a4_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_chaos_knight_a5_mechanics">
+
+    </string-array>
+    <string-array name="talents_chaos_knight">
+        <item>"+30% Chaos Strike Lifesteal"</item>
+        <item>"+225 Reality Rift Pull Distance"</item>
+        <item>"-3s Chaos Bolt Cooldown"</item>
+        <item>"+10 Strength"</item>
+        <item>"+0.6 Min/Max Chaos Bolt Duration"</item>
+        <item>"Reality Rift Pierces Spell Immunity"</item>
+        <item>"+10% Chaos Strike Chance"</item>
+        <item>"-125% Phantasm Illusion Incoming Damage"</item>
+    </string-array>
+    <string-array name="hero_rattletrap_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_rattletrap_a1_mechanics">
+        <item>"No target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_rattletrap_a2_mechanics">
+        <item>"No target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_rattletrap_a3_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_rattletrap_a4_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_rattletrap_a5_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_rattletrap_a6_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="talents_rattletrap">
+        <item>"+2.5s Battery Assault Duration"</item>
+        <item>"+75 Hookshot Damage"</item>
+        <item>"-8s Hookshot Cooldown"</item>
+        <item>"+25 Battery Assault Damage"</item>
+        <item>"Rocket Flare True Sight"</item>
+        <item>"+80 Power Cogs Mana Burn"</item>
+        <item>"3 Rocket Flare Charges"</item>
+        <item>"-0.25s Battery Assault Interval"</item>
+    </string-array>
+    <string-array name="hero_dawnbreaker_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_dawnbreaker_a1_mechanics">
+        <item>"Point target"</item>
+    </string-array>
+    <string-array name="hero_dawnbreaker_a2_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_dawnbreaker_a3_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_dawnbreaker_a4_mechanics">
+        <item>"Point target"</item>
+        <item>"Channeled"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="talents_dawnbreaker">
+        <item>"+20% Luminosity Critical Strike Damage"</item>
+        <item>"Celestial Hammer Trail Grants Movement Speed to Allies"</item>
+        <item>"+40% Celestial Hammer Trail/Hammer Damage"</item>
+        <item>"-20s Solar Guardian Cooldown"</item>
+        <item>"+150 Solar Guardian Radius"</item>
+        <item>"-1 Luminosity Attacks Required"</item>
+        <item>"-4s Starbreaker Cooldown"</item>
+        <item>"+80% Celestial Hammer Cast Range/Speed"</item>
+    </string-array>
+    <string-array name="hero_doom_bringer_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_doom_bringer_a1_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_doom_bringer_a2_mechanics">
+        <item>"No target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_doom_bringer_a3_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_doom_bringer_a4_mechanics">
+        <item>"Unit target"</item>
+        <item>"Pure damage"</item>
+    </string-array>
+    <string-array name="talents_doom_bringer">
+        <item>"+10% Magic Resistance"</item>
+        <item>"+0.2s Infernal Blade Stun Duration"</item>
+        <item>"+7% Scorched Earth Movement Speed"</item>
+        <item>"+1.5% Infernal Blade Max HP As Damage"</item>
+        <item>"-10s Doom Cooldown"</item>
+        <item>"+66 Damage"</item>
+        <item>"Doom applies Mute"</item>
+        <item>"Permanent Scorched Earth with 66 Damage"</item>
+    </string-array>
+    <string-array name="hero_dragon_knight_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_dragon_knight_a1_mechanics">
+        <item>"Unit or point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_dragon_knight_a2_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_dragon_knight_a3_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_dragon_knight_a4_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_dragon_knight_a5_mechanics">
+        <item>"No target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="talents_dragon_knight">
+        <item>"+12 Damage"</item>
+        <item>"-2s Breathe Fire Cooldown"</item>
+        <item>"+0.3s Dragon Tail Stun"</item>
+        <item>"+300 Health"</item>
+        <item>"+125 Elder Dragon Form Attack Range"</item>
+        <item>"+180 Breathe Fire Damage"</item>
+        <item>"+12 Dragon Blood HP Regen/Armor"</item>
+        <item>"+50% Wyrm\'s Wrath Bonuses"</item>
+    </string-array>
+    <string-array name="hero_earth_spirit_a0_mechanics">
+        <item>"Point target"</item>
+    </string-array>
+    <string-array name="hero_earth_spirit_a1_mechanics">
+        <item>"Unit or point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_earth_spirit_a2_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_earth_spirit_a3_mechanics">
+        <item>"Unit or point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_earth_spirit_a4_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_earth_spirit_a5_mechanics">
+        <item>"No target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="talents_earth_spirit">
+        <item>"-2s Boulder Smash Cooldown"</item>
+        <item>"+150 Rolling Boulder Distance"</item>
+        <item>"+0.4s Rolling Boulder Stun Duration"</item>
+        <item>"+80 Boulder Smash Damage"</item>
+        <item>"+35 Magnetize Damage Per Second"</item>
+        <item>"+225 Geomagnetic Grip Remnant Damage"</item>
+        <item>"Earth Spirit Magnetizes himself"</item>
+        <item>"+250% Rolling Boulder Damage from Strength"</item>
+    </string-array>
+    <string-array name="hero_earthshaker_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_earthshaker_a1_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_earthshaker_a2_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_earthshaker_a3_mechanics">
+        <item>"Passive"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_earthshaker_a4_mechanics">
+        <item>"No target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="talents_earthshaker">
+        <item>"+25 Base Damage"</item>
+        <item>"+75 Fissure Damage"</item>
+        <item>"+200 Fissure Range"</item>
+        <item>"+50 Aftershock Damage"</item>
+        <item>"+45 Echo Damage"</item>
+        <item>"+65% Enchant Totem Damage"</item>
+        <item>"-50% Echo Slam Cooldown"</item>
+        <item>"-1.5s Enchant Totem Cooldown"</item>
+    </string-array>
+    <string-array name="hero_elder_titan_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_elder_titan_a1_mechanics">
+        <item>"No target"</item>
+        <item>"Channeled"</item>
+        <item>"Physical damage"</item>
+    </string-array>
+    <string-array name="hero_elder_titan_a2_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_elder_titan_a3_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_elder_titan_a4_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="talents_elder_titan">
+        <item>"+40% Cleave"</item>
+        <item>"+65 Echo Stomp Damage"</item>
+        <item>"+3.5% Astral Spirit Bonus Move Speed Per Hero"</item>
+        <item>"+210 Echo Stomp Wake Damage"</item>
+        <item>"+30 Astral Spirit Bonus Damage per Hero"</item>
+        <item>"+150 Natural Order Radius"</item>
+        <item>"-60s Earth Splitter Cooldown"</item>
+        <item>"40% of Bonus Movement Speed as Attack Speed"</item>
+    </string-array>
+    <string-array name="hero_huskar_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_huskar_a1_mechanics">
+        <item>"No target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_huskar_a2_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_huskar_a3_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_huskar_a4_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="talents_huskar">
+        <item>"+0.75s Inner Fire Duration"</item>
+        <item>"+2s Life Break Slow Duration"</item>
+        <item>"+5 Burning Spear Burn Damage"</item>
+        <item>"+12% Lifesteal"</item>
+        <item>"+30% Berserker\'s Blood Regen"</item>
+        <item>"-5s Life Break Cooldown"</item>
+        <item>"+6s Burning Spear Duration"</item>
+        <item>"+22% Life Break Damage"</item>
+    </string-array>
+    <string-array name="hero_kunkka_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_kunkka_a1_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_kunkka_a2_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_kunkka_a3_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_kunkka_a4_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_kunkka_a5_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="talents_kunkka">
+        <item>"+1s Admiral\'s Rum Buff Duration"</item>
+        <item>"Tidebringer applies 60% slow for 1s"</item>
+        <item>"+25% Torrent Damage/Knock Up Duration"</item>
+        <item>"+80 Tidebringer Damage"</item>
+        <item>"-4s Torrent Cooldown"</item>
+        <item>"+80% Tidebringer Cleave Damage"</item>
+        <item>"+75 Spell Area of Effect"</item>
+        <item>"Tidebringer Ignores 25% Armor"</item>
+    </string-array>
+    <string-array name="hero_largo_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_largo_a1_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_largo_a2_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_largo_a3_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_largo_a4_mechanics">
+        <item>"Toggle"</item>
+    </string-array>
+    <string-array name="hero_largo_a5_mechanics">
+        <item>"No target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_largo_a6_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_largo_a7_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="talents_largo">
+        <item>"+15 Frogstomp Damage"</item>
+        <item>"2.5x Catchy Lick Health Regen"</item>
+        <item>"1% Croak of Genius Max Health DPS"</item>
+        <item>"+100 Catchy Lick Cast Range / +50 Pull Distance"</item>
+        <item>"2 Catchy Lick Charges"</item>
+        <item>"50% Groovin\' Armor Aura"</item>
+        <item>"+30% Amphibian Rhapsody Song Effects"</item>
+        <item>"2x Frogstomp Stomps/Interval"</item>
+    </string-array>
+    <string-array name="hero_legion_commander_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_legion_commander_a1_mechanics">
+        <item>"No target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_legion_commander_a2_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_legion_commander_a3_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_legion_commander_a4_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="talents_legion_commander">
+        <item>"+30 Overwhelming Odds Attack Speed"</item>
+        <item>"+1 Outfight Them! Armor"</item>
+        <item>"+40 Press The Attack HP Regen"</item>
+        <item>"+35 Overwhelming Odds Damage per Hero"</item>
+        <item>"+0.75s Duel Duration"</item>
+        <item>"-1 Moment of Courage Attacks To Trigger"</item>
+        <item>"Moment of Courage Has a 180% Critical Strike"</item>
+        <item>"Duel Advances Cooldown by 25s On Victory"</item>
+    </string-array>
+    <string-array name="hero_life_stealer_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_life_stealer_a1_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_life_stealer_a2_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_life_stealer_a3_mechanics">
+        <item>"Passive"</item>
+        <item>"Physical damage"</item>
+    </string-array>
+    <string-array name="hero_life_stealer_a4_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="talents_life_stealer">
+        <item>"+4 All Attributes"</item>
+        <item>"+15 Movement Speed"</item>
+        <item>"+175 Infest Damage"</item>
+        <item>"50 Attack Speed on Open Wounds Target"</item>
+        <item>"+12% Infest Target Movespeed/Health"</item>
+        <item>"+25% Open Wounds Lifesteal"</item>
+        <item>"+1% Feast Heal and Damage"</item>
+        <item>"+1s Rage Duration"</item>
+    </string-array>
+    <string-array name="hero_lycan_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_lycan_a1_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_lycan_a2_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_lycan_a3_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_lycan_a4_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_lycan_a5_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="talents_lycan">
+        <item>"+3 Howl Armor Reduction"</item>
+        <item>"+14 Wolves Damage"</item>
+        <item>"+375 Summon Wolves Health"</item>
+        <item>"-15s Shapeshift Cooldown"</item>
+        <item>"+7s Shapeshift Duration"</item>
+        <item>"+2% Pack Hunter Bonus Damage Per Stack"</item>
+        <item>"Howl Reduces Total Attack Damage"</item>
+        <item>"-25% Summon Wolves BAT"</item>
+    </string-array>
+    <string-array name="hero_mars_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_mars_a1_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_mars_a2_mechanics">
+        <item>"Point target"</item>
+    </string-array>
+    <string-array name="hero_mars_a3_mechanics">
+        <item>"Point target"</item>
+    </string-array>
+    <string-array name="hero_mars_a4_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="talents_mars">
+        <item>"+10%/+5% Bulwark Front/Side Damage Reduction"</item>
+        <item>"+1.5 Mana Regen"</item>
+        <item>"-1.5s God\'s Rebuke Cooldown"</item>
+        <item>"+100 Spear Of Mars Damage"</item>
+        <item>"+70 Arena Of Blood Spear Damage"</item>
+        <item>"+0.5s Spear of Mars Stun"</item>
+        <item>"God\'s Rebuke +65% Crit"</item>
+        <item>"Arena Of Blood Grants Team +180 HP Regen"</item>
+    </string-array>
+    <string-array name="hero_night_stalker_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_night_stalker_a1_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_night_stalker_a2_mechanics">
+        <item>"No target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_night_stalker_a3_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_night_stalker_a4_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="talents_night_stalker">
+        <item>"-1s Void Cooldown"</item>
+        <item>"+15 Crippling Fear DPS"</item>
+        <item>"+25 Dark Ascension Damage"</item>
+        <item>"20% Hunter in the Night Status Resistance"</item>
+        <item>"+75 Crippling Fear Radius"</item>
+        <item>"+15 Strength"</item>
+        <item>"+100 Midnight Feast Lifesteal"</item>
+        <item>"-35s Dark Ascension Cooldown"</item>
+    </string-array>
+    <string-array name="hero_ogre_magi_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_ogre_magi_a1_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_ogre_magi_a2_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_ogre_magi_a3_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_ogre_magi_a4_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_ogre_magi_a5_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_ogre_magi_a6_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="talents_ogre_magi">
+        <item>"+10 Ignite Burn Damage"</item>
+        <item>"+3/0.01 Dumb Luck Mana/Mana Regen Per Strength"</item>
+        <item>"+80 Damage"</item>
+        <item>"+20/35 Bloodlust / Self Attack Speed"</item>
+        <item>"+25 Strength"</item>
+        <item>"+125 Fireblast Damage"</item>
+        <item>"17% Fireblast chance on attack"</item>
+        <item>"+10% Multicast Chance"</item>
+    </string-array>
+    <string-array name="hero_omniknight_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_omniknight_a1_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_omniknight_a2_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_omniknight_a3_mechanics">
+        <item>"Unit target"</item>
+        <item>"Pure damage"</item>
+    </string-array>
+    <string-array name="hero_omniknight_a4_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="talents_omniknight">
+        <item>"+200 Repel Cast Range"</item>
+        <item>"+30 Base Damage"</item>
+        <item>"-0.5s Hammer of Purity Cooldown"</item>
+        <item>"-20s Guardian Angel Cooldown"</item>
+        <item>"+150 Degen Aura Radius"</item>
+        <item>"-3s Purification Cooldown"</item>
+        <item>"+160 Purification Damage/Heal"</item>
+        <item>"+75% Hammer of Purity Bonus Base Damage"</item>
+    </string-array>
+    <string-array name="hero_phoenix_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_phoenix_a1_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_phoenix_a2_mechanics">
+        <item>"No target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_phoenix_a3_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_phoenix_a4_mechanics">
+        <item>"No target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="talents_phoenix">
+        <item>"+25% Icarus Dive Slow"</item>
+        <item>"+1% Dying Light Missing Health as Damage"</item>
+        <item>"+20 Fire Spirits Damage Per Second"</item>
+        <item>"+25 Health Regen"</item>
+        <item>"+1.25% Max Health Sun Ray Damage"</item>
+        <item>"+0.6s Supernova Stun Duration"</item>
+        <item>"+2 Supernova Pip Health"</item>
+        <item>"+1000 Icarus Dive Cast Range"</item>
+    </string-array>
+    <string-array name="hero_primal_beast_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_primal_beast_a1_mechanics">
+        <item>"Point target"</item>
+        <item>"Physical damage"</item>
+    </string-array>
+    <string-array name="hero_primal_beast_a2_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_primal_beast_a3_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_primal_beast_a4_mechanics">
+        <item>"Point target"</item>
+    </string-array>
+    <string-array name="hero_primal_beast_a5_mechanics">
+        <item>"Unit target"</item>
+        <item>"Channeled"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="talents_primal_beast">
+        <item>"+25 Damage"</item>
+        <item>"+25% Magic Resistance During Trample"</item>
+        <item>"-5s Trample Cooldown"</item>
+        <item>"+6 Uproar Armor Per Stack"</item>
+        <item>"+20% Trample Attack Multiplier"</item>
+        <item>"Basic Self-Dispel on Uproar Cast"</item>
+        <item>"Colossal 2x Bonuses During Trample"</item>
+        <item>"+67% Pulverize Duration"</item>
+    </string-array>
+    <string-array name="hero_pudge_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_pudge_a1_mechanics">
+        <item>"Point target"</item>
+        <item>"Pure damage"</item>
+    </string-array>
+    <string-array name="hero_pudge_a2_mechanics">
+        <item>"Toggle"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_pudge_a3_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_pudge_a4_mechanics">
+        <item>"Unit target"</item>
+        <item>"Channeled"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="talents_pudge">
+        <item>"+5 Armor"</item>
+        <item>"+-10% Rot Slow"</item>
+        <item>"+8% Spell Lifesteal"</item>
+        <item>"+150 Meat Hook Damage"</item>
+        <item>"+0.75s Dismember Duration"</item>
+        <item>"-4s Meat Hook Cooldown"</item>
+        <item>"1.5x Dismember Damage/Heal"</item>
+        <item>"1.5x Flesh Heap and Meat Shield bonuses"</item>
+    </string-array>
+    <string-array name="hero_slardar_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_slardar_a1_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_slardar_a2_mechanics">
+        <item>"No target"</item>
+        <item>"Physical damage"</item>
+    </string-array>
+    <string-array name="hero_slardar_a3_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_slardar_a4_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="talents_slardar">
+        <item>"+2s Guardian Sprint Duration"</item>
+        <item>"+175 Health"</item>
+        <item>"-1.5s Slithereen Crush Cooldown"</item>
+        <item>"-3 Corrosive Haze Armor"</item>
+        <item>"+125 Slithereen Crush Damage"</item>
+        <item>"+16% Seaborn Sentinel Bonus Attack Damage"</item>
+        <item>"+200 Bash of the Deep Damage"</item>
+        <item>"Corrosive Haze Undispellable"</item>
+    </string-array>
+    <string-array name="hero_spirit_breaker_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_spirit_breaker_a1_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_spirit_breaker_a2_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_spirit_breaker_a3_mechanics">
+        <item>"Passive"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_spirit_breaker_a4_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_spirit_breaker_a5_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="talents_spirit_breaker">
+        <item>"+500 Night Vision"</item>
+        <item>"+4 Armor"</item>
+        <item>"-3s Bulldoze Cooldown"</item>
+        <item>"+50 Charge of Darkness Bonus Speed"</item>
+        <item>"+8%/+2% Empowering Haste Movespeed Bonus"</item>
+        <item>"Bulldoze 375 All Damage Barrier"</item>
+        <item>"+20% Greater Bash Damage"</item>
+        <item>"-4s Charge of Darkness Cooldown"</item>
+    </string-array>
+    <string-array name="hero_sven_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_sven_a1_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_sven_a2_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_sven_a3_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_sven_a4_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="talents_sven">
+        <item>"+3.5s Warcry Duration"</item>
+        <item>"+20% God\'s Strength Slow Resistance"</item>
+        <item>"-12s God\'s Strength Cooldown"</item>
+        <item>"+25% Great Cleave Damage"</item>
+        <item>"-25% Storm Hammer Cooldown and Mana Cost"</item>
+        <item>"+8 Warcry Armor"</item>
+        <item>"+50% God\'s Strength Damage"</item>
+        <item>"+1s Storm Hammer Stun Duration"</item>
+    </string-array>
+    <string-array name="hero_tidehunter_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_tidehunter_a1_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_tidehunter_a2_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_tidehunter_a3_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_tidehunter_a4_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_tidehunter_a5_mechanics">
+        <item>"No target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="talents_tidehunter">
+        <item>"+10% Anchor Smash Damage Reduction"</item>
+        <item>"+20% Gush Slow"</item>
+        <item>"+90 Gush Damage"</item>
+        <item>"-15s Ravage Cooldown"</item>
+        <item>"Kraken Shell Cleanse triggers Anchor Smash"</item>
+        <item>"-4 Gush Armor"</item>
+        <item>"+1s Ravage Stun Duration"</item>
+        <item>"Anchor Smash affects buildings"</item>
+    </string-array>
+    <string-array name="hero_shredder_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_shredder_a1_mechanics">
+        <item>"No target"</item>
+        <item>"Pure damage"</item>
+    </string-array>
+    <string-array name="hero_shredder_a2_mechanics">
+        <item>"Point target"</item>
+        <item>"Pure damage"</item>
+    </string-array>
+    <string-array name="hero_shredder_a3_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_shredder_a4_mechanics">
+        <item>"No target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_shredder_a5_mechanics">
+        <item>"Point target"</item>
+        <item>"Pure damage"</item>
+    </string-array>
+    <string-array name="talents_shredder">
+        <item>"+0.25 Reactive Armor Regeneration Per Stack"</item>
+        <item>"+1.5 Mana Regen"</item>
+        <item>"+2% Whirling Death Stat Loss"</item>
+        <item>"+6 Max / +1 Hero Attack Reactive Armor Stacks"</item>
+        <item>"Exposure Therapy Heals for 12 HP Per Tree Destroyed"</item>
+        <item>"+6% Chakram Slow"</item>
+        <item>"+65 Whirling Death Tree Bonus Damage"</item>
+        <item>"+75% Timber Chain Range/Projectile Speed"</item>
+    </string-array>
+    <string-array name="hero_tiny_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_tiny_a1_mechanics">
+        <item>"Point target"</item>
+    </string-array>
+    <string-array name="hero_tiny_a2_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_tiny_a3_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_tiny_a4_mechanics">
+        <item>"Point target"</item>
+        <item>"Channeled"</item>
+    </string-array>
+    <string-array name="hero_tiny_a5_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_tiny_a6_mechanics">
+        <item>"Unit or point target"</item>
+    </string-array>
+    <string-array name="talents_tiny">
+        <item>"+150 Avalanche Cast Range"</item>
+        <item>"+3 Tree Grab Attacks"</item>
+        <item>"+10 Strength"</item>
+        <item>"+90 Avalanche Damage"</item>
+        <item>"+60 Tree Grab Base Damage"</item>
+        <item>"Toss Requires No Target"</item>
+        <item>"-8s Avalanche Cooldown"</item>
+        <item>"2 Toss Charges"</item>
+    </string-array>
+    <string-array name="hero_treant_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_treant_a1_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_treant_a2_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_treant_a3_mechanics">
+        <item>"Unit or point target"</item>
+    </string-array>
+    <string-array name="hero_treant_a4_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_treant_a5_mechanics">
+        <item>"No target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="talents_treant">
+        <item>"+3s Living Armor Duration"</item>
+        <item>"+50 Base Damage"</item>
+        <item>"+10% Leech Seed Damage to Healing"</item>
+        <item>"+25 Nature\'s Grasp Damage"</item>
+        <item>"+20 Living Armor Damage Block"</item>
+        <item>"+80 Leech Seed Bonus Damage"</item>
+        <item>"-5s Leech Seed Cooldown"</item>
+        <item>"450 AoE Living Armor"</item>
+    </string-array>
+    <string-array name="hero_tusk_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_tusk_a1_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_tusk_a2_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_tusk_a3_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_tusk_a4_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_tusk_a5_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_tusk_a6_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="talents_tusk">
+        <item>"+2s Tag Team Duration"</item>
+        <item>"+0.75s Walrus Punch Stun Duration"</item>
+        <item>"+325 Health"</item>
+        <item>"+120 Snowball Damage"</item>
+        <item>"-6s Snowball Cooldown"</item>
+        <item>"+75% Walrus Punch Crit"</item>
+        <item>"Ice Shards slow by 50% and deal 110 DPS"</item>
+        <item>"12% Chance Walrus Punch"</item>
+    </string-array>
+    <string-array name="hero_abyssal_underlord_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_abyssal_underlord_a1_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_abyssal_underlord_a2_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_abyssal_underlord_a3_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_abyssal_underlord_a4_mechanics">
+        <item>"Point target"</item>
+    </string-array>
+    <string-array name="talents_abyssal_underlord">
+        <item>"+5% Invading Force Movement Bonus/Barrier"</item>
+        <item>"+15s Atrophy Aura Duration"</item>
+        <item>"Pit of Malice Slows by 20%"</item>
+        <item>"-5s Firestorm Cooldown"</item>
+        <item>"+0.6% Firestorm Burn Damage"</item>
+        <item>"+10% Atrophy Aura Attack Damage Reduction/Gain"</item>
+        <item>"+0.4s Pit of Malice Root"</item>
+        <item>"160 DPS in 700 Radius Around Fiend\'s Gate"</item>
+    </string-array>
+    <string-array name="hero_undying_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_undying_a1_mechanics">
+        <item>"Point target"</item>
+    </string-array>
+    <string-array name="hero_undying_a2_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_undying_a3_mechanics">
+        <item>"Point target"</item>
+        <item>"Physical damage"</item>
+    </string-array>
+    <string-array name="hero_undying_a4_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_undying_a5_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="talents_undying">
+        <item>"+30 Decay Damage"</item>
+        <item>"-15s Tombstone Cooldown"</item>
+        <item>"+12 Soul Rip Damage/Heal"</item>
+        <item>"+20 Zombie Damage"</item>
+        <item>"-2s Decay Cooldown"</item>
+        <item>"+4 Tombstone Pip Health"</item>
+        <item>"+50% Flesh Golem Strength Bonus"</item>
+        <item>"Tombstone On Death"</item>
+    </string-array>
+    <string-array name="hero_skeleton_king_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_skeleton_king_a1_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_skeleton_king_a2_mechanics">
+        <item>"No target"</item>
+        <item>"Physical damage"</item>
+    </string-array>
+    <string-array name="hero_skeleton_king_a3_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_skeleton_king_a4_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="talents_skeleton_king">
+        <item>"+8% Vampiric Spirit Lifesteal"</item>
+        <item>"+2s Wraithfire Blast Slow Duration"</item>
+        <item>"+0.4s Wraithfire Blast Stun Duration"</item>
+        <item>"+300 Health"</item>
+        <item>"+40 Attack Speed"</item>
+        <item>"+5 Bone Guard Skeletons Spawned"</item>
+        <item>"-2s Mortal Strike Cooldown"</item>
+        <item>"Reincarnation Casts Wraithfire Blast"</item>
+    </string-array>
+</resources>

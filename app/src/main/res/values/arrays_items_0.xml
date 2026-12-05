@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="item_blood_grenade_notes">
+
+    </string-array>
+    <string-array name="item_bottle_notes">
+        <item>"Можно передавать союзникам. Бутыль с руной передать нельзя."</item>
+        <item>"Руны богатства и воды не могут наполнить бутыль до уровня в более чем два заряда."</item>
+    </string-array>
+    <string-array name="item_clarity_notes">
+
+    </string-array>
+    <string-array name="item_dust_notes">
+        <item>"Накладывает на врагов отрицательный эффект, раскрывающий их невидимость."</item>
+    </string-array>
+    <string-array name="item_enchanted_mango_notes">
+        <item>"Можно применить на союзного героя, зажав клавишу Ctrl."</item>
+    </string-array>
+    <string-array name="item_faerie_fire_notes">
+
+    </string-array>
+    <string-array name="item_flask_notes">
+
+    </string-array>
+    <string-array name="item_ward_observer_notes">
+
+    </string-array>
+    <string-array name="item_ward_sentry_notes">
+
+    </string-array>
+    <string-array name="item_smoke_of_deceit_notes">
+
+    </string-array>
+    <string-array name="item_tango_notes">
+
+    </string-array>
+    <string-array name="item_tpscroll_notes">
+        <item>"Если несколько героев будут телепортироваться в одно место, то длительность телепортации будет возрастать для каждого следующего героя."</item>
+        <item>"Оцепенение прерывает и не позволяет совершить телепортацию."</item>
+    </string-array>
+    <string-array name="item_boots_of_elves_notes">
+
+    </string-array>
+    <string-array name="item_belt_of_strength_notes">
+
+    </string-array>
+    <string-array name="item_blade_of_alacrity_notes">
+
+    </string-array>
+    <string-array name="item_circlet_notes">
+
+    </string-array>
+    <string-array name="item_crown_notes">
+
+    </string-array>
+    <string-array name="item_diadem_notes">
+
+    </string-array>
+    <string-array name="item_gauntlets_notes">
+
+    </string-array>
+    <string-array name="item_branches_notes">
+
+    </string-array>
+    <string-array name="item_mantle_notes">
+
+    </string-array>
+    <string-array name="item_ogre_axe_notes">
+
+    </string-array>
+    <string-array name="item_robe_notes">
+
+    </string-array>
+    <string-array name="item_slippers_notes">
+
+    </string-array>
+    <string-array name="item_staff_of_wizardry_notes">
+
+    </string-array>
+    <string-array name="item_blades_of_attack_notes">
+
+    </string-array>
+    <string-array name="item_blitz_knuckles_notes">
+
+    </string-array>
+    <string-array name="item_broadsword_notes">
+
+    </string-array>
+    <string-array name="item_chainmail_notes">
+
+    </string-array>
+    <string-array name="item_claymore_notes">
+
+    </string-array>
+    <string-array name="item_gloves_notes">
+
+    </string-array>
+    <string-array name="item_helm_of_iron_will_notes">
+
+    </string-array>
+    <string-array name="item_mithril_hammer_notes">
+
+    </string-array>
+    <string-array name="item_quarterstaff_notes">
+
+    </string-array>
+    <string-array name="item_quelling_blade_notes">
+        <item>"Эффекты от нескольких копий этого предмета не сочетаются."</item>
+    </string-array>
+    <string-array name="item_ring_of_protection_notes">
+
+    </string-array>
+    <string-array name="item_splintmail_notes">
+
+    </string-array>
+    <string-array name="item_blink_notes">
+        <item>"Если применить на себя, переместит в сторону союзного фонтана."</item>
+    </string-array>
+    <string-array name="item_boots_notes">
+
+    </string-array>
+    <string-array name="item_chasm_stone_notes">
+
+    </string-array>
+    <string-array name="item_cloak_notes">
+
+    </string-array>
+    <string-array name="item_fluffy_hat_notes">
+
+    </string-array>
+    <string-array name="item_gem_notes">
+        <item>"Не действует, пока находится у курьера."</item>
+    </string-array>
+    <string-array name="item_ghost_notes">
+        <item>"Эффект развеется, если получить невосприимчивость к эффектам, и не подействует сквозь неё."</item>
+        <item>"Имеет общее время перезарядки со всеми улучшениями этого предмета."</item>
+    </string-array>
+    <string-array name="item_infused_raindrop_notes">
+        <item>"За раз используется только один заряд."</item>
+    </string-array>
+    <string-array name="item_magic_stick_notes">
+        <item>"Предметы и некоторые способности не добавляют зарядов."</item>
+    </string-array>
+    <string-array name="item_lifesteal_notes">
+
+    </string-array>
+    <string-array name="item_blight_stone_notes">
+        <item>"Снижение брони не складывается с эффектами от Orb of Corrosion, Desolator и Stygian Desolator."</item>
+    </string-array>
+    <string-array name="item_orb_of_frost_notes">
+
+    </string-array>
+    <string-array name="item_orb_of_venom_notes">
+        <item>"Эффект не складывается с эффектами предметов, которые создаются из этого."</item>
+        <item>"Poison Attack не может сработать от атак иллюзий."</item>
+    </string-array>
+    <string-array name="item_ring_of_regen_notes">
+
+    </string-array>
+    <string-array name="item_sobi_mask_notes">
+
+    </string-array>
+    <string-array name="item_shadow_amulet_notes">
+        <item>"На полный уход в невидимость требуется 1,25 из 3,5 сек. длительности."</item>
+    </string-array>
+    <string-array name="item_shawl_notes">
+
+    </string-array>
+    <string-array name="item_voodoo_mask_notes">
+        <item>"Не срабатывает от заклинаний, наносящих чистый или отражённый урон."</item>
+    </string-array>
+    <string-array name="item_wind_lace_notes">
+
+    </string-array>
+    <string-array name="item_wizard_hat_notes">
+
+    </string-array>
+    <string-array name="item_demon_edge_notes">
+
+    </string-array>
+    <string-array name="item_eagle_notes">
+
+    </string-array>
+    <string-array name="item_energy_booster_notes">
+
+    </string-array>
+    <string-array name="item_hyperstone_notes">
+
+    </string-array>
+    <string-array name="item_mystic_staff_notes">
+
+    </string-array>
+    <string-array name="item_platemail_notes">
+
+    </string-array>
+    <string-array name="item_point_booster_notes">
+
+    </string-array>
+    <string-array name="item_reaver_notes">
+
+    </string-array>
+    <string-array name="item_ring_of_health_notes">
+
+    </string-array>
+    <string-array name="item_ring_of_tarrasque_notes">
+
+    </string-array>
+    <string-array name="item_relic_notes">
+
+    </string-array>
+    <string-array name="item_talisman_of_evasion_notes">
+
+    </string-array>
+    <string-array name="item_tiara_of_selemene_notes">
+
+    </string-array>
+    <string-array name="item_ultimate_orb_notes">
+
+    </string-array>
+    <string-array name="item_vitality_booster_notes">
+
+    </string-array>
+    <string-array name="item_void_stone_notes">
+
+    </string-array>
+</resources>

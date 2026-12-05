@@ -1,0 +1,514 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="item_blood_grenade_l0" formatted="false">"Cast Range"</string>
+    <string name="item_blood_grenade_v0" formatted="false">"900"</string>
+    <string name="item_blood_grenade_l1" formatted="false">"Health"</string>
+    <string name="item_blood_grenade_v1" formatted="false">"50"</string>
+    <string name="item_blood_grenade_l2" formatted="false">"Radius"</string>
+    <string name="item_blood_grenade_v2" formatted="false">"300"</string>
+    <string name="item_blood_grenade_name" formatted="false">"Blood Grenade"</string>
+    <string name="item_blood_grenade_category" formatted="false">"Consumables"</string>
+    <string name="item_blood_grenade_ru_e0_name" formatted="false">"Throw Grenade"</string>
+    <string name="item_blood_grenade_ru_e0_desc" formatted="false">"Throw a grenade at the target area. Enemies in the area will take 50 damage on impact, and be slowed by -15% and take 15 damage every 1s for 5s. Radius 300."</string>
+    <string name="item_blood_grenade_en_e0_name" formatted="false">"Throw Grenade"</string>
+    <string name="item_blood_grenade_en_e0_desc" formatted="false">"Throw a grenade at the target area. Enemies in the area will take 50 damage on impact, and be slowed by -15% and take 15 damage every 1s for 5s. Radius 300."</string>
+    <string name="item_blood_grenade_description" formatted="false">"Both the hunter and the hunted must pay the blood price."</string>
+    <string name="item_bottle_l0" formatted="false">"Cast Range"</string>
+    <string name="item_bottle_v0" formatted="false">"350"</string>
+    <string name="item_bottle_l1" formatted="false">"Max Charges"</string>
+    <string name="item_bottle_v1" formatted="false">"3"</string>
+    <string name="item_bottle_l2" formatted="false">"Mana Restore"</string>
+    <string name="item_bottle_v2" formatted="false">"60"</string>
+    <string name="item_bottle_name" formatted="false">"Bottle"</string>
+    <string name="item_bottle_category" formatted="false">"Consumables"</string>
+    <string name="item_bottle_ru_e0_name" formatted="false">"Regenerate"</string>
+    <string name="item_bottle_ru_e0_desc" formatted="false">"Consumes a charge to restore 110 health and 60 mana over 2.7 seconds. If the hero is attacked by an enemy hero or Roshan, the effect is lost.\nThe Bottle automatically refills at the fountain.\nHold Control to use on an allied hero."</string>
+    <string name="item_bottle_ru_e1_name" formatted="false">"Store Rune"</string>
+    <string name="item_bottle_ru_e1_desc" formatted="false">"Runes can be stored in the Bottle for later use by right-clicking them. Unused runes will automatically activate after 90 seconds.\nUsing a stored rune fully refills the Bottle."</string>
+    <string name="item_bottle_en_e0_name" formatted="false">"Regenerate"</string>
+    <string name="item_bottle_en_e0_desc" formatted="false">"Consumes a charge to restore 110 health and 60 mana over 2.7 seconds. If the hero is attacked by an enemy hero or Roshan, the effect is lost.\nThe Bottle automatically refills at the fountain.\nHold Control to use on an allied hero."</string>
+    <string name="item_bottle_en_e1_name" formatted="false">"Store Rune"</string>
+    <string name="item_bottle_en_e1_desc" formatted="false">"Runes can be stored in the Bottle for later use by right-clicking them. Unused runes will automatically activate after 90 seconds.\nUsing a stored rune fully refills the Bottle."</string>
+    <string name="item_bottle_description" formatted="false">"An old bottle that survived the ages, the contents placed inside become enchanted."</string>
+    <string name="item_clarity_l0" formatted="false">"Cast Range"</string>
+    <string name="item_clarity_v0" formatted="false">"250"</string>
+    <string name="item_clarity_l1" formatted="false">"Mana Regeneration"</string>
+    <string name="item_clarity_v1" formatted="false">"6"</string>
+    <string name="item_clarity_name" formatted="false">"Clarity"</string>
+    <string name="item_clarity_category" formatted="false">"Consumables"</string>
+    <string name="item_clarity_ru_e0_name" formatted="false">"Replenish"</string>
+    <string name="item_clarity_ru_e0_desc" formatted="false">"Grants 6 mana regeneration to the target for 25 seconds.\nIf the unit is attacked by an enemy hero or Roshan, the effect is lost."</string>
+    <string name="item_clarity_en_e0_name" formatted="false">"Replenish"</string>
+    <string name="item_clarity_en_e0_desc" formatted="false">"Grants 6 mana regeneration to the target for 25 seconds.\nIf the unit is attacked by an enemy hero or Roshan, the effect is lost."</string>
+    <string name="item_clarity_description" formatted="false">"Clear water that enhances the ability to meditate."</string>
+    <string name="item_dust_l0" formatted="false">"Cast Range"</string>
+    <string name="item_dust_v0" formatted="false">"1050"</string>
+    <string name="item_dust_l1" formatted="false">"Ability Damage"</string>
+    <string name="item_dust_v1" formatted="false">"25"</string>
+    <string name="item_dust_l2" formatted="false">"Duration (sec.)"</string>
+    <string name="item_dust_v2" formatted="false">"12"</string>
+    <string name="item_dust_l3" formatted="false">"Radius"</string>
+    <string name="item_dust_v3" formatted="false">"1050"</string>
+    <string name="item_dust_name" formatted="false">"Dust of Appearance"</string>
+    <string name="item_dust_category" formatted="false">"Consumables"</string>
+    <string name="item_dust_ru_e0_name" formatted="false">"Reveal"</string>
+    <string name="item_dust_ru_e0_desc" formatted="false">"For 12 seconds, creates an area that reveals and slows invisible heroes by -20% in a 1050 radius where the caster was standing. Invisible units revealed by dust take 25 damage.\nThe debuff effect on enemies lingers for 8s after leaving the area of effect."</string>
+    <string name="item_dust_en_e0_name" formatted="false">"Reveal"</string>
+    <string name="item_dust_en_e0_desc" formatted="false">"For 12 seconds, creates an area that reveals and slows invisible heroes by -20% in a 1050 radius where the caster was standing. Invisible units revealed by dust take 25 damage.\nThe debuff effect on enemies lingers for 8s after leaving the area of effect."</string>
+    <string name="item_dust_description" formatted="false">"One may hide visage, but never volume."</string>
+    <string name="item_enchanted_mango_l0" formatted="false">"Cast Range"</string>
+    <string name="item_enchanted_mango_v0" formatted="false">"400"</string>
+    <string name="item_enchanted_mango_name" formatted="false">"Enchanted Mango"</string>
+    <string name="item_enchanted_mango_category" formatted="false">"Consumables"</string>
+    <string name="item_enchanted_mango_ru_e0_name" formatted="false">"Eat Mango"</string>
+    <string name="item_enchanted_mango_ru_e0_desc" formatted="false">"Instantly restores 100 mana."</string>
+    <string name="item_enchanted_mango_en_e0_name" formatted="false">"Eat Mango"</string>
+    <string name="item_enchanted_mango_en_e0_desc" formatted="false">"Instantly restores 100 mana."</string>
+    <string name="item_enchanted_mango_description" formatted="false">"The bittersweet flavors of Jidi Isle are irresistible to amphibians."</string>
+    <string name="item_faerie_fire_l0" formatted="false">"Damage"</string>
+    <string name="item_faerie_fire_v0" formatted="false">"2"</string>
+    <string name="item_faerie_fire_l1" formatted="false">"Health Restore"</string>
+    <string name="item_faerie_fire_v1" formatted="false">"85"</string>
+    <string name="item_faerie_fire_name" formatted="false">"Faerie Fire"</string>
+    <string name="item_faerie_fire_category" formatted="false">"Consumables"</string>
+    <string name="item_faerie_fire_ru_e0_name" formatted="false">"Imbue"</string>
+    <string name="item_faerie_fire_ru_e0_desc" formatted="false">"Instantly restores 85 health."</string>
+    <string name="item_faerie_fire_en_e0_name" formatted="false">"Imbue"</string>
+    <string name="item_faerie_fire_en_e0_desc" formatted="false">"Instantly restores 85 health."</string>
+    <string name="item_faerie_fire_description" formatted="false">"The ethereal flames from the ever-burning ruins of Kindertree ignite across realities."</string>
+    <string name="item_flask_l0" formatted="false">"Cast Range"</string>
+    <string name="item_flask_v0" formatted="false">"250"</string>
+    <string name="item_flask_l1" formatted="false">"Health Regeneration"</string>
+    <string name="item_flask_v1" formatted="false">"30"</string>
+    <string name="item_flask_name" formatted="false">"Healing Salve"</string>
+    <string name="item_flask_category" formatted="false">"Consumables"</string>
+    <string name="item_flask_ru_e0_name" formatted="false">"Salve"</string>
+    <string name="item_flask_ru_e0_desc" formatted="false">"Grants 30 health regeneration to the target for 13 seconds.\nIf the unit is attacked by an enemy hero or Roshan, the effect is lost.\nHeals for half the amount per second when cast on an ally."</string>
+    <string name="item_flask_en_e0_name" formatted="false">"Salve"</string>
+    <string name="item_flask_en_e0_desc" formatted="false">"Grants 30 health regeneration to the target for 13 seconds.\nIf the unit is attacked by an enemy hero or Roshan, the effect is lost.\nHeals for half the amount per second when cast on an ally."</string>
+    <string name="item_flask_description" formatted="false">"A magical salve that can quickly mend even the deepest of wounds."</string>
+    <string name="item_ward_observer_l0" formatted="false">"Cast Range"</string>
+    <string name="item_ward_observer_v0" formatted="false">"500"</string>
+    <string name="item_ward_observer_name" formatted="false">"Observer Ward"</string>
+    <string name="item_ward_observer_category" formatted="false">"Consumables"</string>
+    <string name="item_ward_observer_ru_e0_name" formatted="false">"Plant"</string>
+    <string name="item_ward_observer_ru_e0_desc" formatted="false">"Plants an Observer Ward, an invisible watcher that gives ground vision in a 1600 radius to your team. Lasts 6 minutes.\nHold Control to give one Observer Ward to an allied hero."</string>
+    <string name="item_ward_observer_en_e0_name" formatted="false">"Plant"</string>
+    <string name="item_ward_observer_en_e0_desc" formatted="false">"Plants an Observer Ward, an invisible watcher that gives ground vision in a 1600 radius to your team. Lasts 6 minutes.\nHold Control to give one Observer Ward to an allied hero."</string>
+    <string name="item_ward_observer_description" formatted="false">"A form of half-sentient plant, often cultivated by apprentice wizards."</string>
+    <string name="item_ward_sentry_l0" formatted="false">"Cast Range"</string>
+    <string name="item_ward_sentry_v0" formatted="false">"500"</string>
+    <string name="item_ward_sentry_name" formatted="false">"Sentry Ward"</string>
+    <string name="item_ward_sentry_category" formatted="false">"Consumables"</string>
+    <string name="item_ward_sentry_ru_e0_name" formatted="false">"Plant"</string>
+    <string name="item_ward_sentry_ru_e0_desc" formatted="false">"Plants a Sentry Ward, an invisible watcher that grants True Sight, the ability to see invisible enemy units and wards, to any existing allied vision within a 1050 radius.\nLasts 7 minutes.\nDoes not grant ground vision.\nHold Control to give one Sentry Ward to an allied hero."</string>
+    <string name="item_ward_sentry_en_e0_name" formatted="false">"Plant"</string>
+    <string name="item_ward_sentry_en_e0_desc" formatted="false">"Plants a Sentry Ward, an invisible watcher that grants True Sight, the ability to see invisible enemy units and wards, to any existing allied vision within a 1050 radius.\nLasts 7 minutes.\nDoes not grant ground vision.\nHold Control to give one Sentry Ward to an allied hero."</string>
+    <string name="item_ward_sentry_description" formatted="false">"A form of plant originally grown in the garden of a fearful king."</string>
+    <string name="item_smoke_of_deceit_l0" formatted="false">"Cast Range"</string>
+    <string name="item_smoke_of_deceit_v0" formatted="false">"1200"</string>
+    <string name="item_smoke_of_deceit_l1" formatted="false">"Movement Speed"</string>
+    <string name="item_smoke_of_deceit_v1" formatted="false">"25"</string>
+    <string name="item_smoke_of_deceit_l2" formatted="false">"Duration (sec.)"</string>
+    <string name="item_smoke_of_deceit_v2" formatted="false">"50"</string>
+    <string name="item_smoke_of_deceit_name" formatted="false">"Smoke of Deceit"</string>
+    <string name="item_smoke_of_deceit_category" formatted="false">"Consumables"</string>
+    <string name="item_smoke_of_deceit_ru_e0_name" formatted="false">"Disguise"</string>
+    <string name="item_smoke_of_deceit_ru_e0_desc" formatted="false">"Turns the caster and all allied player-controlled targets in a 1200 radius invisible, and grants 25% bonus movement speed for 50 seconds.\nWhile the caster is still disguised, any allies that come within 300 range of them will also get the buff applied to them. Each smoke can only be applied once to allies.\nAttacking or moving within 1025 range of an enemy hero or tower, will break the invisibility.\nDisguise grants invisibility that is immune to True Sight.\nSmoke of Deceit is usable from the backpack and has no cooldown when swapped into the main inventory."</string>
+    <string name="item_smoke_of_deceit_en_e0_name" formatted="false">"Disguise"</string>
+    <string name="item_smoke_of_deceit_en_e0_desc" formatted="false">"Turns the caster and all allied player-controlled targets in a 1200 radius invisible, and grants 25% bonus movement speed for 50 seconds.\nWhile the caster is still disguised, any allies that come within 300 range of them will also get the buff applied to them. Each smoke can only be applied once to allies.\nAttacking or moving within 1025 range of an enemy hero or tower, will break the invisibility.\nDisguise grants invisibility that is immune to True Sight.\nSmoke of Deceit is usable from the backpack and has no cooldown when swapped into the main inventory."</string>
+    <string name="item_smoke_of_deceit_description" formatted="false">"The charlatan wizard Myrddin\'s only true contribution to the arcane arts."</string>
+    <string name="item_tango_l0" formatted="false">"Cast Range"</string>
+    <string name="item_tango_v0" formatted="false">"165"</string>
+    <string name="item_tango_l1" formatted="false">"Health Regeneration"</string>
+    <string name="item_tango_v1" formatted="false">"7"</string>
+    <string name="item_tango_name" formatted="false">"Tango"</string>
+    <string name="item_tango_category" formatted="false">"Consumables"</string>
+    <string name="item_tango_ru_e0_name" formatted="false">"Devour"</string>
+    <string name="item_tango_ru_e0_desc" formatted="false">"Consumes a target tree to gain 7 health regeneration for 16 seconds. Consuming an Ironwood Tree doubles the heal duration.\nComes with 3 charges.  Can be used on an allied hero to give them one Tango.\nTree Range: 165"</string>
+    <string name="item_tango_en_e0_name" formatted="false">"Devour"</string>
+    <string name="item_tango_en_e0_desc" formatted="false">"Consumes a target tree to gain 7 health regeneration for 16 seconds. Consuming an Ironwood Tree doubles the heal duration.\nComes with 3 charges.  Can be used on an allied hero to give them one Tango.\nTree Range: 165"</string>
+    <string name="item_tango_description" formatted="false">"Forage to survive on the battlefield."</string>
+    <string name="item_tpscroll_name" formatted="false">"Town Portal Scroll"</string>
+    <string name="item_tpscroll_category" formatted="false">"Consumables"</string>
+    <string name="item_tpscroll_ru_e0_name" formatted="false">"Teleport"</string>
+    <string name="item_tpscroll_ru_e0_desc" formatted="false">"After channeling for 3 seconds, teleports you to a target friendly building.\nDouble-click to teleport to your team\'s base fountain."</string>
+    <string name="item_tpscroll_en_e0_name" formatted="false">"Teleport"</string>
+    <string name="item_tpscroll_en_e0_desc" formatted="false">"After channeling for 3 seconds, teleports you to a target friendly building.\nDouble-click to teleport to your team\'s base fountain."</string>
+    <string name="item_tpscroll_description" formatted="false">"What a hero truly needs."</string>
+    <string name="item_boots_of_elves_l0" formatted="false">"Agility"</string>
+    <string name="item_boots_of_elves_v0" formatted="false">"6"</string>
+    <string name="item_boots_of_elves_name" formatted="false">"Band of Elvenskin"</string>
+    <string name="item_boots_of_elves_category" formatted="false">"Attributes"</string>
+    <string name="item_boots_of_elves_description" formatted="false">"A tensile fabric often used for its light weight and ease of movement."</string>
+    <string name="item_belt_of_strength_l0" formatted="false">"Strength"</string>
+    <string name="item_belt_of_strength_v0" formatted="false">"6"</string>
+    <string name="item_belt_of_strength_name" formatted="false">"Belt of Strength"</string>
+    <string name="item_belt_of_strength_category" formatted="false">"Attributes"</string>
+    <string name="item_belt_of_strength_description" formatted="false">"A valued accessory for improving vitality."</string>
+    <string name="item_blade_of_alacrity_l0" formatted="false">"Agility"</string>
+    <string name="item_blade_of_alacrity_v0" formatted="false">"10"</string>
+    <string name="item_blade_of_alacrity_name" formatted="false">"Blade of Alacrity"</string>
+    <string name="item_blade_of_alacrity_category" formatted="false">"Attributes"</string>
+    <string name="item_blade_of_alacrity_description" formatted="false">"A long blade imbued with time magic."</string>
+    <string name="item_circlet_l0" formatted="false">"All Attributes"</string>
+    <string name="item_circlet_v0" formatted="false">"2"</string>
+    <string name="item_circlet_name" formatted="false">"Circlet"</string>
+    <string name="item_circlet_category" formatted="false">"Attributes"</string>
+    <string name="item_circlet_description" formatted="false">"An elegant circlet designed for human princesses."</string>
+    <string name="item_crown_l0" formatted="false">"All Attributes"</string>
+    <string name="item_crown_v0" formatted="false">"4"</string>
+    <string name="item_crown_name" formatted="false">"Crown"</string>
+    <string name="item_crown_category" formatted="false">"Attributes"</string>
+    <string name="item_crown_description" formatted="false">"A stately crown created to ensure a well-meaning but ungifted heir could fend off usurpers and govern with a strong hand."</string>
+    <string name="item_diadem_l0" formatted="false">"All Attributes"</string>
+    <string name="item_diadem_v0" formatted="false">"6"</string>
+    <string name="item_diadem_name" formatted="false">"Diadem"</string>
+    <string name="item_diadem_category" formatted="false">"Attributes"</string>
+    <string name="item_diadem_description" formatted="false">"A crown that can never be removed."</string>
+    <string name="item_gauntlets_l0" formatted="false">"Strength"</string>
+    <string name="item_gauntlets_v0" formatted="false">"3"</string>
+    <string name="item_gauntlets_name" formatted="false">"Gauntlets of Strength"</string>
+    <string name="item_gauntlets_category" formatted="false">"Attributes"</string>
+    <string name="item_gauntlets_description" formatted="false">"Studded leather gloves that add brute strength."</string>
+    <string name="item_branches_l0" formatted="false">"Cast Range"</string>
+    <string name="item_branches_v0" formatted="false">"400"</string>
+    <string name="item_branches_l1" formatted="false">"All Attributes"</string>
+    <string name="item_branches_v1" formatted="false">"1"</string>
+    <string name="item_branches_name" formatted="false">"Iron Branch"</string>
+    <string name="item_branches_category" formatted="false">"Attributes"</string>
+    <string name="item_branches_ru_e0_name" formatted="false">"Plant Tree"</string>
+    <string name="item_branches_ru_e0_desc" formatted="false">"Targets the ground to plant a happy little tree that lasts for 20 seconds."</string>
+    <string name="item_branches_en_e0_name" formatted="false">"Plant Tree"</string>
+    <string name="item_branches_en_e0_desc" formatted="false">"Targets the ground to plant a happy little tree that lasts for 20 seconds."</string>
+    <string name="item_branches_description" formatted="false">"A seemingly ordinary branch, its ironlike qualities are bestowed upon the bearer."</string>
+    <string name="item_mantle_l0" formatted="false">"Intelligence"</string>
+    <string name="item_mantle_v0" formatted="false">"3"</string>
+    <string name="item_mantle_name" formatted="false">"Mantle of Intelligence"</string>
+    <string name="item_mantle_category" formatted="false">"Attributes"</string>
+    <string name="item_mantle_description" formatted="false">"A beautiful sapphire mantle worn by generations of queens."</string>
+    <string name="item_ogre_axe_l0" formatted="false">"Strength"</string>
+    <string name="item_ogre_axe_v0" formatted="false">"10"</string>
+    <string name="item_ogre_axe_name" formatted="false">"Ogre Axe"</string>
+    <string name="item_ogre_axe_category" formatted="false">"Attributes"</string>
+    <string name="item_ogre_axe_description" formatted="false">"You grow stronger just by holding it."</string>
+    <string name="item_robe_l0" formatted="false">"Intelligence"</string>
+    <string name="item_robe_v0" formatted="false">"6"</string>
+    <string name="item_robe_name" formatted="false">"Robe of the Magi"</string>
+    <string name="item_robe_category" formatted="false">"Attributes"</string>
+    <string name="item_robe_description" formatted="false">"This robe corrupts the soul of the user, but provides wisdom in return."</string>
+    <string name="item_slippers_l0" formatted="false">"Agility"</string>
+    <string name="item_slippers_v0" formatted="false">"3"</string>
+    <string name="item_slippers_name" formatted="false">"Slippers of Agility"</string>
+    <string name="item_slippers_category" formatted="false">"Attributes"</string>
+    <string name="item_slippers_description" formatted="false">"Light boots made from spider skin that tingles your senses."</string>
+    <string name="item_staff_of_wizardry_l0" formatted="false">"Intelligence"</string>
+    <string name="item_staff_of_wizardry_v0" formatted="false">"10"</string>
+    <string name="item_staff_of_wizardry_name" formatted="false">"Staff of Wizardry"</string>
+    <string name="item_staff_of_wizardry_category" formatted="false">"Attributes"</string>
+    <string name="item_staff_of_wizardry_description" formatted="false">"A staff of magical powers passed down from the eldest mages."</string>
+    <string name="item_blades_of_attack_l0" formatted="false">"Damage"</string>
+    <string name="item_blades_of_attack_v0" formatted="false">"9"</string>
+    <string name="item_blades_of_attack_name" formatted="false">"Blades of Attack"</string>
+    <string name="item_blades_of_attack_category" formatted="false">"Equipment"</string>
+    <string name="item_blades_of_attack_description" formatted="false">"The damage of these small, concealable blades should not be underestimated."</string>
+    <string name="item_blitz_knuckles_l0" formatted="false">"Attack Speed"</string>
+    <string name="item_blitz_knuckles_v0" formatted="false">"35"</string>
+    <string name="item_blitz_knuckles_name" formatted="false">"Blitz Knuckles"</string>
+    <string name="item_blitz_knuckles_category" formatted="false">"Equipment"</string>
+    <string name="item_blitz_knuckles_description" formatted="false">"An underground arcanist\'s update of a back-alley classic."</string>
+    <string name="item_broadsword_l0" formatted="false">"Damage"</string>
+    <string name="item_broadsword_v0" formatted="false">"15"</string>
+    <string name="item_broadsword_name" formatted="false">"Broadsword"</string>
+    <string name="item_broadsword_category" formatted="false">"Equipment"</string>
+    <string name="item_broadsword_description" formatted="false">"The classic weapon of choice for knights, this blade is sturdy and reliable for slaying enemies."</string>
+    <string name="item_chainmail_l0" formatted="false">"Armor"</string>
+    <string name="item_chainmail_v0" formatted="false">"4"</string>
+    <string name="item_chainmail_name" formatted="false">"Chainmail"</string>
+    <string name="item_chainmail_category" formatted="false">"Equipment"</string>
+    <string name="item_chainmail_description" formatted="false">"A medium weave of metal chains."</string>
+    <string name="item_claymore_l0" formatted="false">"Damage"</string>
+    <string name="item_claymore_v0" formatted="false">"20"</string>
+    <string name="item_claymore_name" formatted="false">"Claymore"</string>
+    <string name="item_claymore_category" formatted="false">"Equipment"</string>
+    <string name="item_claymore_description" formatted="false">"A sword that can cut through armor, it\'s a commonly chosen first weapon for budding swordsmen."</string>
+    <string name="item_gloves_l0" formatted="false">"Attack Speed"</string>
+    <string name="item_gloves_v0" formatted="false">"20"</string>
+    <string name="item_gloves_name" formatted="false">"Gloves of Haste"</string>
+    <string name="item_gloves_category" formatted="false">"Equipment"</string>
+    <string name="item_gloves_description" formatted="false">"A pair of magical gloves that seems to render weapons weightless."</string>
+    <string name="item_helm_of_iron_will_l0" formatted="false">"Armor"</string>
+    <string name="item_helm_of_iron_will_v0" formatted="false">"4"</string>
+    <string name="item_helm_of_iron_will_name" formatted="false">"Helm of Iron Will"</string>
+    <string name="item_helm_of_iron_will_category" formatted="false">"Equipment"</string>
+    <string name="item_helm_of_iron_will_description" formatted="false">"The helmet of a legendary warrior who fell in battle."</string>
+    <string name="item_mithril_hammer_l0" formatted="false">"Damage"</string>
+    <string name="item_mithril_hammer_v0" formatted="false">"24"</string>
+    <string name="item_mithril_hammer_name" formatted="false">"Mithril Hammer"</string>
+    <string name="item_mithril_hammer_category" formatted="false">"Equipment"</string>
+    <string name="item_mithril_hammer_description" formatted="false">"A hammer forged of pure mithril."</string>
+    <string name="item_quarterstaff_l0" formatted="false">"Damage"</string>
+    <string name="item_quarterstaff_v0" formatted="false">"10"</string>
+    <string name="item_quarterstaff_name" formatted="false">"Quarterstaff"</string>
+    <string name="item_quarterstaff_category" formatted="false">"Equipment"</string>
+    <string name="item_quarterstaff_description" formatted="false">"A basic staff that allows you to strike quickly."</string>
+    <string name="item_quelling_blade_l0" formatted="false">"Cast Range"</string>
+    <string name="item_quelling_blade_v0" formatted="false">"350"</string>
+    <string name="item_quelling_blade_name" formatted="false">"Quelling Blade"</string>
+    <string name="item_quelling_blade_category" formatted="false">"Equipment"</string>
+    <string name="item_quelling_blade_ru_e0_name" formatted="false">"Chop Tree"</string>
+    <string name="item_quelling_blade_ru_e0_desc" formatted="false">"Destroy a target tree."</string>
+    <string name="item_quelling_blade_ru_e1_name" formatted="false">"Quell"</string>
+    <string name="item_quelling_blade_ru_e1_desc" formatted="false">"Increases attack damage against non-hero units by 8 for melee heroes, and 4 for ranged."</string>
+    <string name="item_quelling_blade_en_e0_name" formatted="false">"Chop Tree"</string>
+    <string name="item_quelling_blade_en_e0_desc" formatted="false">"Destroy a target tree."</string>
+    <string name="item_quelling_blade_en_e1_name" formatted="false">"Quell"</string>
+    <string name="item_quelling_blade_en_e1_desc" formatted="false">"Increases attack damage against non-hero units by 8 for melee heroes, and 4 for ranged."</string>
+    <string name="item_quelling_blade_description" formatted="false">"The axe of a fallen gnome, it allows you to effectively maneuver the forest."</string>
+    <string name="item_ring_of_protection_l0" formatted="false">"Armor"</string>
+    <string name="item_ring_of_protection_v0" formatted="false">"2"</string>
+    <string name="item_ring_of_protection_name" formatted="false">"Ring of Protection"</string>
+    <string name="item_ring_of_protection_category" formatted="false">"Equipment"</string>
+    <string name="item_ring_of_protection_description" formatted="false">"A glimmering ring that defends its bearer."</string>
+    <string name="item_splintmail_l0" formatted="false">"Armor"</string>
+    <string name="item_splintmail_v0" formatted="false">"7"</string>
+    <string name="item_splintmail_name" formatted="false">"Splintmail"</string>
+    <string name="item_splintmail_category" formatted="false">"Equipment"</string>
+    <string name="item_splintmail_description" formatted="false">"Heavy armor against physical damage, useful when enemy attacks are the main threat."</string>
+    <string name="item_blink_l0" formatted="false">"Cast Range"</string>
+    <string name="item_blink_v0" formatted="false">"1200"</string>
+    <string name="item_blink_name" formatted="false">"Blink Dagger"</string>
+    <string name="item_blink_category" formatted="false">"Miscellaneous"</string>
+    <string name="item_blink_ru_e0_name" formatted="false">"Blink"</string>
+    <string name="item_blink_ru_e0_desc" formatted="false">"Teleport to a target point up to 1200 units away.\nBlink Dagger cannot be used for 3 seconds after taking damage from an enemy hero or Roshan."</string>
+    <string name="item_blink_en_e0_name" formatted="false">"Blink"</string>
+    <string name="item_blink_en_e0_desc" formatted="false">"Teleport to a target point up to 1200 units away.\nBlink Dagger cannot be used for 3 seconds after taking damage from an enemy hero or Roshan."</string>
+    <string name="item_blink_description" formatted="false">"The fabled dagger used by the fastest assassin ever to walk the lands."</string>
+    <string name="item_boots_l0" formatted="false">"Movement Speed"</string>
+    <string name="item_boots_v0" formatted="false">"45"</string>
+    <string name="item_boots_name" formatted="false">"Boots of Speed"</string>
+    <string name="item_boots_category" formatted="false">"Miscellaneous"</string>
+    <string name="item_boots_en_e0_name" formatted="false">""</string>
+    <string name="item_boots_en_e0_desc" formatted="false">"Movement speed bonuses from multiple pairs of boots do not stack."</string>
+    <string name="item_boots_description" formatted="false">"Fleet footwear, increasing movement."</string>
+    <string name="item_chasm_stone_name" formatted="false">"Chasm Stone"</string>
+    <string name="item_chasm_stone_category" formatted="false">"Miscellaneous"</string>
+    <string name="item_chasm_stone_description" formatted="false">"Expands areas of effect, helping area abilities catch more targets at once."</string>
+    <string name="item_cloak_l0" formatted="false">"Magic Resistance (%)"</string>
+    <string name="item_cloak_v0" formatted="false">"18"</string>
+    <string name="item_cloak_name" formatted="false">"Cloak"</string>
+    <string name="item_cloak_category" formatted="false">"Miscellaneous"</string>
+    <string name="item_cloak_description" formatted="false">"A cloak made of a magical material that works to dispel any magic cast on it."</string>
+    <string name="item_fluffy_hat_l0" formatted="false">"Health"</string>
+    <string name="item_fluffy_hat_v0" formatted="false">"125"</string>
+    <string name="item_fluffy_hat_name" formatted="false">"Fluffy Hat"</string>
+    <string name="item_fluffy_hat_category" formatted="false">"Miscellaneous"</string>
+    <string name="item_fluffy_hat_description" formatted="false">"Fine and functional foppery for the fashion-forward fighter."</string>
+    <string name="item_gem_l0" formatted="false">"Cast Range"</string>
+    <string name="item_gem_v0" formatted="false">"300"</string>
+    <string name="item_gem_l1" formatted="false">"Duration (sec.)"</string>
+    <string name="item_gem_v1" formatted="false">"4"</string>
+    <string name="item_gem_l2" formatted="false">"Radius"</string>
+    <string name="item_gem_v2" formatted="false">"900"</string>
+    <string name="item_gem_name" formatted="false">"Gem of True Sight"</string>
+    <string name="item_gem_category" formatted="false">"Miscellaneous"</string>
+    <string name="item_gem_ru_e0_name" formatted="false">"Reveal"</string>
+    <string name="item_gem_ru_e0_desc" formatted="false">"Gives True Sight over a 300 radius revealing wards and units even in Fog of War."</string>
+    <string name="item_gem_ru_e1_name" formatted="false">"True Sight"</string>
+    <string name="item_gem_ru_e1_desc" formatted="false">"Grants the ability to see invisible units and wards to any allied vision within 900 range of its carrier."</string>
+    <string name="item_gem_ru_e2_name" formatted="false">"Everlasting"</string>
+    <string name="item_gem_ru_e2_desc" formatted="false">"Dropped on death, and cannot be destroyed."</string>
+    <string name="item_gem_en_e0_name" formatted="false">"Reveal"</string>
+    <string name="item_gem_en_e0_desc" formatted="false">"Gives True Sight over a 300 radius revealing wards and units even in Fog of War."</string>
+    <string name="item_gem_en_e1_name" formatted="false">"True Sight"</string>
+    <string name="item_gem_en_e1_desc" formatted="false">"Grants the ability to see invisible units and wards to any allied vision within 900 range of its carrier."</string>
+    <string name="item_gem_en_e2_name" formatted="false">"Everlasting"</string>
+    <string name="item_gem_en_e2_desc" formatted="false">"Dropped on death, and cannot be destroyed."</string>
+    <string name="item_gem_description" formatted="false">"Not one thrall creature of the depths,\nNor spirit bound in drowning\'s keep,\nNor Maelrawn the Tentacular,\nShall rest till seas, gem comes to sleep."</string>
+    <string name="item_ghost_l0" formatted="false">"All Attributes"</string>
+    <string name="item_ghost_v0" formatted="false">"5"</string>
+    <string name="item_ghost_l1" formatted="false">"Duration (sec.)"</string>
+    <string name="item_ghost_v1" formatted="false">"4"</string>
+    <string name="item_ghost_name" formatted="false">"Ghost Scepter"</string>
+    <string name="item_ghost_category" formatted="false">"Miscellaneous"</string>
+    <string name="item_ghost_ru_e0_name" formatted="false">"Ghost Form"</string>
+    <string name="item_ghost_ru_e0_desc" formatted="false">"You enter ghost form for 4 seconds, becoming immune to physical damage, but are unable to attack and -30% more vulnerable to magic damage."</string>
+    <string name="item_ghost_en_e0_name" formatted="false">"Ghost Form"</string>
+    <string name="item_ghost_en_e0_desc" formatted="false">"You enter ghost form for 4 seconds, becoming immune to physical damage, but are unable to attack and -30% more vulnerable to magic damage."</string>
+    <string name="item_ghost_description" formatted="false">"Imbues the wielder with a ghostly presence, allowing them to evade physical damage."</string>
+    <string name="item_infused_raindrop_l0" formatted="false">"Mana Regeneration"</string>
+    <string name="item_infused_raindrop_v0" formatted="false">"0.6"</string>
+    <string name="item_infused_raindrop_name" formatted="false">"Infused Raindrops"</string>
+    <string name="item_infused_raindrop_category" formatted="false">"Miscellaneous"</string>
+    <string name="item_infused_raindrop_ru_e0_name" formatted="false">"Magical Damage Block"</string>
+    <string name="item_infused_raindrop_ru_e0_desc" formatted="false">"Consumes a charge to block 120 magic damage from damage instances over 75 damage.\nComes with 6 charges. When the charges are gone, the item disappears."</string>
+    <string name="item_infused_raindrop_en_e0_name" formatted="false">"Magical Damage Block"</string>
+    <string name="item_infused_raindrop_en_e0_desc" formatted="false">"Consumes a charge to block 120 magic damage from damage instances over 75 damage.\nComes with 6 charges. When the charges are gone, the item disappears."</string>
+    <string name="item_infused_raindrop_description" formatted="false">"Elemental protection from magical assaults."</string>
+    <string name="item_magic_stick_l0" formatted="false">"Max Charges"</string>
+    <string name="item_magic_stick_v0" formatted="false">"10"</string>
+    <string name="item_magic_stick_name" formatted="false">"Magic Stick"</string>
+    <string name="item_magic_stick_category" formatted="false">"Miscellaneous"</string>
+    <string name="item_magic_stick_ru_e0_name" formatted="false">"Energy Charge"</string>
+    <string name="item_magic_stick_ru_e0_desc" formatted="false">"Instantly restores 15 health and mana per charge stored.\nMax 10 charges."</string>
+    <string name="item_magic_stick_ru_e1_name" formatted="false">"Charge Accumulation"</string>
+    <string name="item_magic_stick_ru_e1_desc" formatted="false">"Gains a charge whenever a visible enemy within 1200 range uses an ability."</string>
+    <string name="item_magic_stick_en_e0_name" formatted="false">"Energy Charge"</string>
+    <string name="item_magic_stick_en_e0_desc" formatted="false">"Instantly restores 15 health and mana per charge stored.\nMax 10 charges."</string>
+    <string name="item_magic_stick_en_e1_name" formatted="false">"Charge Accumulation"</string>
+    <string name="item_magic_stick_en_e1_desc" formatted="false">"Gains a charge whenever a visible enemy within 1200 range uses an ability."</string>
+    <string name="item_magic_stick_description" formatted="false">"A simple wand used to channel magic energies, it is favored by apprentice wizards and great warlocks alike."</string>
+    <string name="item_lifesteal_name" formatted="false">"Morbid Mask"</string>
+    <string name="item_lifesteal_category" formatted="false">"Miscellaneous"</string>
+    <string name="item_lifesteal_ru_e0_name" formatted="false">"Lifesteal"</string>
+    <string name="item_lifesteal_ru_e0_desc" formatted="false">"Heals the attacker for a percentage of physical damage dealt."</string>
+    <string name="item_lifesteal_en_e0_name" formatted="false">"Lifesteal"</string>
+    <string name="item_lifesteal_en_e0_desc" formatted="false">"Heals the attacker for a percentage of physical damage dealt."</string>
+    <string name="item_lifesteal_description" formatted="false">"A mask that drains the energy of those caught in its gaze."</string>
+    <string name="item_blight_stone_name" formatted="false">"Orb of Blight"</string>
+    <string name="item_blight_stone_category" formatted="false">"Miscellaneous"</string>
+    <string name="item_blight_stone_ru_e0_name" formatted="false">"Lesser Corruption"</string>
+    <string name="item_blight_stone_ru_e0_desc" formatted="false">"Your attacks reduce the target\'s armor by -2 for 3 seconds."</string>
+    <string name="item_blight_stone_en_e0_name" formatted="false">"Lesser Corruption"</string>
+    <string name="item_blight_stone_en_e0_desc" formatted="false">"Your attacks reduce the target\'s armor by -2 for 3 seconds."</string>
+    <string name="item_blight_stone_description" formatted="false">"An unnerving stone unearthed beneath the Fields of Endless Carnage."</string>
+    <string name="item_orb_of_frost_l0" formatted="false">"Duration (sec.)"</string>
+    <string name="item_orb_of_frost_v0" formatted="false">"3"</string>
+    <string name="item_orb_of_frost_name" formatted="false">"Orb of Frost"</string>
+    <string name="item_orb_of_frost_category" formatted="false">"Miscellaneous"</string>
+    <string name="item_orb_of_frost_ru_e0_name" formatted="false">"Frost"</string>
+    <string name="item_orb_of_frost_ru_e0_desc" formatted="false">"Your attacks slow the target\'s movement by -13% (-6% against melee targets), and reduces Health Restoration by 15%. Lasts for 3 seconds."</string>
+    <string name="item_orb_of_frost_en_e0_name" formatted="false">"Frost"</string>
+    <string name="item_orb_of_frost_en_e0_desc" formatted="false">"Your attacks slow the target\'s movement by -13% (-6% against melee targets), and reduces Health Restoration by 15%. Lasts for 3 seconds."</string>
+    <string name="item_orb_of_frost_description" formatted="false">"Slowly growing since the universe began, it will envelop everything when it ends."</string>
+    <string name="item_orb_of_venom_l0" formatted="false">"Ability Damage"</string>
+    <string name="item_orb_of_venom_v0" formatted="false">"12"</string>
+    <string name="item_orb_of_venom_name" formatted="false">"Orb of Venom"</string>
+    <string name="item_orb_of_venom_category" formatted="false">"Miscellaneous"</string>
+    <string name="item_orb_of_venom_ru_e0_name" formatted="false">"Poison Attack"</string>
+    <string name="item_orb_of_venom_ru_e0_desc" formatted="false">"Poisons the target hero, dealing 12 magical damage per second. Lasts for 3 seconds."</string>
+    <string name="item_orb_of_venom_en_e0_name" formatted="false">"Poison Attack"</string>
+    <string name="item_orb_of_venom_en_e0_desc" formatted="false">"Poisons the target hero, dealing 12 magical damage per second. Lasts for 3 seconds."</string>
+    <string name="item_orb_of_venom_description" formatted="false">"Envenoms your veapon with the venom of a venomous viper."</string>
+    <string name="item_ring_of_regen_l0" formatted="false">"Health Regeneration"</string>
+    <string name="item_ring_of_regen_v0" formatted="false">"1.25"</string>
+    <string name="item_ring_of_regen_name" formatted="false">"Ring of Regen"</string>
+    <string name="item_ring_of_regen_category" formatted="false">"Miscellaneous"</string>
+    <string name="item_ring_of_regen_description" formatted="false">"This ring is considered a good luck charm among the Gnomes."</string>
+    <string name="item_sobi_mask_l0" formatted="false">"Mana Regeneration"</string>
+    <string name="item_sobi_mask_v0" formatted="false">"0.7"</string>
+    <string name="item_sobi_mask_name" formatted="false">"Sage\'s Mask"</string>
+    <string name="item_sobi_mask_category" formatted="false">"Miscellaneous"</string>
+    <string name="item_sobi_mask_description" formatted="false">"A mask commonly used by mages and warlocks for various rituals."</string>
+    <string name="item_shadow_amulet_l0" formatted="false">"Cast Range"</string>
+    <string name="item_shadow_amulet_v0" formatted="false">"600"</string>
+    <string name="item_shadow_amulet_name" formatted="false">"Shadow Amulet"</string>
+    <string name="item_shadow_amulet_category" formatted="false">"Miscellaneous"</string>
+    <string name="item_shadow_amulet_ru_e0_name" formatted="false">"Fade"</string>
+    <string name="item_shadow_amulet_ru_e0_desc" formatted="false">"Grants invisibility to you or a target allied hero for 3.5s. Movement speed during the invisibility is reduced by 35%."</string>
+    <string name="item_shadow_amulet_en_e0_name" formatted="false">"Fade"</string>
+    <string name="item_shadow_amulet_en_e0_desc" formatted="false">"Grants invisibility to you or a target allied hero for 3.5s. Movement speed during the invisibility is reduced by 35%."</string>
+    <string name="item_shadow_amulet_description" formatted="false">"A small talisman that clouds the senses of one\'s enemies when held perfectly still."</string>
+    <string name="item_shawl_l0" formatted="false">"Magic Resistance (%)"</string>
+    <string name="item_shawl_v0" formatted="false">"10"</string>
+    <string name="item_shawl_name" formatted="false">"Shawl"</string>
+    <string name="item_shawl_category" formatted="false">"Miscellaneous"</string>
+    <string name="item_shawl_description" formatted="false">"Light protection against magical damage that can be combined with other sources of magic resistance."</string>
+    <string name="item_voodoo_mask_name" formatted="false">"Voodoo Mask"</string>
+    <string name="item_voodoo_mask_category" formatted="false">"Miscellaneous"</string>
+    <string name="item_voodoo_mask_ru_e0_name" formatted="false">"Spell Lifesteal"</string>
+    <string name="item_voodoo_mask_ru_e0_desc" formatted="false">"Heals the wearer for a percentage of spell damage dealt to enemies."</string>
+    <string name="item_voodoo_mask_en_e0_name" formatted="false">"Spell Lifesteal"</string>
+    <string name="item_voodoo_mask_en_e0_desc" formatted="false">"Heals the wearer for a percentage of spell damage dealt to enemies."</string>
+    <string name="item_voodoo_mask_description" formatted="false">"A mask tuned to sip the arcane bindings that pass between caster and foe."</string>
+    <string name="item_wind_lace_name" formatted="false">"Wind Lace"</string>
+    <string name="item_wind_lace_category" formatted="false">"Miscellaneous"</string>
+    <string name="item_wind_lace_en_e0_name" formatted="false">""</string>
+    <string name="item_wind_lace_en_e0_desc" formatted="false">"Bonuses from multiple Wind Laces do not stack."</string>
+    <string name="item_wind_lace_description" formatted="false">"Hasten to battle on wind-touched heels."</string>
+    <string name="item_wizard_hat_l0" formatted="false">"Mana"</string>
+    <string name="item_wizard_hat_v0" formatted="false">"125"</string>
+    <string name="item_wizard_hat_name" formatted="false">"Wizard Hat"</string>
+    <string name="item_wizard_hat_category" formatted="false">"Miscellaneous"</string>
+    <string name="item_wizard_hat_description" formatted="false">"Adds mana without other bonuses, useful when you need enough for one more spell."</string>
+    <string name="item_demon_edge_l0" formatted="false">"Damage"</string>
+    <string name="item_demon_edge_v0" formatted="false">"40"</string>
+    <string name="item_demon_edge_name" formatted="false">"Demon Edge"</string>
+    <string name="item_demon_edge_category" formatted="false">"Secret Shop"</string>
+    <string name="item_demon_edge_description" formatted="false">"One of the oldest weapons forged by the Demon-Smith Abzidian, it killed its maker when he tested its edge."</string>
+    <string name="item_eagle_l0" formatted="false">"Agility"</string>
+    <string name="item_eagle_v0" formatted="false">"25"</string>
+    <string name="item_eagle_name" formatted="false">"Eaglesong"</string>
+    <string name="item_eagle_category" formatted="false">"Secret Shop"</string>
+    <string name="item_eagle_description" formatted="false">"Capturing the majestic call of an eagle, this mystical horn brings limitless dexterity to those who hear it."</string>
+    <string name="item_energy_booster_l0" formatted="false">"Mana"</string>
+    <string name="item_energy_booster_v0" formatted="false">"250"</string>
+    <string name="item_energy_booster_name" formatted="false">"Energy Booster"</string>
+    <string name="item_energy_booster_category" formatted="false">"Secret Shop"</string>
+    <string name="item_energy_booster_description" formatted="false">"This lapis gemstone is commonly added to the collection of wizards seeking to improve their presence in combat."</string>
+    <string name="item_hyperstone_l0" formatted="false">"Attack Speed"</string>
+    <string name="item_hyperstone_v0" formatted="false">"60"</string>
+    <string name="item_hyperstone_name" formatted="false">"Hyperstone"</string>
+    <string name="item_hyperstone_category" formatted="false">"Secret Shop"</string>
+    <string name="item_hyperstone_description" formatted="false">"A mystical, carved stone that boosts the fervor of the holder."</string>
+    <string name="item_mystic_staff_l0" formatted="false">"Intelligence"</string>
+    <string name="item_mystic_staff_v0" formatted="false">"25"</string>
+    <string name="item_mystic_staff_name" formatted="false">"Mystic Staff"</string>
+    <string name="item_mystic_staff_category" formatted="false">"Secret Shop"</string>
+    <string name="item_mystic_staff_description" formatted="false">"Enigmatic staff made of only the most expensive crystals."</string>
+    <string name="item_platemail_l0" formatted="false">"Armor"</string>
+    <string name="item_platemail_v0" formatted="false">"10"</string>
+    <string name="item_platemail_name" formatted="false">"Platemail"</string>
+    <string name="item_platemail_category" formatted="false">"Secret Shop"</string>
+    <string name="item_platemail_description" formatted="false">"Thick metal plates that protect the entire upper body. Avoid dropping on feet."</string>
+    <string name="item_point_booster_l0" formatted="false">"Health"</string>
+    <string name="item_point_booster_v0" formatted="false">"175"</string>
+    <string name="item_point_booster_l1" formatted="false">"Mana"</string>
+    <string name="item_point_booster_v1" formatted="false">"175"</string>
+    <string name="item_point_booster_name" formatted="false">"Point Booster"</string>
+    <string name="item_point_booster_category" formatted="false">"Secret Shop"</string>
+    <string name="item_point_booster_description" formatted="false">"A perfectly formed amethyst that nourishes body and mind when held."</string>
+    <string name="item_reaver_l0" formatted="false">"Strength"</string>
+    <string name="item_reaver_v0" formatted="false">"25"</string>
+    <string name="item_reaver_name" formatted="false">"Reaver"</string>
+    <string name="item_reaver_category" formatted="false">"Secret Shop"</string>
+    <string name="item_reaver_description" formatted="false">"A massive axe capable of tearing whole mountains down."</string>
+    <string name="item_ring_of_health_l0" formatted="false">"Health Regeneration"</string>
+    <string name="item_ring_of_health_v0" formatted="false">"4.5"</string>
+    <string name="item_ring_of_health_name" formatted="false">"Ring of Health"</string>
+    <string name="item_ring_of_health_category" formatted="false">"Secret Shop"</string>
+    <string name="item_ring_of_health_description" formatted="false">"A shiny ring found beneath a fat halfling\'s corpse."</string>
+    <string name="item_ring_of_tarrasque_l0" formatted="false">"Health Regeneration"</string>
+    <string name="item_ring_of_tarrasque_v0" formatted="false">"12"</string>
+    <string name="item_ring_of_tarrasque_name" formatted="false">"Ring of Tarrasque"</string>
+    <string name="item_ring_of_tarrasque_category" formatted="false">"Secret Shop"</string>
+    <string name="item_ring_of_tarrasque_description" formatted="false">"An ageless ring forged with an otherwise simple blood magic amplified by the presumed source of its key component."</string>
+    <string name="item_relic_l0" formatted="false">"Damage"</string>
+    <string name="item_relic_v0" formatted="false">"55"</string>
+    <string name="item_relic_name" formatted="false">"Sacred Relic"</string>
+    <string name="item_relic_category" formatted="false">"Secret Shop"</string>
+    <string name="item_relic_description" formatted="false">"An ancient weapon that often turns the tides of war."</string>
+    <string name="item_talisman_of_evasion_name" formatted="false">"Talisman of Evasion"</string>
+    <string name="item_talisman_of_evasion_category" formatted="false">"Secret Shop"</string>
+    <string name="item_talisman_of_evasion_description" formatted="false">"A necklace that allows you to anticipate enemy attacks."</string>
+    <string name="item_tiara_of_selemene_l0" formatted="false">"Mana Regeneration"</string>
+    <string name="item_tiara_of_selemene_v0" formatted="false">"5"</string>
+    <string name="item_tiara_of_selemene_name" formatted="false">"Tiara of Selemene"</string>
+    <string name="item_tiara_of_selemene_category" formatted="false">"Secret Shop"</string>
+    <string name="item_tiara_of_selemene_description" formatted="false">"A symbol of favor bestowed upon the high priestess of Selemene."</string>
+    <string name="item_ultimate_orb_l0" formatted="false">"All Attributes"</string>
+    <string name="item_ultimate_orb_v0" formatted="false">"15"</string>
+    <string name="item_ultimate_orb_name" formatted="false">"Ultimate Orb"</string>
+    <string name="item_ultimate_orb_category" formatted="false">"Secret Shop"</string>
+    <string name="item_ultimate_orb_description" formatted="false">"A mystical orb containing the essence of life."</string>
+    <string name="item_vitality_booster_l0" formatted="false">"Health"</string>
+    <string name="item_vitality_booster_v0" formatted="false">"250"</string>
+    <string name="item_vitality_booster_name" formatted="false">"Vitality Booster"</string>
+    <string name="item_vitality_booster_category" formatted="false">"Secret Shop"</string>
+    <string name="item_vitality_booster_description" formatted="false">"A ruby gemstone that has been passed down through generations of warrior kin."</string>
+    <string name="item_void_stone_l0" formatted="false">"Mana Regeneration"</string>
+    <string name="item_void_stone_v0" formatted="false">"1.75"</string>
+    <string name="item_void_stone_name" formatted="false">"Void Stone"</string>
+    <string name="item_void_stone_category" formatted="false">"Secret Shop"</string>
+    <string name="item_void_stone_description" formatted="false">"Jewelry that was once used to channel nether realm magic, this ring pulses with energy."</string>
+</resources>

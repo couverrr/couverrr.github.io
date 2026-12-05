@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="item_blood_grenade_notes">
+
+    </string-array>
+    <string-array name="item_bottle_notes">
+        <item>"Bottle is shareable. Stored runes cannot be shared."</item>
+        <item>"Using a stored Bounty or Water rune fully refills the bottle if the bottle was full when the rune was stored; otherwise, it refills two charges."</item>
+    </string-array>
+    <string-array name="item_clarity_notes">
+
+    </string-array>
+    <string-array name="item_dust_notes">
+        <item>"Places a debuff on enemy units in the area that reveals them when they are invisible."</item>
+    </string-array>
+    <string-array name="item_enchanted_mango_notes">
+        <item>"Hold Control to use on a nearby allied hero."</item>
+    </string-array>
+    <string-array name="item_faerie_fire_notes">
+
+    </string-array>
+    <string-array name="item_flask_notes">
+
+    </string-array>
+    <string-array name="item_ward_observer_notes">
+
+    </string-array>
+    <string-array name="item_ward_sentry_notes">
+
+    </string-array>
+    <string-array name="item_smoke_of_deceit_notes">
+
+    </string-array>
+    <string-array name="item_tango_notes">
+
+    </string-array>
+    <string-array name="item_tpscroll_notes">
+        <item>"If multiple heroes teleport to the same location in succession, the channeling time will be increased for each successive hero."</item>
+        <item>"Teleport can be prevented or canceled by Root abilities."</item>
+    </string-array>
+    <string-array name="item_boots_of_elves_notes">
+
+    </string-array>
+    <string-array name="item_belt_of_strength_notes">
+
+    </string-array>
+    <string-array name="item_blade_of_alacrity_notes">
+
+    </string-array>
+    <string-array name="item_circlet_notes">
+
+    </string-array>
+    <string-array name="item_crown_notes">
+
+    </string-array>
+    <string-array name="item_diadem_notes">
+
+    </string-array>
+    <string-array name="item_gauntlets_notes">
+
+    </string-array>
+    <string-array name="item_branches_notes">
+
+    </string-array>
+    <string-array name="item_mantle_notes">
+
+    </string-array>
+    <string-array name="item_ogre_axe_notes">
+
+    </string-array>
+    <string-array name="item_robe_notes">
+
+    </string-array>
+    <string-array name="item_slippers_notes">
+
+    </string-array>
+    <string-array name="item_staff_of_wizardry_notes">
+
+    </string-array>
+    <string-array name="item_blades_of_attack_notes">
+
+    </string-array>
+    <string-array name="item_blitz_knuckles_notes">
+
+    </string-array>
+    <string-array name="item_broadsword_notes">
+
+    </string-array>
+    <string-array name="item_chainmail_notes">
+
+    </string-array>
+    <string-array name="item_claymore_notes">
+
+    </string-array>
+    <string-array name="item_gloves_notes">
+
+    </string-array>
+    <string-array name="item_helm_of_iron_will_notes">
+
+    </string-array>
+    <string-array name="item_mithril_hammer_notes">
+
+    </string-array>
+    <string-array name="item_quarterstaff_notes">
+
+    </string-array>
+    <string-array name="item_quelling_blade_notes">
+        <item>"Effects of multiple quelling blades do not stack."</item>
+    </string-array>
+    <string-array name="item_ring_of_protection_notes">
+
+    </string-array>
+    <string-array name="item_splintmail_notes">
+
+    </string-array>
+    <string-array name="item_blink_notes">
+        <item>"Self-casting will cause you to teleport in the direction of your team\'s fountain."</item>
+    </string-array>
+    <string-array name="item_boots_notes">
+
+    </string-array>
+    <string-array name="item_chasm_stone_notes">
+        <item>"AoE bonuses from multiple Chasm Stones or its upgrades do not stack."</item>
+    </string-array>
+    <string-array name="item_cloak_notes">
+        <item>"Stacks multiplicatively with other sources of magic resistance."</item>
+    </string-array>
+    <string-array name="item_fluffy_hat_notes">
+
+    </string-array>
+    <string-array name="item_gem_notes">
+        <item>"Disabled while on a courier."</item>
+    </string-array>
+    <string-array name="item_ghost_notes">
+        <item>"Ends if you become Debuff Immune, and will have no effect if you are already Debuff Immune."</item>
+        <item>"Shares cooldown with all Ghost Scepter upgrades."</item>
+    </string-array>
+    <string-array name="item_infused_raindrop_notes">
+        <item>"Uses at most one charge per damage instance."</item>
+    </string-array>
+    <string-array name="item_magic_stick_notes">
+        <item>"Gains charges for spells cast by visible enemies in 1200 range."</item>
+        <item>"Certain abilities and item abilities will not add charges."</item>
+    </string-array>
+    <string-array name="item_lifesteal_notes">
+
+    </string-array>
+    <string-array name="item_blight_stone_notes">
+        <item>"Does not stack with its upgrades, Desolator, or Stygian Desolator."</item>
+    </string-array>
+    <string-array name="item_orb_of_frost_notes">
+
+    </string-array>
+    <string-array name="item_orb_of_venom_notes">
+        <item>"Does not stack with its upgrades."</item>
+        <item>"Does not trigger on attacks from illusions."</item>
+    </string-array>
+    <string-array name="item_ring_of_regen_notes">
+
+    </string-array>
+    <string-array name="item_sobi_mask_notes">
+
+    </string-array>
+    <string-array name="item_shadow_amulet_notes">
+        <item>"Takes 1.25s of the 3.5s for the hero to fully fade into invisibility."</item>
+    </string-array>
+    <string-array name="item_shawl_notes">
+        <item>"Stacks multiplicatively with other sources of magic resistance."</item>
+    </string-array>
+    <string-array name="item_voodoo_mask_notes">
+        <item>"Does not heal from Pure or Reflected damage."</item>
+    </string-array>
+    <string-array name="item_wind_lace_notes">
+
+    </string-array>
+    <string-array name="item_wizard_hat_notes">
+
+    </string-array>
+    <string-array name="item_demon_edge_notes">
+
+    </string-array>
+    <string-array name="item_eagle_notes">
+
+    </string-array>
+    <string-array name="item_energy_booster_notes">
+
+    </string-array>
+    <string-array name="item_hyperstone_notes">
+
+    </string-array>
+    <string-array name="item_mystic_staff_notes">
+
+    </string-array>
+    <string-array name="item_platemail_notes">
+
+    </string-array>
+    <string-array name="item_point_booster_notes">
+
+    </string-array>
+    <string-array name="item_reaver_notes">
+
+    </string-array>
+    <string-array name="item_ring_of_health_notes">
+
+    </string-array>
+    <string-array name="item_ring_of_tarrasque_notes">
+
+    </string-array>
+    <string-array name="item_relic_notes">
+
+    </string-array>
+    <string-array name="item_talisman_of_evasion_notes">
+        <item>"Stacks diminishingly with other sources of Evasion."</item>
+    </string-array>
+    <string-array name="item_tiara_of_selemene_notes">
+
+    </string-array>
+    <string-array name="item_ultimate_orb_notes">
+
+    </string-array>
+    <string-array name="item_vitality_booster_notes">
+
+    </string-array>
+    <string-array name="item_void_stone_notes">
+
+    </string-array>
+</resources>

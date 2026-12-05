@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="item_ash_legion_shield_notes">
+
+    </string-array>
+    <string-array name="item_chipped_vest_notes">
+        <item>"Урон от заклинаний этого предмета считается отражённым. Его нельзя отразить вновь, и от него не срабатывает вампиризм."</item>
+    </string-array>
+    <string-array name="item_dormant_curio_notes">
+        <item>"Усилит определённые свойства следующего артефакта (кроме перезарядки, расхода маны или дальности применения)."</item>
+    </string-array>
+    <string-array name="item_foragers_kit_notes">
+
+    </string-array>
+    <string-array name="item_kobold_cup_notes">
+
+    </string-array>
+    <string-array name="item_polliwog_charm_notes">
+
+    </string-array>
+    <string-array name="item_possessed_mask_notes">
+        <item>"Универсальные герои получают только треть от бонуса, но ко всем атрибутам."</item>
+    </string-array>
+    <string-array name="item_red_ledger_notes">
+        <item>"Автоматически создаёт новый список, если старый закончился."</item>
+        <item>"Можно активировать, чтобы заменить текущий список."</item>
+    </string-array>
+    <string-array name="item_seeds_of_serenity_notes">
+
+    </string-array>
+    <string-array name="item_stonefeather_satchel_notes">
+
+    </string-array>
+    <string-array name="item_pogo_stick_notes">
+
+    </string-array>
+    <string-array name="item_weighted_dice_notes">
+
+    </string-array>
+    <string-array name="item_brick_notes">
+        <item>"Снижение здоровья барьеров нельзя уменьшить сопротивлениями. В первую очередь снижается магический барьер, затем физический, после чего — барьер от всех типов урона."</item>
+        <item>"Если будет уничтожен один барьер, оставшееся снижение перейдёт на следующий. Если барьеров больше нет, оставшееся снижение не повлияет на здоровье жертвы."</item>
+    </string-array>
+    <string-array name="item_crippling_crossbow_notes">
+
+    </string-array>
+    <string-array name="item_defiant_shell_notes">
+
+    </string-array>
+    <string-array name="item_gunpowder_gauntlets_notes">
+
+    </string-array>
+    <string-array name="item_imp_claw_notes">
+
+    </string-array>
+    <string-array name="item_jidi_pollen_bag_notes">
+        <item>"Урон от этого заклинания считается потерей здоровья, и от него нельзя умереть."</item>
+    </string-array>
+    <string-array name="item_mana_draught_notes">
+
+    </string-array>
+    <string-array name="item_metamorphic_mandible_notes">
+
+    </string-array>
+    <string-array name="item_partisans_brand_notes">
+        <item>"Существами под контролем игроков считаются как герои, так и все призванные или подчинённые ими крипы."</item>
+    </string-array>
+    <string-array name="item_psychic_headband_notes">
+        <item>"Это заклинание нельзя заблокировать или отразить."</item>
+    </string-array>
+    <string-array name="item_safety_bubble_notes">
+        <item>"Урон барьеру на иллюзиях усиливается увеличением урона по ним."</item>
+    </string-array>
+    <string-array name="item_spellslinger_notes">
+
+    </string-array>
+    <string-array name="item_balmhook_notes">
+
+    </string-array>
+    <string-array name="item_ceremonial_robe_notes">
+
+    </string-array>
+    <string-array name="item_dandelion_amulet_notes">
+
+    </string-array>
+    <string-array name="item_enchanters_bauble_notes">
+
+    </string-array>
+    <string-array name="item_harmonizer_notes">
+        <item>"Учитываются только те способности, которые видны и имеют перезарядку."</item>
+    </string-array>
+    <string-array name="item_idol_of_screeauk_notes">
+
+    </string-array>
+    <string-array name="item_prophets_pendulum_notes">
+
+    </string-array>
+    <string-array name="item_rattlecage_notes">
+        <item>"Урон от заклинаний этого предмета считается отражённым. Его нельзя отразить вновь, и от него не срабатывает вампиризм."</item>
+    </string-array>
+    <string-array name="item_revenants_brooch_notes">
+        <item>"Урон считается критическим и не сочетается с другими источниками критического урона."</item>
+        <item>"Не срабатывает от построек."</item>
+    </string-array>
+    <string-array name="item_serrated_shiv_notes">
+
+    </string-array>
+    <string-array name="item_stormcrafter_notes">
+
+    </string-array>
+    <string-array name="item_vile_phial_notes">
+
+    </string-array>
+    <string-array name="item_demonicon_notes">
+        <item>"У демонического воина 1600 здоровья, 4 брони, 40% сопротивления магии, 380 скорости передвижения и 134 урона от атак. Сжигание маны за атаку: 50. Урон при убийстве: 800."</item>
+        <item>"У демонического лучника 1300 здоровья, 4 брони, 40% сопротивления магии, 425 скорости передвижения и 131 урона от атак. Способность с базовым развеиванием перезаряжается 15 секунд. Аура повышает скорость передвижения на 9%."</item>
+    </string-array>
+    <string-array name="item_conjurers_catalyst_notes">
+        <item>"Перегрев срабатывает не чаще, чем раз в 0,1 сек."</item>
+        <item>"Счётчик урона по жертве сбрасывается, если не наносить ей урон в течение 6 сек."</item>
+    </string-array>
+    <string-array name="item_dezun_bloodrite_notes">
+
+    </string-array>
+    <string-array name="item_divine_regalia_notes">
+
+    </string-array>
+    <string-array name="item_fallen_sky_notes">
+
+    </string-array>
+    <string-array name="item_flicker_notes">
+
+    </string-array>
+    <string-array name="item_giants_ring_notes">
+
+    </string-array>
+    <string-array name="item_helm_of_the_hivemind_notes">
+
+    </string-array>
+    <string-array name="item_mind_breaker_notes">
+
+    </string-array>
+    <string-array name="item_minotaur_horn_notes">
+
+    </string-array>
+    <string-array name="item_riftshadow_prism_notes">
+
+    </string-array>
+    <string-array name="item_heavy_blade_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_alert_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_audacious_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_brawny_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_crude_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_evolved_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_feverish_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_fleetfooted_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_greedy_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_hulking_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_keen_eyed_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_manic_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_mystical_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_nimble_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_quickened_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_timeless_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_titanic_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_tough_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_vampiric_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_vital_notes">
+
+    </string-array>
+</resources>

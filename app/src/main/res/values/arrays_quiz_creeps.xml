@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="creep_melee_abilities">
+
+    </string-array>
+    <string-array name="creep_ranged_abilities">
+
+    </string-array>
+    <string-array name="creep_flagbearer_abilities">
+        <item>"Inspiration Aura"</item>
+    </string-array>
+    <string-array name="creep_siege_abilities">
+
+    </string-array>
+    <string-array name="creep_kobold_abilities">
+        <item>"Prospecting Aura"</item>
+    </string-array>
+    <string-array name="creep_kobold_tunneler_abilities">
+        <item>"Steal Weapon"</item>
+    </string-array>
+    <string-array name="creep_kobold_taskmaster_abilities">
+        <item>"Speed Aura"</item>
+    </string-array>
+    <string-array name="creep_forest_troll_berserker_abilities">
+
+    </string-array>
+    <string-array name="creep_forest_troll_high_priest_abilities">
+        <item>"Heal"</item>
+        <item>"Heal Amplification Aura"</item>
+    </string-array>
+    <string-array name="creep_gnoll_assassin_abilities">
+        <item>"Envenomed Weapon"</item>
+    </string-array>
+    <string-array name="creep_ghost_abilities">
+        <item>"Frost Attack"</item>
+    </string-array>
+    <string-array name="creep_fel_beast_abilities">
+        <item>"Vex"</item>
+    </string-array>
+    <string-array name="creep_harpy_scout_abilities">
+        <item>"Take Off"</item>
+    </string-array>
+    <string-array name="creep_harpy_storm_abilities">
+        <item>"Chain Lightning"</item>
+    </string-array>
+    <string-array name="creep_giant_wolf_abilities">
+        <item>"Intimidate"</item>
+    </string-array>
+    <string-array name="creep_alpha_wolf_abilities">
+        <item>"Critical Strike"</item>
+        <item>"Packleader\'s Aura"</item>
+    </string-array>
+    <string-array name="creep_ogre_mauler_abilities">
+        <item>"Ogre Smash!"</item>
+    </string-array>
+    <string-array name="creep_ogre_magi_abilities">
+        <item>"Ice Armor"</item>
+    </string-array>
+    <string-array name="creep_radigull_abilities">
+        <item>"Eggstremism"</item>
+    </string-array>
+    <string-array name="creep_satyr_trickster_abilities">
+        <item>"Purge"</item>
+    </string-array>
+    <string-array name="creep_satyr_soulstealer_abilities">
+        <item>"Mana Burn"</item>
+        <item>"Mana Aura"</item>
+    </string-array>
+    <string-array name="creep_mud_golem_abilities">
+        <item>"Hurl Big Boulder"</item>
+        <item>"Shard Split"</item>
+    </string-array>
+    <string-array name="creep_mud_golem_split_abilities">
+        <item>"Hurl Boulder"</item>
+    </string-array>
+    <string-array name="creep_odobenus_footman_abilities">
+        <item>"Odobenus Blight"</item>
+    </string-array>
+    <string-array name="creep_odobenus_frostmage_abilities">
+        <item>"Snowball Shot"</item>
+    </string-array>
+    <string-array name="creep_centaur_outrunner_abilities">
+        <item>"Cloak Aura"</item>
+    </string-array>
+    <string-array name="creep_centaur_khan_abilities">
+        <item>"War Stomp"</item>
+    </string-array>
+    <string-array name="creep_wildkin_abilities">
+        <item>"Tornado"</item>
+    </string-array>
+    <string-array name="creep_enraged_wildkin_abilities">
+        <item>"Hurricane"</item>
+        <item>"Toughness Aura"</item>
+    </string-array>
+    <string-array name="creep_eimermole_abilities">
+        <item>"Miner\'s Aura"</item>
+    </string-array>
+    <string-array name="creep_eimermole_foreman_abilities">
+        <item>"Miner\'s Slam"</item>
+    </string-array>
+    <string-array name="creep_satyr_hellcaller_abilities">
+        <item>"Shockwave"</item>
+        <item>"Unholy Aura"</item>
+    </string-array>
+    <string-array name="creep_polar_furbolg_champion_abilities">
+        <item>"Swiftness Aura"</item>
+        <item>"Death Throe: Rush"</item>
+    </string-array>
+    <string-array name="creep_polar_furbolg_ursa_warrior_abilities">
+        <item>"Thunder Clap"</item>
+        <item>"Death Throe: Power"</item>
+    </string-array>
+    <string-array name="creep_dark_troll_abilities">
+        <item>"Ensnare"</item>
+    </string-array>
+    <string-array name="creep_dark_troll_warlord_abilities">
+        <item>"Raise Dead"</item>
+    </string-array>
+    <string-array name="creep_black_drake_abilities">
+        <item>"Magic Amplification Aura"</item>
+    </string-array>
+    <string-array name="creep_black_dragon_abilities">
+        <item>"Searing Swoop"</item>
+        <item>"Splash Attack"</item>
+        <item>"Dragonhide Aura"</item>
+    </string-array>
+    <string-array name="creep_rock_golem_abilities">
+        <item>"Weakening Aura"</item>
+    </string-array>
+    <string-array name="creep_granite_golem_abilities">
+        <item>"Granite Aura"</item>
+    </string-array>
+    <string-array name="creep_frostbitten_golem_abilities">
+        <item>"Time Warp Aura"</item>
+    </string-array>
+    <string-array name="creep_ice_shaman_abilities">
+        <item>"Icefire Bomb"</item>
+    </string-array>
+    <string-array name="creep_ogre_seal_abilities">
+        <item>"Seal Flop"</item>
+    </string-array>
+    <string-array name="creep_ogre_seal_pup_abilities">
+        <item>"Seal of Disapproval Aura"</item>
+    </string-array>
+    <string-array name="creep_tadpole_abilities">
+        <item>"Riverborn Aura"</item>
+    </string-array>
+    <string-array name="creep_froglet_abilities">
+        <item>"Arm of the Deep"</item>
+        <item>"Riverborn Aura"</item>
+    </string-array>
+    <string-array name="creep_grown_frog_abilities">
+        <item>"Tendrils of the Deep"</item>
+        <item>"Riverborn Aura"</item>
+    </string-array>
+    <string-array name="creep_ancient_frog_abilities">
+        <item>"Congregations of the Deep"</item>
+        <item>"Riverborn Aura"</item>
+    </string-array>
+    <string-array name="creep_froglet_mage_abilities">
+        <item>"Water Bubble (Small)"</item>
+        <item>"Riverborn Aura"</item>
+    </string-array>
+    <string-array name="creep_grown_frog_mage_abilities">
+        <item>"Water Bubble (Medium)"</item>
+        <item>"Riverborn Aura"</item>
+    </string-array>
+    <string-array name="creep_ancient_frog_mage_abilities">
+        <item>"Water Bubble (Large)"</item>
+        <item>"Riverborn Aura"</item>
+    </string-array>
+    <string-array name="quiz_talents_axe">
+        <item>"+3 сек. ускорения от Culling Blade"</item>
+        <item>"+8% к скорости передвижения за эффект Battle Hunger"</item>
+        <item>"+8 к урону в секунду от Battle Hunger"</item>
+        <item>"+10 к броне от Berserker\'s Call"</item>
+        <item>"+15 к силе"</item>
+        <item>"+40 к урону от Counter Helix"</item>
+        <item>"+70 к радиусу Berserker\'s Call"</item>
+        <item>"+150 к урону от Culling Blade"</item>
+    </string-array>
+    <string-array name="quiz_talents_crystal_maiden">
+        <item>"+200 к здоровью"</item>
+        <item>"+12 к интеллекту"</item>
+        <item>"+100 к дальности применения Frostbite"</item>
+        <item>"–4,5 сек. перезарядки Crystal Nova"</item>
+        <item>"+20% к барьеру от расходуемой маны у Glacial Guard"</item>
+        <item>"+45 к урону от Freezing Field"</item>
+        <item>"+1 сек. действия Frostbite"</item>
+        <item>"+300 к урону от Crystal Nova"</item>
+    </string-array>
+    <string-array name="quiz_talents_juggernaut">
+        <item>"–12 сек. перезарядки Healing Ward"</item>
+        <item>"–1 сек. для получения одного эффекта Bladeform"</item>
+        <item>"–15 сек. перезарядки Omnislash"</item>
+        <item>"Blade Fury ускоряет передвижение на 45"</item>
+        <item>"+15% к критическому урону от Blade Dance"</item>
+        <item>"–3 сек. перезарядки Blade Fury"</item>
+        <item>"+1 сек. действия Omnislash"</item>
+        <item>"40% вампиризма от Blade Dance"</item>
+    </string-array>
+    <string-array name="quiz_talents_pudge">
+        <item>"+5 к броне"</item>
+        <item>"+10% к замедлению от Rot"</item>
+        <item>"+8% к вампиризму заклинаниями"</item>
+        <item>"+150 к урону от Meat Hook"</item>
+        <item>"+0,75 сек. действия Dismember"</item>
+        <item>"–4 сек. перезарядки Meat Hook"</item>
+        <item>"Урон/лечение от Dismember умножаются на 1,5"</item>
+        <item>"Эффекты Flesh Heap и Meat Shield умножаются на 1,5"</item>
+    </string-array>
+    <string-array name="quiz_talents_lina">
+        <item>"+100 к дальности применения Light Strike Array"</item>
+        <item>"–3 сек. перезарядки Dragon Slave"</item>
+        <item>"+30 к урону"</item>
+        <item>"+110 к урону от Light Strike Array"</item>
+        <item>"–20 сек. перезарядки Laguna Blade"</item>
+        <item>"+10/1% ускорения за эффект Fiery Soul"</item>
+        <item>"+1 сек. действия Slow Burn"</item>
+        <item>"Атаки наносят 150% крит. урона жертвам Slow Burn"</item>
+    </string-array>
+    <string-array name="quiz_talents_slark">
+        <item>"–0,75 сек. перезарядки Dark Pact"</item>
+        <item>"+0,5 сек. действия Pounce"</item>
+        <item>"+70 к урону от Dark Pact"</item>
+        <item>"+30 здоровья в секунду от Shadow Dance"</item>
+        <item>"+20 сек. действия Essence Shift"</item>
+        <item>"Shadow Dance даёт +100 к скорости атаки"</item>
+        <item>"+1,25 сек. действия Shadow Dance"</item>
+        <item>"+1 к краже ловкости за эффект Essence Shift"</item>
+    </string-array>
+</resources>

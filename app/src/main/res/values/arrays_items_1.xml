@@ -1,0 +1,419 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="item_bracer_notes">
+
+    </string-array>
+    <string-array name="item_falcon_blade_notes">
+
+    </string-array>
+    <string-array name="item_hand_of_midas_notes">
+        <item>"Получаемое золото считается ненадёжным (при этом стандартная награда за убийство крипа не даётся)."</item>
+        <item>"Опыт от убитого крипа не делится с другими героями."</item>
+    </string-array>
+    <string-array name="item_magic_wand_notes">
+        <item>"Предметы и некоторые способности не добавляют зарядов."</item>
+    </string-array>
+    <string-array name="item_null_talisman_notes">
+
+    </string-array>
+    <string-array name="item_orb_of_corrosion_notes">
+        <item>"Снижение брони не складывается с эффектами от Orb of Blight, Desolator и Stygian Desolator."</item>
+        <item>"Замедление передвижения и снижение пополнения здоровья не складываются с такими же эффектами от Orb of Frost и Eye of Skadi."</item>
+    </string-array>
+    <string-array name="item_pers_notes">
+
+    </string-array>
+    <string-array name="item_soul_ring_notes">
+        <item>"Если полученную ману не использовать за время действия предмета, она исчезнет."</item>
+    </string-array>
+    <string-array name="item_wraith_band_notes">
+
+    </string-array>
+    <string-array name="item_arcane_boots_notes">
+        <item>"Не работает на клонах Meepo."</item>
+    </string-array>
+    <string-array name="item_boots_of_bearing_notes">
+
+    </string-array>
+    <string-array name="item_travel_boots_notes">
+
+    </string-array>
+    <string-array name="item_travel_boots_2_notes">
+
+    </string-array>
+    <string-array name="item_guardian_greaves_notes">
+        <item>"Mend (и Restore у предмета Mekansm) действует на одно и то же существо не чаще, чем один раз за время перезарядки заклинания."</item>
+    </string-array>
+    <string-array name="item_phase_boots_notes">
+
+    </string-array>
+    <string-array name="item_power_treads_notes">
+        <item>"Power Treads можно собрать, используя Belt of Strength, Band of Elvenskin или Robe of the Magi."</item>
+    </string-array>
+    <string-array name="item_berserkers_sabatons_notes">
+
+    </string-array>
+    <string-array name="item_tranquil_boots_notes">
+
+    </string-array>
+    <string-array name="item_buckler_notes">
+
+    </string-array>
+    <string-array name="item_caduceus_notes">
+        <item>"Перезарядка Empower Spell составляет 8 сек. для врагов и 8 сек. для союзников. Эти перезарядки не зависят друг от друга."</item>
+        <item>"Не прерывает действия цели."</item>
+        <item>"Дальность применения на врагов — 850."</item>
+    </string-array>
+    <string-array name="item_ancient_janggo_notes">
+
+    </string-array>
+    <string-array name="item_essence_distiller_notes">
+        <item>"Если у предмета нет зарядов, то за смерть врага даётся 2 заряда."</item>
+        <item>"Заряд за умершего героя получает только один, ближайший к нему Essence Distiller."</item>
+        <item>"Восстановление прекращается, если получить урон от вражеского героя или Рошана."</item>
+        <item>"Это заклинание нельзя заблокировать или отразить."</item>
+        <item>"Бездействующий эффект даёт обзор в радиусе 450. Этот обзор будет действовать ещё 0,5 сек. после того, как эффект сработает на противника."</item>
+    </string-array>
+    <string-array name="item_force_staff_notes">
+        <item>"Не прерывает действия цели."</item>
+        <item>"Не работает на существ под воздействием способностей Chronosphere, Duel или Black Hole."</item>
+        <item>"Дальность применения на врагов — 850."</item>
+    </string-array>
+    <string-array name="item_glimmer_cape_notes">
+
+    </string-array>
+    <string-array name="item_headdress_notes">
+
+    </string-array>
+    <string-array name="item_holy_locket_notes">
+
+    </string-array>
+    <string-array name="item_mekansm_notes">
+        <item>"Restore (и Mend предмета Guardian Greaves) действует на одно и то же существо не чаще, чем один раз за время перезарядки заклинания."</item>
+        <item>"Эффект от нескольких Mekansm Aura не складывается."</item>
+    </string-array>
+    <string-array name="item_pavise_notes">
+
+    </string-array>
+    <string-array name="item_pipe_notes">
+        <item>"Barrier действует на одно и то же существо не чаще, чем один раз за время перезарядки заклинания."</item>
+        <item>"Сочетается по закону убывающей полезности с другими источниками сопротивления магии."</item>
+    </string-array>
+    <string-array name="item_ring_of_basilius_notes">
+
+    </string-array>
+    <string-array name="item_ristuls_devotion_notes">
+        <item>"Если атаковать крипов, то вампиризм уменьшается до 12%."</item>
+    </string-array>
+    <string-array name="item_solar_crest_notes">
+        <item>"Имеет общую перезарядку с Pavise."</item>
+    </string-array>
+    <string-array name="item_spirit_vessel_notes">
+        <item>"Если у предмета нет зарядов, то за смерть врага даётся 2 заряда."</item>
+        <item>"Заряд за умершего героя получает только один, ближайший к нему Spirit Vessel."</item>
+        <item>"Восстановление прекращается, если получить урон от вражеского героя или Рошана."</item>
+        <item>"Это заклинание нельзя заблокировать или отразить."</item>
+    </string-array>
+    <string-array name="item_urn_of_shadows_notes">
+        <item>"Если у предмета нет зарядов, то за смерть врага даётся 2 заряда."</item>
+        <item>"Восстановление прекращается, если получить урон от вражеского героя или Рошана."</item>
+        <item>"Это заклинание нельзя заблокировать или отразить."</item>
+    </string-array>
+    <string-array name="item_vladmir_notes">
+        <item>"Если атаковать крипов, то вампиризм уменьшается до 12%."</item>
+    </string-array>
+    <string-array name="item_aether_lens_notes">
+
+    </string-array>
+    <string-array name="item_ultimate_scepter_2_notes">
+
+    </string-array>
+    <string-array name="item_ultimate_scepter_notes">
+
+    </string-array>
+    <string-array name="item_aghanims_shard_notes">
+
+    </string-array>
+    <string-array name="item_bloodslinger_notes">
+        <item>"Имеет общую перезарядку с Blood Grenade."</item>
+    </string-array>
+    <string-array name="item_bloodthorn_notes">
+
+    </string-array>
+    <string-array name="item_dagon_notes">
+        <item>"Мгновенно убивает иллюзии."</item>
+        <item>"Бонусы к дальности применения заклинаний от Aether Lens и Dagon не складываются."</item>
+    </string-array>
+    <string-array name="item_dagon_2_notes">
+        <item>"Мгновенно убивает иллюзии."</item>
+        <item>"Бонусы к дальности применения заклинаний от Aether Lens и Dagon не складываются."</item>
+    </string-array>
+    <string-array name="item_dagon_3_notes">
+        <item>"Мгновенно убивает иллюзии."</item>
+        <item>"Бонусы к дальности применения заклинаний от Aether Lens и Dagon не складываются."</item>
+    </string-array>
+    <string-array name="item_dagon_4_notes">
+        <item>"Мгновенно убивает иллюзии."</item>
+        <item>"Бонусы к дальности применения заклинаний от Aether Lens и Dagon не складываются."</item>
+    </string-array>
+    <string-array name="item_dagon_5_notes">
+        <item>"Мгновенно убивает иллюзии."</item>
+        <item>"Бонусы к дальности применения заклинаний от Aether Lens и Dagon не складываются."</item>
+    </string-array>
+    <string-array name="item_ethereal_blade_notes">
+        <item>"Имеет общее время перезарядки с Ghost Scepter и его улучшениями."</item>
+        <item>"Существа в бесплотном облике получают на -30% больше магического урона."</item>
+    </string-array>
+    <string-array name="item_cyclone_notes">
+        <item>"Нельзя применять на союзников."</item>
+        <item>"Использование на себя проходит сквозь невосприимчивость к магии."</item>
+        <item>"Использование развеивает некоторые положительные и отрицательные эффекты."</item>
+        <item>"Сопротивление эффектам не влияет на длительность Cyclone."</item>
+    </string-array>
+    <string-array name="item_gungir_notes">
+        <item>"Бонусы к радиусам от нескольких предметов на основе Chasm Stone не складываются."</item>
+    </string-array>
+    <string-array name="item_hurricane_pike_notes">
+        <item>"Можно применить на себя."</item>
+        <item>"Не прерывает действия цели."</item>
+        <item>"Не работает на существ под воздействием способностей Chronosphere, Duel или Black Hole."</item>
+        <item>"Бонусы к дальности атаки от нескольких Dragon Lance или его улучшений не складываются."</item>
+    </string-array>
+    <string-array name="item_meteor_hammer_notes">
+
+    </string-array>
+    <string-array name="item_oblivion_staff_notes">
+
+    </string-array>
+    <string-array name="item_octarine_core_notes">
+
+    </string-array>
+    <string-array name="item_orchid_notes">
+
+    </string-array>
+    <string-array name="item_devastator_notes">
+        <item>"Иллюзии могут накладывать эффект заклинания Magic Corruption, но не Witch Blade."</item>
+    </string-array>
+    <string-array name="item_phylactery_notes">
+
+    </string-array>
+    <string-array name="item_refresher_notes">
+
+    </string-array>
+    <string-array name="item_rod_of_atos_notes">
+
+    </string-array>
+    <string-array name="item_sheepstick_notes">
+        <item>"Жертва имеет базовую скорость в 140, но не теряет эффекты, дающие максимальную скорость."</item>
+    </string-array>
+    <string-array name="item_veil_of_discord_notes">
+        <item>"Эффект не складывается с заклинанием Spell Weakness Aura от Bloodstone."</item>
+    </string-array>
+    <string-array name="item_wind_waker_notes">
+        <item>"Использование развеивает некоторые положительные и отрицательные эффекты."</item>
+        <item>"Применив способность предмета на себя, владелец может перемещать торнадо со скоростью 360."</item>
+        <item>"Сопротивление эффектам не влияет на длительность Cyclone."</item>
+    </string-array>
+    <string-array name="item_witch_blade_notes">
+        <item>"Иллюзии не накладывают эффект заклинания Witch Blade."</item>
+    </string-array>
+    <string-array name="item_aeon_disk_notes">
+
+    </string-array>
+    <string-array name="item_assault_notes">
+
+    </string-array>
+    <string-array name="item_black_king_bar_notes">
+        <item>"Покупка другого Black King Bar не обновит время его действия."</item>
+        <item>"Бонусы к длительности эффектов не влияют на время действия этого заклинания."</item>
+    </string-array>
+    <string-array name="item_blade_mail_notes">
+        <item>"Урон возвращается в изначальном количестве, до его уменьшения."</item>
+        <item>"Возвращаемый урон имеет тот же тип, что и полученный."</item>
+        <item>"Урон от заклинаний этого предмета считается отражённым. Его нельзя отразить вновь, и от него не срабатывает вампиризм."</item>
+    </string-array>
+    <string-array name="item_bloodstone_notes">
+        <item>"Эффект не складывается с заклинанием Spell Weakness от Veil of Discord."</item>
+    </string-array>
+    <string-array name="item_consecrated_wraps_notes">
+        <item>"Получение зарядов прекращается на 4 сек. после получения урона от подконтрольного игрокам существа или Рошана."</item>
+        <item>"Заряды не расходуются от урона, нанесённого самому себе или считающегося потерей здоровья."</item>
+        <item>"Эффекты скорости передвижения не складываются."</item>
+    </string-array>
+    <string-array name="item_crimson_guard_notes">
+        <item>"Эффекты нескольких способностей, блокирующих урон, не сочетаются."</item>
+        <item>"У героев дальнего боя блок урона от Guard уменьшается на 25."</item>
+        <item>"Guard действует на одно и то же существо не чаще, чем один раз за время перезарядки заклинания."</item>
+    </string-array>
+    <string-array name="item_heart_notes">
+        <item>"Эффекты от нескольких заклинаний Behemoth\'s Blood не складываются."</item>
+    </string-array>
+    <string-array name="item_heavens_halberd_notes">
+
+    </string-array>
+    <string-array name="item_sphere_notes">
+        <item>"Не блокирует заклинания нейтральных предметов."</item>
+    </string-array>
+    <string-array name="item_lotus_orb_notes">
+        <item>"Не отражает заклинания нейтральных предметов."</item>
+    </string-array>
+    <string-array name="item_shivas_guard_notes">
+        <item>"Волна распространяется со скоростью в 400 до максимального размера в 840."</item>
+        <item>"Морозная волна следует за владельцем."</item>
+        <item>"Эффект от нескольких Freezing Aura не складывается."</item>
+        <item>"Бонусы к радиусам от нескольких предметов на основе Chasm Stone не складываются."</item>
+    </string-array>
+    <string-array name="item_skypiercer_notes">
+        <item>"Riposte активируется от героев в тумане войны и иллюзий."</item>
+        <item>"Riposte не активируется от невидимых героев."</item>
+    </string-array>
+    <string-array name="item_soul_booster_notes">
+
+    </string-array>
+    <string-array name="item_vanguard_notes">
+        <item>"Эффекты нескольких способностей, блокирующих урон, не сочетаются."</item>
+    </string-array>
+    <string-array name="item_abyssal_blade_notes">
+        <item>"Оглушение наносится на дистанции ближнего боя."</item>
+        <item>"Способность Bash не работает у клонов героев, иллюзий и копии от Tempest Double. Эффекты нескольких таких способностей не складываются."</item>
+        <item>"Способность Bash не работает у Spirit Breaker, Faceless Void, Slardar и Kez во время использования саев."</item>
+        <item>"Бонусы к дальности атаки от нескольких Dragon Lance или его улучшений не складываются."</item>
+    </string-array>
+    <string-array name="item_armlet_notes">
+        <item>"Изменение силы действует и на текущий, и на максимальный уровень здоровья, но от него нельзя умереть."</item>
+        <item>"Изменение силы происходит спустя 0,6 секунды."</item>
+        <item>"Включение и выключение Unholy Strength не останавливает прерываемые заклинания."</item>
+    </string-array>
+    <string-array name="item_bfury_notes">
+        <item>"Прорубающий урон проходит сквозь невосприимчивость к магии."</item>
+        <item>"Каждый предмет или способность, дарующие прорубающую атаку, наносят урон отдельно друг от друга."</item>
+    </string-array>
+    <string-array name="item_butterfly_notes">
+
+    </string-array>
+    <string-array name="item_lesser_crit_notes">
+        <item>"Постройкам дополнительный урон от критических атак не наносится."</item>
+    </string-array>
+    <string-array name="item_greater_crit_notes">
+        <item>"Постройкам дополнительный урон от критических атак не наносится."</item>
+    </string-array>
+    <string-array name="item_desolator_notes">
+        <item>"Снижение брони действует на постройки."</item>
+    </string-array>
+    <string-array name="item_rapier_notes">
+        <item>"Если Divine Rapier поднимет враг её первого владельца, то она выпадет только при смерти этого врага."</item>
+        <item>"Бонусы к урону от заклинаний от нескольких Divine Rapier не складываются."</item>
+    </string-array>
+    <string-array name="item_hydras_breath_notes">
+        <item>"Бонусы к дальности атаки от нескольких Dragon Lance или его улучшений не складываются."</item>
+        <item>"Ни Miasma, ни Polycephaly не могут сработать от атак иллюзий."</item>
+    </string-array>
+    <string-array name="item_monkey_king_bar_notes">
+
+    </string-array>
+    <string-array name="item_radiance_notes">
+
+    </string-array>
+    <string-array name="item_invis_sword_notes">
+        <item>"Задержка перед невидимостью — 0,3 сек."</item>
+        <item>"Если невидимость кончится без атаки, дополнительный урон будет потерян."</item>
+    </string-array>
+    <string-array name="item_silver_edge_notes">
+
+    </string-array>
+    <string-array name="item_basher_notes">
+        <item>"Не сочетается с другими оглушениями от атак."</item>
+        <item>"Способность Bash не работает у Spirit Breaker, Faceless Void, Slardar и Kez во время использования саев."</item>
+        <item>"Способность Bash не работает у клонов героев, иллюзий и копии от Tempest Double."</item>
+    </string-array>
+    <string-array name="item_specialists_array_notes">
+
+    </string-array>
+    <string-array name="item_arcane_blink_notes">
+        <item>"Если применить на себя, переместит в сторону союзного фонтана."</item>
+    </string-array>
+    <string-array name="item_crellas_crozier_notes">
+        <item>"Бесплотный облик развеется, если получить невосприимчивость к эффектам, и не подействует сквозь неё."</item>
+        <item>"Имеет общее время перезарядки с Ghost Scepter и его улучшениями."</item>
+        <item>"Putrefaction Aura не перенаправляет пополнение здоровья от противников с полным его запасом."</item>
+    </string-array>
+    <string-array name="item_diffusal_blade_notes">
+        <item>"Эффект нескольких Diffusal Blade не складывается."</item>
+    </string-array>
+    <string-array name="item_disperser_notes">
+
+    </string-array>
+    <string-array name="item_dragon_lance_notes">
+
+    </string-array>
+    <string-array name="item_echo_sabre_notes">
+
+    </string-array>
+    <string-array name="item_skadi_notes">
+
+    </string-array>
+    <string-array name="item_harpoon_notes">
+        <item>"Бонусы к дальности атаки от нескольких Dragon Lance или его улучшений не складываются."</item>
+    </string-array>
+    <string-array name="item_helm_of_the_dominator_notes">
+        <item>"Можно приручить только одно существо. Если приручить новое существо, старое умрет."</item>
+        <item>"Также действует на вражеских крипов с линий и призванных существ."</item>
+        <item>"Подчинённое существо умрёт, если продать этот предмет."</item>
+    </string-array>
+    <string-array name="item_kaya_notes">
+
+    </string-array>
+    <string-array name="item_kaya_and_sange_notes">
+
+    </string-array>
+    <string-array name="item_maelstrom_notes">
+        <item>"Chain Lightning не может сработать от атак иллюзий."</item>
+    </string-array>
+    <string-array name="item_mage_slayer_notes">
+
+    </string-array>
+    <string-array name="item_manta_notes">
+        <item>"Предмет используется 0,1 сек., и в это время его владелец неуязвим."</item>
+        <item>"Использование снимает многие эффекты."</item>
+        <item>"Бонусы к скорости от нескольких предметов на основе Yasha не складываются."</item>
+    </string-array>
+    <string-array name="item_mask_of_madness_notes">
+
+    </string-array>
+    <string-array name="item_mjollnir_notes">
+        <item>"Срабатывает не чаще, чем раз в секунду."</item>
+        <item>"Молнии от способности Static Charge наносят магический урон целям на расстоянии до 900 вокруг существа, на котором находится щит."</item>
+        <item>"Молнии от Static Charge не срабатывают на невидимых или скрытых в тумане войны героев."</item>
+        <item>"Chain Lightning не может сработать от атак иллюзий."</item>
+    </string-array>
+    <string-array name="item_moon_shard_notes">
+
+    </string-array>
+    <string-array name="item_nullifier_notes">
+
+    </string-array>
+    <string-array name="item_overwhelming_blink_notes">
+        <item>"Если применить на себя, переместит в сторону союзного фонтана."</item>
+    </string-array>
+    <string-array name="item_sange_notes">
+
+    </string-array>
+    <string-array name="item_sange_and_yasha_notes">
+
+    </string-array>
+    <string-array name="item_satanic_notes">
+
+    </string-array>
+    <string-array name="item_starforge_notes">
+        <item>"Celestial Flare срабатывает от эффектов оглушения, проклятия, гипноза, торнадо, провокации, страха, сна и изгнания."</item>
+    </string-array>
+    <string-array name="item_swift_blink_notes">
+        <item>"Если применить на себя, переместит в сторону союзного фонтана."</item>
+    </string-array>
+    <string-array name="item_yasha_notes">
+
+    </string-array>
+    <string-array name="item_yasha_and_kaya_notes">
+
+    </string-array>
+</resources>

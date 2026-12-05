@@ -1,0 +1,506 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="item_ash_legion_shield_l0" formatted="false">"Duration (sec.)"</string>
+    <string name="item_ash_legion_shield_v0" formatted="false">"6"</string>
+    <string name="item_ash_legion_shield_name" formatted="false">"Ash Legion Shield"</string>
+    <string name="item_ash_legion_shield_category" formatted="false">"Tier 1"</string>
+    <string name="item_ash_legion_shield_ru_e0_name" formatted="false">"Shield Wall"</string>
+    <string name="item_ash_legion_shield_ru_e0_desc" formatted="false">"Reduce your own movement speed by 20 to provide a 180 physical damage barrier to allied player controlled targets in a 800 unit radius. Lasts for 6 seconds."</string>
+    <string name="item_ash_legion_shield_en_e0_name" formatted="false">"Shield Wall"</string>
+    <string name="item_ash_legion_shield_en_e0_desc" formatted="false">"Reduce your own movement speed by 20 to provide a 180 physical damage barrier to allied player controlled targets in a 800 unit radius. Lasts for 6 seconds."</string>
+    <string name="item_ash_legion_shield_description" formatted="false">"Group protection against physical damage. It helps shield allies in a team fight at the cost of briefly slowing the wearer."</string>
+    <string name="item_chipped_vest_name" formatted="false">"Chipped Vest"</string>
+    <string name="item_chipped_vest_category" formatted="false">"Tier 1"</string>
+    <string name="item_chipped_vest_ru_e0_name" formatted="false">"Chipper"</string>
+    <string name="item_chipped_vest_ru_e0_desc" formatted="false">"Every time you are attacked, you return 40 damage to heroes and 20 damage to creeps."</string>
+    <string name="item_chipped_vest_en_e0_name" formatted="false">"Chipper"</string>
+    <string name="item_chipped_vest_en_e0_desc" formatted="false">"Every time you are attacked, you return 40 damage to heroes and 20 damage to creeps."</string>
+    <string name="item_chipped_vest_description" formatted="false">"It doesn\'t look like much, but it\'s oddly comfy."</string>
+    <string name="item_dormant_curio_name" formatted="false">"Dormant Curio"</string>
+    <string name="item_dormant_curio_category" formatted="false">"Tier 1"</string>
+    <string name="item_dormant_curio_ru_e0_name" formatted="false">"Hidden Potential"</string>
+    <string name="item_dormant_curio_ru_e0_desc" formatted="false">"Neutral Artifacts you craft while holding a Dormant Curio have their potency increased by 30%."</string>
+    <string name="item_dormant_curio_en_e0_name" formatted="false">"Hidden Potential"</string>
+    <string name="item_dormant_curio_en_e0_desc" formatted="false">"Neutral Artifacts you craft while holding a Dormant Curio have their potency increased by 30%."</string>
+    <string name="item_dormant_curio_description" formatted="false">"Everyone has an idea, but no one has a clue."</string>
+    <string name="item_foragers_kit_l0" formatted="false">"Radius"</string>
+    <string name="item_foragers_kit_v0" formatted="false">"1200"</string>
+    <string name="item_foragers_kit_name" formatted="false">"Forager\'s Kit"</string>
+    <string name="item_foragers_kit_category" formatted="false">"Tier 1"</string>
+    <string name="item_foragers_kit_ru_e0_name" formatted="false">"Forage"</string>
+    <string name="item_foragers_kit_ru_e0_desc" formatted="false">"When the cooldown is ready, nearby trees that can be foraged will appear. By standing next to a tree for 0.75s, you can forage the tree and find flora, fungi or a bag of gold containing 30 gold."</string>
+    <string name="item_foragers_kit_en_e0_name" formatted="false">"Forage"</string>
+    <string name="item_foragers_kit_en_e0_desc" formatted="false">"When the cooldown is ready, nearby trees that can be foraged will appear. By standing next to a tree for 0.75s, you can forage the tree and find flora, fungi or a bag of gold containing 30 gold."</string>
+    <string name="item_foragers_kit_description" formatted="false">"Rewards a short stop beside marked trees, where you may find plants, fungi, or gold."</string>
+    <string name="item_kobold_cup_name" formatted="false">"Kobold Cup"</string>
+    <string name="item_kobold_cup_category" formatted="false">"Tier 1"</string>
+    <string name="item_kobold_cup_ru_e0_name" formatted="false">"One for the Road"</string>
+    <string name="item_kobold_cup_ru_e0_desc" formatted="false">"Increases movement speed of all allied units by 10% in a 1000 unit radius around the caster for 8 seconds."</string>
+    <string name="item_kobold_cup_en_e0_name" formatted="false">"One for the Road"</string>
+    <string name="item_kobold_cup_en_e0_desc" formatted="false">"Increases movement speed of all allied units by 10% in a 1000 unit radius around the caster for 8 seconds."</string>
+    <string name="item_kobold_cup_description" formatted="false">"The Kobold King will sip when he damn well pleases."</string>
+    <string name="item_polliwog_charm_l0" formatted="false">"Cast Range"</string>
+    <string name="item_polliwog_charm_v0" formatted="false">"1000"</string>
+    <string name="item_polliwog_charm_l1" formatted="false">"Duration (sec.)"</string>
+    <string name="item_polliwog_charm_v1" formatted="false">"14"</string>
+    <string name="item_polliwog_charm_name" formatted="false">"Pollywog Charm"</string>
+    <string name="item_polliwog_charm_category" formatted="false">"Tier 1"</string>
+    <string name="item_polliwog_charm_ru_e0_name" formatted="false">"Ribbit"</string>
+    <string name="item_polliwog_charm_ru_e0_desc" formatted="false">"Increases the health regeneration of a target ally by 8 for 14 seconds. While standing in water, the blessed unit also moves 10% faster."</string>
+    <string name="item_polliwog_charm_en_e0_name" formatted="false">"Ribbit"</string>
+    <string name="item_polliwog_charm_en_e0_desc" formatted="false">"Increases the health regeneration of a target ally by 8 for 14 seconds. While standing in water, the blessed unit also moves 10% faster."</string>
+    <string name="item_polliwog_charm_description" formatted="false">"A tiny trinket that wriggles when wet."</string>
+    <string name="item_possessed_mask_l0" formatted="false">"Lifesteal (%)"</string>
+    <string name="item_possessed_mask_v0" formatted="false">"7"</string>
+    <string name="item_possessed_mask_name" formatted="false">"Possessed Mask"</string>
+    <string name="item_possessed_mask_category" formatted="false">"Tier 1"</string>
+    <string name="item_possessed_mask_ru_e0_name" formatted="false">"Lifesteal"</string>
+    <string name="item_possessed_mask_ru_e0_desc" formatted="false">"Heals the attacker for 7 HP on each attack."</string>
+    <string name="item_possessed_mask_en_e0_name" formatted="false">"Lifesteal"</string>
+    <string name="item_possessed_mask_en_e0_desc" formatted="false">"Heals the attacker for 7 HP on each attack."</string>
+    <string name="item_possessed_mask_description" formatted="false">"Even when discarded with specific purpose and great care, this frightening mask always finds its way onto the face of a new owner."</string>
+    <string name="item_red_ledger_name" formatted="false">"Red Ledger"</string>
+    <string name="item_red_ledger_category" formatted="false">"Tier 1"</string>
+    <string name="item_red_ledger_ru_e0_name" formatted="false">"Most Wanted"</string>
+    <string name="item_red_ledger_ru_e0_desc" formatted="false">"Generates a list of hero bounties. Killing a hero on the list grants 50 gold plus an additional 12 for every level higher the target is than you. Assists award 75% of the bounty."</string>
+    <string name="item_red_ledger_en_e0_name" formatted="false">"Most Wanted"</string>
+    <string name="item_red_ledger_en_e0_desc" formatted="false">"Generates a list of hero bounties. Killing a hero on the list grants 50 gold plus an additional 12 for every level higher the target is than you. Assists award 75% of the bounty."</string>
+    <string name="item_red_ledger_description" formatted="false">"Marks enemy heroes as bounty targets. Ideal for active play, with bonus gold for taking part in kills on marked targets."</string>
+    <string name="item_seeds_of_serenity_l0" formatted="false">"Cast Range"</string>
+    <string name="item_seeds_of_serenity_v0" formatted="false">"350"</string>
+    <string name="item_seeds_of_serenity_l1" formatted="false">"Duration (sec.)"</string>
+    <string name="item_seeds_of_serenity_v1" formatted="false">"8"</string>
+    <string name="item_seeds_of_serenity_l2" formatted="false">"Radius"</string>
+    <string name="item_seeds_of_serenity_v2" formatted="false">"400"</string>
+    <string name="item_seeds_of_serenity_name" formatted="false">"Seeds of Serenity"</string>
+    <string name="item_seeds_of_serenity_category" formatted="false">"Tier 1"</string>
+    <string name="item_seeds_of_serenity_ru_e0_name" formatted="false">"Verdurous Dale"</string>
+    <string name="item_seeds_of_serenity_ru_e0_desc" formatted="false">"Target the ground with a 400 radius. Provides health regeneration to all allied units while they are in the area of effect equal to 3 + 25% of the caster\'s health regeneration at the time of casting. Lasts 8 seconds."</string>
+    <string name="item_seeds_of_serenity_en_e0_name" formatted="false">"Verdurous Dale"</string>
+    <string name="item_seeds_of_serenity_en_e0_desc" formatted="false">"Target the ground with a 400 radius. Provides health regeneration to all allied units while they are in the area of effect equal to 3 + 25% of the caster\'s health regeneration at the time of casting. Lasts 8 seconds."</string>
+    <string name="item_seeds_of_serenity_description" formatted="false">"An evergreen sprout treasured by the woodkin and highly coveted by interlopers and their like."</string>
+    <string name="item_stonefeather_satchel_name" formatted="false">"Stonefeather Satchel"</string>
+    <string name="item_stonefeather_satchel_category" formatted="false">"Tier 1"</string>
+    <string name="item_stonefeather_satchel_ru_e0_name" formatted="false">"Transmogrify"</string>
+    <string name="item_stonefeather_satchel_ru_e0_desc" formatted="false">"Toggle to switch the contents of the Satchel between a pound of Feathers or Rocks.\nFeathers: increase movement speed by 15 and distance of forced movement effects applied to the wearer by 30%.\nRocks: increase armor by 5 and decrease the distance of forced movement effects applied to the wearer by 30%."</string>
+    <string name="item_stonefeather_satchel_en_e0_name" formatted="false">"Transmogrify"</string>
+    <string name="item_stonefeather_satchel_en_e0_desc" formatted="false">"Toggle to switch the contents of the Satchel between a pound of Feathers or Rocks.\nFeathers: increase movement speed by 15 and distance of forced movement effects applied to the wearer by 30%.\nRocks: increase armor by 5 and decrease the distance of forced movement effects applied to the wearer by 30%."</string>
+    <string name="item_stonefeather_satchel_description" formatted="false">"Trades mobility for stability. Feathers help you move faster, while rocks grant armor and reduce the distance you are forcibly moved."</string>
+    <string name="item_pogo_stick_name" formatted="false">"Tumbler\'s Toy"</string>
+    <string name="item_pogo_stick_category" formatted="false">"Tier 1"</string>
+    <string name="item_pogo_stick_ru_e0_name" formatted="false">"Vault"</string>
+    <string name="item_pogo_stick_ru_e0_desc" formatted="false">"Propels your hero forward 350 units. Tumbler\'s Toy gets disabled for 3 seconds if its owner receives damage from a player source."</string>
+    <string name="item_pogo_stick_en_e0_name" formatted="false">"Vault"</string>
+    <string name="item_pogo_stick_en_e0_desc" formatted="false">"Propels your hero forward 350 units. Tumbler\'s Toy gets disabled for 3 seconds if its owner receives damage from a player source."</string>
+    <string name="item_pogo_stick_description" formatted="false">"An antique plaything found in the ruins of an Ozenja circus bazaar."</string>
+    <string name="item_weighted_dice_name" formatted="false">"Weighted Dice"</string>
+    <string name="item_weighted_dice_category" formatted="false">"Tier 1"</string>
+    <string name="item_weighted_dice_ru_e0_name" formatted="false">"Loaded"</string>
+    <string name="item_weighted_dice_ru_e0_desc" formatted="false">"Increases your base damage maximum by 8. When calculating your base damage or creep bounty from last hits, the value is computed 2 times and the highest value is taken."</string>
+    <string name="item_weighted_dice_en_e0_name" formatted="false">"Loaded"</string>
+    <string name="item_weighted_dice_en_e0_desc" formatted="false">"Increases your base damage maximum by 8. When calculating your base damage or creep bounty from last hits, the value is computed 2 times and the highest value is taken."</string>
+    <string name="item_weighted_dice_description" formatted="false">"Tilts your attack damage rolls and creep last-hit bounties toward higher values."</string>
+    <string name="item_brick_l0" formatted="false">"Cast Range"</string>
+    <string name="item_brick_v0" formatted="false">"600"</string>
+    <string name="item_brick_l1" formatted="false">"Ability Damage"</string>
+    <string name="item_brick_v1" formatted="false">"150"</string>
+    <string name="item_brick_name" formatted="false">"Brick"</string>
+    <string name="item_brick_category" formatted="false">"Tier 2"</string>
+    <string name="item_brick_ru_e0_name" formatted="false">"Brick"</string>
+    <string name="item_brick_ru_e0_desc" formatted="false">"Tosses a brick at the target enemy, removing 200 from any active barrier and dealing 150 physical damage."</string>
+    <string name="item_brick_en_e0_name" formatted="false">"Brick"</string>
+    <string name="item_brick_en_e0_desc" formatted="false">"Tosses a brick at the target enemy, removing 200 from any active barrier and dealing 150 physical damage."</string>
+    <string name="item_brick_description" formatted="false">"A simple answer for madness"</string>
+    <string name="item_crippling_crossbow_l0" formatted="false">"Cast Range"</string>
+    <string name="item_crippling_crossbow_v0" formatted="false">"700"</string>
+    <string name="item_crippling_crossbow_l1" formatted="false">"Ability Damage"</string>
+    <string name="item_crippling_crossbow_v1" formatted="false">"25"</string>
+    <string name="item_crippling_crossbow_l2" formatted="false">"Duration (sec.)"</string>
+    <string name="item_crippling_crossbow_v2" formatted="false">"4"</string>
+    <string name="item_crippling_crossbow_name" formatted="false">"Crippling Crossbow"</string>
+    <string name="item_crippling_crossbow_category" formatted="false">"Tier 2"</string>
+    <string name="item_crippling_crossbow_ru_e0_name" formatted="false">"Hobble"</string>
+    <string name="item_crippling_crossbow_ru_e0_desc" formatted="false">"Hits an enemy for 25 damage, then slows them by 65% and reduces Health Restoration by 40% for 4 seconds. The slow gradually fades over the duration of the spell."</string>
+    <string name="item_crippling_crossbow_en_e0_name" formatted="false">"Hobble"</string>
+    <string name="item_crippling_crossbow_en_e0_desc" formatted="false">"Hits an enemy for 25 damage, then slows them by 65% and reduces Health Restoration by 40% for 4 seconds. The slow gradually fades over the duration of the spell."</string>
+    <string name="item_crippling_crossbow_description" formatted="false">"The ever-weeping woodgrain of this crossbow coats every bolt in a potent but short-lived narcotic sap."</string>
+    <string name="item_defiant_shell_name" formatted="false">"Defiant Shell"</string>
+    <string name="item_defiant_shell_category" formatted="false">"Tier 2"</string>
+    <string name="item_defiant_shell_ru_e0_name" formatted="false">"Reciprocity"</string>
+    <string name="item_defiant_shell_ru_e0_desc" formatted="false">"When attacked, the hero counter-attacks a target within their attack range for 80% of their regular attack damage."</string>
+    <string name="item_defiant_shell_en_e0_name" formatted="false">"Reciprocity"</string>
+    <string name="item_defiant_shell_en_e0_desc" formatted="false">"When attacked, the hero counter-attacks a target within their attack range for 80% of their regular attack damage."</string>
+    <string name="item_defiant_shell_description" formatted="false">"Turns an incoming attack into a chance to strike back, provided the target is within reach."</string>
+    <string name="item_gunpowder_gauntlets_l0" formatted="false">"Damage"</string>
+    <string name="item_gunpowder_gauntlets_v0" formatted="false">"40"</string>
+    <string name="item_gunpowder_gauntlets_name" formatted="false">"Gunpowder Gauntlet"</string>
+    <string name="item_gunpowder_gauntlets_category" formatted="false">"Tier 2"</string>
+    <string name="item_gunpowder_gauntlets_ru_e0_name" formatted="false">"Beat the Crowd"</string>
+    <string name="item_gunpowder_gauntlets_ru_e0_desc" formatted="false">"Your next attack deals an additional 40 magic damage and splashes to units within 250 units for 60% of the original attack\'s damage plus the additional magic damage."</string>
+    <string name="item_gunpowder_gauntlets_en_e0_name" formatted="false">"Beat the Crowd"</string>
+    <string name="item_gunpowder_gauntlets_en_e0_desc" formatted="false">"Your next attack deals an additional 40 magic damage and splashes to units within 250 units for 60% of the original attack\'s damage plus the additional magic damage."</string>
+    <string name="item_gunpowder_gauntlets_description" formatted="false">"A \'harmless\' prank that went entirely too far."</string>
+    <string name="item_imp_claw_name" formatted="false">"Imp Claw"</string>
+    <string name="item_imp_claw_category" formatted="false">"Tier 2"</string>
+    <string name="item_imp_claw_ru_e0_name" formatted="false">"Critical Strike"</string>
+    <string name="item_imp_claw_ru_e0_desc" formatted="false">"Empowers your next attack, causing it to be a critical strike dealing 130% damage."</string>
+    <string name="item_imp_claw_en_e0_name" formatted="false">"Critical Strike"</string>
+    <string name="item_imp_claw_en_e0_desc" formatted="false">"Empowers your next attack, causing it to be a critical strike dealing 130% damage."</string>
+    <string name="item_imp_claw_description" formatted="false">"Though their tasks are largely thankless, demon hunters can often turn a profit bartering parts in Weeping Rose."</string>
+    <string name="item_jidi_pollen_bag_name" formatted="false">"Jidi Pollen Bag"</string>
+    <string name="item_jidi_pollen_bag_category" formatted="false">"Tier 2"</string>
+    <string name="item_jidi_pollen_bag_ru_e0_name" formatted="false">"Pollinate"</string>
+    <string name="item_jidi_pollen_bag_ru_e0_desc" formatted="false">"Spreads pollen on all enemy units in a 900 unit radius for 9 seconds, decreasing their health restoration by 65% and dealing damage per second, the total equal to 9% of their maximum health."</string>
+    <string name="item_jidi_pollen_bag_en_e0_name" formatted="false">"Pollinate"</string>
+    <string name="item_jidi_pollen_bag_en_e0_desc" formatted="false">"Spreads pollen on all enemy units in a 900 unit radius for 9 seconds, decreasing their health restoration by 65% and dealing damage per second, the total equal to 9% of their maximum health."</string>
+    <string name="item_jidi_pollen_bag_description" formatted="false">"Very dangerous. Very difficult to obtain more."</string>
+    <string name="item_mana_draught_l0" formatted="false">"Cast Range"</string>
+    <string name="item_mana_draught_v0" formatted="false">"650"</string>
+    <string name="item_mana_draught_l1" formatted="false">"Mana Restore"</string>
+    <string name="item_mana_draught_v1" formatted="false">"90"</string>
+    <string name="item_mana_draught_name" formatted="false">"Mana Draught"</string>
+    <string name="item_mana_draught_category" formatted="false">"Tier 2"</string>
+    <string name="item_mana_draught_ru_e0_name" formatted="false">"Bottoms Up"</string>
+    <string name="item_mana_draught_ru_e0_desc" formatted="false">"Restores 90 + 3% of the caster\'s maximum mana over 6 seconds. If the hero is attacked by an enemy hero or Roshan, the effect is lost.\nHold Control to use on an allied hero."</string>
+    <string name="item_mana_draught_ru_e1_name" formatted="false">"Fill Up"</string>
+    <string name="item_mana_draught_ru_e1_desc" formatted="false">"Cooldown Speed of Mana Draught is increased by 30% while in water."</string>
+    <string name="item_mana_draught_en_e0_name" formatted="false">"Bottoms Up"</string>
+    <string name="item_mana_draught_en_e0_desc" formatted="false">"Restores 90 + 3% of the caster\'s maximum mana over 6 seconds. If the hero is attacked by an enemy hero or Roshan, the effect is lost.\nHold Control to use on an allied hero."</string>
+    <string name="item_mana_draught_en_e1_name" formatted="false">"Fill Up"</string>
+    <string name="item_mana_draught_en_e1_desc" formatted="false">"Cooldown Speed of Mana Draught is increased by 30% while in water."</string>
+    <string name="item_mana_draught_description" formatted="false">"A refreshing drink best shared with friends."</string>
+    <string name="item_metamorphic_mandible_l0" formatted="false">"Duration (sec.)"</string>
+    <string name="item_metamorphic_mandible_v0" formatted="false">"5"</string>
+    <string name="item_metamorphic_mandible_name" formatted="false">"Metamorphic Mandible"</string>
+    <string name="item_metamorphic_mandible_category" formatted="false">"Tier 2"</string>
+    <string name="item_metamorphic_mandible_ru_e0_name" formatted="false">"Pupate"</string>
+    <string name="item_metamorphic_mandible_ru_e0_desc" formatted="false">"Enter into an insect form for 5 seconds, increasing magic resistance by 40% and movement speed by 15%. While an insect, your size is decreased and your armor is reduced by 30%."</string>
+    <string name="item_metamorphic_mandible_en_e0_name" formatted="false">"Pupate"</string>
+    <string name="item_metamorphic_mandible_en_e0_desc" formatted="false">"Enter into an insect form for 5 seconds, increasing magic resistance by 40% and movement speed by 15%. While an insect, your size is decreased and your armor is reduced by 30%."</string>
+    <string name="item_metamorphic_mandible_description" formatted="false">"Helps you escape areas of magical damage. Insect form offers better mobility but leaves you with less armor."</string>
+    <string name="item_partisans_brand_name" formatted="false">"Partisan\'s Brand"</string>
+    <string name="item_partisans_brand_category" formatted="false">"Tier 2"</string>
+    <string name="item_partisans_brand_ru_e0_name" formatted="false">"Brand"</string>
+    <string name="item_partisans_brand_ru_e0_desc" formatted="false">"Increases spell damage dealt to player controlled targets by 7%."</string>
+    <string name="item_partisans_brand_en_e0_name" formatted="false">"Brand"</string>
+    <string name="item_partisans_brand_en_e0_desc" formatted="false">"Increases spell damage dealt to player controlled targets by 7%."</string>
+    <string name="item_partisans_brand_description" formatted="false">"An offensive choice for spellcasters, increasing damage against heroes and other player-controlled units."</string>
+    <string name="item_psychic_headband_l0" formatted="false">"Cast Range"</string>
+    <string name="item_psychic_headband_v0" formatted="false">"650"</string>
+    <string name="item_psychic_headband_name" formatted="false">"Psychic Headband"</string>
+    <string name="item_psychic_headband_category" formatted="false">"Tier 2"</string>
+    <string name="item_psychic_headband_ru_e0_name" formatted="false">"Psychic Push"</string>
+    <string name="item_psychic_headband_ru_e0_desc" formatted="false">"Pushes the target unit away from you 400 distance."</string>
+    <string name="item_psychic_headband_en_e0_name" formatted="false">"Psychic Push"</string>
+    <string name="item_psychic_headband_en_e0_desc" formatted="false">"Pushes the target unit away from you 400 distance."</string>
+    <string name="item_psychic_headband_description" formatted="false">"A failed experiment in finer telekinetic control, still fit for other ends."</string>
+    <string name="item_safety_bubble_name" formatted="false">"Safety Bubble"</string>
+    <string name="item_safety_bubble_category" formatted="false">"Tier 2"</string>
+    <string name="item_safety_bubble_ru_e0_name" formatted="false">"Bubbled Up"</string>
+    <string name="item_safety_bubble_ru_e0_desc" formatted="false">"Equipped Hero has a 125 HP Barrier against enemy damage. Barrier fully regenerates after not receiving damage for 8 seconds. Self-inflicted damage bypasses the barrier."</string>
+    <string name="item_safety_bubble_en_e0_name" formatted="false">"Bubbled Up"</string>
+    <string name="item_safety_bubble_en_e0_desc" formatted="false">"Equipped Hero has a 125 HP Barrier against enemy damage. Barrier fully regenerates after not receiving damage for 8 seconds. Self-inflicted damage bypasses the barrier."</string>
+    <string name="item_safety_bubble_description" formatted="false">"Absorbs the initial burst of enemy damage and restores its barrier if you can stay out of harm’s way for a short time."</string>
+    <string name="item_spellslinger_l0" formatted="false">"Duration (sec.)"</string>
+    <string name="item_spellslinger_v0" formatted="false">"8"</string>
+    <string name="item_spellslinger_name" formatted="false">"Spellslinger"</string>
+    <string name="item_spellslinger_category" formatted="false">"Tier 2"</string>
+    <string name="item_spellslinger_ru_e0_name" formatted="false">"Salvo"</string>
+    <string name="item_spellslinger_ru_e0_desc" formatted="false">"20% of the mana used to cast abilities is recovered over 8 seconds."</string>
+    <string name="item_spellslinger_en_e0_name" formatted="false">"Salvo"</string>
+    <string name="item_spellslinger_en_e0_desc" formatted="false">"20% of the mana used to cast abilities is recovered over 8 seconds."</string>
+    <string name="item_spellslinger_description" formatted="false">"Helps sustain frequent casting by gradually returning some of the mana spent."</string>
+    <string name="item_balmhook_l0" formatted="false">"Health Regeneration"</string>
+    <string name="item_balmhook_v0" formatted="false">"12"</string>
+    <string name="item_balmhook_name" formatted="false">"Balmhook"</string>
+    <string name="item_balmhook_category" formatted="false">"Tier 3"</string>
+    <string name="item_balmhook_ru_e0_name" formatted="false">"Shepherd\'s Protection"</string>
+    <string name="item_balmhook_ru_e0_desc" formatted="false">"Targeting a friendly unit with a spell increases their Health Regeneration by 12 for 12 seconds."</string>
+    <string name="item_balmhook_en_e0_name" formatted="false">"Shepherd\'s Protection"</string>
+    <string name="item_balmhook_en_e0_desc" formatted="false">"Targeting a friendly unit with a spell increases their Health Regeneration by 12 for 12 seconds."</string>
+    <string name="item_balmhook_description" formatted="false">"Strengthens supportive casting by helping the friendly targets of spells recover health."</string>
+    <string name="item_ceremonial_robe_l0" formatted="false">"Magic Resistance (%)"</string>
+    <string name="item_ceremonial_robe_v0" formatted="false">"10"</string>
+    <string name="item_ceremonial_robe_name" formatted="false">"Ceremonial Robe"</string>
+    <string name="item_ceremonial_robe_category" formatted="false">"Tier 3"</string>
+    <string name="item_ceremonial_robe_ru_e0_name" formatted="false">"Ceremonial Aura"</string>
+    <string name="item_ceremonial_robe_ru_e0_desc" formatted="false">"Lowers enemy Status Resistance by 10% and Magic Resistance by 10%.\nRadius: 850"</string>
+    <string name="item_ceremonial_robe_en_e0_name" formatted="false">"Ceremonial Aura"</string>
+    <string name="item_ceremonial_robe_en_e0_desc" formatted="false">"Lowers enemy Status Resistance by 10% and Magic Resistance by 10%.\nRadius: 850"</string>
+    <string name="item_ceremonial_robe_description" formatted="false">"One of many items lost in the looting of Zelenwyr\'s sacred reliquary."</string>
+    <string name="item_dandelion_amulet_name" formatted="false">"Dandelion Amulet"</string>
+    <string name="item_dandelion_amulet_category" formatted="false">"Tier 3"</string>
+    <string name="item_dandelion_amulet_ru_e0_name" formatted="false">"Magical Damage Block"</string>
+    <string name="item_dandelion_amulet_ru_e0_desc" formatted="false">"Every 10s, blocks up to 300 magic damage from damage instances over 75 damage."</string>
+    <string name="item_dandelion_amulet_en_e0_name" formatted="false">"Magical Damage Block"</string>
+    <string name="item_dandelion_amulet_en_e0_desc" formatted="false">"Every 10s, blocks up to 300 magic damage from damage instances over 75 damage."</string>
+    <string name="item_dandelion_amulet_description" formatted="false">"Protection against large individual hits of magic damage. Better against heavy spells than a series of small hits."</string>
+    <string name="item_enchanters_bauble_name" formatted="false">"Enchanter\'s Bauble"</string>
+    <string name="item_enchanters_bauble_category" formatted="false">"Tier 3"</string>
+    <string name="item_enchanters_bauble_ru_e0_name" formatted="false">"Enchant"</string>
+    <string name="item_enchanters_bauble_ru_e0_desc" formatted="false">"Increases the bonuses of the item\'s Neutral Enchantment by 10%. Every time this item is crafted again the bonus is increased by 35%."</string>
+    <string name="item_enchanters_bauble_en_e0_name" formatted="false">"Enchant"</string>
+    <string name="item_enchanters_bauble_en_e0_desc" formatted="false">"Increases the bonuses of the item\'s Neutral Enchantment by 10%. Every time this item is crafted again the bonus is increased by 35%."</string>
+    <string name="item_enchanters_bauble_description" formatted="false">"Makes your neutral enchantment more valuable by boosting its bonuses through repeated crafting."</string>
+    <string name="item_harmonizer_name" formatted="false">"Harmonizer"</string>
+    <string name="item_harmonizer_category" formatted="false">"Tier 3"</string>
+    <string name="item_harmonizer_ru_e0_name" formatted="false">"Balance"</string>
+    <string name="item_harmonizer_ru_e0_desc" formatted="false">"Gain 7% spell mana cost reduction for every ability off cooldown and 9% Spell Lifesteal for every ability on cooldown."</string>
+    <string name="item_harmonizer_en_e0_name" formatted="false">"Balance"</string>
+    <string name="item_harmonizer_en_e0_desc" formatted="false">"Gain 7% spell mana cost reduction for every ability off cooldown and 9% Spell Lifesteal for every ability on cooldown."</string>
+    <string name="item_harmonizer_description" formatted="false">"Helps casters save mana while abilities are ready and heal through spell damage while abilities are on cooldown."</string>
+    <string name="item_idol_of_screeauk_l0" formatted="false">"Evasion (%)"</string>
+    <string name="item_idol_of_screeauk_v0" formatted="false">"40"</string>
+    <string name="item_idol_of_screeauk_l1" formatted="false">"Duration (sec.)"</string>
+    <string name="item_idol_of_screeauk_v1" formatted="false">"6.5"</string>
+    <string name="item_idol_of_screeauk_name" formatted="false">"Idol of Scree\'auk"</string>
+    <string name="item_idol_of_screeauk_category" formatted="false">"Tier 3"</string>
+    <string name="item_idol_of_screeauk_ru_e0_name" formatted="false">"False Flight"</string>
+    <string name="item_idol_of_screeauk_ru_e0_desc" formatted="false">"Gain 60% slow resistance, phased movement, and 40% evasion for 6.5 seconds."</string>
+    <string name="item_idol_of_screeauk_en_e0_name" formatted="false">"False Flight"</string>
+    <string name="item_idol_of_screeauk_en_e0_desc" formatted="false">"Gain 60% slow resistance, phased movement, and 40% evasion for 6.5 seconds."</string>
+    <string name="item_idol_of_screeauk_description" formatted="false">"An escape and repositioning tool: briefly lets you move through units and better avoid slows and attacks."</string>
+    <string name="item_prophets_pendulum_name" formatted="false">"Prophet\'s Pendulum"</string>
+    <string name="item_prophets_pendulum_category" formatted="false">"Tier 3"</string>
+    <string name="item_prophets_pendulum_ru_e0_name" formatted="false">"Linger"</string>
+    <string name="item_prophets_pendulum_ru_e0_desc" formatted="false">"30% of incoming damage is delayed over 8 seconds."</string>
+    <string name="item_prophets_pendulum_en_e0_name" formatted="false">"Linger"</string>
+    <string name="item_prophets_pendulum_en_e0_desc" formatted="false">"30% of incoming damage is delayed over 8 seconds."</string>
+    <string name="item_prophets_pendulum_description" formatted="false">"Spreads part of the damage you take over time. This gives you a chance to survive a burst, but the delayed damage still arrives."</string>
+    <string name="item_rattlecage_l0" formatted="false">"Radius"</string>
+    <string name="item_rattlecage_v0" formatted="false">"600"</string>
+    <string name="item_rattlecage_name" formatted="false">"Rattlecage"</string>
+    <string name="item_rattlecage_category" formatted="false">"Tier 3"</string>
+    <string name="item_rattlecage_ru_e0_name" formatted="false">"Reverberate"</string>
+    <string name="item_rattlecage_ru_e0_desc" formatted="false">"After taking 220 damage from any source, the wearer fires a projectile at up to 2 random enemies in a 600 radius, prioritizing heroes, that deal 110 physical damage and slow the targets movement and attack speed by 100% for 0.2s."</string>
+    <string name="item_rattlecage_en_e0_name" formatted="false">"Reverberate"</string>
+    <string name="item_rattlecage_en_e0_desc" formatted="false">"After taking 220 damage from any source, the wearer fires a projectile at up to 2 random enemies in a 600 radius, prioritizing heroes, that deal 110 physical damage and slow the targets movement and attack speed by 100% for 0.2s."</string>
+    <string name="item_rattlecage_description" formatted="false">"Lets you respond to pressure in close fights by striking nearby enemies after taking damage."</string>
+    <string name="item_revenants_brooch_name" formatted="false">"Revenant\'s Brooch"</string>
+    <string name="item_revenants_brooch_category" formatted="false">"Tier 3"</string>
+    <string name="item_revenants_brooch_ru_e0_name" formatted="false">"Ghastly Strike"</string>
+    <string name="item_revenants_brooch_ru_e0_desc" formatted="false">"Grants each attack a 15% chance to deal an additional 50% of the attack\'s damage as bonus magical damage."</string>
+    <string name="item_revenants_brooch_en_e0_name" formatted="false">"Ghastly Strike"</string>
+    <string name="item_revenants_brooch_en_e0_desc" formatted="false">"Grants each attack a 15% chance to deal an additional 50% of the attack\'s damage as bonus magical damage."</string>
+    <string name="item_revenants_brooch_description" formatted="false">"Adds occasional magical damage to normal attacks, suiting heroes who can keep hitting a target."</string>
+    <string name="item_serrated_shiv_name" formatted="false">"Serrated Shiv"</string>
+    <string name="item_serrated_shiv_category" formatted="false">"Tier 3"</string>
+    <string name="item_serrated_shiv_ru_e0_name" formatted="false">"Gut \'Em"</string>
+    <string name="item_serrated_shiv_ru_e0_desc" formatted="false">"Attacks have a 30% chance to have True Strike and deal 10% of the target\'s current health as bonus physical damage. Deals a flat bonus of 200 against Roshan."</string>
+    <string name="item_serrated_shiv_en_e0_name" formatted="false">"Gut \'Em"</string>
+    <string name="item_serrated_shiv_en_e0_desc" formatted="false">"Attacks have a 30% chance to have True Strike and deal 10% of the target\'s current health as bonus physical damage. Deals a flat bonus of 200 against Roshan."</string>
+    <string name="item_serrated_shiv_description" formatted="false">"Too dangerous for taskwork, this blade\'s only purpose is vile murder."</string>
+    <string name="item_stormcrafter_l0" formatted="false">"Ability Damage"</string>
+    <string name="item_stormcrafter_v0" formatted="false">"90"</string>
+    <string name="item_stormcrafter_name" formatted="false">"Stormcrafter"</string>
+    <string name="item_stormcrafter_category" formatted="false">"Tier 3"</string>
+    <string name="item_stormcrafter_ru_e0_name" formatted="false">"Bottled Lightning"</string>
+    <string name="item_stormcrafter_ru_e0_desc" formatted="false">"Zaps 2 enemy targets within 700 range, dealing 90 damage and a 40% slow for 0.4 seconds."</string>
+    <string name="item_stormcrafter_en_e0_name" formatted="false">"Bottled Lightning"</string>
+    <string name="item_stormcrafter_en_e0_desc" formatted="false">"Zaps 2 enemy targets within 700 range, dealing 90 damage and a 40% slow for 0.4 seconds."</string>
+    <string name="item_stormcrafter_description" formatted="false">"The accidental byproduct of a spell conjured to entrap a lesser god."</string>
+    <string name="item_vile_phial_name" formatted="false">"Vile Phial"</string>
+    <string name="item_vile_phial_category" formatted="false">"Tier 3"</string>
+    <string name="item_vile_phial_ru_e0_name" formatted="false">"Toxic Tincture"</string>
+    <string name="item_vile_phial_ru_e0_desc" formatted="false">"Attacking the same enemy 4 times within 10 seconds poisons them for 5 seconds, reducing their Health Restoration by 35% and dealing 40 damage per second."</string>
+    <string name="item_vile_phial_en_e0_name" formatted="false">"Toxic Tincture"</string>
+    <string name="item_vile_phial_en_e0_desc" formatted="false">"Attacking the same enemy 4 times within 10 seconds poisons them for 5 seconds, reducing their Health Restoration by 35% and dealing 40 damage per second."</string>
+    <string name="item_vile_phial_description" formatted="false">"Rewards repeated attacks on the same target. The poison is especially useful against enemies that rely on rapid health restoration."</string>
+    <string name="item_demonicon_name" formatted="false">"Book of the Dead"</string>
+    <string name="item_demonicon_category" formatted="false">"Tier 4"</string>
+    <string name="item_demonicon_ru_e0_name" formatted="false">"Greater Demonic Summoning"</string>
+    <string name="item_demonicon_ru_e0_desc" formatted="false">"Summon 2 demonic warriors and 2 demonic archers that last 65 seconds. The Warrior burns mana every hit and deals magical damage to whoever kills it. The Archer has a basic dispel ability with a slow and a passive movement speed aura."</string>
+    <string name="item_demonicon_en_e0_name" formatted="false">"Greater Demonic Summoning"</string>
+    <string name="item_demonicon_en_e0_desc" formatted="false">"Summon 2 demonic warriors and 2 demonic archers that last 65 seconds. The Warrior burns mana every hit and deals magical damage to whoever kills it. The Archer has a basic dispel ability with a slow and a passive movement speed aura."</string>
+    <string name="item_demonicon_description" formatted="false">"A record of the final reckoning. With one page torn out."</string>
+    <string name="item_conjurers_catalyst_l0" formatted="false">"Ability Damage"</string>
+    <string name="item_conjurers_catalyst_v0" formatted="false">"80"</string>
+    <string name="item_conjurers_catalyst_l1" formatted="false">"Duration (sec.)"</string>
+    <string name="item_conjurers_catalyst_v1" formatted="false">"6"</string>
+    <string name="item_conjurers_catalyst_name" formatted="false">"Conjurer\'s Catalyst"</string>
+    <string name="item_conjurers_catalyst_category" formatted="false">"Tier 4"</string>
+    <string name="item_conjurers_catalyst_ru_e0_name" formatted="false">"Spellover"</string>
+    <string name="item_conjurers_catalyst_ru_e0_desc" formatted="false">"Dealing 150 spell damage to an enemy causes them to overheat and deal damage to their allies in a 300 unit radius. Hero targets deal 80 damage to their allies, other targets deal 20 damage."</string>
+    <string name="item_conjurers_catalyst_en_e0_name" formatted="false">"Spellover"</string>
+    <string name="item_conjurers_catalyst_en_e0_desc" formatted="false">"Dealing 150 spell damage to an enemy causes them to overheat and deal damage to their allies in a 300 unit radius. Hero targets deal 80 damage to their allies, other targets deal 20 damage."</string>
+    <string name="item_conjurers_catalyst_description" formatted="false">"Helps casters punish enemies that stay close together, as damaging one target can also harm its allies."</string>
+    <string name="item_dezun_bloodrite_name" formatted="false">"Dezun Bloodrite"</string>
+    <string name="item_dezun_bloodrite_category" formatted="false">"Tier 4"</string>
+    <string name="item_dezun_bloodrite_ru_e0_name" formatted="false">"Blood Invocation"</string>
+    <string name="item_dezun_bloodrite_ru_e0_desc" formatted="false">"Spells have a 20% larger Area of Effect, but now additionally cost health equal to 25% of their mana cost."</string>
+    <string name="item_dezun_bloodrite_en_e0_name" formatted="false">"Blood Invocation"</string>
+    <string name="item_dezun_bloodrite_en_e0_desc" formatted="false">"Spells have a 20% larger Area of Effect, but now additionally cost health equal to 25% of their mana cost."</string>
+    <string name="item_dezun_bloodrite_description" formatted="false">"The gateway to a lost lineage of power, unlocked only with blood."</string>
+    <string name="item_divine_regalia_name" formatted="false">"Divine Regalia"</string>
+    <string name="item_divine_regalia_category" formatted="false">"Tier 4"</string>
+    <string name="item_divine_regalia_ru_e0_name" formatted="false">"Exalted"</string>
+    <string name="item_divine_regalia_ru_e0_desc" formatted="false">"Increases outgoing damage by 25%. Dying permanently disables this Neutral Item and the current Enchantment is lost."</string>
+    <string name="item_divine_regalia_en_e0_name" formatted="false">"Exalted"</string>
+    <string name="item_divine_regalia_en_e0_desc" formatted="false">"Increases outgoing damage by 25%. Dying permanently disables this Neutral Item and the current Enchantment is lost."</string>
+    <string name="item_divine_regalia_description" formatted="false">"So magnificent, it cannot abide failure."</string>
+    <string name="item_fallen_sky_l0" formatted="false">"Cast Range"</string>
+    <string name="item_fallen_sky_v0" formatted="false">"1200"</string>
+    <string name="item_fallen_sky_name" formatted="false">"Fallen Sky"</string>
+    <string name="item_fallen_sky_category" formatted="false">"Tier 4"</string>
+    <string name="item_fallen_sky_ru_e0_name" formatted="false">"Fallen Sky"</string>
+    <string name="item_fallen_sky_ru_e0_desc" formatted="false">"Transform into a meteor that strikes down at the target area after 1 seconds in a 315 AoE, stunning enemies for 1.6 seconds and dealing impact damage. Continues to deal damage every 1 seconds to enemy units and buildings for 6 seconds.\nBuilding Impact Damage: 110\nBuilding Over Time Damage: 60\nNon-Building Impact Damage: 150\nNon-Building Over Time Damage: 60\nFallen Sky cannot be used for 3 seconds after taking damage from an enemy hero or Roshan."</string>
+    <string name="item_fallen_sky_en_e0_name" formatted="false">"Fallen Sky"</string>
+    <string name="item_fallen_sky_en_e0_desc" formatted="false">"Transform into a meteor that strikes down at the target area after 1 seconds in a 315 AoE, stunning enemies for 1.6 seconds and dealing impact damage. Continues to deal damage every 1 seconds to enemy units and buildings for 6 seconds.\nBuilding Impact Damage: 110\nBuilding Over Time Damage: 60\nNon-Building Impact Damage: 150\nNon-Building Over Time Damage: 60\nFallen Sky cannot be used for 3 seconds after taking damage from an enemy hero or Roshan."</string>
+    <string name="item_fallen_sky_description" formatted="false">"One of the few surviving creations of the acolytes of the Wyrmforge."</string>
+    <string name="item_flicker_name" formatted="false">"Flicker"</string>
+    <string name="item_flicker_category" formatted="false">"Tier 4"</string>
+    <string name="item_flicker_ru_e0_name" formatted="false">"Flicker"</string>
+    <string name="item_flicker_ru_e0_desc" formatted="false">"Dispells debuffs and blinks you in a random forward direction for a random distance between 200 and 600. If cast within 3 seconds of receiving player damage, it will blink in place.\nDispel Type: Basic Dispel"</string>
+    <string name="item_flicker_en_e0_name" formatted="false">"Flicker"</string>
+    <string name="item_flicker_en_e0_desc" formatted="false">"Dispells debuffs and blinks you in a random forward direction for a random distance between 200 and 600. If cast within 3 seconds of receiving player damage, it will blink in place.\nDispel Type: Basic Dispel"</string>
+    <string name="item_flicker_description" formatted="false">"The technically-true-to-his-word \'teleportation device\' crafted by a notorious fae trickster."</string>
+    <string name="item_giants_ring_name" formatted="false">"Giant\'s Ring"</string>
+    <string name="item_giants_ring_category" formatted="false">"Tier 4"</string>
+    <string name="item_giants_ring_ru_e0_name" formatted="false">"Giant\'s Foot"</string>
+    <string name="item_giants_ring_ru_e0_desc" formatted="false">"Can path over any terrain and deals 100% of your strength per second to units you are standing ontop of."</string>
+    <string name="item_giants_ring_en_e0_name" formatted="false">"Giant\'s Foot"</string>
+    <string name="item_giants_ring_en_e0_desc" formatted="false">"Can path over any terrain and deals 100% of your strength per second to units you are standing ontop of."</string>
+    <string name="item_giants_ring_description" formatted="false">"Prized procurement of an otherwise unremarkable ruler of Elze who abdicated his position and vanished."</string>
+    <string name="item_helm_of_the_hivemind_l0" formatted="false">"Cast Range"</string>
+    <string name="item_helm_of_the_hivemind_v0" formatted="false">"80"</string>
+    <string name="item_helm_of_the_hivemind_name" formatted="false">"Helm of the Hivemind"</string>
+    <string name="item_helm_of_the_hivemind_category" formatted="false">"Tier 4"</string>
+    <string name="item_helm_of_the_hivemind_ru_e0_name" formatted="false">"Brood Awakening"</string>
+    <string name="item_helm_of_the_hivemind_ru_e0_desc" formatted="false">"Merge consciousness with an unknown monarch, gaining 120 cast range. Bonus cast range is increased by 80 and maximum health is decreased by 8% for every assimilated hero on both teams."</string>
+    <string name="item_helm_of_the_hivemind_en_e0_name" formatted="false">"Brood Awakening"</string>
+    <string name="item_helm_of_the_hivemind_en_e0_desc" formatted="false">"Merge consciousness with an unknown monarch, gaining 120 cast range. Bonus cast range is increased by 80 and maximum health is decreased by 8% for every assimilated hero on both teams."</string>
+    <string name="item_helm_of_the_hivemind_description" formatted="false">"Offers longer cast range, but trades away maximum health as more heroes join the hivemind."</string>
+    <string name="item_mind_breaker_l0" formatted="false">"Duration (sec.)"</string>
+    <string name="item_mind_breaker_v0" formatted="false">"2"</string>
+    <string name="item_mind_breaker_name" formatted="false">"Mind Breaker"</string>
+    <string name="item_mind_breaker_category" formatted="false">"Tier 4"</string>
+    <string name="item_mind_breaker_ru_e0_name" formatted="false">"Silence Strike"</string>
+    <string name="item_mind_breaker_ru_e0_desc" formatted="false">"The next attack silences the hit enemy for 2 seconds."</string>
+    <string name="item_mind_breaker_en_e0_name" formatted="false">"Silence Strike"</string>
+    <string name="item_mind_breaker_en_e0_desc" formatted="false">"The next attack silences the hit enemy for 2 seconds."</string>
+    <string name="item_mind_breaker_description" formatted="false">"A bewitching blade of indeterminate form capable of piercing the psyche of even the most willful foe."</string>
+    <string name="item_minotaur_horn_l0" formatted="false">"Duration (sec.)"</string>
+    <string name="item_minotaur_horn_v0" formatted="false">"3"</string>
+    <string name="item_minotaur_horn_name" formatted="false">"Minotaur Horn"</string>
+    <string name="item_minotaur_horn_category" formatted="false">"Tier 4"</string>
+    <string name="item_minotaur_horn_ru_e0_name" formatted="false">"Lesser Avatar"</string>
+    <string name="item_minotaur_horn_ru_e0_desc" formatted="false">"Applies a basic dispel. Grants 60% magic resistance and immunity to reflected and pure damage for 3s. For the duration of the effect, any negative effect from enemy spells has no effect.\nDispel Type: Basic Dispel"</string>
+    <string name="item_minotaur_horn_en_e0_name" formatted="false">"Lesser Avatar"</string>
+    <string name="item_minotaur_horn_en_e0_desc" formatted="false">"Applies a basic dispel. Grants 60% magic resistance and immunity to reflected and pure damage for 3s. For the duration of the effect, any negative effect from enemy spells has no effect.\nDispel Type: Basic Dispel"</string>
+    <string name="item_minotaur_horn_description" formatted="false">"The trophy from a mighty beast ambushed and slain in the recesses of its own home."</string>
+    <string name="item_riftshadow_prism_l0" formatted="false">"Duration (sec.)"</string>
+    <string name="item_riftshadow_prism_v0" formatted="false">"20"</string>
+    <string name="item_riftshadow_prism_name" formatted="false">"Riftshadow Prism"</string>
+    <string name="item_riftshadow_prism_category" formatted="false">"Tier 4"</string>
+    <string name="item_riftshadow_prism_ru_e0_name" formatted="false">"Refract"</string>
+    <string name="item_riftshadow_prism_ru_e0_desc" formatted="false">"Spend 4% of your current life total to create a full health strong illusion that lasts for 20 seconds. The illusion has 60% outgoing damage, takes 200% of incoming damage, and has 100% Item Potency."</string>
+    <string name="item_riftshadow_prism_en_e0_name" formatted="false">"Refract"</string>
+    <string name="item_riftshadow_prism_en_e0_desc" formatted="false">"Spend 4% of your current life total to create a full health strong illusion that lasts for 20 seconds. The illusion has 60% outgoing damage, takes 200% of incoming damage, and has 100% Item Potency."</string>
+    <string name="item_riftshadow_prism_description" formatted="false">"Creates a short-lived strong illusion at a health cost. Useful for distracting opponents or increasing pressure on a target."</string>
+    <string name="item_heavy_blade_l0" formatted="false">"Cast Range"</string>
+    <string name="item_heavy_blade_v0" formatted="false">"700"</string>
+    <string name="item_heavy_blade_l1" formatted="false">"Ability Damage"</string>
+    <string name="item_heavy_blade_v1" formatted="false">"4"</string>
+    <string name="item_heavy_blade_l2" formatted="false">"Radius"</string>
+    <string name="item_heavy_blade_v2" formatted="false">"300"</string>
+    <string name="item_heavy_blade_name" formatted="false">"Witchbane"</string>
+    <string name="item_heavy_blade_category" formatted="false">"Tier 4"</string>
+    <string name="item_heavy_blade_ru_e0_name" formatted="false">"Cleanse"</string>
+    <string name="item_heavy_blade_ru_e0_desc" formatted="false">"Dispel all enemies and allies in a 300 unit radius.\nDispel Type: Basic Dispel"</string>
+    <string name="item_heavy_blade_ru_e1_name" formatted="false">"Subjugate"</string>
+    <string name="item_heavy_blade_ru_e1_desc" formatted="false">"Your attacks deal bonus magical damage equal to 4% of your target\'s Max Mana."</string>
+    <string name="item_heavy_blade_en_e0_name" formatted="false">"Cleanse"</string>
+    <string name="item_heavy_blade_en_e0_desc" formatted="false">"Dispel all enemies and allies in a 300 unit radius.\nDispel Type: Basic Dispel"</string>
+    <string name="item_heavy_blade_en_e1_name" formatted="false">"Subjugate"</string>
+    <string name="item_heavy_blade_en_e1_desc" formatted="false">"Your attacks deal bonus magical damage equal to 4% of your target\'s Max Mana."</string>
+    <string name="item_heavy_blade_description" formatted="false">"With ready access to test subjects, untold cruelties have been dreamed up and loosed upon the world from within the walls of the Tyler Estate."</string>
+    <string name="item_enhancement_alert_l0" formatted="false">"Attack Speed"</string>
+    <string name="item_enhancement_alert_v0" formatted="false">"8 / 18 / 28"</string>
+    <string name="item_enhancement_alert_l1" formatted="false">"Attack Range"</string>
+    <string name="item_enhancement_alert_v1" formatted="false">"0 / 0 / 80"</string>
+    <string name="item_enhancement_alert_name" formatted="false">"Alert"</string>
+    <string name="item_enhancement_alert_category" formatted="false">"Enchantments"</string>
+    <string name="item_enhancement_alert_description" formatted="false">"Helps you attack more often and see farther at night. At its highest tier, it also extends attack range."</string>
+    <string name="item_enhancement_audacious_name" formatted="false">"Audacious"</string>
+    <string name="item_enhancement_audacious_category" formatted="false">"Enchantments"</string>
+    <string name="item_enhancement_audacious_description" formatted="false">"An aggressive enchantment that speeds up attacks and adds magical damage at the cost of taking more damage."</string>
+    <string name="item_enhancement_brawny_l0" formatted="false">"Lifesteal (%)"</string>
+    <string name="item_enhancement_brawny_v0" formatted="false">"0 / 0 / 16"</string>
+    <string name="item_enhancement_brawny_l1" formatted="false">"Health Regeneration"</string>
+    <string name="item_enhancement_brawny_v1" formatted="false">"0 / 4 / 8"</string>
+    <string name="item_enhancement_brawny_name" formatted="false">"Brawny"</string>
+    <string name="item_enhancement_brawny_category" formatted="false">"Enchantments"</string>
+    <string name="item_enhancement_brawny_description" formatted="false">"Built for longer fights, with a larger health pool and extra sustain on higher tiers."</string>
+    <string name="item_enhancement_crude_name" formatted="false">"Crude"</string>
+    <string name="item_enhancement_crude_category" formatted="false">"Enchantments"</string>
+    <string name="item_enhancement_crude_description" formatted="false">"Suited to heroes who rely on frequent attacks and health restoration rather than Intelligence."</string>
+    <string name="item_enhancement_evolved_name" formatted="false">"Evolved"</string>
+    <string name="item_enhancement_evolved_category" formatted="false">"Enchantments"</string>
+    <string name="item_enhancement_evolved_description" formatted="false">"Makes the neutral item’s effect stronger and boosts the hero’s primary attribute."</string>
+    <string name="item_enhancement_feverish_name" formatted="false">"Feverish"</string>
+    <string name="item_enhancement_feverish_category" formatted="false">"Enchantments"</string>
+    <string name="item_enhancement_feverish_description" formatted="false">"Lets you use abilities more frequently and gives you a larger mana pool."</string>
+    <string name="item_enhancement_fleetfooted_name" formatted="false">"Fleetfooted"</string>
+    <string name="item_enhancement_fleetfooted_category" formatted="false">"Enchantments"</string>
+    <string name="item_enhancement_fleetfooted_description" formatted="false">"An enchantment focused on movement speed, useful for repositioning in fights and rotating between lanes."</string>
+    <string name="item_enhancement_greedy_l0" formatted="false">"Damage"</string>
+    <string name="item_enhancement_greedy_v0" formatted="false">"-70"</string>
+    <string name="item_enhancement_greedy_l1" formatted="false">"Mana"</string>
+    <string name="item_enhancement_greedy_v1" formatted="false">"200"</string>
+    <string name="item_enhancement_greedy_name" formatted="false">"Greedy"</string>
+    <string name="item_enhancement_greedy_category" formatted="false">"Enchantments"</string>
+    <string name="item_enhancement_greedy_description" formatted="false">"Helps you earn gold and increases your mana pool, but makes your normal attacks noticeably weaker."</string>
+    <string name="item_enhancement_hulking_name" formatted="false">"Hulking"</string>
+    <string name="item_enhancement_hulking_category" formatted="false">"Enchantments"</string>
+    <string name="item_enhancement_hulking_description" formatted="false">"Gives you more health and better health regeneration at the cost of attack speed."</string>
+    <string name="item_enhancement_keen_eyed_l0" formatted="false">"Mana Regeneration"</string>
+    <string name="item_enhancement_keen_eyed_v0" formatted="false">"1 / 2"</string>
+    <string name="item_enhancement_keen_eyed_l1" formatted="false">"Cast Range"</string>
+    <string name="item_enhancement_keen_eyed_v1" formatted="false">"100 / 120"</string>
+    <string name="item_enhancement_keen_eyed_name" formatted="false">"Keen-eyed"</string>
+    <string name="item_enhancement_keen_eyed_category" formatted="false">"Enchantments"</string>
+    <string name="item_enhancement_keen_eyed_description" formatted="false">"Helps you cast spells from farther away and sustain your mana."</string>
+    <string name="item_enhancement_manic_name" formatted="false">"Manic"</string>
+    <string name="item_enhancement_manic_category" formatted="false">"Enchantments"</string>
+    <string name="item_enhancement_manic_description" formatted="false">"Speeds up casting and attacks, but reduces your vision."</string>
+    <string name="item_enhancement_mystical_l0" formatted="false">"Magic Resistance (%)"</string>
+    <string name="item_enhancement_mystical_v0" formatted="false">"0 / 12 / 15"</string>
+    <string name="item_enhancement_mystical_l1" formatted="false">"Mana Regeneration"</string>
+    <string name="item_enhancement_mystical_v1" formatted="false">"0.8 / 2 / 3.2"</string>
+    <string name="item_enhancement_mystical_name" formatted="false">"Mystical"</string>
+    <string name="item_enhancement_mystical_category" formatted="false">"Enchantments"</string>
+    <string name="item_enhancement_mystical_description" formatted="false">"Improves mana sustain and, at higher tiers, helps protect you from magical damage."</string>
+    <string name="item_enhancement_nimble_l0" formatted="false">"Damage"</string>
+    <string name="item_enhancement_nimble_v0" formatted="false">"12 / 18"</string>
+    <string name="item_enhancement_nimble_name" formatted="false">"Nimble"</string>
+    <string name="item_enhancement_nimble_category" formatted="false">"Enchantments"</string>
+    <string name="item_enhancement_nimble_description" formatted="false">"Increases movement speed and attack damage at the cost of health regeneration."</string>
+    <string name="item_enhancement_quickened_l0" formatted="false">"Evasion (%)"</string>
+    <string name="item_enhancement_quickened_v0" formatted="false">"0 / 0 / 15"</string>
+    <string name="item_enhancement_quickened_name" formatted="false">"Quickened"</string>
+    <string name="item_enhancement_quickened_category" formatted="false">"Enchantments"</string>
+    <string name="item_enhancement_quickened_description" formatted="false">"Improves movement speed, with additional mana and evasion available at higher tiers."</string>
+    <string name="item_enhancement_timeless_l0" formatted="false">"Spell Amplification (%)"</string>
+    <string name="item_enhancement_timeless_v0" formatted="false">"10"</string>
+    <string name="item_enhancement_timeless_name" formatted="false">"Timeless"</string>
+    <string name="item_enhancement_timeless_category" formatted="false">"Enchantments"</string>
+    <string name="item_enhancement_timeless_description" formatted="false">"Improves spell damage and makes debuffs you apply to enemies last longer."</string>
+    <string name="item_enhancement_titanic_name" formatted="false">"Titanic"</string>
+    <string name="item_enhancement_titanic_category" formatted="false">"Enchantments"</string>
+    <string name="item_enhancement_titanic_description" formatted="false">"Increases base attack damage and status resistance at the cost of some attack speed."</string>
+    <string name="item_enhancement_tough_l0" formatted="false">"Damage"</string>
+    <string name="item_enhancement_tough_v0" formatted="false">"6 / 11 / 16"</string>
+    <string name="item_enhancement_tough_name" formatted="false">"Tough"</string>
+    <string name="item_enhancement_tough_category" formatted="false">"Enchantments"</string>
+    <string name="item_enhancement_tough_description" formatted="false">"Adds attack damage, with armor and knockback resistance available at higher tiers."</string>
+    <string name="item_enhancement_vampiric_name" formatted="false">"Vampiric"</string>
+    <string name="item_enhancement_vampiric_category" formatted="false">"Enchantments"</string>
+    <string name="item_enhancement_vampiric_description" formatted="false">"Restores health through attack and spell damage and improves night vision."</string>
+    <string name="item_enhancement_vital_l0" formatted="false">"Mana Regeneration"</string>
+    <string name="item_enhancement_vital_v0" formatted="false">"0 / 0.8"</string>
+    <string name="item_enhancement_vital_l1" formatted="false">"Health Regeneration"</string>
+    <string name="item_enhancement_vital_v1" formatted="false">"2.25 / 3"</string>
+    <string name="item_enhancement_vital_name" formatted="false">"Vital"</string>
+    <string name="item_enhancement_vital_category" formatted="false">"Enchantments"</string>
+    <string name="item_enhancement_vital_description" formatted="false">"Helps you recover between fights by regenerating health, with mana regeneration at tier two."</string>
+</resources>

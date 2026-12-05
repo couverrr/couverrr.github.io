@@ -1,0 +1,24 @@
+{
+  "groups": [
+    {
+      "group": "Обычные",
+      "count": 73,
+      "resources": 584
+    },
+    {
+      "group": "Улучшения",
+      "count": 118,
+      "resources": 2093
+    },
+    {
+      "group": "Нейтральные",
+      "count": 67,
+      "resources": 570
+    }
+  ],
+  "totalVariants": 119,
+  "components": 357,
+  "ruEffects": 213,
+  "enEffects": 215,
+  "unlinked": []
+}

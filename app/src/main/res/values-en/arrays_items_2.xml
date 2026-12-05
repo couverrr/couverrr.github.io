@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="item_ash_legion_shield_notes">
+
+    </string-array>
+    <string-array name="item_chipped_vest_notes">
+        <item>"Damage done by this item is considered reflected damage. Reflected damage does not provide any lifesteal and cannot be reflected."</item>
+    </string-array>
+    <string-array name="item_dormant_curio_notes">
+        <item>"Certain stats on the next artifact will be amplified. Will not amplify cooldown, mana cost, or cast range."</item>
+    </string-array>
+    <string-array name="item_foragers_kit_notes">
+
+    </string-array>
+    <string-array name="item_kobold_cup_notes">
+
+    </string-array>
+    <string-array name="item_polliwog_charm_notes">
+
+    </string-array>
+    <string-array name="item_possessed_mask_notes">
+        <item>"Grants 1/3rd of the value to each attribute for Universal Heroes."</item>
+    </string-array>
+    <string-array name="item_red_ledger_notes">
+        <item>"Automatically generates a new list once all bounties have been collected."</item>
+        <item>"Can be manually activated if off cooldown to replace the current bounty list."</item>
+    </string-array>
+    <string-array name="item_seeds_of_serenity_notes">
+
+    </string-array>
+    <string-array name="item_stonefeather_satchel_notes">
+
+    </string-array>
+    <string-array name="item_pogo_stick_notes">
+
+    </string-array>
+    <string-array name="item_weighted_dice_notes">
+
+    </string-array>
+    <string-array name="item_brick_notes">
+        <item>"Barrier damage ignores any reductions and affects any kind of barrier in the following order: Magical Barrier, Physical Barrier, All-Damage Barrier."</item>
+        <item>"If barrier damage destroys one type of barrier, the remaining barrier damage is dealt to the next barrier. Any remaining barrier damage is not dealt to the player."</item>
+    </string-array>
+    <string-array name="item_crippling_crossbow_notes">
+
+    </string-array>
+    <string-array name="item_defiant_shell_notes">
+
+    </string-array>
+    <string-array name="item_gunpowder_gauntlets_notes">
+
+    </string-array>
+    <string-array name="item_imp_claw_notes">
+
+    </string-array>
+    <string-array name="item_jidi_pollen_bag_notes">
+        <item>"Damage is non-lethal and classified as HP Loss."</item>
+    </string-array>
+    <string-array name="item_mana_draught_notes">
+
+    </string-array>
+    <string-array name="item_metamorphic_mandible_notes">
+
+    </string-array>
+    <string-array name="item_partisans_brand_notes">
+        <item>"Player controlled targets includes heroes and any creep summoned or converted by them."</item>
+    </string-array>
+    <string-array name="item_psychic_headband_notes">
+        <item>"Does not trigger spell block or spell reflect."</item>
+    </string-array>
+    <string-array name="item_safety_bubble_notes">
+        <item>"Damage to the barrier on illusions is amplified by the illusion\'s incoming damage taken."</item>
+    </string-array>
+    <string-array name="item_spellslinger_notes">
+
+    </string-array>
+    <string-array name="item_balmhook_notes">
+
+    </string-array>
+    <string-array name="item_ceremonial_robe_notes">
+
+    </string-array>
+    <string-array name="item_dandelion_amulet_notes">
+
+    </string-array>
+    <string-array name="item_enchanters_bauble_notes">
+
+    </string-array>
+    <string-array name="item_harmonizer_notes">
+        <item>"Only considers abilities that are visible and have a cooldown."</item>
+    </string-array>
+    <string-array name="item_idol_of_screeauk_notes">
+
+    </string-array>
+    <string-array name="item_prophets_pendulum_notes">
+
+    </string-array>
+    <string-array name="item_rattlecage_notes">
+        <item>"Damage done by this item is considered reflected damage. Reflected damage does not provide any lifesteal and cannot be reflected."</item>
+    </string-array>
+    <string-array name="item_revenants_brooch_notes">
+        <item>"Counts as a critical strike, and so does not stack with other critical strikes."</item>
+        <item>"Does not work against buildings."</item>
+    </string-array>
+    <string-array name="item_serrated_shiv_notes">
+
+    </string-array>
+    <string-array name="item_stormcrafter_notes">
+
+    </string-array>
+    <string-array name="item_vile_phial_notes">
+
+    </string-array>
+    <string-array name="item_demonicon_notes">
+        <item>"The Demonic Warrior has 1600 Health, 4 Armor, 40% Magic Resistance, 380 Movement Speed, 134 Attack Damage, 50 Mana Burn on Hit, and deals 800 Damage on Death."</item>
+        <item>"The Demonic Archer has 1300 Health, 4 Armor, 40% Magic Resistance, 425 Movement Speed, 131 Attack Damage, a basic dispel ability with a slow on a 15s Cooldown, and a 9% Bonus Movement Speed Aura."</item>
+    </string-array>
+    <string-array name="item_conjurers_catalyst_notes">
+        <item>"Spellover has a 0.1s cooldown between overheats."</item>
+        <item>"Accumulated damage resets if no damage is dealt to the target for 6s."</item>
+    </string-array>
+    <string-array name="item_dezun_bloodrite_notes">
+
+    </string-array>
+    <string-array name="item_divine_regalia_notes">
+
+    </string-array>
+    <string-array name="item_fallen_sky_notes">
+
+    </string-array>
+    <string-array name="item_flicker_notes">
+
+    </string-array>
+    <string-array name="item_giants_ring_notes">
+
+    </string-array>
+    <string-array name="item_helm_of_the_hivemind_notes">
+
+    </string-array>
+    <string-array name="item_mind_breaker_notes">
+
+    </string-array>
+    <string-array name="item_minotaur_horn_notes">
+
+    </string-array>
+    <string-array name="item_riftshadow_prism_notes">
+
+    </string-array>
+    <string-array name="item_heavy_blade_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_alert_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_audacious_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_brawny_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_crude_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_evolved_notes">
+        <item>"Grants +12 to each attribute for Universal Heroes."</item>
+    </string-array>
+    <string-array name="item_enhancement_feverish_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_fleetfooted_notes">
+        <item>"Does not stack with Movement Speed bonuses from boots"</item>
+    </string-array>
+    <string-array name="item_enhancement_greedy_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_hulking_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_keen_eyed_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_manic_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_mystical_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_nimble_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_quickened_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_timeless_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_titanic_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_tough_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_vampiric_notes">
+
+    </string-array>
+    <string-array name="item_enhancement_vital_notes">
+
+    </string-array>
+</resources>

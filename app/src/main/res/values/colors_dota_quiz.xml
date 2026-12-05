@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="dota_background">#F1F0EB</color>
+    <color name="dota_paper">#FFFDF9</color>
+    <color name="dota_ink">#221E1C</color>
+    <color name="dota_muted">#625B55</color>
+    <color name="dota_line">#E6E0D9</color>
+    <color name="dota_red">#A52F25</color>
+    <color name="dota_standard_card">#FBEFE9</color>
+    <color name="dota_truth_card">#EDF3EB</color>
+    <color name="dota_talent_card">#F5EFD9</color>
+    <color name="dota_build_card">#EDF2F7</color>
+    <color name="dota_invoke_card">#F1EDF8</color>
+</resources>

@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="item_bracer_notes">
+
+    </string-array>
+    <string-array name="item_falcon_blade_notes">
+
+    </string-array>
+    <string-array name="item_hand_of_midas_notes">
+        <item>"The gold given is unreliable gold (you do not get the normal creep bounty)."</item>
+        <item>"Experience gained by using Transmute is not shared."</item>
+    </string-array>
+    <string-array name="item_magic_wand_notes">
+        <item>"Gains charges for spells cast by visible enemies in 1200 range."</item>
+        <item>"Certain abilities and item abilities will not add charges."</item>
+    </string-array>
+    <string-array name="item_null_talisman_notes">
+
+    </string-array>
+    <string-array name="item_orb_of_corrosion_notes">
+        <item>"Armor reduction does not stack with its components, Desolator, or Stygian Desolator."</item>
+        <item>"Slow and Health Restoration Reduction does not stack with its components or Eye of Skadi."</item>
+    </string-array>
+    <string-array name="item_pers_notes">
+
+    </string-array>
+    <string-array name="item_soul_ring_notes">
+        <item>"If this mana is not used before the duration ends, the extra mana is lost."</item>
+    </string-array>
+    <string-array name="item_wraith_band_notes">
+
+    </string-array>
+    <string-array name="item_arcane_boots_notes">
+        <item>"Does not work on Meepo clones."</item>
+    </string-array>
+    <string-array name="item_boots_of_bearing_notes">
+
+    </string-array>
+    <string-array name="item_travel_boots_notes">
+
+    </string-array>
+    <string-array name="item_travel_boots_2_notes">
+
+    </string-array>
+    <string-array name="item_guardian_greaves_notes">
+        <item>"Mend does not affect units that have been affected by Mend or Mekansm Restore within Guardian Greaves\' cooldown."</item>
+    </string-array>
+    <string-array name="item_phase_boots_notes">
+
+    </string-array>
+    <string-array name="item_power_treads_notes">
+        <item>"Power Treads can be built using a Belt of Strength, Band of Elvenskin, or a Robe of the Magi."</item>
+    </string-array>
+    <string-array name="item_berserkers_sabatons_notes">
+
+    </string-array>
+    <string-array name="item_tranquil_boots_notes">
+
+    </string-array>
+    <string-array name="item_buckler_notes">
+
+    </string-array>
+    <string-array name="item_caduceus_notes">
+        <item>"The enemy and ally halves of Empower Spell run on separate cooldowns of 8s and 8s."</item>
+        <item>"Force applies Empower Spell to its target whether or not that half\'s cooldown is ready, and does not put it on cooldown."</item>
+        <item>"Force doesn\'t interrupt the target\'s actions."</item>
+        <item>"Force has 850 cast range when cast on enemies."</item>
+    </string-array>
+    <string-array name="item_ancient_janggo_notes">
+
+    </string-array>
+    <string-array name="item_essence_distiller_notes">
+        <item>"Empty distillers gain 2 charges."</item>
+        <item>"Only the closest Essence Distiller to the dying hero will gain a charge."</item>
+        <item>"If the allied unit is attacked by an enemy hero or Roshan, the effect is lost."</item>
+        <item>"Does not trigger spell block or spell reflect."</item>
+        <item>"While dormant, provides vision in 450 radius. Vision lingers for 0.5s after latching."</item>
+    </string-array>
+    <string-array name="item_force_staff_notes">
+        <item>"Force Staff doesn\'t interrupt the target\'s actions."</item>
+        <item>"Will not work on a unit inside Chronosphere, Duel, or Black Hole."</item>
+        <item>"Force Staff has 850 cast range when cast on enemies."</item>
+    </string-array>
+    <string-array name="item_glimmer_cape_notes">
+
+    </string-array>
+    <string-array name="item_headdress_notes">
+
+    </string-array>
+    <string-array name="item_holy_locket_notes">
+
+    </string-array>
+    <string-array name="item_mekansm_notes">
+        <item>"Restore does not affect units that have been affected by Restore or Guardian Greaves Mend within Mekansm\'s cooldown."</item>
+        <item>"Multiple instances of Mekansm Aura do not stack."</item>
+    </string-array>
+    <string-array name="item_pavise_notes">
+
+    </string-array>
+    <string-array name="item_pipe_notes">
+        <item>"Barrier does not affect units that have been affected by Barrier within Pipe of Insight\'s cooldown."</item>
+        <item>"Stacks multiplicatively with other sources of magic resistance."</item>
+    </string-array>
+    <string-array name="item_ring_of_basilius_notes">
+
+    </string-array>
+    <string-array name="item_ristuls_devotion_notes">
+        <item>"Lifesteal on attacks against creeps is reduced to 12%."</item>
+    </string-array>
+    <string-array name="item_solar_crest_notes">
+        <item>"Shares cooldown with Pavise."</item>
+    </string-array>
+    <string-array name="item_spirit_vessel_notes">
+        <item>"Empty vessels gain 2 charges."</item>
+        <item>"Only the closest Spirit Vessel to the dying hero will gain a charge."</item>
+        <item>"If the allied unit is attacked by an enemy hero or Roshan, the effect is lost."</item>
+        <item>"Does not trigger spell block or spell reflect."</item>
+    </string-array>
+    <string-array name="item_urn_of_shadows_notes">
+        <item>"Empty urns gain 2 charges."</item>
+        <item>"If the allied unit is attacked by an enemy hero or Roshan, the effect is lost."</item>
+        <item>"Does not trigger spell block or spell reflect."</item>
+    </string-array>
+    <string-array name="item_vladmir_notes">
+        <item>"Lifesteal on attacks against creeps is reduced to 12%."</item>
+    </string-array>
+    <string-array name="item_aether_lens_notes">
+        <item>"Cast Range bonuses from Aether Lens and Dagon do not stack."</item>
+    </string-array>
+    <string-array name="item_ultimate_scepter_2_notes">
+
+    </string-array>
+    <string-array name="item_ultimate_scepter_notes">
+
+    </string-array>
+    <string-array name="item_aghanims_shard_notes">
+
+    </string-array>
+    <string-array name="item_bloodslinger_notes">
+        <item>"Shares a cooldown with Blood Grenade."</item>
+    </string-array>
+    <string-array name="item_bloodthorn_notes">
+
+    </string-array>
+    <string-array name="item_dagon_notes">
+        <item>"Instantly kills illusions."</item>
+        <item>"Cast Range bonuses from Aether Lens and Dagon do not stack."</item>
+    </string-array>
+    <string-array name="item_dagon_2_notes">
+        <item>"Instantly kills illusions."</item>
+        <item>"Cast Range bonuses from Aether Lens and Dagon do not stack."</item>
+    </string-array>
+    <string-array name="item_dagon_3_notes">
+        <item>"Instantly kills illusions."</item>
+        <item>"Cast Range bonuses from Aether Lens and Dagon do not stack."</item>
+    </string-array>
+    <string-array name="item_dagon_4_notes">
+        <item>"Instantly kills illusions."</item>
+        <item>"Cast Range bonuses from Aether Lens and Dagon do not stack."</item>
+    </string-array>
+    <string-array name="item_dagon_5_notes">
+        <item>"Instantly kills illusions."</item>
+        <item>"Cast Range bonuses from Aether Lens and Dagon do not stack."</item>
+    </string-array>
+    <string-array name="item_ethereal_blade_notes">
+        <item>"Shares cooldown with Ghost Scepter and its upgrades."</item>
+        <item>"Ethereal units take -30% bonus magic damage."</item>
+    </string-array>
+    <string-array name="item_cyclone_notes">
+        <item>"You cannot cyclone allies."</item>
+        <item>"Cyclones cast on yourself go through spell immunity."</item>
+        <item>"Cyclone can dispel some buffs and debuffs."</item>
+        <item>"Cyclone duration is unaffected by status resistance."</item>
+    </string-array>
+    <string-array name="item_gungir_notes">
+        <item>"AoE bonuses from multiple Chasm Stones or its upgrades do not stack."</item>
+    </string-array>
+    <string-array name="item_hurricane_pike_notes">
+        <item>"Self-cast will use Hurricane Pike on yourself."</item>
+        <item>"Hurricane Pike doesn\'t interrupt the target\'s actions."</item>
+        <item>"Will not work on a unit inside Chronosphere, Duel, or Black Hole."</item>
+        <item>"Attack Range bonuses from Dragon Lance and its upgrades do not stack."</item>
+    </string-array>
+    <string-array name="item_meteor_hammer_notes">
+
+    </string-array>
+    <string-array name="item_oblivion_staff_notes">
+
+    </string-array>
+    <string-array name="item_octarine_core_notes">
+
+    </string-array>
+    <string-array name="item_orchid_notes">
+
+    </string-array>
+    <string-array name="item_devastator_notes">
+        <item>"Illusions do not apply Witch Blade, but can apply Magic Corruption"</item>
+    </string-array>
+    <string-array name="item_phylactery_notes">
+
+    </string-array>
+    <string-array name="item_refresher_notes">
+
+    </string-array>
+    <string-array name="item_rod_of_atos_notes">
+
+    </string-array>
+    <string-array name="item_sheepstick_notes">
+        <item>"The target will have a base movement speed of 140, but buffs granting maximum movement speed won\'t be disabled."</item>
+    </string-array>
+    <string-array name="item_veil_of_discord_notes">
+        <item>"Spell Weakness does not stack with Bloodstone\'s Spell Weakness Aura."</item>
+    </string-array>
+    <string-array name="item_wind_waker_notes">
+        <item>"Cyclone can dispel some buffs and debuffs."</item>
+        <item>"When cast on yourself, the cyclone can be moved anywhere at a speed of 360."</item>
+        <item>"Cyclone duration is unaffected by status resistance."</item>
+    </string-array>
+    <string-array name="item_witch_blade_notes">
+        <item>"Illusions do not apply Witch Blade"</item>
+    </string-array>
+    <string-array name="item_aeon_disk_notes">
+
+    </string-array>
+    <string-array name="item_assault_notes">
+
+    </string-array>
+    <string-array name="item_black_king_bar_notes">
+        <item>"Purchasing another Black King Bar will not reset its immunity duration."</item>
+        <item>"Avatar duration is not affected by increases to buff duration."</item>
+    </string-array>
+    <string-array name="item_blade_mail_notes">
+        <item>"Damage Return is calculated before any kind of reduction."</item>
+        <item>"Returned damage type is the same as it was received."</item>
+        <item>"Damage done by this item is considered reflected damage. Reflected damage does not provide any lifesteal and cannot be reflected."</item>
+    </string-array>
+    <string-array name="item_bloodstone_notes">
+        <item>"Spell Weakness Aura does not stack with Veil of Discord\'s Spell Weakness."</item>
+    </string-array>
+    <string-array name="item_consecrated_wraps_notes">
+        <item>"Charges cannot be gained for 4s after you take damage from a player-controlled source or Roshan."</item>
+        <item>"Self-damage and HP Loss damage cannot remove charges."</item>
+        <item>"Movement speed buff does not stack."</item>
+    </string-array>
+    <string-array name="item_crimson_guard_notes">
+        <item>"Multiple sources of damage block do not stack."</item>
+        <item>"When the Guard buff is applied to ranged heroes, Guard blocks 25 less damage."</item>
+        <item>"Guard does not affect units that have been affected by Guard within Crimson Guard\'s cooldown."</item>
+    </string-array>
+    <string-array name="item_heart_notes">
+        <item>"Multiple instances of Behemoth\'s Blood do not stack."</item>
+    </string-array>
+    <string-array name="item_heavens_halberd_notes">
+
+    </string-array>
+    <string-array name="item_sphere_notes">
+        <item>"Targeted abilities from neutral items do not trigger Spellblock."</item>
+    </string-array>
+    <string-array name="item_lotus_orb_notes">
+        <item>"Targeted abilities from neutral items do not trigger Echo Shell."</item>
+    </string-array>
+    <string-array name="item_shivas_guard_notes">
+        <item>"The wave extends at a speed of 400 to a max size of 840."</item>
+        <item>"The Arctic Blast follows its caster."</item>
+        <item>"Multiple instances of Freezing Aura do not stack."</item>
+        <item>"AoE bonuses from multiple Chasm Stones or its upgrades do not stack."</item>
+    </string-array>
+    <string-array name="item_skypiercer_notes">
+        <item>"Nearby illusions and nearby heroes in fog of war will activate Riposte."</item>
+        <item>"Nearby invisible heroes will not activate Riposte."</item>
+    </string-array>
+    <string-array name="item_soul_booster_notes">
+
+    </string-array>
+    <string-array name="item_vanguard_notes">
+        <item>"Multiple sources of damage block do not stack."</item>
+    </string-array>
+    <string-array name="item_abyssal_blade_notes">
+        <item>"The stun is melee range."</item>
+        <item>"Does not stack with other bashes, and does not grant bash to Clones, Illusions, or Tempest Doubles."</item>
+        <item>"The following heroes cannot trigger Bash on this item: Spirit Breaker, Faceless Void, Slardar, and Kez while in Sai mode."</item>
+        <item>"Attack Range bonuses from Dragon Lance and its upgrades do not stack."</item>
+    </string-array>
+    <string-array name="item_armlet_notes">
+        <item>"The strength change will affect both maximum and current HP, but you cannot die from the change."</item>
+        <item>"The strength change occurs over 0.6 seconds."</item>
+        <item>"Activating or deactivating Unholy Strength does not interrupt channeling."</item>
+    </string-array>
+    <string-array name="item_bfury_notes">
+        <item>"Cleave damage goes through spell immunity."</item>
+        <item>"If multiple sources of Cleave are present, each Cleave\'s damage is applied separately."</item>
+    </string-array>
+    <string-array name="item_butterfly_notes">
+        <item>"Stacks diminishingly with other sources of Evasion."</item>
+    </string-array>
+    <string-array name="item_lesser_crit_notes">
+        <item>"Critical Strike does not work against buildings."</item>
+    </string-array>
+    <string-array name="item_greater_crit_notes">
+        <item>"Critical Strike does not work against buildings."</item>
+    </string-array>
+    <string-array name="item_desolator_notes">
+        <item>"Armor reduction works on buildings."</item>
+    </string-array>
+    <string-array name="item_rapier_notes">
+        <item>"If Divine Rapier is dropped and picked up by an enemy of its original owner, it cannot be dropped again except by death."</item>
+        <item>"Spell Amplification from multiple Rapiers does not stack."</item>
+    </string-array>
+    <string-array name="item_hydras_breath_notes">
+        <item>"Attack Range bonuses from Dragon Lance and its upgrades do not stack."</item>
+        <item>"Does not trigger on attacks from illusions."</item>
+    </string-array>
+    <string-array name="item_monkey_king_bar_notes">
+
+    </string-array>
+    <string-array name="item_radiance_notes">
+
+    </string-array>
+    <string-array name="item_invis_sword_notes">
+        <item>"Has a 0.3 second fade time."</item>
+        <item>"If the invisibility ends without attacking, the bonus damage is lost."</item>
+    </string-array>
+    <string-array name="item_silver_edge_notes">
+
+    </string-array>
+    <string-array name="item_basher_notes">
+        <item>"Does not stack with other sources of Bash."</item>
+        <item>"The following heroes cannot trigger Bash on this item: Spirit Breaker, Faceless Void, Slardar, and Kez while in Sai mode."</item>
+        <item>"Does not grant Bash to Clones, Illusions, or Tempest Doubles."</item>
+    </string-array>
+    <string-array name="item_specialists_array_notes">
+
+    </string-array>
+    <string-array name="item_arcane_blink_notes">
+        <item>"Self-casting will cause you to teleport in the direction of your team\'s fountain."</item>
+    </string-array>
+    <string-array name="item_crellas_crozier_notes">
+        <item>"Ghost form ends if you become Debuff Immune and will have no effect if you are already Debuff Immune."</item>
+        <item>"Shares cooldown with Ghost Scepter and its upgrades."</item>
+        <item>"Putrefaction Aura does not redirect Health Restoration from enemy heroes that are at full health."</item>
+    </string-array>
+    <string-array name="item_diffusal_blade_notes">
+        <item>"Does not stack with other diffusal blades."</item>
+    </string-array>
+    <string-array name="item_disperser_notes">
+
+    </string-array>
+    <string-array name="item_dragon_lance_notes">
+        <item>"Attack Range bonuses from Dragon Lance and its upgrades do not stack."</item>
+    </string-array>
+    <string-array name="item_echo_sabre_notes">
+
+    </string-array>
+    <string-array name="item_skadi_notes">
+
+    </string-array>
+    <string-array name="item_harpoon_notes">
+        <item>"Attack Range bonuses from Dragon Lance and its upgrades do not stack."</item>
+    </string-array>
+    <string-array name="item_helm_of_the_dominator_notes">
+        <item>"Cannot dominate more than one unit at a time.  If a new unit is dominated, the old one will die."</item>
+        <item>"Can also Dominate enemy lane creeps and summoned units."</item>
+        <item>"Selling Helm of the Dominator will cause dominated units to die."</item>
+    </string-array>
+    <string-array name="item_kaya_notes">
+        <item>"Multiple instances of this item do not stack."</item>
+    </string-array>
+    <string-array name="item_kaya_and_sange_notes">
+
+    </string-array>
+    <string-array name="item_maelstrom_notes">
+        <item>"Chain Lightning does not trigger off of attacks from illusions."</item>
+    </string-array>
+    <string-array name="item_mage_slayer_notes">
+
+    </string-array>
+    <string-array name="item_manta_notes">
+        <item>"Has a 0.1 second cast time during which you are invulnerable."</item>
+        <item>"Many effects are removed upon using Manta."</item>
+        <item>"Yasha based movement speed bonuses from multiple items do not stack."</item>
+    </string-array>
+    <string-array name="item_mask_of_madness_notes">
+
+    </string-array>
+    <string-array name="item_mjollnir_notes">
+        <item>"Static Charge cannot trigger more than once per second."</item>
+        <item>"Static Charge\'s shock deals magical damage centered on hero with the Static Charge. Static Charge\'s targets cannot be more than 900 range away."</item>
+        <item>"Static Charge procs will not bounce to heroes that are invisible or hidden by Fog of War."</item>
+        <item>"Chain Lightning does not trigger off of attacks from illusions."</item>
+    </string-array>
+    <string-array name="item_moon_shard_notes">
+
+    </string-array>
+    <string-array name="item_nullifier_notes">
+
+    </string-array>
+    <string-array name="item_overwhelming_blink_notes">
+        <item>"Self-casting will cause you to teleport in the direction of your team\'s fountain."</item>
+    </string-array>
+    <string-array name="item_sange_notes">
+
+    </string-array>
+    <string-array name="item_sange_and_yasha_notes">
+        <item>"Yasha-based movement speed bonuses from multiple items do not stack."</item>
+    </string-array>
+    <string-array name="item_satanic_notes">
+
+    </string-array>
+    <string-array name="item_starforge_notes">
+        <item>"Celestial Flare triggers from the following disables: Stun, Hex, Hypnosis, Cyclone, Taunt, Fear, Sleep, and Banish."</item>
+    </string-array>
+    <string-array name="item_swift_blink_notes">
+        <item>"Self-casting will cause you to teleport in the direction of your team\'s fountain."</item>
+    </string-array>
+    <string-array name="item_yasha_notes">
+        <item>"Yasha-based movement speed bonuses from multiple items do not stack."</item>
+    </string-array>
+    <string-array name="item_yasha_and_kaya_notes">
+
+    </string-array>
+</resources>

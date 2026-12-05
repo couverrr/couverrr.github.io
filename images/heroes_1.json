@@ -1,0 +1,1157 @@
+[
+  {
+    "name": "pic_ability_antimage_persectur",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/antimage_persectur.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/antimage.png"
+  },
+  {
+    "name": "pic_ability_antimage_mana_break",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/antimage_mana_break.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/antimage.png"
+  },
+  {
+    "name": "pic_ability_antimage_blink",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/antimage_blink.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/antimage.png"
+  },
+  {
+    "name": "pic_ability_antimage_counterspell",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/antimage_counterspell.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/antimage.png"
+  },
+  {
+    "name": "pic_ability_antimage_mana_void",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/antimage_mana_void.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/antimage.png"
+  },
+  {
+    "name": "pic_hero_antimage",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/antimage.png",
+    "fallback": null
+  },
+  {
+    "name": "pic_ability_bloodseeker_sanguivore",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/bloodseeker_sanguivore.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/bloodseeker.png"
+  },
+  {
+    "name": "pic_ability_bloodseeker_bloodrage",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/bloodseeker_bloodrage.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/bloodseeker.png"
+  },
+  {
+    "name": "pic_ability_bloodseeker_blood_bath",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/bloodseeker_blood_bath.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/bloodseeker.png"
+  },
+  {
+    "name": "pic_ability_bloodseeker_thirst",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/bloodseeker_thirst.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/bloodseeker.png"
+  },
+  {
+    "name": "pic_ability_bloodseeker_rupture",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/bloodseeker_rupture.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/bloodseeker.png"
+  },
+  {
+    "name": "pic_hero_bloodseeker",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/bloodseeker.png",
+    "fallback": null
+  },
+  {
+    "name": "pic_ability_bounty_hunter_big_game_hunter",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/bounty_hunter_big_game_hunter.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/bounty_hunter.png"
+  },
+  {
+    "name": "pic_ability_bounty_hunter_shuriken_toss",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/bounty_hunter_shuriken_toss.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/bounty_hunter.png"
+  },
+  {
+    "name": "pic_ability_bounty_hunter_jinada",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/bounty_hunter_jinada.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/bounty_hunter.png"
+  },
+  {
+    "name": "pic_ability_bounty_hunter_wind_walk",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/bounty_hunter_wind_walk.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/bounty_hunter.png"
+  },
+  {
+    "name": "pic_ability_bounty_hunter_wind_walk_ally",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/bounty_hunter_wind_walk_ally.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/bounty_hunter.png"
+  },
+  {
+    "name": "pic_ability_bounty_hunter_track",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/bounty_hunter_track.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/bounty_hunter.png"
+  },
+  {
+    "name": "pic_hero_bounty_hunter",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/bounty_hunter.png",
+    "fallback": null
+  },
+  {
+    "name": "pic_ability_broodmother_spiders_milk",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/broodmother_spiders_milk.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/broodmother.png"
+  },
+  {
+    "name": "pic_ability_broodmother_insatiable_hunger",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/broodmother_insatiable_hunger.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/broodmother.png"
+  },
+  {
+    "name": "pic_ability_broodmother_spin_web",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/broodmother_spin_web.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/broodmother.png"
+  },
+  {
+    "name": "pic_ability_broodmother_incapacitating_bite",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/broodmother_incapacitating_bite.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/broodmother.png"
+  },
+  {
+    "name": "pic_ability_broodmother_sticky_snare",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/broodmother_sticky_snare.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/broodmother.png"
+  },
+  {
+    "name": "pic_ability_broodmother_spawn_spiderlings",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/broodmother_spawn_spiderlings.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/broodmother.png"
+  },
+  {
+    "name": "pic_hero_broodmother",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/broodmother.png",
+    "fallback": null
+  },
+  {
+    "name": "pic_ability_clinkz_infernal_shred",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/clinkz_infernal_shred.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/clinkz.png"
+  },
+  {
+    "name": "pic_ability_clinkz_strafe",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/clinkz_strafe.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/clinkz.png"
+  },
+  {
+    "name": "pic_ability_clinkz_searing_arrows",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/clinkz_searing_arrows.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/clinkz.png"
+  },
+  {
+    "name": "pic_ability_clinkz_death_pact",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/clinkz_death_pact.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/clinkz.png"
+  },
+  {
+    "name": "pic_ability_clinkz_burning_barrage",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/clinkz_burning_barrage.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/clinkz.png"
+  },
+  {
+    "name": "pic_ability_clinkz_burning_army",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/clinkz_burning_army.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/clinkz.png"
+  },
+  {
+    "name": "pic_ability_clinkz_wind_walk",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/clinkz_wind_walk.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/clinkz.png"
+  },
+  {
+    "name": "pic_hero_clinkz",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/clinkz.png",
+    "fallback": null
+  },
+  {
+    "name": "pic_ability_drow_ranger_trueshot",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/drow_ranger_trueshot.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/drow_ranger.png"
+  },
+  {
+    "name": "pic_ability_drow_ranger_frost_arrows",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/drow_ranger_frost_arrows.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/drow_ranger.png"
+  },
+  {
+    "name": "pic_ability_drow_ranger_wave_of_silence",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/drow_ranger_wave_of_silence.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/drow_ranger.png"
+  },
+  {
+    "name": "pic_ability_drow_ranger_multishot",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/drow_ranger_multishot.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/drow_ranger.png"
+  },
+  {
+    "name": "pic_ability_drow_ranger_glacier",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/drow_ranger_glacier.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/drow_ranger.png"
+  },
+  {
+    "name": "pic_ability_drow_ranger_marksmanship",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/drow_ranger_marksmanship.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/drow_ranger.png"
+  },
+  {
+    "name": "pic_hero_drow_ranger",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/drow_ranger.png",
+    "fallback": null
+  },
+  {
+    "name": "pic_ability_ember_spirit_immolation",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/ember_spirit_immolation.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/ember_spirit.png"
+  },
+  {
+    "name": "pic_ability_ember_spirit_searing_chains",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/ember_spirit_searing_chains.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/ember_spirit.png"
+  },
+  {
+    "name": "pic_ability_ember_spirit_sleight_of_fist",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/ember_spirit_sleight_of_fist.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/ember_spirit.png"
+  },
+  {
+    "name": "pic_ability_ember_spirit_flame_guard",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/ember_spirit_flame_guard.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/ember_spirit.png"
+  },
+  {
+    "name": "pic_ability_ember_spirit_activate_fire_remnant",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/ember_spirit_activate_fire_remnant.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/ember_spirit.png"
+  },
+  {
+    "name": "pic_ability_ember_spirit_fire_remnant",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/ember_spirit_fire_remnant.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/ember_spirit.png"
+  },
+  {
+    "name": "pic_hero_ember_spirit",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/ember_spirit.png",
+    "fallback": null
+  },
+  {
+    "name": "pic_ability_faceless_void_distortion_field",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/faceless_void_distortion_field.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/faceless_void.png"
+  },
+  {
+    "name": "pic_ability_faceless_void_time_walk",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/faceless_void_time_walk.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/faceless_void.png"
+  },
+  {
+    "name": "pic_ability_faceless_void_time_dilation",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/faceless_void_time_dilation.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/faceless_void.png"
+  },
+  {
+    "name": "pic_ability_faceless_void_time_lock",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/faceless_void_time_lock.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/faceless_void.png"
+  },
+  {
+    "name": "pic_ability_faceless_void_time_walk_reverse",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/faceless_void_time_walk_reverse.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/faceless_void.png"
+  },
+  {
+    "name": "pic_ability_faceless_void_chronosphere",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/faceless_void_chronosphere.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/faceless_void.png"
+  },
+  {
+    "name": "pic_hero_faceless_void",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/faceless_void.png",
+    "fallback": null
+  },
+  {
+    "name": "pic_ability_gyrocopter_afterburner",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/gyrocopter_afterburner.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/gyrocopter.png"
+  },
+  {
+    "name": "pic_ability_gyrocopter_rocket_barrage",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/gyrocopter_rocket_barrage.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/gyrocopter.png"
+  },
+  {
+    "name": "pic_ability_gyrocopter_homing_missile",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/gyrocopter_homing_missile.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/gyrocopter.png"
+  },
+  {
+    "name": "pic_ability_gyrocopter_flak_cannon",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/gyrocopter_flak_cannon.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/gyrocopter.png"
+  },
+  {
+    "name": "pic_ability_gyrocopter_side_gunner_spawn_ability",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/gyrocopter_side_gunner_spawn_ability.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/gyrocopter.png"
+  },
+  {
+    "name": "pic_ability_gyrocopter_call_down",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/gyrocopter_call_down.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/gyrocopter.png"
+  },
+  {
+    "name": "pic_hero_gyrocopter",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/gyrocopter.png",
+    "fallback": null
+  },
+  {
+    "name": "pic_ability_hoodwink_mistwoods_wayfarer",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/hoodwink_mistwoods_wayfarer.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/hoodwink.png"
+  },
+  {
+    "name": "pic_ability_hoodwink_acorn_shot",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/hoodwink_acorn_shot.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/hoodwink.png"
+  },
+  {
+    "name": "pic_ability_hoodwink_bushwhack",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/hoodwink_bushwhack.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/hoodwink.png"
+  },
+  {
+    "name": "pic_ability_hoodwink_scurry",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/hoodwink_scurry.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/hoodwink.png"
+  },
+  {
+    "name": "pic_ability_hoodwink_decoy",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/hoodwink_decoy.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/hoodwink.png"
+  },
+  {
+    "name": "pic_ability_hoodwink_hunters_boomerang",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/hoodwink_hunters_boomerang.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/hoodwink.png"
+  },
+  {
+    "name": "pic_ability_hoodwink_sharpshooter",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/hoodwink_sharpshooter.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/hoodwink.png"
+  },
+  {
+    "name": "pic_hero_hoodwink",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/hoodwink.png",
+    "fallback": null
+  },
+  {
+    "name": "pic_ability_juggernaut_bladeform",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/juggernaut_bladeform.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/juggernaut.png"
+  },
+  {
+    "name": "pic_ability_juggernaut_blade_fury",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/juggernaut_blade_fury.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/juggernaut.png"
+  },
+  {
+    "name": "pic_ability_juggernaut_healing_ward",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/juggernaut_healing_ward.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/juggernaut.png"
+  },
+  {
+    "name": "pic_ability_juggernaut_blade_dance",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/juggernaut_blade_dance.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/juggernaut.png"
+  },
+  {
+    "name": "pic_ability_juggernaut_omni_slash",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/juggernaut_omni_slash.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/juggernaut.png"
+  },
+  {
+    "name": "pic_hero_juggernaut",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/juggernaut.png",
+    "fallback": null
+  },
+  {
+    "name": "pic_ability_kez_switch_weapons",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/kez_switch_weapons.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/kez.png"
+  },
+  {
+    "name": "pic_ability_kez_echo_slash",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/kez_echo_slash.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/kez.png"
+  },
+  {
+    "name": "pic_ability_kez_grappling_claw",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/kez_grappling_claw.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/kez.png"
+  },
+  {
+    "name": "pic_ability_kez_kazurai_katana",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/kez_kazurai_katana.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/kez.png"
+  },
+  {
+    "name": "pic_ability_kez_raptor_dance",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/kez_raptor_dance.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/kez.png"
+  },
+  {
+    "name": "pic_ability_kez_falcon_rush",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/kez_falcon_rush.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/kez.png"
+  },
+  {
+    "name": "pic_ability_kez_talon_toss",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/kez_talon_toss.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/kez.png"
+  },
+  {
+    "name": "pic_ability_kez_shodo_sai",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/kez_shodo_sai.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/kez.png"
+  },
+  {
+    "name": "pic_ability_kez_ravens_veil",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/kez_ravens_veil.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/kez.png"
+  },
+  {
+    "name": "pic_hero_kez",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/kez.png",
+    "fallback": null
+  },
+  {
+    "name": "pic_ability_lone_druid_spirit_bear",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/lone_druid_spirit_bear.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/lone_druid.png"
+  },
+  {
+    "name": "pic_ability_lone_druid_entangle",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/lone_druid_entangle.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/lone_druid.png"
+  },
+  {
+    "name": "pic_ability_lone_druid_spirit_link",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/lone_druid_spirit_link.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/lone_druid.png"
+  },
+  {
+    "name": "pic_ability_lone_druid_savage_roar",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/lone_druid_savage_roar.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/lone_druid.png"
+  },
+  {
+    "name": "pic_ability_lone_druid_true_form",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/lone_druid_true_form.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/lone_druid.png"
+  },
+  {
+    "name": "pic_hero_lone_druid",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/lone_druid.png",
+    "fallback": null
+  },
+  {
+    "name": "pic_ability_luna_lunar_blessing",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/luna_lunar_blessing.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/luna.png"
+  },
+  {
+    "name": "pic_ability_luna_lucent_beam",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/luna_lucent_beam.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/luna.png"
+  },
+  {
+    "name": "pic_ability_luna_lunar_orbit",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/luna_lunar_orbit.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/luna.png"
+  },
+  {
+    "name": "pic_ability_luna_moon_glaive",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/luna_moon_glaive.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/luna.png"
+  },
+  {
+    "name": "pic_ability_luna_eclipse",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/luna_eclipse.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/luna.png"
+  },
+  {
+    "name": "pic_hero_luna",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/luna.png",
+    "fallback": null
+  },
+  {
+    "name": "pic_ability_medusa_mana_shield",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/medusa_mana_shield.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/medusa.png"
+  },
+  {
+    "name": "pic_ability_medusa_split_shot",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/medusa_split_shot.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/medusa.png"
+  },
+  {
+    "name": "pic_ability_medusa_mystic_snake",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/medusa_mystic_snake.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/medusa.png"
+  },
+  {
+    "name": "pic_ability_medusa_gorgon_grasp",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/medusa_gorgon_grasp.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/medusa.png"
+  },
+  {
+    "name": "pic_ability_medusa_cold_blooded",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/medusa_cold_blooded.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/medusa.png"
+  },
+  {
+    "name": "pic_ability_medusa_stone_gaze",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/medusa_stone_gaze.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/medusa.png"
+  },
+  {
+    "name": "pic_hero_medusa",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/medusa.png",
+    "fallback": null
+  },
+  {
+    "name": "pic_ability_mirana_celestial_quiver",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/mirana_celestial_quiver.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/mirana.png"
+  },
+  {
+    "name": "pic_ability_mirana_starfall",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/mirana_starfall.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/mirana.png"
+  },
+  {
+    "name": "pic_ability_mirana_arrow",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/mirana_arrow.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/mirana.png"
+  },
+  {
+    "name": "pic_ability_mirana_leap",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/mirana_leap.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/mirana.png"
+  },
+  {
+    "name": "pic_ability_mirana_invis",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/mirana_invis.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/mirana.png"
+  },
+  {
+    "name": "pic_hero_mirana",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/mirana.png",
+    "fallback": null
+  },
+  {
+    "name": "pic_ability_monkey_king_mischief",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/monkey_king_mischief.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/monkey_king.png"
+  },
+  {
+    "name": "pic_ability_monkey_king_boundless_strike",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/monkey_king_boundless_strike.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/monkey_king.png"
+  },
+  {
+    "name": "pic_ability_monkey_king_tree_dance",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/monkey_king_tree_dance.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/monkey_king.png"
+  },
+  {
+    "name": "pic_ability_monkey_king_jingu_mastery",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/monkey_king_jingu_mastery.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/monkey_king.png"
+  },
+  {
+    "name": "pic_ability_monkey_king_wukongs_command",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/monkey_king_wukongs_command.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/monkey_king.png"
+  },
+  {
+    "name": "pic_ability_monkey_king_transfiguration",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/monkey_king_transfiguration.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/monkey_king.png"
+  },
+  {
+    "name": "pic_hero_monkey_king",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/monkey_king.png",
+    "fallback": null
+  },
+  {
+    "name": "pic_ability_morphling_ebb_and_flow",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/morphling_ebb_and_flow.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/morphling.png"
+  },
+  {
+    "name": "pic_ability_morphling_waveform",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/morphling_waveform.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/morphling.png"
+  },
+  {
+    "name": "pic_ability_morphling_adaptive_strike_agi",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/morphling_adaptive_strike_agi.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/morphling.png"
+  },
+  {
+    "name": "pic_ability_morphling_morph_agi",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/morphling_morph_agi.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/morphling.png"
+  },
+  {
+    "name": "pic_ability_morphling_morph_str",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/morphling_morph_str.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/morphling.png"
+  },
+  {
+    "name": "pic_ability_morphling_replicate",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/morphling_replicate.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/morphling.png"
+  },
+  {
+    "name": "pic_hero_morphling",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/morphling.png",
+    "fallback": null
+  },
+  {
+    "name": "pic_ability_naga_siren_eelskin",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/naga_siren_eelskin.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/naga_siren.png"
+  },
+  {
+    "name": "pic_ability_naga_siren_mirror_image",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/naga_siren_mirror_image.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/naga_siren.png"
+  },
+  {
+    "name": "pic_ability_naga_siren_ensnare",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/naga_siren_ensnare.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/naga_siren.png"
+  },
+  {
+    "name": "pic_ability_naga_siren_rip_tide",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/naga_siren_rip_tide.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/naga_siren.png"
+  },
+  {
+    "name": "pic_ability_naga_siren_song_of_the_siren",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/naga_siren_song_of_the_siren.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/naga_siren.png"
+  },
+  {
+    "name": "pic_ability_naga_siren_reel_in",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/naga_siren_reel_in.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/naga_siren.png"
+  },
+  {
+    "name": "pic_hero_naga_siren",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/naga_siren.png",
+    "fallback": null
+  },
+  {
+    "name": "pic_ability_phantom_assassin_blur",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/phantom_assassin_blur.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/phantom_assassin.png"
+  },
+  {
+    "name": "pic_ability_phantom_assassin_stifling_dagger",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/phantom_assassin_stifling_dagger.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/phantom_assassin.png"
+  },
+  {
+    "name": "pic_ability_phantom_assassin_phantom_strike",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/phantom_assassin_phantom_strike.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/phantom_assassin.png"
+  },
+  {
+    "name": "pic_ability_phantom_assassin_fan_of_knives",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/phantom_assassin_fan_of_knives.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/phantom_assassin.png"
+  },
+  {
+    "name": "pic_ability_phantom_assassin_immaterial",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/phantom_assassin_immaterial.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/phantom_assassin.png"
+  },
+  {
+    "name": "pic_ability_phantom_assassin_coup_de_grace",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/phantom_assassin_coup_de_grace.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/phantom_assassin.png"
+  },
+  {
+    "name": "pic_hero_phantom_assassin",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/phantom_assassin.png",
+    "fallback": null
+  },
+  {
+    "name": "pic_ability_phantom_lancer_illusory_armaments",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/phantom_lancer_illusory_armaments.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/phantom_lancer.png"
+  },
+  {
+    "name": "pic_ability_phantom_lancer_spirit_lance",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/phantom_lancer_spirit_lance.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/phantom_lancer.png"
+  },
+  {
+    "name": "pic_ability_phantom_lancer_doppelwalk",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/phantom_lancer_doppelwalk.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/phantom_lancer.png"
+  },
+  {
+    "name": "pic_ability_phantom_lancer_phantom_edge",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/phantom_lancer_phantom_edge.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/phantom_lancer.png"
+  },
+  {
+    "name": "pic_ability_phantom_lancer_juxtapose",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/phantom_lancer_juxtapose.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/phantom_lancer.png"
+  },
+  {
+    "name": "pic_hero_phantom_lancer",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/phantom_lancer.png",
+    "fallback": null
+  },
+  {
+    "name": "pic_ability_razor_unstable_current",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/razor_unstable_current.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/razor.png"
+  },
+  {
+    "name": "pic_ability_razor_plasma_field",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/razor_plasma_field.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/razor.png"
+  },
+  {
+    "name": "pic_ability_razor_static_link",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/razor_static_link.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/razor.png"
+  },
+  {
+    "name": "pic_ability_razor_storm_surge",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/razor_storm_surge.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/razor.png"
+  },
+  {
+    "name": "pic_ability_razor_eye_of_the_storm",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/razor_eye_of_the_storm.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/razor.png"
+  },
+  {
+    "name": "pic_hero_razor",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/razor.png",
+    "fallback": null
+  },
+  {
+    "name": "pic_ability_riki_innate_backstab",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/riki_innate_backstab.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/riki.png"
+  },
+  {
+    "name": "pic_ability_riki_smoke_screen",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/riki_smoke_screen.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/riki.png"
+  },
+  {
+    "name": "pic_ability_riki_blink_strike",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/riki_blink_strike.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/riki.png"
+  },
+  {
+    "name": "pic_ability_riki_tricks_of_the_trade",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/riki_tricks_of_the_trade.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/riki.png"
+  },
+  {
+    "name": "pic_ability_riki_backstab",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/riki_backstab.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/riki.png"
+  },
+  {
+    "name": "pic_hero_riki",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/riki.png",
+    "fallback": null
+  },
+  {
+    "name": "pic_ability_nevermore_necromastery",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/nevermore_necromastery.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/nevermore.png"
+  },
+  {
+    "name": "pic_ability_nevermore_shadowraze1",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/nevermore_shadowraze1.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/nevermore.png"
+  },
+  {
+    "name": "pic_ability_nevermore_frenzy",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/nevermore_frenzy.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/nevermore.png"
+  },
+  {
+    "name": "pic_ability_nevermore_dark_lord",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/nevermore_dark_lord.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/nevermore.png"
+  },
+  {
+    "name": "pic_ability_nevermore_requiem",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/nevermore_requiem.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/nevermore.png"
+  },
+  {
+    "name": "pic_hero_nevermore",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/nevermore.png",
+    "fallback": null
+  },
+  {
+    "name": "pic_ability_slark_essence_shift",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/slark_essence_shift.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/slark.png"
+  },
+  {
+    "name": "pic_ability_slark_dark_pact",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/slark_dark_pact.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/slark.png"
+  },
+  {
+    "name": "pic_ability_slark_pounce",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/slark_pounce.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/slark.png"
+  },
+  {
+    "name": "pic_ability_slark_saltwater_shiv",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/slark_saltwater_shiv.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/slark.png"
+  },
+  {
+    "name": "pic_ability_slark_depth_shroud",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/slark_depth_shroud.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/slark.png"
+  },
+  {
+    "name": "pic_ability_slark_shadow_dance",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/slark_shadow_dance.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/slark.png"
+  },
+  {
+    "name": "pic_hero_slark",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/slark.png",
+    "fallback": null
+  },
+  {
+    "name": "pic_ability_sniper_keen_scope",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/sniper_keen_scope.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/sniper.png"
+  },
+  {
+    "name": "pic_ability_sniper_shrapnel",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/sniper_shrapnel.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/sniper.png"
+  },
+  {
+    "name": "pic_ability_sniper_headshot",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/sniper_headshot.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/sniper.png"
+  },
+  {
+    "name": "pic_ability_sniper_take_aim",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/sniper_take_aim.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/sniper.png"
+  },
+  {
+    "name": "pic_ability_sniper_assassinate",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/sniper_assassinate.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/sniper.png"
+  },
+  {
+    "name": "pic_ability_sniper_concussive_grenade",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/sniper_concussive_grenade.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/sniper.png"
+  },
+  {
+    "name": "pic_hero_sniper",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/sniper.png",
+    "fallback": null
+  },
+  {
+    "name": "pic_ability_spectre_desolate",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/spectre_desolate.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/spectre.png"
+  },
+  {
+    "name": "pic_ability_spectre_spectral_dagger",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/spectre_spectral_dagger.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/spectre.png"
+  },
+  {
+    "name": "pic_ability_spectre_shadow_step",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/spectre_shadow_step.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/spectre.png"
+  },
+  {
+    "name": "pic_ability_spectre_dispersion",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/spectre_dispersion.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/spectre.png"
+  },
+  {
+    "name": "pic_ability_spectre_haunt",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/spectre_haunt.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/spectre.png"
+  },
+  {
+    "name": "pic_hero_spectre",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/spectre.png",
+    "fallback": null
+  },
+  {
+    "name": "pic_ability_templar_assassin_inner_peace",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/templar_assassin_inner_peace.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/templar_assassin.png"
+  },
+  {
+    "name": "pic_ability_templar_assassin_refraction",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/templar_assassin_refraction.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/templar_assassin.png"
+  },
+  {
+    "name": "pic_ability_templar_assassin_meld",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/templar_assassin_meld.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/templar_assassin.png"
+  },
+  {
+    "name": "pic_ability_templar_assassin_psi_blades",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/templar_assassin_psi_blades.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/templar_assassin.png"
+  },
+  {
+    "name": "pic_ability_templar_assassin_trap_teleport",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/templar_assassin_trap_teleport.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/templar_assassin.png"
+  },
+  {
+    "name": "pic_ability_templar_assassin_psionic_trap",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/templar_assassin_psionic_trap.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/templar_assassin.png"
+  },
+  {
+    "name": "pic_hero_templar_assassin",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/templar_assassin.png",
+    "fallback": null
+  },
+  {
+    "name": "pic_ability_terrorblade_dark_unity",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/terrorblade_dark_unity.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/terrorblade.png"
+  },
+  {
+    "name": "pic_ability_terrorblade_reflection",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/terrorblade_reflection.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/terrorblade.png"
+  },
+  {
+    "name": "pic_ability_terrorblade_conjure_image",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/terrorblade_conjure_image.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/terrorblade.png"
+  },
+  {
+    "name": "pic_ability_terrorblade_metamorphosis",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/terrorblade_metamorphosis.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/terrorblade.png"
+  },
+  {
+    "name": "pic_ability_terrorblade_demon_zeal",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/terrorblade_demon_zeal.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/terrorblade.png"
+  },
+  {
+    "name": "pic_ability_terrorblade_terror_wave",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/terrorblade_terror_wave.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/terrorblade.png"
+  },
+  {
+    "name": "pic_ability_terrorblade_sunder",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/terrorblade_sunder.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/terrorblade.png"
+  },
+  {
+    "name": "pic_hero_terrorblade",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/terrorblade.png",
+    "fallback": null
+  },
+  {
+    "name": "pic_ability_troll_warlord_switch_stance",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/troll_warlord_switch_stance.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/troll_warlord.png"
+  },
+  {
+    "name": "pic_ability_troll_warlord_whirling_axes_ranged",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/troll_warlord_whirling_axes_ranged.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/troll_warlord.png"
+  },
+  {
+    "name": "pic_ability_troll_warlord_whirling_axes_melee",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/troll_warlord_whirling_axes_melee.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/troll_warlord.png"
+  },
+  {
+    "name": "pic_ability_troll_warlord_fervor",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/troll_warlord_fervor.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/troll_warlord.png"
+  },
+  {
+    "name": "pic_ability_troll_warlord_berserkers_rage",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/troll_warlord_berserkers_rage.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/troll_warlord.png"
+  },
+  {
+    "name": "pic_ability_troll_warlord_battle_trance",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/troll_warlord_battle_trance.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/troll_warlord.png"
+  },
+  {
+    "name": "pic_hero_troll_warlord",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/troll_warlord.png",
+    "fallback": null
+  },
+  {
+    "name": "pic_ability_ursa_maul",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/ursa_maul.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/ursa.png"
+  },
+  {
+    "name": "pic_ability_ursa_earthshock",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/ursa_earthshock.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/ursa.png"
+  },
+  {
+    "name": "pic_ability_ursa_overpower",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/ursa_overpower.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/ursa.png"
+  },
+  {
+    "name": "pic_ability_ursa_fury_swipes",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/ursa_fury_swipes.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/ursa.png"
+  },
+  {
+    "name": "pic_ability_ursa_enrage",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/ursa_enrage.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/ursa.png"
+  },
+  {
+    "name": "pic_hero_ursa",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/ursa.png",
+    "fallback": null
+  },
+  {
+    "name": "pic_ability_vengefulspirit_retribution",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/vengefulspirit_retribution.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/vengefulspirit.png"
+  },
+  {
+    "name": "pic_ability_vengefulspirit_magic_missile",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/vengefulspirit_magic_missile.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/vengefulspirit.png"
+  },
+  {
+    "name": "pic_ability_vengefulspirit_wave_of_terror",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/vengefulspirit_wave_of_terror.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/vengefulspirit.png"
+  },
+  {
+    "name": "pic_ability_vengefulspirit_command_aura",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/vengefulspirit_command_aura.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/vengefulspirit.png"
+  },
+  {
+    "name": "pic_ability_vengefulspirit_nether_swap",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/vengefulspirit_nether_swap.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/vengefulspirit.png"
+  },
+  {
+    "name": "pic_hero_vengefulspirit",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/vengefulspirit.png",
+    "fallback": null
+  },
+  {
+    "name": "pic_ability_viper_predator",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/viper_predator.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/viper.png"
+  },
+  {
+    "name": "pic_ability_viper_poison_attack",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/viper_poison_attack.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/viper.png"
+  },
+  {
+    "name": "pic_ability_viper_nethertoxin",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/viper_nethertoxin.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/viper.png"
+  },
+  {
+    "name": "pic_ability_viper_corrosive_skin",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/viper_corrosive_skin.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/viper.png"
+  },
+  {
+    "name": "pic_ability_viper_nose_dive",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/viper_nose_dive.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/viper.png"
+  },
+  {
+    "name": "pic_ability_viper_viper_strike",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/viper_viper_strike.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/viper.png"
+  },
+  {
+    "name": "pic_hero_viper",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/viper.png",
+    "fallback": null
+  },
+  {
+    "name": "pic_ability_weaver_threads_of_fate",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/weaver_threads_of_fate.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/weaver.png"
+  },
+  {
+    "name": "pic_ability_weaver_the_swarm",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/weaver_the_swarm.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/weaver.png"
+  },
+  {
+    "name": "pic_ability_weaver_shukuchi",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/weaver_shukuchi.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/weaver.png"
+  },
+  {
+    "name": "pic_ability_weaver_geminate_attack",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/weaver_geminate_attack.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/weaver.png"
+  },
+  {
+    "name": "pic_ability_weaver_time_lapse_ally",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/weaver_time_lapse_ally.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/weaver.png"
+  },
+  {
+    "name": "pic_ability_weaver_time_lapse",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/abilities/weaver_time_lapse.png",
+    "fallback": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/weaver.png"
+  },
+  {
+    "name": "pic_hero_weaver",
+    "url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/weaver.png",
+    "fallback": null
+  }
+]

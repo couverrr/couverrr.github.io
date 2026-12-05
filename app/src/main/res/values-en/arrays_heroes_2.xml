@@ -1,0 +1,1064 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="hero_ancient_apparition_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_ancient_apparition_a1_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_ancient_apparition_a2_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_ancient_apparition_a3_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_ancient_apparition_a4_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="talents_ancient_apparition">
+        <item>"+300 Chilling Touch Attack Range"</item>
+        <item>"+150 Cold Feet Break Distance"</item>
+        <item>"Bone Chill Slows by 2%"</item>
+        <item>"+65 Chilling Touch Damage"</item>
+        <item>"+4s Ice Blast Frostbitten Duration"</item>
+        <item>"Cold Feet Leashes"</item>
+        <item>"450 AoE Cold Feet"</item>
+        <item>"+4% Ice Blast Kill Threshold"</item>
+    </string-array>
+    <string-array name="hero_chen_a0_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_chen_a1_mechanics">
+        <item>"Unit target"</item>
+        <item>"Pure damage"</item>
+    </string-array>
+    <string-array name="hero_chen_a2_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_chen_a3_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_chen_a4_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="talents_chen">
+        <item>"+75 Penitence Damage"</item>
+        <item>"Anointed Zealot gains +25% Health/Damage"</item>
+        <item>"+12% Zealot Controlled Unit Damage/Spell Amp"</item>
+        <item>"+15% Penitence Slow"</item>
+        <item>"+15% Divine Favor Heal Amplification"</item>
+        <item>"+1300 Zealot Controlled Unit Minimum Health"</item>
+        <item>"Hand of God applies a Strong Dispel"</item>
+        <item>"Hand of God Fully Heals Chen and His Creeps"</item>
+    </string-array>
+    <string-array name="hero_crystal_maiden_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_crystal_maiden_a1_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_crystal_maiden_a2_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_crystal_maiden_a3_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_crystal_maiden_a4_mechanics">
+        <item>"Point target"</item>
+    </string-array>
+    <string-array name="hero_crystal_maiden_a5_mechanics">
+        <item>"No target"</item>
+        <item>"Channeled"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="talents_crystal_maiden">
+        <item>"+200 Health"</item>
+        <item>"+12 Intelligence"</item>
+        <item>"+100 Frostbite Cast Range"</item>
+        <item>"-4.5s Crystal Nova Cooldown"</item>
+        <item>"+20% Glacial Guard Mana Spent To Barrier"</item>
+        <item>"+45 Freezing Field Damage"</item>
+        <item>"+1s Frostbite Duration"</item>
+        <item>"+300 Crystal Nova Damage"</item>
+    </string-array>
+    <string-array name="hero_dark_seer_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_dark_seer_a1_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_dark_seer_a2_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_dark_seer_a3_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_dark_seer_a4_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_dark_seer_a5_mechanics">
+        <item>"Point target"</item>
+    </string-array>
+    <string-array name="talents_dark_seer">
+        <item>"+15% Wall of Replica Illusion Damage"</item>
+        <item>"+4 Armor"</item>
+        <item>"-4s Vacuum Cooldown"</item>
+        <item>"-1.5s Surge Cooldown"</item>
+        <item>"-40s Wall of Replica Cooldown"</item>
+        <item>"+50 Ion Shell Damage"</item>
+        <item>"2 Ion Shell Charges"</item>
+        <item>"350 AoE Surge"</item>
+    </string-array>
+    <string-array name="hero_dark_willow_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_dark_willow_a1_mechanics">
+        <item>"Point target"</item>
+    </string-array>
+    <string-array name="hero_dark_willow_a2_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_dark_willow_a3_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_dark_willow_a4_mechanics">
+        <item>"No target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_dark_willow_a5_mechanics">
+        <item>"Point target"</item>
+    </string-array>
+    <string-array name="talents_dark_willow">
+        <item>"+1s Bedlam Duration"</item>
+        <item>"+12 Intelligence"</item>
+        <item>"+30 Bedlam Damage"</item>
+        <item>"-20s Terrorize Cooldown"</item>
+        <item>"+1.5s Shadow Realm Duration"</item>
+        <item>"-7s Bramble Maze CD"</item>
+        <item>"+2 Bedlam Attack Targets"</item>
+        <item>"500 Terrorize Impact Damage"</item>
+    </string-array>
+    <string-array name="hero_disruptor_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_disruptor_a1_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_disruptor_a2_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_disruptor_a3_mechanics">
+        <item>"Point target"</item>
+    </string-array>
+    <string-array name="hero_disruptor_a4_mechanics">
+        <item>"Point target"</item>
+    </string-array>
+    <string-array name="hero_disruptor_a5_mechanics">
+        <item>"Point target"</item>
+    </string-array>
+    <string-array name="talents_disruptor">
+        <item>"+20 Movement Speed"</item>
+        <item>"+15 Thunder Strike Damage per Strike"</item>
+        <item>"+15%/300 Glimpse Distance To Damage/Max"</item>
+        <item>"+60 Static Storm Max DPS"</item>
+        <item>"+1s Kinetic Field Duration"</item>
+        <item>"+75 Static Storm Radius"</item>
+        <item>"2 Glimpse Charges"</item>
+        <item>"+6 Thunder Strike Strikes"</item>
+    </string-array>
+    <string-array name="hero_enchantress_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_enchantress_a1_mechanics">
+        <item>"Unit target"</item>
+        <item>"Pure damage"</item>
+    </string-array>
+    <string-array name="hero_enchantress_a2_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_enchantress_a3_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_enchantress_a4_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_enchantress_a5_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_enchantress_a6_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="talents_enchantress">
+        <item>"+5 Armor for Enchantress and her units"</item>
+        <item>"+30 Movespeed during Nature\'s Attendants"</item>
+        <item>"+30 Attack Speed for Enchantress and her units"</item>
+        <item>"+8 Nature\'s Attendants Heal"</item>
+        <item>"+9 Nature\'s Attendants Wisps"</item>
+        <item>"+200 Health / +30 Damage for Enchantress and her units"</item>
+        <item>"+6.5% Impetus Damage"</item>
+        <item>"+80 Untouchable Attack Slow"</item>
+    </string-array>
+    <string-array name="hero_grimstroke_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_grimstroke_a1_mechanics">
+        <item>"Point target"</item>
+    </string-array>
+    <string-array name="hero_grimstroke_a2_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_grimstroke_a3_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_grimstroke_a4_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_grimstroke_a5_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="talents_grimstroke">
+        <item>"+65 Phantom\'s Embrace DPS"</item>
+        <item>"-4s Ink Swell Cooldown"</item>
+        <item>"+25% Soulbind Spell Damage"</item>
+        <item>"+15% Ink Swell Movement Speed"</item>
+        <item>"+70% Stroke of Fate Damage"</item>
+        <item>"+1 Phantom Pip Health"</item>
+        <item>"+150 Ink Swell Radius"</item>
+        <item>"+70% Stroke of Fate Speed and Travel Range"</item>
+    </string-array>
+    <string-array name="hero_invoker_a0_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_invoker_a1_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_invoker_a2_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_invoker_a3_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_invoker_a4_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_invoker_a5_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_invoker_a6_mechanics">
+        <item>"Point target"</item>
+    </string-array>
+    <string-array name="hero_invoker_a7_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_invoker_a8_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_invoker_a9_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_invoker_a10_mechanics">
+        <item>"Point target"</item>
+        <item>"Pure damage"</item>
+    </string-array>
+    <string-array name="hero_invoker_a11_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_invoker_a12_mechanics">
+        <item>"No target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_invoker_a13_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="talents_invoker">
+        <item>"+40 Ice Wall DPS"</item>
+        <item>"-5s Tornado Cooldown"</item>
+        <item>"+25 Alacrity Damage/Speed"</item>
+        <item>"-6s Cold Snap Cooldown"</item>
+        <item>"2x Quas/Wex/Exort Active Bonuses"</item>
+        <item>"+50% Forged Spirit Armor Reduction"</item>
+        <item>"Radial Deafening Blast"</item>
+        <item>"+2 Chaos Meteors"</item>
+    </string-array>
+    <string-array name="hero_jakiro_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_jakiro_a1_mechanics">
+        <item>"Unit or point target"</item>
+    </string-array>
+    <string-array name="hero_jakiro_a2_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_jakiro_a3_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_jakiro_a4_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_jakiro_a5_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="talents_jakiro">
+        <item>"+30 Liquid Fire Attack Speed Slow"</item>
+        <item>"+100 Ice Path Damage"</item>
+        <item>"+175 Attack Range"</item>
+        <item>"-3.5s Dual Breath Cooldown"</item>
+        <item>"+0.4s Ice Path Stun Duration"</item>
+        <item>"+25 Macropyre Damage"</item>
+        <item>"+100% Dual Breath Damage and Range"</item>
+        <item>"+3.5% Liquid Frost and Fire Max Health Damage"</item>
+    </string-array>
+    <string-array name="hero_keeper_of_the_light_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_keeper_of_the_light_a1_mechanics">
+        <item>"Point target"</item>
+        <item>"Channeled"</item>
+    </string-array>
+    <string-array name="hero_keeper_of_the_light_a2_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_keeper_of_the_light_a3_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_keeper_of_the_light_a4_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_keeper_of_the_light_a5_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_keeper_of_the_light_a6_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="talents_keeper_of_the_light">
+        <item>"+40% Blinding Light Miss"</item>
+        <item>"-2s Illuminate Cooldown"</item>
+        <item>"+25% Spirit Form Bright Speed Bonus"</item>
+        <item>"+90 Blinding Light Damage"</item>
+        <item>"+15s Spirit Form Duration"</item>
+        <item>"+8% Solar Bind Magic Resistance Reduction"</item>
+        <item>"Chakra Magic Strong Dispels"</item>
+        <item>"+175 Illuminate Damage"</item>
+    </string-array>
+    <string-array name="hero_leshrac_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_leshrac_a1_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_leshrac_a2_mechanics">
+        <item>"No target"</item>
+        <item>"Pure damage"</item>
+    </string-array>
+    <string-array name="hero_leshrac_a3_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_leshrac_a4_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_leshrac_a5_mechanics">
+        <item>"Toggle"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="talents_leshrac">
+        <item>"+1.5 Mana Regen"</item>
+        <item>"+4 Armor"</item>
+        <item>"+80 Lightning Storm Damage"</item>
+        <item>"+10% Damage Reduction during Pulse Nova"</item>
+        <item>"+10 Diabolic Edict Explosions"</item>
+        <item>"+30 Pulse Nova Damage"</item>
+        <item>"Diabolic Edict Hits An Additional Target"</item>
+        <item>"Pulse Nova triggers Lightning Storm"</item>
+    </string-array>
+    <string-array name="hero_lich_a0_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_lich_a1_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_lich_a2_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_lich_a3_mechanics">
+        <item>"Unit target"</item>
+        <item>"Channeled"</item>
+    </string-array>
+    <string-array name="hero_lich_a4_mechanics">
+        <item>"Point target"</item>
+    </string-array>
+    <string-array name="hero_lich_a5_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="talents_lich">
+        <item>"+10% Frost Shield Damage Reduction"</item>
+        <item>"+125 Frost Blast Radius and Area Damage"</item>
+        <item>"+0.3s Sinister Gaze Duration"</item>
+        <item>"-3.5s Frost Blast Cooldown"</item>
+        <item>"2 Frost Shield Charges"</item>
+        <item>"Chain Frost on Death"</item>
+        <item>"Frost Shield Provides +50 HP Regen"</item>
+        <item>"Chain Frost Unlimited Bounces"</item>
+    </string-array>
+    <string-array name="hero_lina_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_lina_a1_mechanics">
+        <item>"Unit or point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_lina_a2_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_lina_a3_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_lina_a4_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_lina_a5_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="talents_lina">
+        <item>"+100 Light Strike Array Cast Range"</item>
+        <item>"-3s Dragon Slave Cooldown"</item>
+        <item>"+30 Damage"</item>
+        <item>"+110 Light Strike Array Damage"</item>
+        <item>"-20s Laguna Blade Cooldown"</item>
+        <item>"+10/1% Fiery Soul Per Stack"</item>
+        <item>"+1s Slow Burn Duration"</item>
+        <item>"150% Attack Crit On Targets Affected By Slow Burn"</item>
+    </string-array>
+    <string-array name="hero_lion_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_lion_a1_mechanics">
+        <item>"Unit or point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_lion_a2_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_lion_a3_mechanics">
+        <item>"Unit target"</item>
+        <item>"Channeled"</item>
+    </string-array>
+    <string-array name="hero_lion_a4_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="talents_lion">
+        <item>"+10% Mana Drain Slow"</item>
+        <item>"+20 Movement Speed"</item>
+        <item>"-2s Hex Cooldown"</item>
+        <item>"+45 Mana Drain Mana Per Second"</item>
+        <item>"+20 Finger of Death Damage Per Kill"</item>
+        <item>"Earth Spike affects a 30 degree cone"</item>
+        <item>"+250 AoE Hex"</item>
+        <item>"+600 Earth Spike cast range/travel distance"</item>
+    </string-array>
+    <string-array name="hero_muerta_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_muerta_a1_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_muerta_a2_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_muerta_a3_mechanics">
+        <item>"Toggle"</item>
+    </string-array>
+    <string-array name="hero_muerta_a4_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_muerta_a5_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="talents_muerta">
+        <item>"+300 Dead Shot Cast Range"</item>
+        <item>"+20 Attack Speed"</item>
+        <item>"The Calling summons 2 additional revenants"</item>
+        <item>"+15 Intelligence"</item>
+        <item>"+2s Pierce the Veil Duration"</item>
+        <item>"+20% The Calling Movement Slow"</item>
+        <item>"+15% Gunslinger Chance"</item>
+        <item>"2 Dead Shot Charges"</item>
+    </string-array>
+    <string-array name="hero_necrolyte_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_necrolyte_a1_mechanics">
+        <item>"No target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_necrolyte_a2_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_necrolyte_a3_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_necrolyte_a4_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_necrolyte_a5_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="talents_necrolyte">
+        <item>"-2.5s Ghost Shroud Cooldown"</item>
+        <item>"+2s Sadist Stack Duration"</item>
+        <item>"+15% Ghost Shroud Movement Slow"</item>
+        <item>"+60 Death Pulse Heal"</item>
+        <item>"+50 Spell Area of Effect"</item>
+        <item>"+20% Heartstopper Regen Reduction"</item>
+        <item>"+0.3 Reaper\'s Scythe Damage Per Missing HP"</item>
+        <item>"-2.5s Death Pulse Cooldown"</item>
+    </string-array>
+    <string-array name="hero_oracle_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_oracle_a1_mechanics">
+        <item>"Unit target"</item>
+        <item>"Channeled"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_oracle_a2_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_oracle_a3_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_oracle_a4_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_oracle_a5_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="talents_oracle">
+        <item>"+0.5s Fortune\'s End Duration"</item>
+        <item>"+8 Armor False Promise"</item>
+        <item>"+100 Fortune\'s End Radius"</item>
+        <item>"+25% Purifying Flames Enemy Damage"</item>
+        <item>"-20s False Promise Cooldown"</item>
+        <item>"-1s Purifying Flames Cooldown"</item>
+        <item>"Fortune\'s End constantly Dispels"</item>
+        <item>"+1.5s False Promise Duration"</item>
+    </string-array>
+    <string-array name="hero_obsidian_destroyer_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_obsidian_destroyer_a1_mechanics">
+        <item>"Unit target"</item>
+        <item>"Pure damage"</item>
+    </string-array>
+    <string-array name="hero_obsidian_destroyer_a2_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_obsidian_destroyer_a3_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_obsidian_destroyer_a4_mechanics">
+        <item>"Point target"</item>
+    </string-array>
+    <string-array name="talents_obsidian_destroyer">
+        <item>"+100 Astral Imprisonment Cast Range"</item>
+        <item>"+200 Mana"</item>
+        <item>"+5% Essence Flux Mana Restored"</item>
+        <item>"+0.8% of Current Mana as Movement Speed"</item>
+        <item>"-7s Objurgation Cooldown"</item>
+        <item>"+12% Astral Imprisonment Mana Capacity Steal"</item>
+        <item>"+1.5% Arcane Orb Damage"</item>
+        <item>"-60s Sanity\'s Eclipse Cooldown"</item>
+    </string-array>
+    <string-array name="hero_puck_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_puck_a1_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_puck_a2_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_puck_a3_mechanics">
+        <item>"No target"</item>
+        <item>"Channeled"</item>
+    </string-array>
+    <string-array name="hero_puck_a4_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="talents_puck">
+        <item>"+35 Illusory Orb Damage"</item>
+        <item>"+1.25s Waning Rift Silence Duration"</item>
+        <item>"+2% Puckish Health and Mana Restoration"</item>
+        <item>"+60 Waning Rift Damage"</item>
+        <item>"-2s Waning Rift Cooldown"</item>
+        <item>"+200 Initial/Break Dream Coil Damage"</item>
+        <item>"-30s Dream Coil Cooldown"</item>
+        <item>"+350 Waning Rift Radius/Max Distance"</item>
+    </string-array>
+    <string-array name="hero_pugna_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_pugna_a1_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_pugna_a2_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_pugna_a3_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_pugna_a4_mechanics">
+        <item>"Unit target"</item>
+        <item>"Channeled"</item>
+    </string-array>
+    <string-array name="talents_pugna">
+        <item>"-1s Nether Blast Cooldown"</item>
+        <item>"+200 Health"</item>
+        <item>"+30% Decrepify Movement Speed To Allies"</item>
+        <item>"-3s Life Drain Cooldown"</item>
+        <item>"+50 Life Drain Drain Per Second"</item>
+        <item>"+1.5s Decrepify Duration"</item>
+        <item>"+200 Nether Blast Damage"</item>
+        <item>"+1.9 Nether Ward Damage Per Mana"</item>
+    </string-array>
+    <string-array name="hero_queenofpain_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_queenofpain_a1_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_queenofpain_a2_mechanics">
+        <item>"Point target"</item>
+    </string-array>
+    <string-array name="hero_queenofpain_a3_mechanics">
+        <item>"No target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_queenofpain_a4_mechanics">
+        <item>"Point target"</item>
+        <item>"Pure damage"</item>
+    </string-array>
+    <string-array name="talents_queenofpain">
+        <item>"+35 Attack Speed against Shadow Striked units"</item>
+        <item>"+7 Strength"</item>
+        <item>"-1s Shadow Strike Damage Interval"</item>
+        <item>"+35 Damage"</item>
+        <item>"+100 Scream of Pain Damage"</item>
+        <item>"-40s Sonic Wave Cooldown"</item>
+        <item>"-2s Blink Cooldown"</item>
+        <item>"+215 Sonic Wave Damage"</item>
+    </string-array>
+    <string-array name="hero_ringmaster_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_ringmaster_a1_mechanics">
+        <item>"Point target"</item>
+        <item>"Channeled"</item>
+    </string-array>
+    <string-array name="hero_ringmaster_a2_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_ringmaster_a3_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_ringmaster_a4_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_ringmaster_a5_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_ringmaster_a6_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_ringmaster_a7_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_ringmaster_a8_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_ringmaster_a9_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="talents_ringmaster">
+        <item>"+1 Impalement Arts Charge"</item>
+        <item>"+75 Tame the Beasts Radius"</item>
+        <item>"Impalement Arts Penetrates One Target"</item>
+        <item>"Debuff Immunity While Channeling Tame the Beasts"</item>
+        <item>"+2s Impalement Arts Bleed and Slow Duration"</item>
+        <item>"+75/+300 Tame the Beasts Min/Max Damage"</item>
+        <item>"+150 Wheel of Wonder Radius and Range"</item>
+        <item>"Escape Act Grants Strong Dispel and Flying"</item>
+    </string-array>
+    <string-array name="hero_rubick_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_rubick_a1_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_rubick_a2_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_rubick_a3_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_rubick_a4_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="talents_rubick">
+        <item>"-2s Telekinesis Cooldown"</item>
+        <item>"+200 Health"</item>
+        <item>"-40% Stolen Spells Mana Cost"</item>
+        <item>"-4s Fade Bolt Cooldown"</item>
+        <item>"+12% Fade Bolt Damage Reduction"</item>
+        <item>"Telekinesis Landing Deals 300 Damage"</item>
+        <item>"1.5x Curiosity Bonuses"</item>
+        <item>"+30% Spell Amp For Stolen Spells"</item>
+    </string-array>
+    <string-array name="hero_shadow_demon_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_shadow_demon_a1_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_shadow_demon_a2_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_shadow_demon_a3_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_shadow_demon_a4_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_shadow_demon_a5_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="talents_shadow_demon">
+        <item>"+15% Shadow Poison Damage"</item>
+        <item>"+8 Strength"</item>
+        <item>"+20 Movement Speed"</item>
+        <item>"-1s Shadow Poison Cooldown"</item>
+        <item>"+15% Disseminate Shared Damage"</item>
+        <item>"-20s Demonic Purge Cooldown"</item>
+        <item>"Demonic Purge Applies Shadow Poison"</item>
+        <item>"2 Charges of Disruption"</item>
+    </string-array>
+    <string-array name="hero_shadow_shaman_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_shadow_shaman_a1_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_shadow_shaman_a2_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_shadow_shaman_a3_mechanics">
+        <item>"Unit target"</item>
+        <item>"Channeled"</item>
+    </string-array>
+    <string-array name="hero_shadow_shaman_a4_mechanics">
+        <item>"Point target"</item>
+    </string-array>
+    <string-array name="hero_shadow_shaman_a5_mechanics">
+        <item>"Point target"</item>
+        <item>"Physical damage"</item>
+    </string-array>
+    <string-array name="talents_shadow_shaman">
+        <item>"+170 Shackles Total Damage"</item>
+        <item>"+1.75 Mana Regen"</item>
+        <item>"+160 Serpent Wards Attack Range"</item>
+        <item>"Hex Breaks"</item>
+        <item>"+1.5s Shackles Duration"</item>
+        <item>"+50% Serpent Wards Max HP"</item>
+        <item>"+250 Ether Shock Damage"</item>
+        <item>"+1 Ward Attack Targets"</item>
+    </string-array>
+    <string-array name="hero_silencer_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_silencer_a1_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_silencer_a2_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_silencer_a3_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_silencer_a4_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="talents_silencer">
+        <item>"+25 Attack Speed"</item>
+        <item>"+7% Suffer In Silence Silenced Target Damage"</item>
+        <item>"-15s Global Silence Cooldown"</item>
+        <item>"+2s/+1s Arcane Curse Base/Penalty Duration"</item>
+        <item>"+40s Glaives of Wisdom Int Steal Duration"</item>
+        <item>"250 AoE Last Word"</item>
+        <item>"+30% Glaives of Wisdom Damage"</item>
+        <item>"+2s Global Silence Duration"</item>
+    </string-array>
+    <string-array name="hero_skywrath_mage_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_skywrath_mage_a1_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_skywrath_mage_a2_mechanics">
+        <item>"No target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_skywrath_mage_a3_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_skywrath_mage_a4_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="talents_skywrath_mage">
+        <item>"+5 Shield Of The Scion Barrier"</item>
+        <item>"+125 Arcane Bolt Cast Range"</item>
+        <item>"-5s Ancient Seal Cooldown"</item>
+        <item>"+25% Concussive Shot Slow"</item>
+        <item>"Global Concussive Shot"</item>
+        <item>"+8% Ancient Seal Increased Magic Damage"</item>
+        <item>"+1.5x Arcane Bolt Int Multiplier"</item>
+        <item>"+350 Mystic Flare Damage"</item>
+    </string-array>
+    <string-array name="hero_storm_spirit_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_storm_spirit_a1_mechanics">
+        <item>"No target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_storm_spirit_a2_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_storm_spirit_a3_mechanics">
+        <item>"Passive"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_storm_spirit_a4_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="talents_storm_spirit">
+        <item>"+175 Health"</item>
+        <item>"+1.5 Mana Regen"</item>
+        <item>"+60/25% Overload Attack/Movement Speed Slow"</item>
+        <item>"+60 Static Remnant Damage"</item>
+        <item>"+0.2s Electric Vortex Duration"</item>
+        <item>"-1.25s Static Remnant Cooldown"</item>
+        <item>"2x Overload Attack Bounce"</item>
+        <item>"450 Distance Auto Remnant in Ball Lightning"</item>
+    </string-array>
+    <string-array name="hero_tinker_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_tinker_a1_mechanics">
+        <item>"Unit target"</item>
+        <item>"Pure damage"</item>
+    </string-array>
+    <string-array name="hero_tinker_a2_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_tinker_a3_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_tinker_a4_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_tinker_a5_mechanics">
+        <item>"No target"</item>
+        <item>"Channeled"</item>
+    </string-array>
+    <string-array name="hero_tinker_a6_mechanics">
+        <item>"Teleports to an allied target"</item>
+        <item>"The ability level follows Rearm: buildings are available at level 1, creeps at level 2, and heroes at level 3"</item>
+    </string-array>
+    <string-array name="talents_tinker">
+        <item>"+1s March of the Machines Duration"</item>
+        <item>"+10% Manacost/Manaloss Reduction"</item>
+        <item>"+100 Deploy Turrets Tinker Knockback"</item>
+        <item>"+50 Laser Damage"</item>
+        <item>"+45 Deploy Turrets Missile Damage"</item>
+        <item>"-0.5s Keen Conveyance Channel Time"</item>
+        <item>"300 AoE Laser"</item>
+        <item>"-0.25s Time to Rearm"</item>
+    </string-array>
+    <string-array name="hero_warlock_a0_mechanics">
+        <item>"Passive"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_warlock_a1_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_warlock_a2_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_warlock_a3_mechanics">
+        <item>"Point target"</item>
+        <item>"Channeled"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_warlock_a4_mechanics">
+        <item>"Point target"</item>
+    </string-array>
+    <string-array name="talents_warlock">
+        <item>"+4% Fatal Bonds Damage"</item>
+        <item>"Shadow Word Increases Movespeed by 8%"</item>
+        <item>"+8 Upheaval Attack Speed per second on Allies"</item>
+        <item>"+15 Shadow Word Damage/Heal"</item>
+        <item>"25% Damage Resistance for Chaotic Offering Golems"</item>
+        <item>"+50 Upheaval Damage"</item>
+        <item>"Summons a Golem on death"</item>
+        <item>"+5 Fatal Bonds Targets"</item>
+    </string-array>
+    <string-array name="hero_winter_wyvern_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_winter_wyvern_a1_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_winter_wyvern_a2_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_winter_wyvern_a3_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_winter_wyvern_a4_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="talents_winter_wyvern">
+        <item>"+15 Cold Embrace Base Heal Per Second"</item>
+        <item>"+30 Damage"</item>
+        <item>"+3s Arctic Burn Debuff Duration"</item>
+        <item>"+175 Splinter Blast Shatter Radius"</item>
+        <item>"+10% Arctic Burn Slow"</item>
+        <item>"+90 Splinter Blast Damage"</item>
+        <item>"+60 Winter\'s Curse Attack Speed"</item>
+        <item>"Splinter Blast 1s Stun"</item>
+    </string-array>
+    <string-array name="hero_witch_doctor_a0_mechanics">
+        <item>"Passive"</item>
+    </string-array>
+    <string-array name="hero_witch_doctor_a1_mechanics">
+        <item>"Unit target"</item>
+    </string-array>
+    <string-array name="hero_witch_doctor_a2_mechanics">
+        <item>"Toggle"</item>
+    </string-array>
+    <string-array name="hero_witch_doctor_a3_mechanics">
+        <item>"Point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_witch_doctor_a4_mechanics">
+        <item>"No target"</item>
+    </string-array>
+    <string-array name="hero_witch_doctor_a5_mechanics">
+        <item>"Point target"</item>
+        <item>"Channeled"</item>
+        <item>"Pure damage"</item>
+    </string-array>
+    <string-array name="talents_witch_doctor">
+        <item>"-25% Voodoo Restoration Mana Per Second"</item>
+        <item>"+175 Health"</item>
+        <item>"-3s Paralyzing Cask Cooldown"</item>
+        <item>"+4s Maledict Duration"</item>
+        <item>"Maledict bursts deal 75% damage in a 800 AoE"</item>
+        <item>"+1% Target Max Health Voodoo Restoration Heal"</item>
+        <item>"+6 Paralyzing Cask Bounces"</item>
+        <item>"+35 Death Ward Damage"</item>
+    </string-array>
+    <string-array name="hero_zuus_a0_mechanics">
+        <item>"Passive"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_zuus_a1_mechanics">
+        <item>"Unit target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_zuus_a2_mechanics">
+        <item>"Unit or point target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_zuus_a3_mechanics">
+        <item>"No target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_zuus_a4_mechanics">
+        <item>"Point target"</item>
+    </string-array>
+    <string-array name="hero_zuus_a5_mechanics">
+        <item>"Toggle"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="hero_zuus_a6_mechanics">
+        <item>"No target"</item>
+        <item>"Magical damage"</item>
+    </string-array>
+    <string-array name="talents_zuus">
+        <item>"+1 Heavenly Jump Target"</item>
+        <item>"+200 Health"</item>
+        <item>"+65 Thundergod\'s Wrath Damage"</item>
+        <item>"-20% Arc Lightning Mana Cost / Cooldown"</item>
+        <item>"+60 Arc Lightning Damage"</item>
+        <item>"+0.5s Lightning Bolt Ministun"</item>
+        <item>"325 AoE Lightning Bolt"</item>
+        <item>"3 Heavenly Jump Charges"</item>
+    </string-array>
+</resources>

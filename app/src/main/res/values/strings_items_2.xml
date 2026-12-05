@@ -1,0 +1,506 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="item_ash_legion_shield_l0" formatted="false">"Длительность (сек.)"</string>
+    <string name="item_ash_legion_shield_v0" formatted="false">"6"</string>
+    <string name="item_ash_legion_shield_name" formatted="false">"Ash Legion Shield"</string>
+    <string name="item_ash_legion_shield_category" formatted="false">"Уровень 1"</string>
+    <string name="item_ash_legion_shield_ru_e0_name" formatted="false">"Shield Wall"</string>
+    <string name="item_ash_legion_shield_ru_e0_desc" formatted="false">"Уменьшает скорость передвижения владельца на 20, а взамен даёт барьер от 180 физического урона всем существам в радиусе 800 под контролем союзников. Длительность: 6 сек."</string>
+    <string name="item_ash_legion_shield_en_e0_name" formatted="false">"Shield Wall"</string>
+    <string name="item_ash_legion_shield_en_e0_desc" formatted="false">"Уменьшает скорость передвижения владельца на 20, а взамен даёт барьер от 180 физического урона всем существам в радиусе 800 под контролем союзников. Длительность: 6 сек."</string>
+    <string name="item_ash_legion_shield_description" formatted="false">"Командная защита от физического урона. Помогает прикрыть союзников в общей драке, если владелец готов ненадолго пожертвовать скоростью."</string>
+    <string name="item_chipped_vest_name" formatted="false">"Chipped Vest"</string>
+    <string name="item_chipped_vest_category" formatted="false">"Уровень 1"</string>
+    <string name="item_chipped_vest_ru_e0_name" formatted="false">"Chipper"</string>
+    <string name="item_chipped_vest_ru_e0_desc" formatted="false">"Когда владельца атакуют, предмет наносит обидчику урон: 40 герою или 20 крипу."</string>
+    <string name="item_chipped_vest_en_e0_name" formatted="false">"Chipper"</string>
+    <string name="item_chipped_vest_en_e0_desc" formatted="false">"Когда владельца атакуют, предмет наносит обидчику урон: 40 герою или 20 крипу."</string>
+    <string name="item_chipped_vest_description" formatted="false">"Вещица простая, но на удивление удобная."</string>
+    <string name="item_dormant_curio_name" formatted="false">"Dormant Curio"</string>
+    <string name="item_dormant_curio_category" formatted="false">"Уровень 1"</string>
+    <string name="item_dormant_curio_ru_e0_name" formatted="false">"Hidden Potential"</string>
+    <string name="item_dormant_curio_ru_e0_desc" formatted="false">"Усиливает на 30% мощь нейтрального артефакта, которым заменят этот при создании нейтрального предмета."</string>
+    <string name="item_dormant_curio_en_e0_name" formatted="false">"Hidden Potential"</string>
+    <string name="item_dormant_curio_en_e0_desc" formatted="false">"Усиливает на 30% мощь нейтрального артефакта, которым заменят этот при создании нейтрального предмета."</string>
+    <string name="item_dormant_curio_description" formatted="false">"Идеи есть у всех, а понимание — ни у кого."</string>
+    <string name="item_foragers_kit_l0" formatted="false">"Радиус"</string>
+    <string name="item_foragers_kit_v0" formatted="false">"1200"</string>
+    <string name="item_foragers_kit_name" formatted="false">"Forager\'s Kit"</string>
+    <string name="item_foragers_kit_category" formatted="false">"Уровень 1"</string>
+    <string name="item_foragers_kit_ru_e0_name" formatted="false">"Forage"</string>
+    <string name="item_foragers_kit_ru_e0_desc" formatted="false">"Когда не перезаряжается, показывает владельцу деревья, с которых можно собрать урожай. Простояв рядом с таким деревом 0,75 сек., владелец получит плод, гриб или мешочек с 30 золота."</string>
+    <string name="item_foragers_kit_en_e0_name" formatted="false">"Forage"</string>
+    <string name="item_foragers_kit_en_e0_desc" formatted="false">"Когда не перезаряжается, показывает владельцу деревья, с которых можно собрать урожай. Простояв рядом с таким деревом 0,75 сек., владелец получит плод, гриб или мешочек с 30 золота."</string>
+    <string name="item_foragers_kit_description" formatted="false">"Награждает за остановку у особых деревьев: там можно найти растения, грибы или золото."</string>
+    <string name="item_kobold_cup_name" formatted="false">"Kobold Cup"</string>
+    <string name="item_kobold_cup_category" formatted="false">"Уровень 1"</string>
+    <string name="item_kobold_cup_ru_e0_name" formatted="false">"One for the Road"</string>
+    <string name="item_kobold_cup_ru_e0_desc" formatted="false">"Увеличивает скорость передвижения всех союзных существ в радиусе 1000 на 10%. Длительность: 8 сек."</string>
+    <string name="item_kobold_cup_en_e0_name" formatted="false">"One for the Road"</string>
+    <string name="item_kobold_cup_en_e0_desc" formatted="false">"Увеличивает скорость передвижения всех союзных существ в радиусе 1000 на 10%. Длительность: 8 сек."</string>
+    <string name="item_kobold_cup_description" formatted="false">"Король кобольдов волен пригубить, когда ему заблагорассудится."</string>
+    <string name="item_polliwog_charm_l0" formatted="false">"Дальность применения"</string>
+    <string name="item_polliwog_charm_v0" formatted="false">"1000"</string>
+    <string name="item_polliwog_charm_l1" formatted="false">"Длительность (сек.)"</string>
+    <string name="item_polliwog_charm_v1" formatted="false">"14"</string>
+    <string name="item_polliwog_charm_name" formatted="false">"Pollywog Charm"</string>
+    <string name="item_polliwog_charm_category" formatted="false">"Уровень 1"</string>
+    <string name="item_polliwog_charm_ru_e0_name" formatted="false">"Ribbit"</string>
+    <string name="item_polliwog_charm_ru_e0_desc" formatted="false">"Увеличивает восстановление здоровья выбранного союзника на 8. Находясь в воде, он также передвигается на 10% быстрее. Длительность: 14 сек."</string>
+    <string name="item_polliwog_charm_en_e0_name" formatted="false">"Ribbit"</string>
+    <string name="item_polliwog_charm_en_e0_desc" formatted="false">"Увеличивает восстановление здоровья выбранного союзника на 8. Находясь в воде, он также передвигается на 10% быстрее. Длительность: 14 сек."</string>
+    <string name="item_polliwog_charm_description" formatted="false">"Крошечкая безделушка, которая извивается при контакте с водой."</string>
+    <string name="item_possessed_mask_l0" formatted="false">"Вампиризм (%)"</string>
+    <string name="item_possessed_mask_v0" formatted="false">"7"</string>
+    <string name="item_possessed_mask_name" formatted="false">"Possessed Mask"</string>
+    <string name="item_possessed_mask_category" formatted="false">"Уровень 1"</string>
+    <string name="item_possessed_mask_ru_e0_name" formatted="false">"Lifesteal"</string>
+    <string name="item_possessed_mask_ru_e0_desc" formatted="false">"Каждая атака восстанавливает владельцу 7 здоровья."</string>
+    <string name="item_possessed_mask_en_e0_name" formatted="false">"Lifesteal"</string>
+    <string name="item_possessed_mask_en_e0_desc" formatted="false">"Каждая атака восстанавливает владельцу 7 здоровья."</string>
+    <string name="item_possessed_mask_description" formatted="false">"Даже когда от этой жуткой маски тщательно и аккуратно избавляются, она рано или поздно оказывается на чьём-нибудь лице."</string>
+    <string name="item_red_ledger_name" formatted="false">"Red Ledger"</string>
+    <string name="item_red_ledger_category" formatted="false">"Уровень 1"</string>
+    <string name="item_red_ledger_ru_e0_name" formatted="false">"Most Wanted"</string>
+    <string name="item_red_ledger_ru_e0_desc" formatted="false">"Создаёт список заказов. Убийство героя из списка даст владельцу дополнительное золото в размере 50 + 12 за каждый уровень, на который жертва выше владельца. Помощь в убийстве даст только 75% от награды."</string>
+    <string name="item_red_ledger_en_e0_name" formatted="false">"Most Wanted"</string>
+    <string name="item_red_ledger_en_e0_desc" formatted="false">"Создаёт список заказов. Убийство героя из списка даст владельцу дополнительное золото в размере 50 + 12 за каждый уровень, на который жертва выше владельца. Помощь в убийстве даст только 75% от награды."</string>
+    <string name="item_red_ledger_description" formatted="false">"Назначает цели среди вражеских героев. Подходит для активной игры: за участие в убийствах отмеченных целей можно получить дополнительное золото."</string>
+    <string name="item_seeds_of_serenity_l0" formatted="false">"Дальность применения"</string>
+    <string name="item_seeds_of_serenity_v0" formatted="false">"350"</string>
+    <string name="item_seeds_of_serenity_l1" formatted="false">"Длительность (сек.)"</string>
+    <string name="item_seeds_of_serenity_v1" formatted="false">"8"</string>
+    <string name="item_seeds_of_serenity_l2" formatted="false">"Радиус"</string>
+    <string name="item_seeds_of_serenity_v2" formatted="false">"400"</string>
+    <string name="item_seeds_of_serenity_name" formatted="false">"Seeds of Serenity"</string>
+    <string name="item_seeds_of_serenity_category" formatted="false">"Уровень 1"</string>
+    <string name="item_seeds_of_serenity_ru_e0_name" formatted="false">"Verdurous Dale"</string>
+    <string name="item_seeds_of_serenity_ru_e0_desc" formatted="false">"Создаёт в выбранной области целебный эффект, который увеличивает вошедшим в неё союзникам восстановление здоровья на 3 + 25% от восстановления здоровья у владельца на момент применения. Радиус области: 400. Длительность: 8 сек."</string>
+    <string name="item_seeds_of_serenity_en_e0_name" formatted="false">"Verdurous Dale"</string>
+    <string name="item_seeds_of_serenity_en_e0_desc" formatted="false">"Создаёт в выбранной области целебный эффект, который увеличивает вошедшим в неё союзникам восстановление здоровья на 3 + 25% от восстановления здоровья у владельца на момент применения. Радиус области: 400. Длительность: 8 сек."</string>
+    <string name="item_seeds_of_serenity_description" formatted="false">"Вечнозелёный росток, трепетно оберегаемый обитателями леса и весьма желанный среди вторженцев всякого рода."</string>
+    <string name="item_stonefeather_satchel_name" formatted="false">"Stonefeather Satchel"</string>
+    <string name="item_stonefeather_satchel_category" formatted="false">"Уровень 1"</string>
+    <string name="item_stonefeather_satchel_ru_e0_name" formatted="false">"Transmogrify"</string>
+    <string name="item_stonefeather_satchel_ru_e0_desc" formatted="false">"Меняет содержимое котомки с фунта перьев на фунт камней и обратно.\nПерья увеличивают скорость передвижения владельца на 15 и усиливают перемещающие его эффекты на 30%.\nКамни увеличивают броню владельца на 5 и ослабляют перемещающие его эффекты на 30%."</string>
+    <string name="item_stonefeather_satchel_en_e0_name" formatted="false">"Transmogrify"</string>
+    <string name="item_stonefeather_satchel_en_e0_desc" formatted="false">"Меняет содержимое котомки с фунта перьев на фунт камней и обратно.\nПерья увеличивают скорость передвижения владельца на 15 и усиливают перемещающие его эффекты на 30%.\nКамни увеличивают броню владельца на 5 и ослабляют перемещающие его эффекты на 30%."</string>
+    <string name="item_stonefeather_satchel_description" formatted="false">"Меняет подвижность на устойчивость. Перья помогают ускориться, а камни дают броню и сокращают расстояние принудительного перемещения."</string>
+    <string name="item_pogo_stick_name" formatted="false">"Tumbler\'s Toy"</string>
+    <string name="item_pogo_stick_category" formatted="false">"Уровень 1"</string>
+    <string name="item_pogo_stick_ru_e0_name" formatted="false">"Vault"</string>
+    <string name="item_pogo_stick_ru_e0_desc" formatted="false">"Владелец прыгает вперёд на расстояние в 350. Нельзя использовать, если в последние 3 секунды владелец получал урон от игрока."</string>
+    <string name="item_pogo_stick_en_e0_name" formatted="false">"Vault"</string>
+    <string name="item_pogo_stick_en_e0_desc" formatted="false">"Владелец прыгает вперёд на расстояние в 350. Нельзя использовать, если в последние 3 секунды владелец получал урон от игрока."</string>
+    <string name="item_pogo_stick_description" formatted="false">"Античная безделушка, найденная в руинах ярмарки Озенья."</string>
+    <string name="item_weighted_dice_name" formatted="false">"Weighted Dice"</string>
+    <string name="item_weighted_dice_category" formatted="false">"Уровень 1"</string>
+    <string name="item_weighted_dice_ru_e0_name" formatted="false">"Loaded"</string>
+    <string name="item_weighted_dice_ru_e0_desc" formatted="false">"Увеличивает базовый максимальный урон от атаки на 8. При расчёте базового урона владельца или его награды за убийство крипа производится 2 попытки и берётся большее значение."</string>
+    <string name="item_weighted_dice_en_e0_name" formatted="false">"Loaded"</string>
+    <string name="item_weighted_dice_en_e0_desc" formatted="false">"Увеличивает базовый максимальный урон от атаки на 8. При расчёте базового урона владельца или его награды за убийство крипа производится 2 попытки и берётся большее значение."</string>
+    <string name="item_weighted_dice_description" formatted="false">"Помогает получать более высокие значения урона и награды за добивание крипов."</string>
+    <string name="item_brick_l0" formatted="false">"Дальность применения"</string>
+    <string name="item_brick_v0" formatted="false">"600"</string>
+    <string name="item_brick_l1" formatted="false">"Урон способности"</string>
+    <string name="item_brick_v1" formatted="false">"150"</string>
+    <string name="item_brick_name" formatted="false">"Brick"</string>
+    <string name="item_brick_category" formatted="false">"Уровень 2"</string>
+    <string name="item_brick_ru_e0_name" formatted="false">"Brick"</string>
+    <string name="item_brick_ru_e0_desc" formatted="false">"Владелец бросает кирпич в выбранного врага, снижая здоровье его барьеров на 200 и нанося ему 150 физического урона."</string>
+    <string name="item_brick_en_e0_name" formatted="false">"Brick"</string>
+    <string name="item_brick_en_e0_desc" formatted="false">"Владелец бросает кирпич в выбранного врага, снижая здоровье его барьеров на 200 и нанося ему 150 физического урона."</string>
+    <string name="item_brick_description" formatted="false">"Простой ответ на безумие."</string>
+    <string name="item_crippling_crossbow_l0" formatted="false">"Дальность применения"</string>
+    <string name="item_crippling_crossbow_v0" formatted="false">"700"</string>
+    <string name="item_crippling_crossbow_l1" formatted="false">"Урон способности"</string>
+    <string name="item_crippling_crossbow_v1" formatted="false">"25"</string>
+    <string name="item_crippling_crossbow_l2" formatted="false">"Длительность (сек.)"</string>
+    <string name="item_crippling_crossbow_v2" formatted="false">"4"</string>
+    <string name="item_crippling_crossbow_name" formatted="false">"Crippling Crossbow"</string>
+    <string name="item_crippling_crossbow_category" formatted="false">"Уровень 2"</string>
+    <string name="item_crippling_crossbow_ru_e0_name" formatted="false">"Hobble"</string>
+    <string name="item_crippling_crossbow_ru_e0_desc" formatted="false">"Наносит врагу 25 урона, замедляет его на 65%, а также уменьшает его пополнение здоровья на 40%. Длительность: 4 сек. Скорость жертвы постепенно восстанавливается."</string>
+    <string name="item_crippling_crossbow_en_e0_name" formatted="false">"Hobble"</string>
+    <string name="item_crippling_crossbow_en_e0_desc" formatted="false">"Наносит врагу 25 урона, замедляет его на 65%, а также уменьшает его пополнение здоровья на 40%. Длительность: 4 сек. Скорость жертвы постепенно восстанавливается."</string>
+    <string name="item_crippling_crossbow_description" formatted="false">"Плакучая древесина этого арбалета покрывает каждый болт мощной, но недолговечной наркотической смолой."</string>
+    <string name="item_defiant_shell_name" formatted="false">"Defiant Shell"</string>
+    <string name="item_defiant_shell_category" formatted="false">"Уровень 2"</string>
+    <string name="item_defiant_shell_ru_e0_name" formatted="false">"Reciprocity"</string>
+    <string name="item_defiant_shell_ru_e0_desc" formatted="false">"Когда владельца атакуют, он атакует нападающего в ответ, если тот находится в радиусе атаки. Ответная атака наносит 80% урона."</string>
+    <string name="item_defiant_shell_en_e0_name" formatted="false">"Reciprocity"</string>
+    <string name="item_defiant_shell_en_e0_desc" formatted="false">"Когда владельца атакуют, он атакует нападающего в ответ, если тот находится в радиусе атаки. Ответная атака наносит 80% урона."</string>
+    <string name="item_defiant_shell_description" formatted="false">"Превращает входящую атаку в повод для контрудара, если цель находится в пределах досягаемости."</string>
+    <string name="item_gunpowder_gauntlets_l0" formatted="false">"Урон"</string>
+    <string name="item_gunpowder_gauntlets_v0" formatted="false">"40"</string>
+    <string name="item_gunpowder_gauntlets_name" formatted="false">"Gunpowder Gauntlet"</string>
+    <string name="item_gunpowder_gauntlets_category" formatted="false">"Уровень 2"</string>
+    <string name="item_gunpowder_gauntlets_ru_e0_name" formatted="false">"Beat the Crowd"</string>
+    <string name="item_gunpowder_gauntlets_ru_e0_desc" formatted="false">"Следующая атака дополнительно нанесёт жертве 40 магического урона, а всем врагам в радиусе 250 от неё — 60% урона от этой атаки (в том числе от её магического урона)."</string>
+    <string name="item_gunpowder_gauntlets_en_e0_name" formatted="false">"Beat the Crowd"</string>
+    <string name="item_gunpowder_gauntlets_en_e0_desc" formatted="false">"Следующая атака дополнительно нанесёт жертве 40 магического урона, а всем врагам в радиусе 250 от неё — 60% урона от этой атаки (в том числе от её магического урона)."</string>
+    <string name="item_gunpowder_gauntlets_description" formatted="false">"«Безобидный» розыгрыш, который зашёл слишком далеко."</string>
+    <string name="item_imp_claw_name" formatted="false">"Imp Claw"</string>
+    <string name="item_imp_claw_category" formatted="false">"Уровень 2"</string>
+    <string name="item_imp_claw_ru_e0_name" formatted="false">"Critical Strike"</string>
+    <string name="item_imp_claw_ru_e0_desc" formatted="false">"Делает следующую атаку владельца критической. Она нанесёт 130% урона."</string>
+    <string name="item_imp_claw_en_e0_name" formatted="false">"Critical Strike"</string>
+    <string name="item_imp_claw_en_e0_desc" formatted="false">"Делает следующую атаку владельца критической. Она нанесёт 130% урона."</string>
+    <string name="item_imp_claw_description" formatted="false">"Охота на демонов — дело довольно неблагодарное, зато на останках этих тварей можно нажиться в Плачущей розе."</string>
+    <string name="item_jidi_pollen_bag_name" formatted="false">"Jidi Pollen Bag"</string>
+    <string name="item_jidi_pollen_bag_category" formatted="false">"Уровень 2"</string>
+    <string name="item_jidi_pollen_bag_ru_e0_name" formatted="false">"Pollinate"</string>
+    <string name="item_jidi_pollen_bag_ru_e0_desc" formatted="false">"Обсыпает врагов в радиусе 900 пыльцой, которая на 9 сек. снижает их пополнение здоровья на 65% и наносит урон каждую секунду. Суммарный урон составляет 9% от максимального здоровья жертв."</string>
+    <string name="item_jidi_pollen_bag_en_e0_name" formatted="false">"Pollinate"</string>
+    <string name="item_jidi_pollen_bag_en_e0_desc" formatted="false">"Обсыпает врагов в радиусе 900 пыльцой, которая на 9 сек. снижает их пополнение здоровья на 65% и наносит урон каждую секунду. Суммарный урон составляет 9% от максимального здоровья жертв."</string>
+    <string name="item_jidi_pollen_bag_description" formatted="false">"Крайне опасная субстанция, которую крайне тяжело раздобыть."</string>
+    <string name="item_mana_draught_l0" formatted="false">"Дальность применения"</string>
+    <string name="item_mana_draught_v0" formatted="false">"650"</string>
+    <string name="item_mana_draught_l1" formatted="false">"Восстановление маны"</string>
+    <string name="item_mana_draught_v1" formatted="false">"90"</string>
+    <string name="item_mana_draught_name" formatted="false">"Mana Draught"</string>
+    <string name="item_mana_draught_category" formatted="false">"Уровень 2"</string>
+    <string name="item_mana_draught_ru_e0_name" formatted="false">"Bottoms Up"</string>
+    <string name="item_mana_draught_ru_e0_desc" formatted="false">"Восстанавливает выбранному союзному существу ману в размере 90 + 3% от максимальной маны владельца в течение 6 сек. Восстановление прекращается, если получить урон от вражеского героя или Рошана.\nМожно применить на союзного героя, зажав клавишу Ctrl."</string>
+    <string name="item_mana_draught_ru_e1_name" formatted="false">"Fill Up"</string>
+    <string name="item_mana_draught_ru_e1_desc" formatted="false">"Ускоряет перезарядку этого предмета на 30%, пока владелец находится в воде."</string>
+    <string name="item_mana_draught_en_e0_name" formatted="false">"Bottoms Up"</string>
+    <string name="item_mana_draught_en_e0_desc" formatted="false">"Восстанавливает выбранному союзному существу ману в размере 90 + 3% от максимальной маны владельца в течение 6 сек. Восстановление прекращается, если получить урон от вражеского героя или Рошана.\nМожно применить на союзного героя, зажав клавишу Ctrl."</string>
+    <string name="item_mana_draught_en_e1_name" formatted="false">"Fill Up"</string>
+    <string name="item_mana_draught_en_e1_desc" formatted="false">"Ускоряет перезарядку этого предмета на 30%, пока владелец находится в воде."</string>
+    <string name="item_mana_draught_description" formatted="false">"Прохладительный напиток, которым лучше всего наслаждаться в компании друзей."</string>
+    <string name="item_metamorphic_mandible_l0" formatted="false">"Длительность (сек.)"</string>
+    <string name="item_metamorphic_mandible_v0" formatted="false">"5"</string>
+    <string name="item_metamorphic_mandible_name" formatted="false">"Metamorphic Mandible"</string>
+    <string name="item_metamorphic_mandible_category" formatted="false">"Уровень 2"</string>
+    <string name="item_metamorphic_mandible_ru_e0_name" formatted="false">"Pupate"</string>
+    <string name="item_metamorphic_mandible_ru_e0_desc" formatted="false">"Превращает владельца в насекомое, уменьшая его в размерах и снижая его броню на 30%, но повышая его сопротивление магии на 40%, а скорость передвижения — на 15%. Длительность: 5 сек."</string>
+    <string name="item_metamorphic_mandible_en_e0_name" formatted="false">"Pupate"</string>
+    <string name="item_metamorphic_mandible_en_e0_desc" formatted="false">"Превращает владельца в насекомое, уменьшая его в размерах и снижая его броню на 30%, но повышая его сопротивление магии на 40%, а скорость передвижения — на 15%. Длительность: 5 сек."</string>
+    <string name="item_metamorphic_mandible_description" formatted="false">"Помогает быстро выйти из зоны магического урона. В форме насекомого легче уйти, но броня ниже."</string>
+    <string name="item_partisans_brand_name" formatted="false">"Partisan\'s Brand"</string>
+    <string name="item_partisans_brand_category" formatted="false">"Уровень 2"</string>
+    <string name="item_partisans_brand_ru_e0_name" formatted="false">"Brand"</string>
+    <string name="item_partisans_brand_ru_e0_desc" formatted="false">"Заклинания владельца наносят на 7% больше урона существам под контролем игроков."</string>
+    <string name="item_partisans_brand_en_e0_name" formatted="false">"Brand"</string>
+    <string name="item_partisans_brand_en_e0_desc" formatted="false">"Заклинания владельца наносят на 7% больше урона существам под контролем игроков."</string>
+    <string name="item_partisans_brand_description" formatted="false">"Наступательный предмет для заклинателей. Помогает наносить больше урона героям и другим существам под управлением игроков."</string>
+    <string name="item_psychic_headband_l0" formatted="false">"Дальность применения"</string>
+    <string name="item_psychic_headband_v0" formatted="false">"650"</string>
+    <string name="item_psychic_headband_name" formatted="false">"Psychic Headband"</string>
+    <string name="item_psychic_headband_category" formatted="false">"Уровень 2"</string>
+    <string name="item_psychic_headband_ru_e0_name" formatted="false">"Psychic Push"</string>
+    <string name="item_psychic_headband_ru_e0_desc" formatted="false">"Отталкивает выбранное существо от владельца на расстояние в 400."</string>
+    <string name="item_psychic_headband_en_e0_name" formatted="false">"Psychic Push"</string>
+    <string name="item_psychic_headband_en_e0_desc" formatted="false">"Отталкивает выбранное существо от владельца на расстояние в 400."</string>
+    <string name="item_psychic_headband_description" formatted="false">"Эксперимент в тонком управлении телекинезом не удался, но эту вещицу всё ещё можно использовать для других целей."</string>
+    <string name="item_safety_bubble_name" formatted="false">"Safety Bubble"</string>
+    <string name="item_safety_bubble_category" formatted="false">"Уровень 2"</string>
+    <string name="item_safety_bubble_ru_e0_name" formatted="false">"Bubbled Up"</string>
+    <string name="item_safety_bubble_ru_e0_desc" formatted="false">"Владельца окружает барьер на 125 здоровья, который полностью восстанавливается, если не получать урон в течение 8 сек. Барьер не защищает от урона, который владелец наносит сам себе."</string>
+    <string name="item_safety_bubble_en_e0_name" formatted="false">"Bubbled Up"</string>
+    <string name="item_safety_bubble_en_e0_desc" formatted="false">"Владельца окружает барьер на 125 здоровья, который полностью восстанавливается, если не получать урон в течение 8 сек. Барьер не защищает от урона, который владелец наносит сам себе."</string>
+    <string name="item_safety_bubble_description" formatted="false">"Защищает от первого всплеска вражеского урона и восстанавливает барьер, если ненадолго выйти из-под ударов."</string>
+    <string name="item_spellslinger_l0" formatted="false">"Длительность (сек.)"</string>
+    <string name="item_spellslinger_v0" formatted="false">"8"</string>
+    <string name="item_spellslinger_name" formatted="false">"Spellslinger"</string>
+    <string name="item_spellslinger_category" formatted="false">"Уровень 2"</string>
+    <string name="item_spellslinger_ru_e0_name" formatted="false">"Salvo"</string>
+    <string name="item_spellslinger_ru_e0_desc" formatted="false">"Восстанавливает 20% от маны, израсходованной на способности, на протяжении 8 сек. после их применения."</string>
+    <string name="item_spellslinger_en_e0_name" formatted="false">"Salvo"</string>
+    <string name="item_spellslinger_en_e0_desc" formatted="false">"Восстанавливает 20% от маны, израсходованной на способности, на протяжении 8 сек. после их применения."</string>
+    <string name="item_spellslinger_description" formatted="false">"Помогает сохранить ману при частом применении способностей, возвращая часть затрат постепенно."</string>
+    <string name="item_balmhook_l0" formatted="false">"Регенерация здоровья"</string>
+    <string name="item_balmhook_v0" formatted="false">"12"</string>
+    <string name="item_balmhook_name" formatted="false">"Balmhook"</string>
+    <string name="item_balmhook_category" formatted="false">"Уровень 3"</string>
+    <string name="item_balmhook_ru_e0_name" formatted="false">"Shepherd\'s Protection"</string>
+    <string name="item_balmhook_ru_e0_desc" formatted="false">"Следующая направленная способность, применённая на союзника, даст ему +12 к восстановлению здоровья на 12 сек."</string>
+    <string name="item_balmhook_en_e0_name" formatted="false">"Shepherd\'s Protection"</string>
+    <string name="item_balmhook_en_e0_desc" formatted="false">"Следующая направленная способность, применённая на союзника, даст ему +12 к восстановлению здоровья на 12 сек."</string>
+    <string name="item_balmhook_description" formatted="false">"Усиливает заклинания поддержки: союзник, на которого они направлены, получает дополнительное восстановление здоровья."</string>
+    <string name="item_ceremonial_robe_l0" formatted="false">"Сопротивление магии (%)"</string>
+    <string name="item_ceremonial_robe_v0" formatted="false">"10"</string>
+    <string name="item_ceremonial_robe_name" formatted="false">"Ceremonial Robe"</string>
+    <string name="item_ceremonial_robe_category" formatted="false">"Уровень 3"</string>
+    <string name="item_ceremonial_robe_ru_e0_name" formatted="false">"Ceremonial Aura"</string>
+    <string name="item_ceremonial_robe_ru_e0_desc" formatted="false">"Снижает сопротивление эффектам на 10% и сопротивление магии на 10% у врагов в радиусе 850."</string>
+    <string name="item_ceremonial_robe_en_e0_name" formatted="false">"Ceremonial Aura"</string>
+    <string name="item_ceremonial_robe_en_e0_desc" formatted="false">"Снижает сопротивление эффектам на 10% и сопротивление магии на 10% у врагов в радиусе 850."</string>
+    <string name="item_ceremonial_robe_description" formatted="false">"Один из многих предметов, утерянных во время разграбления священной усыпальницы Зеленвира."</string>
+    <string name="item_dandelion_amulet_name" formatted="false">"Dandelion Amulet"</string>
+    <string name="item_dandelion_amulet_category" formatted="false">"Уровень 3"</string>
+    <string name="item_dandelion_amulet_ru_e0_name" formatted="false">"Magical Damage Block"</string>
+    <string name="item_dandelion_amulet_ru_e0_desc" formatted="false">"Каждые 10 сек. блокирует до 300 магического урона. Не срабатывает от урона ниже 75."</string>
+    <string name="item_dandelion_amulet_en_e0_name" formatted="false">"Magical Damage Block"</string>
+    <string name="item_dandelion_amulet_en_e0_desc" formatted="false">"Каждые 10 сек. блокирует до 300 магического урона. Не срабатывает от урона ниже 75."</string>
+    <string name="item_dandelion_amulet_description" formatted="false">"Защита от сильных отдельных попаданий магией. Полезнее против мощных заклинаний, чем против серии мелких попаданий."</string>
+    <string name="item_enchanters_bauble_name" formatted="false">"Enchanter\'s Bauble"</string>
+    <string name="item_enchanters_bauble_category" formatted="false">"Уровень 3"</string>
+    <string name="item_enchanters_bauble_ru_e0_name" formatted="false">"Enchant"</string>
+    <string name="item_enchanters_bauble_ru_e0_desc" formatted="false">"Увеличивает бонусы от чар нейтрального предмета на 10%. С каждым последующим созданием этого предмета бонусы увеличиваются ещё на 35%."</string>
+    <string name="item_enchanters_bauble_en_e0_name" formatted="false">"Enchant"</string>
+    <string name="item_enchanters_bauble_en_e0_desc" formatted="false">"Увеличивает бонусы от чар нейтрального предмета на 10%. С каждым последующим созданием этого предмета бонусы увеличиваются ещё на 35%."</string>
+    <string name="item_enchanters_bauble_description" formatted="false">"Помогает сделать ставку на нейтральное зачарование, усиливая его бонусы при повторном создании предмета."</string>
+    <string name="item_harmonizer_name" formatted="false">"Harmonizer"</string>
+    <string name="item_harmonizer_category" formatted="false">"Уровень 3"</string>
+    <string name="item_harmonizer_ru_e0_name" formatted="false">"Balance"</string>
+    <string name="item_harmonizer_ru_e0_desc" formatted="false">"За каждую способность, не находящуюся на перезарядке, владелец получает +7% к уменьшению расхода маны, а за каждую способность на перезарядке — +9% к вампиризму заклинаниями."</string>
+    <string name="item_harmonizer_en_e0_name" formatted="false">"Balance"</string>
+    <string name="item_harmonizer_en_e0_desc" formatted="false">"За каждую способность, не находящуюся на перезарядке, владелец получает +7% к уменьшению расхода маны, а за каждую способность на перезарядке — +9% к вампиризму заклинаниями."</string>
+    <string name="item_harmonizer_description" formatted="false">"Помогает заклинателю экономить ману, пока способности готовы, и восстанавливать здоровье от заклинаний, пока они перезаряжаются."</string>
+    <string name="item_idol_of_screeauk_l0" formatted="false">"Уклонение (%)"</string>
+    <string name="item_idol_of_screeauk_v0" formatted="false">"40"</string>
+    <string name="item_idol_of_screeauk_l1" formatted="false">"Длительность (сек.)"</string>
+    <string name="item_idol_of_screeauk_v1" formatted="false">"6,5"</string>
+    <string name="item_idol_of_screeauk_name" formatted="false">"Idol of Scree\'auk"</string>
+    <string name="item_idol_of_screeauk_category" formatted="false">"Уровень 3"</string>
+    <string name="item_idol_of_screeauk_ru_e0_name" formatted="false">"False Flight"</string>
+    <string name="item_idol_of_screeauk_ru_e0_desc" formatted="false">"Увеличивает сопротивление замедлениям на 60%, позволяет проходить сквозь существ и даёт +40% к уклонению. Длительность: 6,5 сек."</string>
+    <string name="item_idol_of_screeauk_en_e0_name" formatted="false">"False Flight"</string>
+    <string name="item_idol_of_screeauk_en_e0_desc" formatted="false">"Увеличивает сопротивление замедлениям на 60%, позволяет проходить сквозь существ и даёт +40% к уклонению. Длительность: 6,5 сек."</string>
+    <string name="item_idol_of_screeauk_description" formatted="false">"Средство для отхода и смены позиции: помогает пройти сквозь существ и на короткое время лучше защищает от замедлений и атак."</string>
+    <string name="item_prophets_pendulum_name" formatted="false">"Prophet\'s Pendulum"</string>
+    <string name="item_prophets_pendulum_category" formatted="false">"Уровень 3"</string>
+    <string name="item_prophets_pendulum_ru_e0_name" formatted="false">"Linger"</string>
+    <string name="item_prophets_pendulum_ru_e0_desc" formatted="false">"30% от полученного владельцем урона наносится не сразу, а на протяжении 8 сек."</string>
+    <string name="item_prophets_pendulum_en_e0_name" formatted="false">"Linger"</string>
+    <string name="item_prophets_pendulum_en_e0_desc" formatted="false">"30% от полученного владельцем урона наносится не сразу, а на протяжении 8 сек."</string>
+    <string name="item_prophets_pendulum_description" formatted="false">"Распределяет часть урона по времени. Это даёт шанс пережить резкий всплеск урона, но не отменяет отложенный урон."</string>
+    <string name="item_rattlecage_l0" formatted="false">"Радиус"</string>
+    <string name="item_rattlecage_v0" formatted="false">"600"</string>
+    <string name="item_rattlecage_name" formatted="false">"Rattlecage"</string>
+    <string name="item_rattlecage_category" formatted="false">"Уровень 3"</string>
+    <string name="item_rattlecage_ru_e0_name" formatted="false">"Reverberate"</string>
+    <string name="item_rattlecage_ru_e0_desc" formatted="false">"Получив 220 урона от любого источника, владелец выпускает снаряды в 2 случайных врагов в радиусе 600 (в первую очередь в героев). Снаряды наносят 110 физического урона и замедляют передвижение и атаку жертв на 100% на 0,2 сек."</string>
+    <string name="item_rattlecage_en_e0_name" formatted="false">"Reverberate"</string>
+    <string name="item_rattlecage_en_e0_desc" formatted="false">"Получив 220 урона от любого источника, владелец выпускает снаряды в 2 случайных врагов в радиусе 600 (в первую очередь в героев). Снаряды наносят 110 физического урона и замедляют передвижение и атаку жертв на 100% на 0,2 сек."</string>
+    <string name="item_rattlecage_description" formatted="false">"Помогает отвечать на давление в ближней драке: после серии попаданий предмет бьёт по ближайшим врагам."</string>
+    <string name="item_revenants_brooch_name" formatted="false">"Revenant\'s Brooch"</string>
+    <string name="item_revenants_brooch_category" formatted="false">"Уровень 3"</string>
+    <string name="item_revenants_brooch_ru_e0_name" formatted="false">"Ghastly Strike"</string>
+    <string name="item_revenants_brooch_ru_e0_desc" formatted="false">"Каждая атака может с вероятностью в 15% нанести 50% дополнительного магического урона."</string>
+    <string name="item_revenants_brooch_en_e0_name" formatted="false">"Ghastly Strike"</string>
+    <string name="item_revenants_brooch_en_e0_desc" formatted="false">"Каждая атака может с вероятностью в 15% нанести 50% дополнительного магического урона."</string>
+    <string name="item_revenants_brooch_description" formatted="false">"Добавляет периодический магический урон к обычным атакам. Подходит героям, которые могут долго держать цель под ударами."</string>
+    <string name="item_serrated_shiv_name" formatted="false">"Serrated Shiv"</string>
+    <string name="item_serrated_shiv_category" formatted="false">"Уровень 3"</string>
+    <string name="item_serrated_shiv_ru_e0_name" formatted="false">"Gut \'Em"</string>
+    <string name="item_serrated_shiv_ru_e0_desc" formatted="false">"Каждая атака может с вероятностью в 30% пройти сквозь уклонение и нанести дополнительный физический урон, равный 10% от текущего здоровья цели. Дополнительный урон по Рошану всегда составляет 200."</string>
+    <string name="item_serrated_shiv_en_e0_name" formatted="false">"Gut \'Em"</string>
+    <string name="item_serrated_shiv_en_e0_desc" formatted="false">"Каждая атака может с вероятностью в 30% пройти сквозь уклонение и нанести дополнительный физический урон, равный 10% от текущего здоровья цели. Дополнительный урон по Рошану всегда составляет 200."</string>
+    <string name="item_serrated_shiv_description" formatted="false">"Эта заточка слишком опасна для выполнения заказов и потому подходит лишь для гнусных убийств."</string>
+    <string name="item_stormcrafter_l0" formatted="false">"Урон способности"</string>
+    <string name="item_stormcrafter_v0" formatted="false">"90"</string>
+    <string name="item_stormcrafter_name" formatted="false">"Stormcrafter"</string>
+    <string name="item_stormcrafter_category" formatted="false">"Уровень 3"</string>
+    <string name="item_stormcrafter_ru_e0_name" formatted="false">"Bottled Lightning"</string>
+    <string name="item_stormcrafter_ru_e0_desc" formatted="false">"Бьёт током 2 случайных врагов в радиусе 700, нанося им 90 урона и на 0,4 сек. замедляя их на 40%."</string>
+    <string name="item_stormcrafter_en_e0_name" formatted="false">"Bottled Lightning"</string>
+    <string name="item_stormcrafter_en_e0_desc" formatted="false">"Бьёт током 2 случайных врагов в радиусе 700, нанося им 90 урона и на 0,4 сек. замедляя их на 40%."</string>
+    <string name="item_stormcrafter_description" formatted="false">"Побочный результат заклинания, которым пытались заточить мелкого божка."</string>
+    <string name="item_vile_phial_name" formatted="false">"Vile Phial"</string>
+    <string name="item_vile_phial_category" formatted="false">"Уровень 3"</string>
+    <string name="item_vile_phial_ru_e0_name" formatted="false">"Toxic Tincture"</string>
+    <string name="item_vile_phial_ru_e0_desc" formatted="false">"Если владелец совершит 4 атаки по одному и тому же врагу за 10 сек., то отравит его. Токсины действуют 5 сек., снижают пополнение здоровья на 35% и наносят 40 урона в секунду."</string>
+    <string name="item_vile_phial_en_e0_name" formatted="false">"Toxic Tincture"</string>
+    <string name="item_vile_phial_en_e0_desc" formatted="false">"Если владелец совершит 4 атаки по одному и тому же врагу за 10 сек., то отравит его. Токсины действуют 5 сек., снижают пополнение здоровья на 35% и наносят 40 урона в секунду."</string>
+    <string name="item_vile_phial_description" formatted="false">"Вознаграждает за несколько атак по одной цели. Яд особенно полезен против врагов, которые полагаются на быстрое восстановление здоровья."</string>
+    <string name="item_demonicon_name" formatted="false">"Book of the Dead"</string>
+    <string name="item_demonicon_category" formatted="false">"Уровень 4"</string>
+    <string name="item_demonicon_ru_e0_name" formatted="false">"Greater Demonic Summoning"</string>
+    <string name="item_demonicon_ru_e0_desc" formatted="false">"Призывает двух демонов-воинов и двух демонов-лучников, подконтрольных владельцу и живущих 65 секунд.\nВоин каждой атакой сжигает ману цели и наносит магический урон тому, кто его убьёт. Лучник имеет способность, развеивающую положительные эффекты и замедляющую противника, и ауру, увеличивающую скорость передвижения союзников."</string>
+    <string name="item_demonicon_en_e0_name" formatted="false">"Greater Demonic Summoning"</string>
+    <string name="item_demonicon_en_e0_desc" formatted="false">"Призывает двух демонов-воинов и двух демонов-лучников, подконтрольных владельцу и живущих 65 секунд.\nВоин каждой атакой сжигает ману цели и наносит магический урон тому, кто его убьёт. Лучник имеет способность, развеивающую положительные эффекты и замедляющую противника, и ауру, увеличивающую скорость передвижения союзников."</string>
+    <string name="item_demonicon_description" formatted="false">"Записи о последнем суде. Одну страницу кто-то вырвал."</string>
+    <string name="item_conjurers_catalyst_l0" formatted="false">"Урон способности"</string>
+    <string name="item_conjurers_catalyst_v0" formatted="false">"80"</string>
+    <string name="item_conjurers_catalyst_l1" formatted="false">"Длительность (сек.)"</string>
+    <string name="item_conjurers_catalyst_v1" formatted="false">"6"</string>
+    <string name="item_conjurers_catalyst_name" formatted="false">"Conjurer\'s Catalyst"</string>
+    <string name="item_conjurers_catalyst_category" formatted="false">"Уровень 4"</string>
+    <string name="item_conjurers_catalyst_ru_e0_name" formatted="false">"Spellover"</string>
+    <string name="item_conjurers_catalyst_ru_e0_desc" formatted="false">"Враги, получившие от заклинаний владельца 150 урона, перегреваются и наносят урон всем своим союзникам в радиусе 300. Герои наносят 80 урона, а остальные существа — 20 урона."</string>
+    <string name="item_conjurers_catalyst_en_e0_name" formatted="false">"Spellover"</string>
+    <string name="item_conjurers_catalyst_en_e0_desc" formatted="false">"Враги, получившие от заклинаний владельца 150 урона, перегреваются и наносят урон всем своим союзникам в радиусе 300. Герои наносят 80 урона, а остальные существа — 20 урона."</string>
+    <string name="item_conjurers_catalyst_description" formatted="false">"Помогает заклинателю наказывать врагов, которые держатся рядом: урон по одной цели может задеть и её союзников."</string>
+    <string name="item_dezun_bloodrite_name" formatted="false">"Dezun Bloodrite"</string>
+    <string name="item_dezun_bloodrite_category" formatted="false">"Уровень 4"</string>
+    <string name="item_dezun_bloodrite_ru_e0_name" formatted="false">"Blood Invocation"</string>
+    <string name="item_dezun_bloodrite_ru_e0_desc" formatted="false">"Все заклинания получают +20% к радиусу, но помимо маны расходуют здоровье в размере 25% от расхода маны."</string>
+    <string name="item_dezun_bloodrite_en_e0_name" formatted="false">"Blood Invocation"</string>
+    <string name="item_dezun_bloodrite_en_e0_desc" formatted="false">"Все заклинания получают +20% к радиусу, но помимо маны расходуют здоровье в размере 25% от расхода маны."</string>
+    <string name="item_dezun_bloodrite_description" formatted="false">"Путь к утраченному могуществу рода открывается лишь кровью."</string>
+    <string name="item_divine_regalia_name" formatted="false">"Divine Regalia"</string>
+    <string name="item_divine_regalia_category" formatted="false">"Уровень 4"</string>
+    <string name="item_divine_regalia_ru_e0_name" formatted="false">"Exalted"</string>
+    <string name="item_divine_regalia_ru_e0_desc" formatted="false">"Увеличивает весь наносимый владельцем урон на 25%. При смерти владельца этот артефакт теряет свои свойства, а его чары пропадают."</string>
+    <string name="item_divine_regalia_en_e0_name" formatted="false">"Exalted"</string>
+    <string name="item_divine_regalia_en_e0_desc" formatted="false">"Увеличивает весь наносимый владельцем урон на 25%. При смерти владельца этот артефакт теряет свои свойства, а его чары пропадают."</string>
+    <string name="item_divine_regalia_description" formatted="false">"Великолепие не терпит неудач."</string>
+    <string name="item_fallen_sky_l0" formatted="false">"Дальность применения"</string>
+    <string name="item_fallen_sky_v0" formatted="false">"1200"</string>
+    <string name="item_fallen_sky_name" formatted="false">"Fallen Sky"</string>
+    <string name="item_fallen_sky_category" formatted="false">"Уровень 4"</string>
+    <string name="item_fallen_sky_ru_e0_name" formatted="false">"Fallen Sky"</string>
+    <string name="item_fallen_sky_ru_e0_desc" formatted="false">"Превращает владельца в метеор, который после задержки в 1 сек. бьёт по области радиусом 315. Удар оглушает вражеских существ на 1,6 сек., а также наносит урон врагам и постройкам и поджигает их на 6 сек., отчего они получают урон каждые 1 сек.\nУрон постройкам от удара: 110\nПериодический урон постройкам: 60\nУрон существам от удара: 150\nПериодический урон существам: 60\nПредмет нельзя использовать, если в последние 3 сек. его владелец получал урон от вражеских героев или Рошана."</string>
+    <string name="item_fallen_sky_en_e0_name" formatted="false">"Fallen Sky"</string>
+    <string name="item_fallen_sky_en_e0_desc" formatted="false">"Превращает владельца в метеор, который после задержки в 1 сек. бьёт по области радиусом 315. Удар оглушает вражеских существ на 1,6 сек., а также наносит урон врагам и постройкам и поджигает их на 6 сек., отчего они получают урон каждые 1 сек.\nУрон постройкам от удара: 110\nПериодический урон постройкам: 60\nУрон существам от удара: 150\nПериодический урон существам: 60\nПредмет нельзя использовать, если в последние 3 сек. его владелец получал урон от вражеских героев или Рошана."</string>
+    <string name="item_fallen_sky_description" formatted="false">"Одно из немногих сохранившихся творений служителей Кузницы драконов."</string>
+    <string name="item_flicker_name" formatted="false">"Flicker"</string>
+    <string name="item_flicker_category" formatted="false">"Уровень 4"</string>
+    <string name="item_flicker_ru_e0_name" formatted="false">"Flicker"</string>
+    <string name="item_flicker_ru_e0_desc" formatted="false">"Снимает отрицательные эффекты и мгновенно перемещает владельца в случайном направлении на расстояние от 200 до 600. Не меняет местоположение владельца, если он получал урон от игроков в последние 3 секунды.\nТип развеивания: нормальное"</string>
+    <string name="item_flicker_en_e0_name" formatted="false">"Flicker"</string>
+    <string name="item_flicker_en_e0_desc" formatted="false">"Снимает отрицательные эффекты и мгновенно перемещает владельца в случайном направлении на расстояние от 200 до 600. Не меняет местоположение владельца, если он получал урон от игроков в последние 3 секунды.\nТип развеивания: нормальное"</string>
+    <string name="item_flicker_description" formatted="false">"Строго говоря, это действительно «устройство телепортации». На этом настаивает создавший его фейский шарлатан."</string>
+    <string name="item_giants_ring_name" formatted="false">"Giant\'s Ring"</string>
+    <string name="item_giants_ring_category" formatted="false">"Уровень 4"</string>
+    <string name="item_giants_ring_ru_e0_name" formatted="false">"Giant\'s Foot"</string>
+    <string name="item_giants_ring_ru_e0_desc" formatted="false">"Дарует беспрепятственное передвижение. Враги под ногами владельца каждую секунду получают урон в размере 100% от его силы."</string>
+    <string name="item_giants_ring_en_e0_name" formatted="false">"Giant\'s Foot"</string>
+    <string name="item_giants_ring_en_e0_desc" formatted="false">"Дарует беспрепятственное передвижение. Враги под ногами владельца каждую секунду получают урон в размере 100% от его силы."</string>
+    <string name="item_giants_ring_description" formatted="false">"Ценное приобретение довольно непримечательного правителя Эльзе, который отрёкся от своего престола и исчез."</string>
+    <string name="item_helm_of_the_hivemind_l0" formatted="false">"Дальность применения"</string>
+    <string name="item_helm_of_the_hivemind_v0" formatted="false">"80"</string>
+    <string name="item_helm_of_the_hivemind_name" formatted="false">"Helm of the Hivemind"</string>
+    <string name="item_helm_of_the_hivemind_category" formatted="false">"Уровень 4"</string>
+    <string name="item_helm_of_the_hivemind_ru_e0_name" formatted="false">"Brood Awakening"</string>
+    <string name="item_helm_of_the_hivemind_ru_e0_desc" formatted="false">"Владелец сливается разумом с неизвестным монархом, получая +120 к дальности заклинаний. С каждым вступившим в слияние героем, включая владельца и противников, этот бонус увеличивается на 80, но их максимальное здоровье уменьшается на 8%."</string>
+    <string name="item_helm_of_the_hivemind_en_e0_name" formatted="false">"Brood Awakening"</string>
+    <string name="item_helm_of_the_hivemind_en_e0_desc" formatted="false">"Владелец сливается разумом с неизвестным монархом, получая +120 к дальности заклинаний. С каждым вступившим в слияние героем, включая владельца и противников, этот бонус увеличивается на 80, но их максимальное здоровье уменьшается на 8%."</string>
+    <string name="item_helm_of_the_hivemind_description" formatted="false">"Даёт больше дальности применения, но по мере присоединения других героев к коллективному разуму приходится жертвовать запасом здоровья."</string>
+    <string name="item_mind_breaker_l0" formatted="false">"Длительность (сек.)"</string>
+    <string name="item_mind_breaker_v0" formatted="false">"2"</string>
+    <string name="item_mind_breaker_name" formatted="false">"Mind Breaker"</string>
+    <string name="item_mind_breaker_category" formatted="false">"Уровень 4"</string>
+    <string name="item_mind_breaker_ru_e0_name" formatted="false">"Silence Strike"</string>
+    <string name="item_mind_breaker_ru_e0_desc" formatted="false">"Следующая атака применит на жертву безмолвие на 2 сек."</string>
+    <string name="item_mind_breaker_en_e0_name" formatted="false">"Silence Strike"</string>
+    <string name="item_mind_breaker_en_e0_desc" formatted="false">"Следующая атака применит на жертву безмолвие на 2 сек."</string>
+    <string name="item_mind_breaker_description" formatted="false">"Волшебный клинок неопределённой формы, способный пронзить сознание даже самого решительного противника."</string>
+    <string name="item_minotaur_horn_l0" formatted="false">"Длительность (сек.)"</string>
+    <string name="item_minotaur_horn_v0" formatted="false">"3"</string>
+    <string name="item_minotaur_horn_name" formatted="false">"Minotaur Horn"</string>
+    <string name="item_minotaur_horn_category" formatted="false">"Уровень 4"</string>
+    <string name="item_minotaur_horn_ru_e0_name" formatted="false">"Lesser Avatar"</string>
+    <string name="item_minotaur_horn_ru_e0_desc" formatted="false">"Применяет на владельца нормальное развеивание. Даёт +60% к сопротивлению магии и невосприимчивость к отражённому и чистому урону. Защищает владельца от действия отрицательных эффектов. Длительность: 3 сек.\nТип развеивания: нормальное"</string>
+    <string name="item_minotaur_horn_en_e0_name" formatted="false">"Lesser Avatar"</string>
+    <string name="item_minotaur_horn_en_e0_desc" formatted="false">"Применяет на владельца нормальное развеивание. Даёт +60% к сопротивлению магии и невосприимчивость к отражённому и чистому урону. Защищает владельца от действия отрицательных эффектов. Длительность: 3 сек.\nТип развеивания: нормальное"</string>
+    <string name="item_minotaur_horn_description" formatted="false">"Трофей с могучего зверя, пойманного и убитого в закромах своей же обители."</string>
+    <string name="item_riftshadow_prism_l0" formatted="false">"Длительность (сек.)"</string>
+    <string name="item_riftshadow_prism_v0" formatted="false">"20"</string>
+    <string name="item_riftshadow_prism_name" formatted="false">"Riftshadow Prism"</string>
+    <string name="item_riftshadow_prism_category" formatted="false">"Уровень 4"</string>
+    <string name="item_riftshadow_prism_ru_e0_name" formatted="false">"Refract"</string>
+    <string name="item_riftshadow_prism_ru_e0_desc" formatted="false">"Владелец тратит 4% от текущего здоровья, чтобы создать свою сильную иллюзию с полным здоровьем. Она существует 20 сек., наносит 60% урона, получает 200% урона и имеет 100% действенности предметов."</string>
+    <string name="item_riftshadow_prism_en_e0_name" formatted="false">"Refract"</string>
+    <string name="item_riftshadow_prism_en_e0_desc" formatted="false">"Владелец тратит 4% от текущего здоровья, чтобы создать свою сильную иллюзию с полным здоровьем. Она существует 20 сек., наносит 60% урона, получает 200% урона и имеет 100% действенности предметов."</string>
+    <string name="item_riftshadow_prism_description" formatted="false">"На короткое время создаёт сильную иллюзию за часть здоровья владельца. Подходит для отвлечения врагов или усиления давления на цель."</string>
+    <string name="item_heavy_blade_l0" formatted="false">"Дальность применения"</string>
+    <string name="item_heavy_blade_v0" formatted="false">"700"</string>
+    <string name="item_heavy_blade_l1" formatted="false">"Урон способности"</string>
+    <string name="item_heavy_blade_v1" formatted="false">"4"</string>
+    <string name="item_heavy_blade_l2" formatted="false">"Радиус"</string>
+    <string name="item_heavy_blade_v2" formatted="false">"300"</string>
+    <string name="item_heavy_blade_name" formatted="false">"Witchbane"</string>
+    <string name="item_heavy_blade_category" formatted="false">"Уровень 4"</string>
+    <string name="item_heavy_blade_ru_e0_name" formatted="false">"Cleanse"</string>
+    <string name="item_heavy_blade_ru_e0_desc" formatted="false">"Применяет развеивание на всех врагов и союзников в указанной области радиусом 300.\nТип развеивания: нормальное"</string>
+    <string name="item_heavy_blade_ru_e1_name" formatted="false">"Subjugate"</string>
+    <string name="item_heavy_blade_ru_e1_desc" formatted="false">"Каждая атака владельца наносит урон, равный 4% от максимальной маны жертвы."</string>
+    <string name="item_heavy_blade_en_e0_name" formatted="false">"Cleanse"</string>
+    <string name="item_heavy_blade_en_e0_desc" formatted="false">"Применяет развеивание на всех врагов и союзников в указанной области радиусом 300.\nТип развеивания: нормальное"</string>
+    <string name="item_heavy_blade_en_e1_name" formatted="false">"Subjugate"</string>
+    <string name="item_heavy_blade_en_e1_desc" formatted="false">"Каждая атака владельца наносит урон, равный 4% от максимальной маны жертвы."</string>
+    <string name="item_heavy_blade_description" formatted="false">"Поместье Тайлер не испытывает недостатка в подопытных — и потому изощряется в неописуемых жестокостях, которые затем являет миру."</string>
+    <string name="item_enhancement_alert_l0" formatted="false">"Скорость атаки"</string>
+    <string name="item_enhancement_alert_v0" formatted="false">"8 / 18 / 28"</string>
+    <string name="item_enhancement_alert_l1" formatted="false">"Дальность атаки"</string>
+    <string name="item_enhancement_alert_v1" formatted="false">"0 / 0 / 80"</string>
+    <string name="item_enhancement_alert_name" formatted="false">"Alert"</string>
+    <string name="item_enhancement_alert_category" formatted="false">"Зачарования"</string>
+    <string name="item_enhancement_alert_description" formatted="false">"Помогает чаще атаковать и лучше видеть ночью. На высшем уровне также увеличивает дальность атак."</string>
+    <string name="item_enhancement_audacious_name" formatted="false">"Audacious"</string>
+    <string name="item_enhancement_audacious_category" formatted="false">"Зачарования"</string>
+    <string name="item_enhancement_audacious_description" formatted="false">"Усиливает наступление: ускоряет атаки и добавляет им магический урон, но делает владельца уязвимее."</string>
+    <string name="item_enhancement_brawny_l0" formatted="false">"Вампиризм (%)"</string>
+    <string name="item_enhancement_brawny_v0" formatted="false">"0 / 0 / 16"</string>
+    <string name="item_enhancement_brawny_l1" formatted="false">"Регенерация здоровья"</string>
+    <string name="item_enhancement_brawny_v1" formatted="false">"0 / 4 / 8"</string>
+    <string name="item_enhancement_brawny_name" formatted="false">"Brawny"</string>
+    <string name="item_enhancement_brawny_category" formatted="false">"Зачарования"</string>
+    <string name="item_enhancement_brawny_description" formatted="false">"Подходит для затяжных боёв: увеличивает запас здоровья, а на старших уровнях помогает его восстанавливать."</string>
+    <string name="item_enhancement_crude_name" formatted="false">"Crude"</string>
+    <string name="item_enhancement_crude_category" formatted="false">"Зачарования"</string>
+    <string name="item_enhancement_crude_description" formatted="false">"Подходит для героев, которые полагаются на атаки и восстановление здоровья, а не на интеллект."</string>
+    <string name="item_enhancement_evolved_name" formatted="false">"Evolved"</string>
+    <string name="item_enhancement_evolved_category" formatted="false">"Зачарования"</string>
+    <string name="item_enhancement_evolved_description" formatted="false">"Усиливает сам нейтральный предмет и дополнительно повышает основной атрибут героя."</string>
+    <string name="item_enhancement_feverish_name" formatted="false">"Feverish"</string>
+    <string name="item_enhancement_feverish_category" formatted="false">"Зачарования"</string>
+    <string name="item_enhancement_feverish_description" formatted="false">"Позволяет чаще пользоваться способностями и даёт дополнительный запас маны."</string>
+    <string name="item_enhancement_fleetfooted_name" formatted="false">"Fleetfooted"</string>
+    <string name="item_enhancement_fleetfooted_category" formatted="false">"Зачарования"</string>
+    <string name="item_enhancement_fleetfooted_description" formatted="false">"Зачарование на скорость передвижения. Помогает быстро менять позицию в драке или между линиями."</string>
+    <string name="item_enhancement_greedy_l0" formatted="false">"Урон"</string>
+    <string name="item_enhancement_greedy_v0" formatted="false">"-70"</string>
+    <string name="item_enhancement_greedy_l1" formatted="false">"Мана"</string>
+    <string name="item_enhancement_greedy_v1" formatted="false">"200"</string>
+    <string name="item_enhancement_greedy_name" formatted="false">"Greedy"</string>
+    <string name="item_enhancement_greedy_category" formatted="false">"Зачарования"</string>
+    <string name="item_enhancement_greedy_description" formatted="false">"Помогает копить золото и увеличивает запас маны, но заметно ослабляет обычные атаки."</string>
+    <string name="item_enhancement_hulking_name" formatted="false">"Hulking"</string>
+    <string name="item_enhancement_hulking_category" formatted="false">"Зачарования"</string>
+    <string name="item_enhancement_hulking_description" formatted="false">"Увеличивает запас здоровья и помогает восстанавливать его ценой скорости атаки."</string>
+    <string name="item_enhancement_keen_eyed_l0" formatted="false">"Регенерация маны"</string>
+    <string name="item_enhancement_keen_eyed_v0" formatted="false">"1 / 2"</string>
+    <string name="item_enhancement_keen_eyed_l1" formatted="false">"Дальность применения"</string>
+    <string name="item_enhancement_keen_eyed_v1" formatted="false">"100 / 120"</string>
+    <string name="item_enhancement_keen_eyed_name" formatted="false">"Keen-eyed"</string>
+    <string name="item_enhancement_keen_eyed_category" formatted="false">"Зачарования"</string>
+    <string name="item_enhancement_keen_eyed_description" formatted="false">"Помогает применять заклинания с большего расстояния и реже оставаться без маны."</string>
+    <string name="item_enhancement_manic_name" formatted="false">"Manic"</string>
+    <string name="item_enhancement_manic_category" formatted="false">"Зачарования"</string>
+    <string name="item_enhancement_manic_description" formatted="false">"Ускоряет применение способностей и обычные атаки, но сужает обзор."</string>
+    <string name="item_enhancement_mystical_l0" formatted="false">"Сопротивление магии (%)"</string>
+    <string name="item_enhancement_mystical_v0" formatted="false">"0 / 12 / 15"</string>
+    <string name="item_enhancement_mystical_l1" formatted="false">"Регенерация маны"</string>
+    <string name="item_enhancement_mystical_v1" formatted="false">"0,8 / 2 / 3,2"</string>
+    <string name="item_enhancement_mystical_name" formatted="false">"Mystical"</string>
+    <string name="item_enhancement_mystical_category" formatted="false">"Зачарования"</string>
+    <string name="item_enhancement_mystical_description" formatted="false">"Помогает поддерживать запас маны и на старших уровнях защищает от магического урона."</string>
+    <string name="item_enhancement_nimble_l0" formatted="false">"Урон"</string>
+    <string name="item_enhancement_nimble_v0" formatted="false">"12 / 18"</string>
+    <string name="item_enhancement_nimble_name" formatted="false">"Nimble"</string>
+    <string name="item_enhancement_nimble_category" formatted="false">"Зачарования"</string>
+    <string name="item_enhancement_nimble_description" formatted="false">"Ускоряет героя и усиливает его атаки, но ухудшает естественное восстановление здоровья."</string>
+    <string name="item_enhancement_quickened_l0" formatted="false">"Уклонение (%)"</string>
+    <string name="item_enhancement_quickened_v0" formatted="false">"0 / 0 / 15"</string>
+    <string name="item_enhancement_quickened_name" formatted="false">"Quickened"</string>
+    <string name="item_enhancement_quickened_category" formatted="false">"Зачарования"</string>
+    <string name="item_enhancement_quickened_description" formatted="false">"Ускоряет передвижение, а на старших уровнях также увеличивает запас маны и даёт уклонение."</string>
+    <string name="item_enhancement_timeless_l0" formatted="false">"Усиление заклинаний (%)"</string>
+    <string name="item_enhancement_timeless_v0" formatted="false">"10"</string>
+    <string name="item_enhancement_timeless_name" formatted="false">"Timeless"</string>
+    <string name="item_enhancement_timeless_category" formatted="false">"Зачарования"</string>
+    <string name="item_enhancement_timeless_description" formatted="false">"Усиливает урон заклинаний и продлевает отрицательные эффекты, которые герой накладывает на врагов."</string>
+    <string name="item_enhancement_titanic_name" formatted="false">"Titanic"</string>
+    <string name="item_enhancement_titanic_category" formatted="false">"Зачарования"</string>
+    <string name="item_enhancement_titanic_description" formatted="false">"Повышает базовый урон и сопротивление эффектам, но отнимает часть скорости атаки."</string>
+    <string name="item_enhancement_tough_l0" formatted="false">"Урон"</string>
+    <string name="item_enhancement_tough_v0" formatted="false">"6 / 11 / 16"</string>
+    <string name="item_enhancement_tough_name" formatted="false">"Tough"</string>
+    <string name="item_enhancement_tough_category" formatted="false">"Зачарования"</string>
+    <string name="item_enhancement_tough_description" formatted="false">"Добавляет урон, а на старших уровнях также даёт броню и помогает устоять при отталкивании."</string>
+    <string name="item_enhancement_vampiric_name" formatted="false">"Vampiric"</string>
+    <string name="item_enhancement_vampiric_category" formatted="false">"Зачарования"</string>
+    <string name="item_enhancement_vampiric_description" formatted="false">"Восстанавливает здоровье за счёт урона от атак и заклинаний, а также улучшает ночной обзор."</string>
+    <string name="item_enhancement_vital_l0" formatted="false">"Регенерация маны"</string>
+    <string name="item_enhancement_vital_v0" formatted="false">"0 / 0,8"</string>
+    <string name="item_enhancement_vital_l1" formatted="false">"Регенерация здоровья"</string>
+    <string name="item_enhancement_vital_v1" formatted="false">"2,25 / 3"</string>
+    <string name="item_enhancement_vital_name" formatted="false">"Vital"</string>
+    <string name="item_enhancement_vital_category" formatted="false">"Зачарования"</string>
+    <string name="item_enhancement_vital_description" formatted="false">"Помогает восстановиться между стычками: даёт регенерацию здоровья, а на втором уровне ещё и маны."</string>
+</resources>
