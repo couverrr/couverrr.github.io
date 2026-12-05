@@ -7,9 +7,12 @@
   <title>Политика конфиденциальности — Бравл Пятнашки | Happy Goat</title>
   <link rel="icon" type="image/png" href="../assets/favicon.png">
   <link rel="stylesheet" href="../styles.css">
+  <style>.policy-language{display:flex;justify-content:flex-end;margin-bottom:16px}</style>
 </head>
 <body>
 <main class="site policy-document">
+<div class="policy-language" id="site-language"></div>
+<div id="policy-content">
 <h1>Политика конфиденциальности</h1><p class="app">приложения «Бравл Пятнашки»</p>
 <p>Дата обновления: 23 ноября 2026 года. Разработчик: Happy Goat (Килин Вячеслав). Контактный email: vkilinn.work@gmail.com.</p>
 <h2>1. Общие положения</h2>
@@ -37,6 +40,49 @@
 <h2>7. Изменения и связь</h2>
 <p>При изменении способов обработки данных эта политика обновляется. Дата актуальной редакции указывается в начале документа. Вопросы о конфиденциальности можно направить разработчику: vkilinn.work@gmail.com.</p>
 
+</div>
 </main>
+<template id="policy-en" data-title="Privacy Policy — Brawl Puzzle | Happy Goat">
+<h1>Privacy Policy</h1><p class="app">for the Brawl Puzzle app</p>
+<p>Last updated: November 23, 2026. Developer: Happy Goat (Vyacheslav Kilin). Contact email: vkilinn.work@gmail.com.</p>
+<h2>1. General provisions</h2>
+<p>This policy explains what information is processed when you use Brawl Puzzle (the “App”). The App was created by an independent developer. You do not need to register or sign in with Google, Supercell ID, or a Brawl Stars account to play.</p>
+<h2>2. Data processed by the developer</h2>
+<p>The developer does not maintain their own server-side user database, automatically collect names, phone numbers, email addresses, contacts, photos, or payment information, or ask for passwords to other services.</p>
+<p>Game progress, completed pictures, statistics, settings, and remaining hints are stored on your device so the game can work. These saves are not automatically sent to the developer. Depending on your Android settings, they may be included in a system backup, whose processing is governed by the terms of the provider of that feature.</p>
+<p>If you choose to email the developer, the developer receives your email address and the contents of your message. This information is used to reply and resolve your inquiry, not for advertising emails.</p>
+<h2>3. Advertising and the Yandex Advertising Network</h2>
+<p>The App uses the Yandex Advertising Network through the Yandex Mobile Ads SDK. This may include ads you can watch to receive hints.</p>
+<p>The advertising SDK may automatically process and send Yandex the device's advertising identifier, when available, and technical information needed to operate the advertising service, including IP address, information about the device and operating system, and information about ad requests and impressions. What information is processed depends on the SDK version and settings, device permissions, and your privacy settings.</p>
+<p>Yandex uses advertising data to show and select ads, configure targeting, and measure ad performance. The advertising service receives the information through the built-in SDK. The fact that the developer does not collect data directly does not mean that the advertising SDK does not process data.</p>
+<p>Yandex's terms for processing data, who receives it, retention periods, and how to exercise your rights are described in its policy: <a href="https://yandex.ru/legal/confidential/">https://yandex.ru/legal/confidential/</a></p>
+<p>This policy does not replace separate consent to data processing where such consent is required by applicable law.</p>
+<h2>4. Storage, protection, and deletion</h2>
+<p>Local game saves are kept until you clear the App's data or uninstall it. You can manage system backups separately in the settings of the corresponding service.</p>
+<p>Correspondence with the developer is kept no longer than necessary to resolve the inquiry or fulfill legal obligations.</p>
+<p>According to Yandex's documentation, HTTPS/TLS protects the transfer of data by the advertising SDK. Yandex handles storage and deletion on its side in accordance with its privacy policy.</p>
+<p>You can clear the App's data in Android settings, manage the available settings for your advertising identifier and ad personalization, or contact the developer about access to, correction or deletion of data, or withdrawal of consent to the extent allowed under applicable law. For data held by the advertising service, you can also contact Yandex using the details in its policy. Clearing game saves does not by itself delete information already sent to the advertising service.</p>
+<h2>5. Underage users</h2>
+<p>The App does not provide for children to register or enter their name, address, phone number, or other contact information. A parent or legal guardian can contact the developer about how a child's data is processed or report that personal information was shared by accident.</p>
+<h2>6. Independent status of the App</h2>
+<p>The App was developed independently. It is not an official Brawl Stars or Supercell product and is not affiliated with Supercell Oy. It is not sponsored, supported, or endorsed by Supercell. The App was created without third-party sponsorship. The Brawl Stars and Supercell names and the rights to the relevant characters and other protected material belong to their respective rights holders.</p>
+<p>For more on Supercell's rules for using fan content, see <a href="https://supercell.com/en/fan-content-policy/">https://supercell.com/en/fan-content-policy/</a>.</p>
+<h2>7. Changes and contact</h2>
+<p>If data processing practices change, this policy will be updated. The date of the current version appears at the top. You can send privacy questions to the developer at vkilinn.work@gmail.com.</p>
+</template>
+<script src="/dota-quiz/locale.js?v=1"></script>
+<script>
+(() => {
+  const locale = window.DOTA_LOCALE;
+  if (!locale) return;
+  document.documentElement.lang = locale.lang;
+  locale.mount(document.getElementById('site-language'));
+  if (!locale.isEnglish) return;
+  const translation = document.getElementById('policy-en');
+  document.title = translation.dataset.title;
+  document.getElementById('policy-content').replaceChildren(translation.content.cloneNode(true));
+  if (location.hash === '#contact') document.getElementById('contact')?.scrollIntoView();
+})();
+</script>
 </body>
 </html>

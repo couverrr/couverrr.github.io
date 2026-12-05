@@ -7,9 +7,12 @@
   <title>Политика конфиденциальности — APrank Pay | Happy Goat</title>
   <link rel="icon" type="image/png" href="../assets/favicon.png">
   <link rel="stylesheet" href="../styles.css">
+  <style>.policy-language{display:flex;justify-content:flex-end;margin-bottom:16px}</style>
 </head>
 <body>
 <main class="site policy-document">
+<div class="policy-language" id="site-language"></div>
+<div id="policy-content">
 <h1>Политика конфиденциальности</h1><p class="app">приложения «APrank Pay»</p>
 <p>Дата обновления: 29 ноября 2026 года. Разработчик: Happy Goat (Килин Вячеслав). Контактный email: vkilinn.work@gmail.com.</p>
 <h2>1. Общие положения</h2>
@@ -40,6 +43,53 @@
 <p>При обращении разработчик получает адрес электронной почты отправителя, содержание сообщения и материалы, которые пользователь добровольно приложил. Эти сведения используются для рассмотрения обращения, предоставления ответа и исполнения применимых обязательств и хранятся в течение времени, необходимого для указанных целей. Пользователь может запросить информацию о своих данных, их исправление или удаление. Не отправляйте пароли, банковские реквизиты или коды подтверждения.</p>
 <h2>8. Изменения политики конфиденциальности</h2>
 <p>При изменении функциональности приложения, используемых сторонних сервисов или требований к обработке данных разработчик может обновить настоящую политику. Актуальная редакция публикуется на этой странице с указанием даты обновления.</p>
+</div>
 </main>
+<template id="policy-en" data-title="Privacy Policy — APrank Pay | Happy Goat">
+<h1>Privacy Policy</h1><p class="app">for the APrank Pay app</p>
+<p>Last updated: November 29, 2026. Developer: Happy Goat (Vyacheslav Kilin). Contact email: vkilinn.work@gmail.com.</p>
+<h2>1. General provisions</h2>
+<p>This policy describes how data is processed when you use the APrank Pay app (com.vkilinn.apayprank) for Android, watch ads, or contact the developer.</p>
+<p>APrank Pay is an entertainment app that simulates the sound and on-screen appearance of a money transfer. It is not a banking or payment service and does not make real transfers or debit any funds. On-screen images are not proof of payment. The app is for harmless pranks only and must not be used to deceive anyone or to obtain goods or services without paying.</p>
+<h2>2. Data processed by the developer</h2>
+<p>No registration or account creation is required to use the app's main features. The app is not designed to obtain bank card numbers, account details, passwords, confirmation codes, or information about real financial transactions.</p>
+<p>The developer does not use a system of their own to collect users' personal data for the entertainment feature. If the app saves settings, those settings may be stored locally on the device. Data processed by the third-party advertising service is described separately in this policy.</p>
+<h2>3. Advertising and the Yandex Advertising Network</h2>
+<p>The app uses the Yandex Advertising Network (Yandex Mobile Ads SDK) for monetization. The app may show interstitial ads. The advertising module may contact Yandex servers to load ads and measure their effectiveness.</p>
+<p>Depending on the SDK version, its settings, system permissions, and your choices, the advertising service may process the IP address, the device's advertising identifier, technical information about the device and operating system, and information needed to display ads and measure their effectiveness.</p>
+<p>The app listing in RuStore names the following categories of data that may be requested: approximate and precise location, web browsing history, crash reports, diagnostics, and other information about how the app runs. Listing these categories does not mean that all of this information is necessarily collected. Actual processing depends on the components and permissions in use. Sharing precise or approximate location with the SDK requires the appropriate settings, permissions, and the user's consent.</p>
+<p>For more information about data processing by the advertising service, the purposes of that processing, and user rights, see:</p>
+<ul>
+  <li><a href="https://yandex.ru/legal/confidential/ru/">Yandex Privacy Policy</a>;</li>
+  <li><a href="https://ads.yandex.com/helpcenter/en/dev/android/app-privacy-android">Yandex Mobile Ads data safety documentation</a>.</li>
+</ul>
+<h2>4. Permissions and third-party services</h2>
+<p>The app uses an internet connection to operate the advertising service. You can manage the app's access to device features in Android's system settings. Declining individual permissions may affect ads or related features.</p>
+<p>Tapping an ad may take you to a third-party website or another app. Their own privacy policies govern data processing on those services.</p>
+<h2>5. Data storage and deletion</h2>
+<p>To delete the app's local data, open Android's system settings and select Apps → APrank Pay → Storage → Clear data, or uninstall the app. Labels may differ by device. If Android created a system backup, you must manage it separately.</p>
+<p>You can reset or delete your advertising identifier in system settings if your Android version offers that option. Uninstalling the app does not automatically delete information previously sent to a third-party service. For inquiries about such information, contact the developer or use the contacts listed in the Yandex policy.</p>
+<h2>6. Children's privacy</h2>
+<p>The app does not provide for children's accounts or ask for your age to use the main entertainment feature. If a parent or legal guardian believes a child's personal data was sent to the developer, they may use the email address below to request a review and, where there are grounds to do so, deletion of the data.</p>
+<h2>7. Contacting the developer</h2>
+<p id="contact">The app's developer is Vyacheslav Kilin (Happy Goat). For privacy questions, email <a href="mailto:vkilinn.work@gmail.com">vkilinn.work@gmail.com</a>. Include “APrank Pay” in the subject line.</p>
+<p>When you contact the developer, they receive your email address, the content of your message, and any materials you voluntarily attach. This information is used to review the inquiry, respond, and meet applicable obligations. It is kept for as long as needed for those purposes. You may request information about your data or ask to have it corrected or deleted. Do not send passwords, banking details, or confirmation codes.</p>
+<h2>8. Changes to this privacy policy</h2>
+<p>If the app's functionality, the third-party services it uses, or data processing requirements change, the developer may update this policy. The current version and its update date are published on this page.</p>
+</template>
+<script src="/dota-quiz/locale.js?v=1"></script>
+<script>
+(() => {
+  const locale = window.DOTA_LOCALE;
+  if (!locale) return;
+  document.documentElement.lang = locale.lang;
+  locale.mount(document.getElementById('site-language'));
+  if (!locale.isEnglish) return;
+  const translation = document.getElementById('policy-en');
+  document.title = translation.dataset.title;
+  document.getElementById('policy-content').replaceChildren(translation.content.cloneNode(true));
+  if (location.hash === '#contact') document.getElementById('contact')?.scrollIntoView();
+})();
+</script>
 </body>
 </html>

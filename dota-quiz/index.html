@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="ru">
 <head>
+<script src="./locale.js?v=1"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
@@ -66,11 +67,12 @@ h1,h2{font-size:clamp(27px,4vw,43px);line-height:1.04;letter-spacing:-.05em;marg
 #levelSeriesHint{margin:-4px 0 10px;color:var(--muted);font-size:13px;font-weight:650}
 .answers.level-series .option{font-variant-numeric:tabular-nums}
 #standardStatus{margin:8px 0 0;color:var(--muted);font-size:13px}
+.mast-aside{display:flex;align-items:center;gap:8px;flex-shrink:0}@media(max-width:480px){.mast-aside .tag{display:none}}
 </style>
 </head>
 <body>
 <main class="shell">
-<header class="mast"><div class="brand"><span class="mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48"><rect width="48" height="48" rx="11" fill="#932d24"/><path d="M8 16C9 9 15 5 24 5c10 0 17 6 17 14 0 6-4 9-10 12-2 1-3 2-3 5h-8c0-6 3-9 7-11 5-2 7-4 7-7 0-4-4-7-10-7-4 0-7 2-8 5l5-1-8 9Z" fill="#f3e7d8" stroke="#311b1a" stroke-width="1.7" stroke-linejoin="round"/><path d="M12 13c3-4 7-5 12-5 8 0 13 4 14 9" fill="none" stroke="#fff9ee" stroke-width="1.5" stroke-linecap="round"/><path d="m22 32 6 1m-7 2 6 1" stroke="#b37c55" stroke-width="1.4" stroke-linecap="round"/><circle cx="24" cy="41.5" r="3.15" fill="none" stroke="#f6ddbb" stroke-width="2.5"/></svg></span>Dota 2 Quiz</div><span class="tag" id="modeTag">Выбор режима</span></header>
+<header class="mast"><div class="brand"><span class="mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48"><rect width="48" height="48" rx="11" fill="#932d24"/><path d="M8 16C9 9 15 5 24 5c10 0 17 6 17 14 0 6-4 9-10 12-2 1-3 2-3 5h-8c0-6 3-9 7-11 5-2 7-4 7-7 0-4-4-7-10-7-4 0-7 2-8 5l5-1-8 9Z" fill="#f3e7d8" stroke="#311b1a" stroke-width="1.7" stroke-linejoin="round"/><path d="M12 13c3-4 7-5 12-5 8 0 13 4 14 9" fill="none" stroke="#fff9ee" stroke-width="1.5" stroke-linecap="round"/><path d="m22 32 6 1m-7 2 6 1" stroke="#b37c55" stroke-width="1.4" stroke-linecap="round"/><circle cx="24" cy="41.5" r="3.15" fill="none" stroke="#f6ddbb" stroke-width="2.5"/></svg></span>Dota 2 Quiz</div><div class="mast-aside" id="mastAside"><span class="tag" id="modeTag">Выбор режима</span></div></header>
 <section class="board" aria-label="Викторина по Dota 2">
 <section class="mode-menu" id="modeMenu" aria-labelledby="menuTitle">
 <div class="menu-heading"><div>
@@ -146,8 +148,30 @@ h1,h2{font-size:clamp(27px,4vw,43px);line-height:1.04;letter-spacing:-.05em;marg
 <footer>Неофициальная фан-викторина · изображения и данные: Valve</footer>
 </main>
 <script src="./item-abilities.js?v=1"></script>
-<script src="./standard-quiz.js?v=item-abilities"></script>
+<script src="./guide/items-en.js?v=1"></script>
+<script src="./quiz-data-en.js?v=1"></script>
+<script src="./standard-quiz.js?v=i18n"></script>
 <script>
+const L=window.DOTA_LOCALE;
+const {t}=L;
+const strings={"Викторина по Dota 2":"Dota 2 Quiz","Выбор режима":"Choose a mode","Тренировка знаний":"Test your knowledge","Выбери режим":"Choose a mode","До 15 раундов и 3 жизни.":"Up to 15 rounds and 3 lives.","Справочник":"Guide","Профиль":"Profile","Время на ответ":"Time per round","Без времени":"No timer","15 сек.":"15 sec.","20 сек.":"20 sec.","25 сек.":"25 sec.","30 сек.":"30 sec.","Стандартная викторина":"Standard Quiz","Герои, способности и предметы. Три варианта ответа.":"Heroes, abilities and items. Three choices per question.","Играть":"Play","Правда / ложь":"True / False","Оцени утверждение. Правда слева, ложь справа.":"Decide if the statement is true (left) or false (right).","Дерево талантов":"Talent Tree","Какой из двух талантов принадлежит этому герою?":"Which of these two talents belongs to this hero?","Ежедневные задания":"Daily Challenges","Прогресс обновляется в полночь по местному времени.":"Progress resets at midnight local time.","Сборка предметов":"Item Builds","Отметь нужные компоненты из 10 предметов.":"Pick the required components from 10 items.","Собери заклинание Инвокера из трёх сфер.":"Combine three orbs to create an Invoker spell.","В меню":"Back to menu","Профиль игрока":"Player Profile","Игрок":"Player","И":"P","Никнейм":"Nickname","Сохранить":"Save","Партий завершено":"Games completed","Правильных ответов":"Correct answers","Заданий сегодня":"Challenges today","Лучшие результаты":"Best Scores","Профиль и прогресс хранятся в этом браузере.":"Your profile and progress are stored in this browser.","Режимы":"Modes","Раунд":"Round","Время":"Time","Жизни":"Lives","3 из 3 жизней":"3 of 3 lives","Портрет загаданного героя":"Hero portrait","Герои Dota 2":"Dota 2 Heroes","Вопрос":"Question","Кто изображён на картинке?":"Who is shown in the picture?","Базовые значения: уровни 1 → 4":"Base values: levels 1 → 4","Выбери все прямые компоненты. Свитки-рецепты не учитываются.":"Pick all direct components. Recipe scrolls do not count.","Выбери три сферы. Порядок не важен.":"Choose three orbs. Order does not matter.","Выбранные сферы":"Selected orbs","Убрать последнюю":"Remove last orb","15 секунд на ответ":"15 seconds to answer","Проверить сборку":"Check build","Вызвать":"Invoke","Начать":"Start","Сыграть заново":"Play again","Неофициальная фан-викторина · изображения и данные: Valve":"Unofficial fan quiz · images and game data: Valve"};
+if(L.isEnglish){
+ const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{
+  acceptNode:node=>node.parentElement.closest('script,style')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT
+ });
+ while(walker.nextNode()){
+  const node=walker.currentNode,v=node.nodeValue,localized=strings[v.trim()];
+  if(localized)node.nodeValue=v.replace(v.trim(),localized);
+ }
+ for(const attr of ['aria-label','placeholder','alt']){
+  for(const node of document.querySelectorAll('['+attr+']')){
+   const localized=strings[node.getAttribute(attr)];if(localized)node.setAttribute(attr,localized);
+  }
+ }
+ document.title='Dota 2 Quiz';
+}
+L.mount(document.getElementById('mastAside'));
+document.querySelector('.guide-link').href=L.url(document.querySelector('.guide-link').getAttribute('href'));
 const ROUND_LIMIT=15;
 function shuffled(items){
  const copy=[...items];
@@ -158,34 +182,19 @@ function shuffled(items){
  return copy;
 }
 function makeParty(){return window.DOTA_STANDARD_QUIZ?.makeParty()??[];}
-const statements=[
- ['axe','Базовая скорость передвижения Axe равна 315.','Правда','У Axe базовая скорость 315.'],
- ['axe','На 1-м уровне Battle Hunger стоит 80 маны.','Ложь','На 1-м уровне Battle Hunger стоит 50 маны.'],
- ['axe','Основной атрибут Axe — сила.','Правда','Axe — герой силы.'],
- ['pudge','Базовая перезарядка Meat Hook на 4-м уровне — 16 секунд.','Ложь','На 4-м уровне Meat Hook перезаряжается 12 секунд.'],
- ['pudge','Meat Hook стоит 120 маны на любом уровне.','Правда','Базовая стоимость Meat Hook — 120 маны.'],
- ['pudge','Базовая скорость Pudge равна 300.','Ложь','У Pudge базовая скорость 280.'],
- ['slark','Основной атрибут Slark — ловкость.','Правда','Slark — герой ловкости.'],
- ['slark','На 1-м уровне Pounce перезаряжается 12 секунд.','Ложь','Базовая перезарядка Pounce на 1-м уровне — 24 секунды.'],
- ['slark','На 2-м уровне Pounce перезаряжается 20 секунд.','Правда','Базовая перезарядка Pounce на 2-м уровне — 20 секунд.'],
- ['crystal_maiden','Crystal Maiden — универсальный герой.','Ложь','Основной атрибут Crystal Maiden — интеллект.'],
- ['crystal_maiden','Crystal Nova стоит 175 маны на 4-м уровне.','Правда','Базовый манакост Crystal Nova на 4-м уровне — 175.'],
- ['crystal_maiden','Frostbite на 1-м уровне перезаряжается 11 секунд.','Ложь','Базовая перезарядка Frostbite на 1-м уровне — 9 секунд.'],
- ['lina','Laguna Blade стоит 300 маны на 2-м уровне.','Правда','Базовый манакост Laguna Blade на 2-м уровне — 300.'],
- ['lina','Базовая скорость передвижения Lina равна 315.','Ложь','У Lina базовая скорость 290.'],
- ['lina','Начиная с 1-го уровня Dragon Slave требует ману.','Правда','На 1-м уровне Dragon Slave стоит 90 маны.'],
- ['juggernaut','Основной атрибут Juggernaut — интеллект.','Ложь','Основной атрибут Juggernaut — ловкость.'],
- ['juggernaut','Базовая скорость передвижения Juggernaut равна 305.','Правда','У Juggernaut базовая скорость 305.'],
- ['juggernaut','На 4-м уровне Blade Fury перезаряжается 30 секунд.','Ложь','Базовая перезарядка Blade Fury на 4-м уровне — 18 секунд.']
-].map(([image,prompt,answer,explanation])=>({image,prompt,answer,explanation,options:['Правда','Ложь'],label:'Правда / ложь',kind:'hero'}));
+const statements=[["axe","Базовая скорость передвижения Axe равна 315.","Axe has a base movement speed of 315.",true,"У Axe базовая скорость 315.","Axe’s base movement speed is 315."],["axe","На 1-м уровне Battle Hunger стоит 80 маны.","Battle Hunger costs 80 mana at level 1.",false,"На 1-м уровне Battle Hunger стоит 50 маны.","Battle Hunger costs 50 mana at level 1."],["axe","Основной атрибут Axe — сила.","Axe’s primary attribute is Strength.",true,"Axe — герой силы.","Axe is a Strength hero."],["pudge","Базовая перезарядка Meat Hook на 4-м уровне — 16 секунд.","Meat Hook has a base cooldown of 16 seconds at level 4.",false,"На 4-м уровне Meat Hook перезаряжается 12 секунд.","Meat Hook has a base cooldown of 12 seconds at level 4."],["pudge","Meat Hook стоит 120 маны на любом уровне.","Meat Hook costs 120 mana at every level.",true,"Базовая стоимость Meat Hook — 120 маны.","Meat Hook has a base mana cost of 120."],["pudge","Базовая скорость Pudge равна 300.","Pudge has a base movement speed of 300.",false,"У Pudge базовая скорость 280.","Pudge’s base movement speed is 280."],["slark","Основной атрибут Slark — ловкость.","Slark’s primary attribute is Agility.",true,"Slark — герой ловкости.","Slark is an Agility hero."],["slark","На 1-м уровне Pounce перезаряжается 12 секунд.","Pounce has a base cooldown of 12 seconds at level 1.",false,"Базовая перезарядка Pounce на 1-м уровне — 24 секунды.","Pounce has a base cooldown of 24 seconds at level 1."],["slark","На 2-м уровне Pounce перезаряжается 20 секунд.","Pounce has a base cooldown of 20 seconds at level 2.",true,"Базовая перезарядка Pounce на 2-м уровне — 20 секунд.","Pounce has a base cooldown of 20 seconds at level 2."],["crystal_maiden","Crystal Maiden — универсальный герой.","Crystal Maiden is a Universal hero.",false,"Основной атрибут Crystal Maiden — интеллект.","Crystal Maiden’s primary attribute is Intelligence."],["crystal_maiden","Crystal Nova стоит 175 маны на 4-м уровне.","Crystal Nova costs 175 mana at level 4.",true,"Базовый манакост Crystal Nova на 4-м уровне — 175.","Crystal Nova has a base mana cost of 175 at level 4."],["crystal_maiden","Frostbite на 1-м уровне перезаряжается 11 секунд.","Frostbite has a base cooldown of 11 seconds at level 1.",false,"Базовая перезарядка Frostbite на 1-м уровне — 9 секунд.","Frostbite has a base cooldown of 9 seconds at level 1."],["lina","Laguna Blade стоит 300 маны на 2-м уровне.","Laguna Blade costs 300 mana at level 2.",true,"Базовый манакост Laguna Blade на 2-м уровне — 300.","Laguna Blade has a base mana cost of 300 at level 2."],["lina","Базовая скорость передвижения Lina равна 315.","Lina has a base movement speed of 315.",false,"У Lina базовая скорость 290.","Lina’s base movement speed is 290."],["lina","Начиная с 1-го уровня Dragon Slave требует ману.","Dragon Slave costs mana at level 1.",true,"На 1-м уровне Dragon Slave стоит 90 маны.","Dragon Slave costs 90 mana at level 1."],["juggernaut","Основной атрибут Juggernaut — интеллект.","Juggernaut’s primary attribute is Intelligence.",false,"Основной атрибут Juggernaut — ловкость.","Juggernaut’s primary attribute is Agility."],["juggernaut","Базовая скорость передвижения Juggernaut равна 305.","Juggernaut has a base movement speed of 305.",true,"У Juggernaut базовая скорость 305.","Juggernaut’s base movement speed is 305."],["juggernaut","На 4-м уровне Blade Fury перезаряжается 30 секунд.","Blade Fury has a base cooldown of 30 seconds at level 4.",false,"Базовая перезарядка Blade Fury на 4-м уровне — 18 секунд.","Blade Fury has a base cooldown of 18 seconds at level 4."]].map(([image,ru,en,isTrue,reasonRu,reasonEn])=>({
+ image,prompt:t(ru,en),answer:isTrue?t('Правда','True'):t('Ложь','False'),isTrue,explanation:t(reasonRu,reasonEn),
+ options:[t('Правда','True'),t('Ложь','False')],label:t('Правда / ложь','True / False'),kind:'hero'
+}));
 function makeTruthParty(){
- const yes=shuffled(statements.filter(q=>q.answer==='Правда'));
- const no=shuffled(statements.filter(q=>q.answer==='Ложь'));
+ const yes=shuffled(statements.filter(q=>q.isTrue));
+ const no=shuffled(statements.filter(q=>!q.isTrue));
  const half=Math.floor(ROUND_LIMIT/2), extra=Math.random()<.5?1:0;
  return shuffled([...yes.slice(0,half+extra),...no.slice(0,ROUND_LIMIT-half-extra)]);
 }
 // Official Valve hero talent arrays, low to high, in Russian. Snapshot 2026-12-04.
-const talentHeroes=[["axe","Axe",["+3 сек. ускорения от Culling Blade","+8% к скорости передвижения за эффект Battle Hunger","+8 к урону в секунду от Battle Hunger","+10 к броне от Berserker's Call","+15 к силе","+40 к урону от Counter Helix","+70 к радиусу Berserker's Call","+150 к урону от Culling Blade"]],["crystal_maiden","Crystal Maiden",["+200 к здоровью","+12 к интеллекту","+100 к дальности применения Frostbite","–4,5 сек. перезарядки Crystal Nova","+20% к барьеру от расходуемой маны у Glacial Guard","+45 к урону от Freezing Field","+1 сек. действия Frostbite","+300 к урону от Crystal Nova"]],["juggernaut","Juggernaut",["–12 сек. перезарядки Healing Ward","–1 сек. для получения одного эффекта Bladeform","–15 сек. перезарядки Omnislash","Blade Fury ускоряет передвижение на 45","+15% к критическому урону от Blade Dance","–3 сек. перезарядки Blade Fury","+1 сек. действия Omnislash","40% вампиризма от Blade Dance"]],["pudge","Pudge",["+5 к броне","+10% к замедлению от Rot","+8% к вампиризму заклинаниями","+150 к урону от Meat Hook","+0,75 сек. действия Dismember","–4 сек. перезарядки Meat Hook","Урон/лечение от Dismember умножаются на 1,5","Эффекты Flesh Heap и Meat Shield умножаются на 1,5"]],["lina","Lina",["+100 к дальности применения Light Strike Array","–3 сек. перезарядки Dragon Slave","+30 к урону","+110 к урону от Light Strike Array","–20 сек. перезарядки Laguna Blade","+10/1% ускорения за эффект Fiery Soul","+1 сек. действия Slow Burn","Атаки наносят 150% крит. урона жертвам Slow Burn"]],["slark","Slark",["–0,75 сек. перезарядки Dark Pact","+0,5 сек. действия Pounce","+70 к урону от Dark Pact","+30 здоровья в секунду от Shadow Dance","+20 сек. действия Essence Shift","Shadow Dance даёт +100 к скорости атаки","+1,25 сек. действия Shadow Dance","+1 к краже ловкости за эффект Essence Shift"]]];
+const talentHeroesRu=[["axe","Axe",["+3 сек. ускорения от Culling Blade","+8% к скорости передвижения за эффект Battle Hunger","+8 к урону в секунду от Battle Hunger","+10 к броне от Berserker's Call","+15 к силе","+40 к урону от Counter Helix","+70 к радиусу Berserker's Call","+150 к урону от Culling Blade"]],["crystal_maiden","Crystal Maiden",["+200 к здоровью","+12 к интеллекту","+100 к дальности применения Frostbite","–4,5 сек. перезарядки Crystal Nova","+20% к барьеру от расходуемой маны у Glacial Guard","+45 к урону от Freezing Field","+1 сек. действия Frostbite","+300 к урону от Crystal Nova"]],["juggernaut","Juggernaut",["–12 сек. перезарядки Healing Ward","–1 сек. для получения одного эффекта Bladeform","–15 сек. перезарядки Omnislash","Blade Fury ускоряет передвижение на 45","+15% к критическому урону от Blade Dance","–3 сек. перезарядки Blade Fury","+1 сек. действия Omnislash","40% вампиризма от Blade Dance"]],["pudge","Pudge",["+5 к броне","+10% к замедлению от Rot","+8% к вампиризму заклинаниями","+150 к урону от Meat Hook","+0,75 сек. действия Dismember","–4 сек. перезарядки Meat Hook","Урон/лечение от Dismember умножаются на 1,5","Эффекты Flesh Heap и Meat Shield умножаются на 1,5"]],["lina","Lina",["+100 к дальности применения Light Strike Array","–3 сек. перезарядки Dragon Slave","+30 к урону","+110 к урону от Light Strike Array","–20 сек. перезарядки Laguna Blade","+10/1% ускорения за эффект Fiery Soul","+1 сек. действия Slow Burn","Атаки наносят 150% крит. урона жертвам Slow Burn"]],["slark","Slark",["–0,75 сек. перезарядки Dark Pact","+0,5 сек. действия Pounce","+70 к урону от Dark Pact","+30 здоровья в секунду от Shadow Dance","+20 сек. действия Essence Shift","Shadow Dance даёт +100 к скорости атаки","+1,25 сек. действия Shadow Dance","+1 к краже ловкости за эффект Essence Shift"]]];
+const talentHeroes=L.isEnglish?(window.DOTA_QUIZ_EN?.talents||[]):talentHeroesRu;
 const talentTiers=[10,15,20,25];
 function makeTalentParty(){
  const picks=[];
@@ -197,16 +206,17 @@ function makeTalentParty(){
     .flatMap(([, , talents])=>talents.slice(pair,pair+2))
     .filter(text=>!own.includes(text));
    // Prefer another talent of the same kind (e.g. cooldown, damage) when available.
-   const kind=text=>text.match(/перезаряд|урон|скорост|дальност|действия|вампиризм|здоровь/)?.[0];
+   const kind=text=>text.toLowerCase().match(/перезаряд|урон|скорост|дальност|действия|вампиризм|здоровь|cooldown|damage|speed|range|duration|lifesteal|health/)?.[0];
    const similar=distractors.filter(text=>kind(answer)&&kind(text)===kind(answer));
    const wrong=shuffled(similar.length?similar:distractors)[0];
-   picks.push({image,level:tier,prompt:'Какой талант принадлежит '+name+'?',label:name,answer,options:shuffled([answer,wrong]),kind:'hero'});
+   picks.push({image,level:tier,prompt:t("Какой талант принадлежит ","Which talent belongs to ")+name+'?',label:name,answer,options:shuffled([answer,wrong]),kind:'hero'});
   }
  }
  return shuffled(picks).slice(0,ROUND_LIMIT);
 }
 // Direct components from Valve's item feed, checked 2026-12-04; recipe scrolls omitted.
-const itemNames={"bracer":"Bracer","circlet":"Circlet","gauntlets":"Gauntlets of Strength","wraith_band":"Wraith Band","slippers":"Slippers of Agility","null_talisman":"Null Talisman","mantle":"Mantle of Intelligence","phase_boots":"Phase Boots","boots":"Boots of Speed","chainmail":"Chainmail","blades_of_attack":"Blades of Attack","arcane_boots":"Arcane Boots","ring_of_basilius":"Ring of Basilius","wizard_hat":"Wizard Hat","tranquil_boots":"Tranquil Boots","wind_lace":"Wind Lace","ring_of_regen":"Ring of Regen","spirit_vessel":"Spirit Vessel","urn_of_shadows":"Urn of Shadows","diadem":"Diadem","force_staff":"Force Staff","staff_of_wizardry":"Staff of Wizardry","fluffy_hat":"Fluffy Hat","hurricane_pike":"Hurricane Pike","dragon_lance":"Dragon Lance","lotus_orb":"Lotus Orb","pers":"Perseverance","platemail":"Platemail","energy_booster":"Energy Booster","black_king_bar":"Black King Bar","mithril_hammer":"Mithril Hammer","ogre_axe":"Ogre Axe","manta":"Manta Style","yasha":"Yasha","sphere":"Linken's Sphere","ultimate_orb":"Ultimate Orb","sange":"Sange","belt_of_strength":"Belt of Strength","blade_of_alacrity":"Blade of Alacrity","boots_of_elves":"Band of Elvenskin","kaya":"Kaya","robe":"Robe of the Magi","cyclone":"Eul's Scepter of Divinity","void_stone":"Void Stone","ultimate_scepter":"Aghanim's Scepter","point_booster":"Point Booster","aether_lens":"Aether Lens","veil_of_discord":"Veil of Discord","voodoo_mask":"Voodoo Mask","blade_mail":"Blade Mail","broadsword":"Broadsword","splintmail":"Splintmail","maelstrom":"Maelstrom","gloves":"Gloves of Haste","mjollnir":"Mjollnir","hyperstone":"Hyperstone","radiance":"Radiance","relic":"Sacred Relic","talisman_of_evasion":"Talisman of Evasion","vladmir":"Vladmir's Offering","buckler":"Buckler","lifesteal":"Morbid Mask","assault":"Assault Cuirass","heart":"Heart of Tarrasque","reaver":"Reaver","ring_of_tarrasque":"Ring of Tarrasque","sheepstick":"Scythe of Vyse","mystic_staff":"Mystic Staff","tiara_of_selemene":"Tiara of Selemene","orchid":"Orchid Malevolence","oblivion_staff":"Oblivion Staff","claymore":"Claymore"};
+const itemNamesRu={"bracer":"Bracer","circlet":"Circlet","gauntlets":"Gauntlets of Strength","wraith_band":"Wraith Band","slippers":"Slippers of Agility","null_talisman":"Null Talisman","mantle":"Mantle of Intelligence","phase_boots":"Phase Boots","boots":"Boots of Speed","chainmail":"Chainmail","blades_of_attack":"Blades of Attack","arcane_boots":"Arcane Boots","ring_of_basilius":"Ring of Basilius","wizard_hat":"Wizard Hat","tranquil_boots":"Tranquil Boots","wind_lace":"Wind Lace","ring_of_regen":"Ring of Regen","spirit_vessel":"Spirit Vessel","urn_of_shadows":"Urn of Shadows","diadem":"Diadem","force_staff":"Force Staff","staff_of_wizardry":"Staff of Wizardry","fluffy_hat":"Fluffy Hat","hurricane_pike":"Hurricane Pike","dragon_lance":"Dragon Lance","lotus_orb":"Lotus Orb","pers":"Perseverance","platemail":"Platemail","energy_booster":"Energy Booster","black_king_bar":"Black King Bar","mithril_hammer":"Mithril Hammer","ogre_axe":"Ogre Axe","manta":"Manta Style","yasha":"Yasha","sphere":"Linken's Sphere","ultimate_orb":"Ultimate Orb","sange":"Sange","belt_of_strength":"Belt of Strength","blade_of_alacrity":"Blade of Alacrity","boots_of_elves":"Band of Elvenskin","kaya":"Kaya","robe":"Robe of the Magi","cyclone":"Eul's Scepter of Divinity","void_stone":"Void Stone","ultimate_scepter":"Aghanim's Scepter","point_booster":"Point Booster","aether_lens":"Aether Lens","veil_of_discord":"Veil of Discord","voodoo_mask":"Voodoo Mask","blade_mail":"Blade Mail","broadsword":"Broadsword","splintmail":"Splintmail","maelstrom":"Maelstrom","gloves":"Gloves of Haste","mjollnir":"Mjollnir","hyperstone":"Hyperstone","radiance":"Radiance","relic":"Sacred Relic","talisman_of_evasion":"Talisman of Evasion","vladmir":"Vladmir's Offering","buckler":"Buckler","lifesteal":"Morbid Mask","assault":"Assault Cuirass","heart":"Heart of Tarrasque","reaver":"Reaver","ring_of_tarrasque":"Ring of Tarrasque","sheepstick":"Scythe of Vyse","mystic_staff":"Mystic Staff","tiara_of_selemene":"Tiara of Selemene","orchid":"Orchid Malevolence","oblivion_staff":"Oblivion Staff","claymore":"Claymore"};
+const itemNames=L.isEnglish?{...itemNamesRu,...window.DOTA_ITEMS_EN?.names}:itemNamesRu;
 const itemRecipes=[["bracer",["circlet","gauntlets"]],["wraith_band",["circlet","slippers"]],["null_talisman",["circlet","mantle"]],["phase_boots",["boots","chainmail","blades_of_attack"]],["arcane_boots",["boots","ring_of_basilius","wizard_hat"]],["tranquil_boots",["boots","wind_lace","ring_of_regen"]],["spirit_vessel",["urn_of_shadows","diadem"]],["force_staff",["staff_of_wizardry","fluffy_hat"]],["hurricane_pike",["force_staff","dragon_lance"]],["lotus_orb",["pers","platemail","energy_booster"]],["black_king_bar",["mithril_hammer","ogre_axe"]],["manta",["yasha","diadem"]],["sphere",["pers","ultimate_orb"]],["sange",["ogre_axe","belt_of_strength"]],["yasha",["blade_of_alacrity","boots_of_elves"]],["kaya",["staff_of_wizardry","robe"]],["cyclone",["staff_of_wizardry","void_stone","wind_lace"]],["ultimate_scepter",["point_booster","staff_of_wizardry","ogre_axe","blade_of_alacrity"]],["dragon_lance",["blade_of_alacrity","belt_of_strength"]],["aether_lens",["energy_booster","void_stone"]],["veil_of_discord",["voodoo_mask","robe","fluffy_hat"]],["blade_mail",["broadsword","splintmail"]],["maelstrom",["mithril_hammer","gloves"]],["mjollnir",["maelstrom","hyperstone"]],["radiance",["relic","talisman_of_evasion"]],["vladmir",["buckler","ring_of_basilius","lifesteal","blades_of_attack"]],["assault",["buckler","hyperstone","platemail"]],["heart",["reaver","ring_of_tarrasque"]],["sheepstick",["mystic_staff","tiara_of_selemene"]],["orchid",["oblivion_staff","claymore"]]];
 const componentPool=[...new Set(itemRecipes.flatMap(([,parts])=>parts))];
 const itemAnswerCount=10;
@@ -218,7 +228,7 @@ function makeBuildParty(){
    if(options.length===itemAnswerCount)break;
    if(!options.some(x=>itemNames[x]===itemNames[decoy]))options.push(decoy);
   }
-  return {image,parts,options:shuffled(options),kind:'item',label:'Целевой предмет',prompt:itemNames[image]};
+  return {image,parts,options:shuffled(options),kind:'item',label:t("Целевой предмет","Target item"),prompt:itemNames[image]};
  });
 }
 const orbNames={Q:'Quas',W:'Wex',E:'Exort'};
@@ -231,10 +241,10 @@ const invokeSpells=[
  ['chaos_meteor','Chaos Meteor','WEE'],['sun_strike','Sun Strike','EEE']
 ];
 function makeInvokeParty(){
- return shuffled(invokeSpells).map(([id,prompt,orbs])=>({image:'invoker_'+id,prompt,orbs,options:Object.keys(orbNames),kind:'ability',label:'Заклинание Инвокера'}));
+ return shuffled(invokeSpells).map(([id,prompt,orbs])=>({image:'invoker_'+id,prompt,orbs,options:Object.keys(orbNames),kind:'ability',label:t("Заклинание Инвокера","Invoker spell")}));
 }
 const modeRoundLimit=key=>key==='invoke'?invokeSpells.length:ROUND_LIMIT;
-const modeNames={standard:'Стандартная викторина',truth:'Правда / ложь',talent:'Дерево талантов',build:'Сборка предметов',invoke:'Invoke'};
+const modeNames={standard:t("Стандартная викторина","Standard Quiz"),truth:t("Правда / ложь","True / False"),talent:t("Дерево талантов","Talent Tree"),build:t("Сборка предметов","Item Builds"),invoke:'Invoke'};
 const modeDecks={standard:makeParty,truth:makeTruthParty,talent:makeTalentParty,build:makeBuildParty,invoke:makeInvokeParty};
 let mode='standard', questions=[], chosenItems=new Set(), chosenOrbs=[];
 
@@ -249,7 +259,7 @@ let i=0, lives=3, points=0, state='menu', timer, deadline, timed=true;
 function stats(){
  $('round').textContent=String(i+1).padStart(2,'0')+' / '+String(questions.length).padStart(2,'0');
  $('hearts').textContent='♥'.repeat(lives)+'♡'.repeat(3-lives);
- $('hearts').setAttribute('aria-label',lives+' из 3 жизней');
+ $('hearts').setAttribute('aria-label',lives+t(" из 3 жизней"," of 3 lives"));
 }
 function displayTime(ms){
  const n=Math.ceil(ms/1000);
@@ -263,15 +273,15 @@ function fallback(on){
  portrait.hidden=on;
  $('fallback').hidden=!on;
  $('question').textContent=on?(q.clue||q.prompt):q.prompt;
- $('fallback').textContent=on?'Изображение недоступно. Можно ответить по тексту.':'';
+ $('fallback').textContent=on?t("Изображение недоступно. Можно ответить по тексту.","Image unavailable. You can answer using the text clue."):'';
 }
 function show(){
  clearInterval(timer); state='idle'; stats();
  $('timerTrack').hidden=!timed;
  if(timed){clock.removeAttribute('aria-label');displayTime(sec*1000)}
- else{clock.textContent='∞';clock.setAttribute('aria-label','Без ограничения по времени');clock.classList.toggle('warn',false)}
+ else{clock.textContent='∞';clock.setAttribute('aria-label',t("Без ограничения по времени","No time limit"));clock.classList.toggle('warn',false)}
  $('play').hidden=false; $('result').hidden=true;
- $('notice').textContent=timed?sec+' сек. на ответ':'Без ограничения по времени'; advance.hidden=false; advance.textContent='Начать';
+ $('notice').textContent=timed?sec+t(" сек. на ответ"," sec. to answer"):t("Без ограничения по времени","No time limit"); advance.hidden=false; advance.textContent=t("Начать","Start");
  const q=questions[i];
  const talent=mode==='talent', build=mode==='build', invoke=mode==='invoke';
  chosenItems=new Set();chosenOrbs=[];
@@ -284,16 +294,16 @@ function show(){
  $('buildHint').hidden=!build;
  $('checkBuild').hidden=true;$('checkBuild').disabled=true;
  answers.classList.toggle('item-grid',build);
- $('promptType').textContent=mode==='truth'?'Утверждение':talent?'Дерево талантов':build?'Из чего собирается?':invoke?'Какие сферы вызывают?':'Вопрос';
+ $('promptType').textContent=mode==='truth'?t("Утверждение","Statement"):talent?t("Дерево талантов","Talent Tree"):build?t("Из чего собирается?","What builds this item?"):invoke?t("Какие сферы вызывают?","Which orbs invoke this spell?"):t("Вопрос","Question");
  $('talentLevel').hidden=!talent;
- if(talent)$('talentLevelText').textContent='Уровень '+q.level;
+ if(talent)$('talentLevelText').textContent=t("Уровень ","Level ")+q.level;
  answers.classList.toggle('branches',talent);
  answers.classList.toggle('binary',mode==='truth');
  $('levelSeriesHint').hidden=!q.levelSeries;
  answers.classList.toggle('level-series',!!q.levelSeries);
  $('art').classList.toggle('ability',q.kind==='ability');
  $('chapter').textContent=q.label;
- portrait.alt=q.kind==='ability'?'Иконка способности':q.kind==='item'?'Иконка предмета':'Портрет героя';
+ portrait.alt=q.kind==='ability'?t("Иконка способности","Ability icon"):q.kind==='item'?t("Иконка предмета","Item icon"):t("Портрет героя","Hero portrait");
  fallback(false);
  portrait.src=imageFor(q);
  answers.replaceChildren(...q.options.map((name,k)=>{
@@ -312,7 +322,7 @@ function show(){
     if(chosenItems.has(name))chosenItems.delete(name);else chosenItems.add(name);
     button.setAttribute('aria-pressed',String(chosenItems.has(name)));
     $('checkBuild').disabled=!chosenItems.size;
-    $('notice').textContent='Выбрано: '+chosenItems.size;
+    $('notice').textContent=t("Выбрано: ","Selected: ")+chosenItems.size;
    };
    return button;
   }
@@ -327,13 +337,13 @@ function renderOrbs(){
  $('orbSlots').replaceChildren(...Array.from({length:3},(_,n)=>{
   const key=chosenOrbs[n],slot=document.createElement('span');
   slot.className=key?'orb-slot filled orb-'+key:'orb-slot';slot.textContent=key||'·';
-  slot.setAttribute('aria-label',key?orbNames[key]:'Пусто');return slot;
+  slot.setAttribute('aria-label',key?orbNames[key]:t("Пусто","Empty"));return slot;
  }));
  const full=chosenOrbs.length===3;
  $('castInvoke').disabled=!full;$('undoOrb').disabled=!chosenOrbs.length;
  if(state==='active'){
   for(const button of answers.children)button.disabled=full;
-  $('notice').textContent='Сфер выбрано: '+chosenOrbs.length+' / 3';
+  $('notice').textContent=t("Сфер выбрано: ","Orbs selected: ")+chosenOrbs.length+' / 3';
  }
 }
 function addOrb(key){
@@ -343,7 +353,7 @@ function addOrb(key){
 }
 function start(){
  state='active';deadline=timed?Date.now()+sec*1000:0;
- $('notice').textContent=mode==='build'?'Выбрано: 0':mode==='invoke'?'Сфер выбрано: 0 / 3':'Выбери один вариант';advance.hidden=true;
+ $('notice').textContent=mode==='build'?t("Выбрано: 0","Selected: 0"):mode==='invoke'?t("Сфер выбрано: 0 / 3","Orbs selected: 0 / 3"):t("Выбери один вариант","Choose one answer");advance.hidden=true;
  $('checkBuild').hidden=mode!=='build';
  $('castInvoke').hidden=mode!=='invoke';
  for(const b of answers.children)b.disabled=false;
@@ -362,14 +372,16 @@ function selectedDailyMode(day){
  return ['standard','truth','talent'][Math.floor(Date.parse(day+'T00:00:00Z')/86400000)%3];
 }
 function newDay(date){return {date,finished:0,correct:0,modeCorrect:0}}
-const freshPlayer=()=>({name:'Игрок',played:0,correct:0,best:{standard:0,truth:0,talent:0,build:0,invoke:0},daily:newDay(localDay())});
+const freshPlayer=()=>({name:"",played:0,correct:0,best:{standard:0,truth:0,talent:0,build:0,invoke:0},daily:newDay(localDay())});
 function readPlayer(){
  const base=freshPlayer();
  try{
   const a=JSON.parse(localStorage.getItem(PROFILE_KEY)||'null');
   if(!a||typeof a!=='object')return base;
   const count=x=>Number.isSafeInteger(x)&&x>=0?x:0;
-  base.name=typeof a.name==='string'?a.name.trim().slice(0,24)||base.name:base.name;
+  base.name=typeof a.name==='string'?a.name.trim().slice(0,24):base.name;
+  if((base.name==='Игрок'||base.name==='Player')&&!a.customName)base.name='';
+  base.customName=Boolean(a.customName);
   base.played=count(a.played);base.correct=count(a.correct);
   for(const key of Object.keys(base.best))base.best[key]=Math.min(modeRoundLimit(key),count(a.best?.[key]));
   if(a.daily?.date===base.daily.date){
@@ -404,24 +416,24 @@ function element(tag,value,cls){
 function dailyTasks(){
  checkDay();
  const d=player.daily;
- const modeTask={standard:'Дай 3 правильных ответа в стандартной викторине',truth:'Дай 3 правильных ответа в «Правда / ложь»',talent:'Дай 3 правильных ответа в «Дереве талантов»'};
- return [['Заверши одну партию',d.finished,1],['Дай 8 правильных ответов в любых режимах',d.correct,8],[modeTask[selectedDailyMode(d.date)],d.modeCorrect,3]];
+ const modeTask={standard:t("Дай 3 правильных ответа в стандартной викторине","Get 3 answers right in Standard Quiz"),truth:t("Дай 3 правильных ответа в «Правда / ложь»","Get 3 answers right in True / False"),talent:t("Дай 3 правильных ответа в «Дереве талантов»","Get 3 answers right in Talent Tree")};
+ return [[t("Заверши одну партию","Finish one game"),d.finished,1],[t("Дай 8 правильных ответов в любых режимах","Get 8 answers right in any mode"),d.correct,8],[modeTask[selectedDailyMode(d.date)],d.modeCorrect,3]];
 }
 function renderDaily(){
  const tasks=dailyTasks();const done=tasks.filter(([,value,target])=>value>=target).length;
  $('dailySummary').textContent=done+' / '+tasks.length;
  $('profileDaily').textContent=done+' / '+tasks.length;
- const avatar=Array.from(player.name)[0].toLocaleUpperCase('ru');
+ const avatar=Array.from(player.name||t('Игрок','Player'))[0].toLocaleUpperCase(L.lang);
  $('menuAvatar').textContent=avatar;$('profileAvatar').textContent=avatar;
  $('dailyList').replaceChildren(...tasks.map(([label,value,target])=>{
   const li=element('li',undefined,'quest'+(value>=target?' done':''));
   const progress=element('progress');progress.max=target;progress.value=Math.min(value,target);progress.setAttribute('aria-label',label);
-  li.append(element('strong',label),element('span',value>=target?'✓ Готово':value+' / '+target,'quest-count'),progress);return li;
+  li.append(element('strong',label),element('span',value>=target?t("✓ Готово","✓ Complete"):value+' / '+target,'quest-count'),progress);return li;
  }));
 }
 function paintProfile(){
  renderDaily();
- $('profileTitle').textContent=player.name;
+ $('profileTitle').textContent=player.name||t('Игрок','Player');
  $('playedTotal').textContent=player.played;
  $('correctTotal').textContent=player.correct;
  $('bestScores').replaceChildren(...Object.entries(modeNames).map(([key,title])=>{
@@ -431,7 +443,7 @@ function paintProfile(){
 function openProfile(){
  clearInterval(timer);state='profile';
  $('game').hidden=true;$('modeMenu').hidden=true;$('profileScreen').hidden=false;
- $('modeTag').textContent='Профиль';
+ $('modeTag').textContent=t("Профиль","Profile");
  $('playerName').value=player.name;$('nameStatus').textContent='';
  paintProfile();$('profileTitle').focus({preventScroll:true});
 }
@@ -450,11 +462,11 @@ function resolve(k){
   if(build?q.parts.includes(q.options[j]):j===good)b.classList.add('correct');
   else if(build?chosenItems.has(q.options[j]):j===k)b.classList.add('wrong');
  }
- const verdict=right?'Верно!':(k<0?'Время вышло.':'Неверно.');
+ const verdict=right?t("Верно!","Correct!"):(k<0?t("Время вышло.","Time is up."):t("Неверно.","Incorrect."));
  $('checkBuild').hidden=true;$('castInvoke').hidden=true;$('undoOrb').disabled=true;
  if(invoke)$('orbSlots').classList.add(right?'correct':'wrong');
- $('notice').textContent=verdict+(invoke?' Комбинация: '+[...q.orbs].map(x=>orbNames[x]).join(' · ')+'.':build?' Компоненты: '+q.parts.map(x=>itemNames[x]).join(', ')+'.':q.explanation?' '+q.explanation:(right?'':' Ответ: '+q.answer));
- advance.textContent=!lives||i===questions.length-1?'Результат':'Дальше';advance.hidden=false;
+ $('notice').textContent=verdict+(invoke?t(" Комбинация: "," Combination: ")+[...q.orbs].map(x=>orbNames[x]).join(' · ')+'.':build?t(" Компоненты: "," Components: ")+q.parts.map(x=>itemNames[x]).join(', ')+'.':q.explanation?' '+q.explanation:(right?'':t(" Ответ: "," Answer: ")+q.answer));
+ advance.textContent=!lives||i===questions.length-1?t("Результат","Results"):t("Дальше","Next");advance.hidden=false;
  advance.focus({preventScroll:true});
 }
 advance.addEventListener('click',()=>{
@@ -462,22 +474,22 @@ advance.addEventListener('click',()=>{
  if(state!=='answered')return;
  if(lives&&i<questions.length-1){i++;show();start();return}
  state='finished';$('play').hidden=true;$('result').hidden=false;
- $('resultTitle').textContent=lives?'Викторина пройдена!':'Жизни закончились';
- $('score').textContent='Правильных ответов: '+points+' из '+questions.length;
+ $('resultTitle').textContent=lives?t("Викторина пройдена!","Quiz complete!"):t("Жизни закончились","Out of lives");
+ $('score').textContent=t("Правильных ответов: ","Correct answers: ")+points+t(" из "," of ")+questions.length;
  $('resultTitle').focus({preventScroll:true});
 });
 function begin(selected){
  const next=modeDecks[selected]();
  $('standardStatus').hidden=true;
  if(!next.length){
-  $('standardStatus').textContent='Не удалось загрузить вопросы. Обнови страницу и попробуй снова.';
+  $('standardStatus').textContent=t("Не удалось загрузить вопросы. Обнови страницу и попробуй снова.","Could not load the questions. Refresh and try again.");
   $('standardStatus').hidden=false;
   return;
  }
  mode=selected;i=0;lives=3;points=0;sec=chosenTime;timed=sec>0;
  questions=next;
  $('modeMenu').hidden=true;$('profileScreen').hidden=true;$('game').hidden=false;
- $('modeTag').textContent=questions.length+' раундов';
+ $('modeTag').textContent=questions.length+t(" раундов"," rounds");
  $('gameMode').textContent=modeNames[mode];
  show();preload();start();
 }
@@ -485,7 +497,7 @@ function menu(){
  clearInterval(timer);state='menu';
  $('game').hidden=true;$('profileScreen').hidden=true;$('modeMenu').hidden=false;
  renderDaily();
- $('modeTag').textContent='Выбор режима';
+ $('modeTag').textContent=t("Выбор режима","Choose a mode");
  $('menuTitle').focus({preventScroll:true});
 }
 $('chooseStandard').addEventListener('click',()=>begin('standard'));
@@ -505,9 +517,10 @@ $('openProfile').addEventListener('click',openProfile);
 $('closeProfile').addEventListener('click',menu);
 $('nameForm').addEventListener('submit',event=>{
  event.preventDefault();
- player.name=$('playerName').value.replace(/\s+/gu,' ').trim().slice(0,24)||'Игрок';
+ player.name=$('playerName').value.replace(/\s+/gu,' ').trim().slice(0,24);
+ player.customName=Boolean(player.name);
  $('playerName').value=player.name;paintProfile();
- $('nameStatus').textContent=savePlayer()?'Никнейм сохранён.':'Не удалось сохранить никнейм в этом браузере.';
+ $('nameStatus').textContent=savePlayer()?t("Никнейм сохранён.","Nickname saved."):t("Не удалось сохранить никнейм в этом браузере.","Could not save your nickname in this browser.");
 });
 const TIMER_KEY='happyGoat.dotaQuiz.timer.v1';
 const timeButtons=[...document.querySelectorAll('input[name="roundTime"]')];

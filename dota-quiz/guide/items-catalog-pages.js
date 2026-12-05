@@ -3,6 +3,13 @@
 "use strict";
 const root=document.getElementById("item-catalog");
 if(!root)return;
+const {lang,isEnglish:en,t}=window.DOTA_LOCALE;
+const locale=window.DOTA_ITEMS_EN;
+const itemName=(slug,ru)=>en?(locale?.names?.[slug]||ru):ru;
+const itemPowers=slug=>en?(locale?.abilities?.[slug]||window.DOTA_ITEM_ABILITIES?.[slug]):window.DOTA_ITEM_ABILITIES?.[slug];
+const catalogNames={"Обычные":"Basics","Улучшения":"Upgrades","Нейтральные":"Neutral Items","Расходники":"Consumables","Атрибуты":"Attributes","Снаряжение":"Equipment","Разное":"Miscellaneous","Потайная лавка":"Secret Shop","Аксессуары":"Accessories","Обувь":"Boots","Поддержка":"Support","Магия":"Magical","Защита":"Armor","Оружие":"Weapons","Артефакты":"Artifacts","Уровень 1":"Tier 1","Уровень 2":"Tier 2","Уровень 3":"Tier 3","Уровень 4":"Tier 4","Зачарования":"Enchantments"};
+const categoryName=ru=>en?(catalogNames[ru]||locale?.labels?.[ru]||ru):ru;
+const formatValue=v=>en?String(v).replace(/(\d),(\d)/g,"$1.$2"):v;
 const names=Object.keys(DATA);
 const byName=new Map();
 for(const [group,sub] of Object.entries(DATA)) for(const [category,rows] of Object.entries(sub)) for(const row of rows) {
@@ -11,8 +18,8 @@ for(const [group,sub] of Object.entries(DATA)) for(const [category,rows] of Obje
 const e=(tag,cls,label)=>{
  const node=document.createElement(tag);if(cls)node.className=cls;if(label!=null)node.textContent=label;return node;
 };
-const gold=new Intl.NumberFormat("ru");
-const coins=n=>n===0?"Бесплатно":gold.format(n)+" золота";
+const gold=new Intl.NumberFormat(lang);
+const coins=n=>n===0?t("Бесплатно","Free"):gold.format(n)+t(" золота"," gold");
 const norm=s=>s.toLocaleLowerCase("ru").normalize("NFKD").replace(/[’']/g,"").trim();
 const search=document.getElementById("item-search");
 const kinds=document.getElementById("item-kinds");
@@ -25,14 +32,14 @@ function chip(parent,label,selected,action){
 }
 function toggle(){
  kinds.replaceChildren();
- names.forEach(name=>chip(kinds,name,name===g,()=>{g=name;sub="";search.value="";toggle();contents();[...kinds.children].find(b=>b.textContent===name).focus();}));
+ names.forEach(name=>chip(kinds,categoryName(name),name===g,()=>{g=name;sub="";search.value="";toggle();contents();[...kinds.children].find(b=>b.textContent===categoryName(name))?.focus();}));
  subcats();
 }
 function subcats(){
  cats.replaceChildren();
  if(search.value.trim()){cats.hidden=true;return;}
  cats.hidden=false;
- [["","Все"],...Object.keys(DATA[g]).map(c=>[c,c])].forEach(([value,label])=>chip(cats,label,value===sub,()=>{
+ [["",t("Все","All")],...Object.keys(DATA[g]).map(c=>[c,categoryName(c)])].forEach(([value,label])=>chip(cats,label,value===sub,()=>{
   sub=value; for(const b of cats.children)b.setAttribute("aria-pressed",String(b.textContent===label));contents();
  }));
 }
@@ -55,12 +62,13 @@ const guideTitle=document.title;
 let lastCatalogLink=null,catalogScroll=null;
 
 function card({category,row}){
- const [slug,label,price,,,id,tiers]=row;
+ const [slug,ru,price,,,id,tiers]=row;
+ const label=itemName(slug,ru);
  const link=e("a","item-entry");
  link.href=itemHref(slug);
  link.append(icon(slug,label));
  const txt=e("span","item-entry-name");
- const note=price==null?(tiers.length?"Ур. "+tiers.join(", "):category):coins(price);
+ const note=price==null?(tiers.length?t("Ур. ","Tier ")+tiers.join(", "):categoryName(category)):coins(price);
  txt.append(e("b","",label),e("small","",note));
  const chev=e("span","item-chevron","›");chev.setAttribute("aria-hidden","true");link.append(txt,chev);
  return link;
@@ -93,7 +101,8 @@ function recipeList(parts){
  for(const [name,count,cost] of parts){
   const related=recordLabel.get(name);
   // The two newest recipe scrolls have no localized name in the catalog.
-  const label=(!name||name.startsWith("Рецепт:")?"Рецепт":name)+(count>1?" × "+count:"");
+  const named=related?itemName(related.row[0],name):(!name||name.startsWith("Рецепт:")?t("Рецепт","Recipe"):(en?(locale?.recipes?.[name]||name):name));
+  const label=named+(count>1?" × "+count:"");
   const li=e("li"), text=e("div");
   const nameEl=e(related?"a":"b","recipe-name",label);
   if(related){
@@ -108,21 +117,21 @@ function recipeList(parts){
 }
 function recipeSections(record,idPrefix){
  const [slug,,, ,recipes]=record.row;
- const from=itemSection("Из чего собирается",idPrefix+"-recipe");
+ const from=itemSection(t("Из чего собирается","Builds From"),idPrefix+"-recipe");
  if(!recipes.length){
-  from.append(e("p","item-no-recipe",record.group==="Нейтральные"?"У этого предмета нет рецепта сборки.":"Получается готовым, без рецепта."));
+  from.append(e("p","item-no-recipe",record.group==="Нейтральные"?t("У этого предмета нет рецепта сборки.","This item has no crafting recipe."):t("Получается готовым, без рецепта.","Obtained as a complete item; no recipe required.")));
  }
  recipes.forEach((parts,i)=>{
-  if(recipes.length>1)from.append(e("p","eyebrow","Вариант "+(i+1)));
+  if(recipes.length>1)from.append(e("p","eyebrow",t("Вариант ","Option ")+(i+1)));
   from.append(recipeList(parts));
  });
- const into=itemSection("Во что собирается",idPrefix+"-builds-into");
- const result=[...(usedIn.get(slug)||[])].sort((a,b)=>a.row[1].localeCompare(b.row[1],"ru"));
+ const into=itemSection(t("Во что собирается","Builds Into"),idPrefix+"-builds-into");
+ const result=[...(usedIn.get(slug)||[])].sort((a,b)=>itemName(a.row[0],a.row[1]).localeCompare(itemName(b.row[0],b.row[1]),lang));
  if(result.length)into.append(recipeList(result.map(({row})=>[row[1],1,row[2]])));
- else into.append(e("p","item-no-recipe","Не входит в рецепты других предметов."));
+ else into.append(e("p","item-no-recipe",t("Не входит в рецепты других предметов.","Not used in other item recipes.")));
  return [from,into];
 }
-const effectTypes={active:"Активная",passive:"Пассивная",use:"Использование",toggle:"Переключаемая",aura:"Пассивная аура",effect:"Эффект"};
+const effectTypes={active:t("Активная","Active"),passive:t("Пассивная","Passive"),use:t("Использование","Use"),toggle:t("Переключаемая","Toggle"),aura:t("Пассивная аура","Passive Aura"),upgrade:t("Улучшение","Upgrade"),effect:t("Эффект","Effect")};
 const cooldownLabel="Перезарядка (сек.)";
 const additionalCooldowns={
  sphere:{"Spellblock":"14"},
@@ -131,15 +140,15 @@ const additionalCooldowns={
 };
 const hasActivation=type=>["active","use","toggle"].includes(type);
 function effectsSection(slug,idPrefix,values=[]){
- const [entries,baseCooldown,mana,health,notes]=window.DOTA_ITEM_ABILITIES?.[slug]||[];
+ const [entries,baseCooldown,mana,health,notes]=itemPowers(slug)||[];
  const cooldown=values.find(([label])=>label===cooldownLabel)?.[1]||baseCooldown;
  if(!entries?.length&&!cooldown)return null;
- const effects=entries?.length?entries:[["effect","Эффект предмета",""]];
+ const effects=entries?.length?entries:[["effect",t("Эффект предмета","Item Effect"),""]];
  // Item-level cooldown belongs to the activation, or to the passive proc
  // when the item has no activation. Devastator's first passive is Witch Blade.
  const activeIndex=effects.findIndex(([type])=>hasActivation(type));
  const cooldownIndex=activeIndex<0?0:activeIndex;
- const section=itemSection("Способности",idPrefix+"-abilities");
+ const section=itemSection(t("Способности","Abilities"),idPrefix+"-abilities");
  const stack=e("div","item-effect-stack");
  for(const [index,[type,name,body]] of effects.entries()){
   const passive=type==="passive"||type==="aura";
@@ -147,13 +156,13 @@ function effectsSection(slug,idPrefix,values=[]){
   card.append(e("span","item-effect-type",effectTypes[type]||effectTypes.effect));
   if(name)card.append(e("h3","",name));
   if(body)card.append(e("p","",body));
-  const recharge=additionalCooldowns[slug]?.[name]||(index===cooldownIndex?cooldown:null);
+  const recharge=additionalCooldowns[slug]?.[name]||additionalCooldowns[slug]?.[window.DOTA_ITEM_ABILITIES?.[slug]?.[0]?.[index]?.[1]]||(index===cooldownIndex?cooldown:null);
   const manaCost=index===activeIndex?mana:null;
   const healthCost=index===activeIndex?health:null;
   if(recharge||manaCost||healthCost){
    card.classList.add("ability-body");
    const dl=e("dl","ability-costs");
-   const costs=[["Мана",manaCost,"mana"],["Здоровье",healthCost,"health"],["Перезарядка",recharge,"cooldown"]];
+   const costs=[[t("Мана","Mana"),manaCost,"mana"],[t("Здоровье","Health"),healthCost,"health"],[t("Перезарядка","Cooldown"),recharge,"cooldown"]];
    for(const [label,value,key] of costs){
     if(!value)continue;
     const box=e("div","ability-cost"),dd=e("dd");
@@ -162,7 +171,7 @@ function effectsSection(slug,idPrefix,values=[]){
      if(key==="cooldown"){const img=e("img");img.src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/icons/cooldown.png";img.alt="";img.width=16;img.height=16;icon.append(img);}
      dd.append(icon);
     }
-    dd.append(e("span","",value+(key==="cooldown"?" сек.":"")));box.append(e("dt","",label),dd);dl.append(box);
+    dd.append(e("span","",formatValue(value)+(key==="cooldown"?t(" сек."," s"):"")));box.append(e("dt","",label),dd);dl.append(box);
    }
    card.append(dl);
   }
@@ -172,60 +181,49 @@ function effectsSection(slug,idPrefix,values=[]){
  if(notes?.length){const list=e("ul","item-effect-notes");for(const line of notes)list.append(e("li","",line));section.append(list);}
  return section;
 }
-function linkWandRecipes(){
- const old=document.getElementById("wand-recipe")?.closest("section");
- const wand=byName.get("magic_wand");
- if(old&&wand)old.replaceWith(...recipeSections(wand,"wand"));
- const staticAbility=document.getElementById("energy-charge")?.closest("section");
- const newAbility=effectsSection("magic_wand","wand",wand?.row[3]);
- if(staticAbility&&newAbility){
-  const stats=document.getElementById("wand-stats")?.closest("section"); 
-  staticAbility.replaceWith(newAbility);if(stats)stats.after(newAbility);
- }
-}
-
 function showItem(record){
- const back=e("a","back","← Все предметы");back.href="#items";
+ const back=e("a","back",t("← Все предметы","← All items"));back.href="#items";
  page.replaceChildren(back);
- const title=e("h1","",record?record.row[1]:"Предмет не найден");
+ const title=e("h1","",record?itemName(record.row[0],record.row[1]):t("Предмет не найден","Item not found"));
  title.id="item-page-title";title.tabIndex=-1;
  if(!record){
-  page.append(title,e("p","item-summary","Открой каталог, чтобы найти нужный предмет."));
+  page.append(title,e("p","item-summary",t("Открой каталог, чтобы найти нужный предмет.","Open the catalog to find an item.")));
  }else{
   const {group,category,row}=record;
-  const [slug,label,price,values,,id,tiers]=row;
+  const [slug,ru,price,values,,id,tiers]=row;
+  const label=itemName(slug,ru);
   const hero=e("div","item-hero"),head=e("div"),art=icon(slug,label);
   art.classList.add("item-art");
-  const priceLabel=price===null?(tiers.length?"Уровни: "+tiers.join(", "):"Не продаётся"):coins(price);
-  const place=group==="Нейтральные"?group:category==="Потайная лавка"?category:"Основная лавка · "+category;
+  const priceLabel=price===null?(tiers.length?t("Уровни: ","Tiers: ")+tiers.join(", "):t("Не продаётся","Not sold")):coins(price);
+  const place=group==="Нейтральные"?categoryName(group):category==="Потайная лавка"?categoryName(category):t("Основная лавка · ","Main Shop · ")+categoryName(category);
   head.append(e("p","eyebrow",place),title,e("span","badge item-badge",priceLabel));hero.append(head,art);page.append(hero);
   const effects=effectsSection(slug,"item-page",values);
   if(effects)page.append(effects);
   const hasManaCost=effects?.querySelector(".ability-cost-icon--mana");
-  const hasHealthCost=window.DOTA_ITEM_ABILITIES?.[slug]?.[3]&&window.DOTA_ITEM_ABILITIES[slug][0].some(([type])=>hasActivation(type));
+  const hasHealthCost=itemPowers(slug)?.[3]&&itemPowers(slug)[0].some(([type])=>hasActivation(type));
   const stats=values.filter(([label])=>label!==cooldownLabel&&!(label==="Расход маны"&&hasManaCost)&&!(label==="Расход здоровья"&&hasHealthCost));
   if(stats.length){
-   const section=itemSection("Характеристики","item-page-facts");
+   const section=itemSection(t("Характеристики","Stats"),"item-page-facts");
    const dl=e("dl","ability-values");
-   for(const [label,val] of stats){const box=e("div");box.append(e("dt","",label),e("dd","",val));dl.append(box);}
+   for(const [label,val] of stats){const box=e("div");box.append(e("dt","",en?(locale?.labels?.[label]||label):label),e("dd","",formatValue(val)));dl.append(box);}
    section.append(dl);page.append(section);
   }
   page.append(...recipeSections(record,"item-page"));
-  const link=e("a","item-source","Игровые данные Valve ↗");
-  link.href="https://www.dota2.com/datafeed/itemdata?item_id="+String(id)+"&language=russian";
+  const link=e("a","item-source",t("Игровые данные Valve ↗","Valve game data ↗"));
+  link.href="https://www.dota2.com/datafeed/itemdata?item_id="+String(id)+"&language="+t("russian","english");
   link.target="_blank";link.rel="noopener noreferrer";
   const source=e("p","item-page-source");source.append(link);page.append(source);
  }
  page.hidden=false;document.body.classList.add("item-page-open");
- document.title=title.textContent+" · Справочник Dota 2";
+ document.title=title.textContent+" · "+t("Справочник Dota 2","Dota 2 Guide");
  title.focus({preventScroll:true});window.scrollTo(0,0);
 }
 function contents(){
  const q=norm(search.value), matches=new Map();
  for(const r of byName.values()){
   const {group,category,row}=r;
-  if(q ? !(norm(row[1]+" "+row[0].replaceAll("_"," ")+" "+category).includes(q)) : (group!==g || (sub&&sub!==category)))continue;
-  const label=q?group+" · "+category:category;
+  if(q ? !(norm(row[1]+" "+itemName(row[0],row[1])+" "+row[0].replaceAll("_"," ")+" "+category+" "+categoryName(category)).includes(q)) : (group!==g || (sub&&sub!==category)))continue;
+  const label=q?categoryName(group)+" · "+categoryName(category):categoryName(category);
   if(!matches.has(label))matches.set(label,[]);
   matches.get(label).push(r);
  }
@@ -236,21 +234,20 @@ function contents(){
   const grid=e("div","item-grid");for(const record of rows)grid.append(card(record));section.append(grid);fragment.append(section);
  }
  list.replaceChildren(fragment);
- if(!n)list.append(e("p","item-empty","Ничего не нашлось. Попробуй другое название."));
- counter.textContent=q?"Найдено: "+n:"В этом разделе: "+n;
+ if(!n)list.append(e("p","item-empty",t("Ничего не нашлось. Попробуй другое название.","No items found. Try a different name.")));
+ counter.textContent=(q?t("Найдено: ","Found: "):t("В этом разделе: ","In this section: "))+n;
 }
 search.addEventListener("input",()=>{subcats();contents()});
 
 function route(event){
  if(!page)return;
  const hash=location.hash;
- if(hash.startsWith("#item-")){
-  const record=recordPath.get(hash);
+ if(hash==="#magic-wand"||hash.startsWith("#item-")){
+  const record=recordPath.get(hash==="#item-magic-wand"?"#magic-wand":hash);
   if(!started&&record){g=record.group;sub=record.category;}
   showItem(record);
   return;
  }
- if(hash==="#magic-wand"&&!started){g="Улучшения";sub="Аксессуары";}
  page.hidden=true;document.body.classList.remove("item-page-open");
  document.title=guideTitle;
  if(hash!=="#items")return;
@@ -260,7 +257,6 @@ function route(event){
   requestAnimationFrame(()=>{if(location.hash!=="#items")return;if(link?.isConnected)link.focus({preventScroll:true});window.scrollTo(0,y);});
  }
 }
-linkWandRecipes();
 window.addEventListener("hashchange",route);route();
 
 })();

@@ -7,9 +7,12 @@
   <title>Политика конфиденциальности — Домик ведьмочки | Happy Goat</title>
   <link rel="icon" type="image/png" href="../assets/favicon.png">
   <link rel="stylesheet" href="../styles.css">
+  <style>.policy-language{display:flex;justify-content:flex-end;margin-bottom:16px}</style>
 </head>
 <body>
 <main class="site policy-document">
+<div class="policy-language" id="site-language"></div>
+<div id="policy-content">
 <h1>Политика конфиденциальности</h1><p class="app">приложения «Домик ведьмочки»</p>
 <p>Дата обновления: 27 ноября 2026 года. Разработчик: Happy Goat (Килин Вячеслав). Контактный email: vkilinn.work@gmail.com.</p>
 <h2>1. Общие положения</h2>
@@ -34,6 +37,47 @@
 <h2>6. Изменения и связь</h2>
 <p>При обращении разработчик получит адрес, с которого вы написали, текст сообщения и материалы, которые вы сами приложите. Они используются для рассмотрения обращения, ответа и выполнения применимых обязательств и хранятся, пока это требуется для этих целей. Можно запросить сведения о своих данных, их исправление или удаление. Не присылайте пароли или платёжные реквизиты.</p>
 <p>При изменении работы игры или рекламных сервисов разработчик обновит политику на этой странице и укажет дату новой редакции.</p>
+</div>
 </main>
+<template id="policy-en" data-title="Privacy Policy — Witch House | Happy Goat">
+<h1>Privacy Policy</h1><p class="app">for the Witch House app</p>
+<p>Last updated: November 27, 2026. Developer: Happy Goat (Vyacheslav Kilin). Contact email: vkilinn.work@gmail.com.</p>
+<h2>1. General provisions</h2>
+<p>This policy describes what information is processed when you play Witch House (com.happygoat.witchhouse), watch ads, or contact support.</p>
+<h2>2. Data processed by the developer</h2>
+<p>The app does not require registration or offer account creation. The developer does not automatically receive your game saves.</p>
+<p>You can play without registering. To let you pick up where you left off, the game stores your magic and crystal balances, upgrade levels, unlocked rooms, outfits, pets, and pet costumes on your device. Progress in the light and dark realms is saved separately. The game also remembers your settings, completed tasks, collected rewards, and when you last played, which is used to calculate pet income.</p>
+<p>Photo mode hides the interface. If you take a screenshot using your phone's built-in controls, Android saves the image to the selected system storage. The game does not turn on the camera or send the screenshot to the developer.</p>
+<p id="contact">The game's developer and the person responsible for handling inquiries is Vyacheslav Kilin (Happy Goat). For privacy questions, email <a href="mailto:vkilinn.work@gmail.com">vkilinn.work@gmail.com</a>. Include “Домик ведьмочки” in the subject line so we can identify the game more quickly.</p>
+<h2>3. Advertising and the Yandex Advertising Network</h2>
+<p>The game includes the Yandex Mobile Ads SDK. At launch, it contacts the Yandex Advertising Network to preload ads. A network request may therefore occur even before you choose to watch a video for crystals. Interstitial ads may appear when you navigate using the bottom menu. Rewarded videos play at your request. When the advertising network confirms that the conditions for the ad impression have been met, the game adds crystals to your local save.</p>
+<p>When a connection is made, the server can see the device's IP address. According to Yandex's documentation, the SDK may process the device's advertising identifier when it is available and permitted by the system. This information is used to show ads and measure their effectiveness. The game tells the SDK that consent to personalization has not been given and disables the SDK's access to location.</p>
+<p>Yandex is responsible for data processing on the advertising service's side. Its <a href="https://yandex.ru/legal/confidential/ru/">Privacy Policy</a> explains who receives the data, how long it is kept, and how to make an inquiry about it. The <a href="https://ads.yandex.com/helpcenter/en/dev/android/app-privacy-android">Yandex Mobile Ads documentation</a> describes what data the advertising module processes.</p>
+<p>This policy does not replace separate consent to data processing where such consent is required by applicable law.</p>
+<h2>4. Storage, protection, and deletion</h2>
+<p>The save remains on your device until you clear app data or uninstall the app. If system backup is enabled on your device, Android may include the save in a backup and restore it when the game is reinstalled or transferred. Backups can be managed in your device settings.</p>
+<p>To delete local progress, open Android's system settings and select Apps → Witch House → Storage → Clear data. The labels may vary by device. Clearing data deletes both game saves, accumulated crystals, and items purchased with in-game currency. Any existing system backups must be managed separately.</p>
+<p>If your Android version lets you manage your advertising identifier, you can reset or delete it in the system privacy or advertising settings. For inquiries about information Yandex has already received, use the contact details in its policy.</p>
+<p>Clearing game saves does not delete information previously sent to the advertising service.</p>
+<h2>5. Underage users</h2>
+<p>The app does not provide for children to register or enter their name, address, phone number, or other contact information. A parent or legal guardian can contact the developer with questions about the processing of a child's data.</p>
+<h2>6. Changes and contact</h2>
+<p>If you contact the developer, they receive the email address you wrote from, the body of your message, and any materials you attach. They use this information to review and respond to your inquiry and meet applicable obligations, and keep it for as long as necessary for those purposes. You may request information about your data or ask to have it corrected or deleted. Do not send passwords or payment details.</p>
+<p>If the game or its advertising services change, the developer will update the policy on this page and show the date of the new version.</p>
+</template>
+<script src="/dota-quiz/locale.js?v=1"></script>
+<script>
+(() => {
+  const locale = window.DOTA_LOCALE;
+  if (!locale) return;
+  document.documentElement.lang = locale.lang;
+  locale.mount(document.getElementById('site-language'));
+  if (!locale.isEnglish) return;
+  const translation = document.getElementById('policy-en');
+  document.title = translation.dataset.title;
+  document.getElementById('policy-content').replaceChildren(translation.content.cloneNode(true));
+  if (location.hash === '#contact') document.getElementById('contact')?.scrollIntoView();
+})();
+</script>
 </body>
 </html>

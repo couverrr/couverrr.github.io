@@ -3,22 +3,26 @@
 "use strict";
 const section=document.getElementById("creep-page"),list=document.getElementById("creep-results"),find=document.getElementById("creep-search"),tabs=document.getElementById("creep-filters"),status=document.getElementById("creep-count");
 if(!section||!list)return;
-const kinds={lane:"Линейные",small:"Малые лагеря",medium:"Средние лагеря",large:"Большие лагеря",ancient:"Древние",flood:"Затопленные лагеря"};
+const {lang,isEnglish:english,t}=window.DOTA_LOCALE;
+const locale=window.DOTA_CREEPS_EN;
+const kinds={lane:t("Линейные","Lane Creeps"),small:t("Малые лагеря","Small Camps"),medium:t("Средние лагеря","Medium Camps"),large:t("Большие лагеря","Large Camps"),ancient:t("Древние","Ancients"),flood:t("Затопленные лагеря","Flooded Camps")};
+const localized=row=>english?(locale?.rows?.[row[0]]||row):row;
+const K=ru=>english?(locale?.labels?.[ru]||ru):ru;
 const blurb={
- lane:"Крипы обеих команд идут по линиям волнами. Базовые параметры Radiant и Dire одинаковы.",
- small:"Эти нейтралы обитают в малых лагерях. Состав лагерей зависит от стороны карты.",
- medium:"Эти нейтралы обитают в средних лагерях. У Radiant и Dire разные наборы лагерей.",
- large:"Эти нейтралы обитают в больших лагерях. У Радиант и Дайр разные наборы лагерей.",
- ancient:"Древние нейтралы могут появляться по обе стороны карты.",
- flood:"В затопленных лагерях обитают амфибии. По ходу матча их состав меняется."
+ lane:t("Крипы обеих команд идут по линиям волнами. Базовые параметры Radiant и Dire одинаковы.","Both teams' creeps march down the lanes in waves. Radiant and Dire share the same base stats."),
+ small:t("Эти нейтралы обитают в малых лагерях. Состав лагерей зависит от стороны карты.","These neutral creeps spawn in small camps. Camp lineups depend on the side of the map."),
+ medium:t("Эти нейтралы обитают в средних лагерях. У Radiant и Dire разные наборы лагерей.","These neutral creeps spawn in medium camps. Radiant and Dire have different camp lineups."),
+ large:t("Эти нейтралы обитают в больших лагерях. У Радиант и Дайр разные наборы лагерей.","These neutral creeps spawn in large camps. Radiant and Dire have different camp lineups."),
+ ancient:t("Древние нейтралы могут появляться по обе стороны карты.","Ancient neutral creeps can spawn on either side of the map."),
+ flood:t("В затопленных лагерях обитают амфибии. По ходу матча их состав меняется.","Flooded camps are home to amphibious creeps. Their lineups change as the match progresses.")
 };
 const lookup=new Map(CREEPS.map(row=>[row[0],row]));
 const el=(tag,cls,value)=>{const a=document.createElement(tag);if(cls)a.className=cls;if(value!=null)a.textContent=value;return a;};
 const norm=s=>s.toLocaleLowerCase("ru").replace(/ё/g,"е").trim();
-const nf=new Intl.NumberFormat("ru",{maximumFractionDigits:2});
+const nf=new Intl.NumberFormat(lang,{maximumFractionDigits:2});
 const fmt=v=>Array.isArray(v)?(v[0]===v[1]?nf.format(v[0]):nf.format(v[0])+"–"+nf.format(v[1])):nf.format(v);
 const routeName=slug=>"#creep-"+slug;
-const dataLabel=(stats,id)=>fmt(stats[id]);
+const dataLabel=(stats,id)=>fmt(stats[K(id)]??stats[id]);
 let active="",ready=false,last=null;
 const iconPaths={
  lane:"M6 4l12 12m0-12L6 16m0-2l4 4m4-4l4 4M5 19l2 2m10-2l2 2",
@@ -38,26 +42,26 @@ function makeCard(record){
  const [id,name,en,kind,camp,side,attack,stats]=record;
  const a=el("a","creep-card");a.href=routeName(id);
  const copy=el("span","creep-card-copy");
- copy.append(el("b","",name),el("small","",camp==="Волна"?en:camp+" · "+side),el("small","creep-card-stats",dataLabel(stats,"Здоровье")+" ОЗ · "+dataLabel(stats,"Золото")+" золота"));
+ copy.append(el("b","",name),el("small","",kind==="lane"?(english?camp+" · "+side:en):camp+" · "+side),el("small","creep-card-stats",dataLabel(stats,"Здоровье")+t(" ОЗ · "," HP · ")+dataLabel(stats,"Золото")+t(" золота"," gold")));
  const arrow=el("span","creep-arrow","›");arrow.setAttribute("aria-hidden","true");a.append(icon(kind),copy,arrow);return a;
 }
 function render(){
  const q=norm(find.value),frag=document.createDocumentFragment();let count=0;
  for(const [kind,name] of Object.entries(kinds)){
   if(active&&kind!==active)continue;
-  const rows=CREEPS.filter(r=>r[3]===kind&&(!q||norm([r[1],r[2],r[4],r[5]].join(" ")).includes(q)));
+  const rows=CREEPS.filter(r=>r[3]===kind&&(!q||norm([r[1],r[2],r[4],r[5],localized(r)[1],localized(r)[4],localized(r)[5]].join(" ")).includes(q)));
   if(!rows.length)continue;
   count+=rows.length;
   const part=el("section","item-subgroup"),h=el("h3","item-group-title",name);
   h.append(el("span","item-group-count",rows.length));part.append(h,el("p","creep-guide-note",blurb[kind]));
-  const grid=el("div","creep-grid");grid.append(...rows.map(makeCard));part.append(grid);frag.append(part);
+  const grid=el("div","creep-grid");grid.append(...rows.map(r=>makeCard(localized(r))));part.append(grid);frag.append(part);
  }
  list.replaceChildren(frag);
- if(!count)list.append(el("p","item-empty","Крипы не найдены. Проверь название или выбери другой лагерь."));
- status.textContent=(q?"Найдено: ":"В разделе: ")+count;
+ if(!count)list.append(el("p","item-empty",t("Крипы не найдены. Проверь название или выбери другой лагерь.","No creeps found. Check the name or try a different camp.")));
+ status.textContent=(q?t("Найдено: ","Found: "):t("В разделе: ","In this section: "))+count;
 }
 function filters(){
- [["","Все"],...Object.entries(kinds)].forEach(([kind,label])=>{
+ [["",t("Все","All")],...Object.entries(kinds)].forEach(([kind,label])=>{
   const b=el("button","item-chip",label);b.type="button";b.setAttribute("aria-pressed",String(kind===active));
   b.onclick=()=>{active=kind;for(const button of tabs.children)button.setAttribute("aria-pressed",String(button===b));render();};
   tabs.append(b);
@@ -67,43 +71,43 @@ function info(label,stats){
  const s=el("section","part");s.append(el("h2","",label));
  const dl=el("dl","numbers");
  for(const key of ["Здоровье","Мана","Урон атаки","Броня","Сопротивление магии (%)","Дальность атаки","Скорость","Золото","Опыт","Уровень"]){
-  const value=stats[key];if(value==null)continue;
-  const d=el("div");d.append(el("dt","",key),el("dd","",fmt(value)));dl.append(d);
+  const value=stats[K(key)]??stats[key];if(value==null)continue;
+  const d=el("div");d.append(el("dt","",K(key)),el("dd","",fmt(value)));dl.append(d);
  }
  s.append(dl);return s;
 }
 function show(record){
- const back=el("a","back","← Все крипы");back.href="#creeps";
- const h=el("h1","",record?.[1]||"Крип не найден");h.id="creep-page-title";h.tabIndex=-1;
+ const back=el("a","back",t("← Все крипы","← All creeps"));back.href="#creeps";
+ const h=el("h1","",record?.[1]||t("Крип не найден","Creep not found"));h.id="creep-page-title";h.tabIndex=-1;
  section.replaceChildren(back);
  if(record){
   const [id,name,en,kind,camp,side,attack,stats,skills,note,upgrade]=record;
   const hero=el("div","creep-header"),copy=el("div");
-  copy.append(el("p","eyebrow",kinds[kind]+" · "+side),h,el("p","creep-en",en+" · "+attack),el("span","badge",camp));
+  copy.append(el("p","eyebrow",kinds[kind]+" · "+side),h,el("p","creep-en",english?attack:en+" · "+attack),el("span","badge",camp));
   hero.append(copy,icon(kind));section.append(hero);
   if(note)section.append(el("p","creep-intro",note));
-  section.append(info("Базовые характеристики",stats));
+  section.append(info(t("Базовые характеристики","Base Stats"),stats));
   if(skills.length){
    const s=el("section","part");const ul=el("ul","creep-skills");
-   ul.append(...skills.map(name=>el("li","",name)));s.append(el("h2","","Способности"),ul);section.append(s);
+   ul.append(...skills.map(name=>el("li","",name)));s.append(el("h2","",t("Способности","Abilities")),ul);section.append(s);
   }
   if(upgrade){
-   const s=info("После уничтожения казарм",upgrade);
-   if(kind==="lane"&&id!=="siege")s.append(el("p","creep-guide-note","Базовые значения усиленной и мега-версии этого крипа в игровых файлах совпадают."));
+   const s=info(t("После уничтожения казарм","After Barracks Are Destroyed"),upgrade);
+   if(kind==="lane"&&id!=="siege")s.append(el("p","creep-guide-note",t("Базовые значения усиленной и мега-версии этого крипа в игровых файлах совпадают.","The upgraded and mega versions of this creep share the same base stats in the game files.")));
    section.append(s);
   }
-  section.append(el("p","catalog-source","Указаны базовые значения из игровых файлов. С течением матча характеристики и награда могут меняться."));
- }else{section.append(h,el("p","intro","Вернись к списку, чтобы найти нужного крипа."));}
+  section.append(el("p","catalog-source",t("Указаны базовые значения из игровых файлов. С течением матча характеристики и награда могут меняться.","These are base values from the game files. Stats and bounties can change during a match.")));
+ }else{section.append(h,el("p","intro",t("Вернись к списку, чтобы найти нужного крипа.","Return to the list to find a creep.")));}
  document.body.classList.add("creep-view-open");section.hidden=false;
- document.title=h.textContent+" · Справочник Dota 2";
+ document.title=h.textContent+t(" · Справочник Dota 2"," · Dota 2 Guide");
  h.focus({preventScroll:true});window.scrollTo(0,0);
 }
 function route(){
  const hash=location.hash;
- if(hash.startsWith("#creep-")){show(lookup.get(hash.slice(7)));return;}
+ if(hash.startsWith("#creep-")){show(lookup.get(hash.slice(7))?localized(lookup.get(hash.slice(7))):undefined);return;}
  section.hidden=true;document.body.classList.remove("creep-view-open");
  if(hash!=="#creeps")return;
- document.title="Крипы · Справочник Dota 2";
+ document.title=t("Крипы · Справочник Dota 2","Creeps · Dota 2 Guide");
  if(!ready){ready=true;filters();render();}
  if(last){const prev=last;last=null;requestAnimationFrame(()=>{
   if(location.hash!=="#creeps")return;
