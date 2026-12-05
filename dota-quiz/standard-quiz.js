@@ -22,6 +22,7 @@ function shuffled(items){
  }
  return copy;
 }
+const statement=(ru,en)=>answer=>tr(ru(answer),en(answer));
 function question(type,kind,image,prompt,label,answer,wrong,extra={}){
  return {type,kind,image,prompt,label,answer,options:shuffled([answer,...wrong]),...extra};
 }
@@ -67,7 +68,7 @@ function itemPower(group,used){
   const prompt=type==='toggle'?tr(`Какой эффект можно включить и выключить у предмета «${name}»?`,`Which effect can you toggle on ${name}?`)
    :type==='use'?tr(`Какая способность срабатывает при использовании предмета «${name}»?`,`Which ability triggers when you use ${name}?`)
    :tr(`Какая из этих способностей предмета «${name}» ${active?'активная':'пассивная'}?`,`Which of these is ${active?'an active':'a passive'} ability of ${name}?`);
-  return question(active?'itemActive':'itemPassive','item',id,prompt,label,power,wrong,{subject:id,explanation:power+' · '+body.split(/\n|(?<=[.!?])\s/)[0].replace(/[.!?]$/,'')+'.'});
+  return question(active?'itemActive':'itemPassive','item',id,prompt,label,power,wrong,{subject:id,statement:statement(a=>`«${a}» — ${active?'активная':'пассивная'} способность предмета «${name}».`,a=>`“${a}” is ${active?'an active':'a passive'} ability of ${name}.`),explanation:power+' · '+body.split(/\n|(?<=[.!?])\s/)[0].replace(/[.!?]$/,'')+'.'});
  }
  return null;
 }
@@ -87,13 +88,15 @@ function runeQuestion(){
  const prompt=id==='illusion'
   ?tr('Как долго существуют иллюзии от руны иллюзий, если их не уничтожить?','How long do Illusion Rune illusions last if they are not destroyed?')
   :tr(`Какова максимальная длительность эффекта «${name}»?`,`What is the maximum duration of the ${name} effect?`);
- return question('runeDuration','symbol','✦',prompt,tr('Длительность руны','Rune Duration'),answer,wrong,{subject:'rune:'+id});
+ return question('runeDuration','symbol','✦',prompt,tr('Длительность руны','Rune Duration'),answer,wrong,{subject:'rune:'+id,statement:id==='illusion'
+  ?statement(a=>`Иллюзии от руны иллюзий существуют ${a}, если их не уничтожить.`,a=>`Illusion Rune illusions last ${a} if they are not destroyed.`)
+  :statement(a=>`Максимальная длительность эффекта «${name}» — ${a}`,a=>`The ${name} effect lasts up to ${a}`)});
 }
 function championQuestion(){
  const [year,team,runnerUp]=shuffled(extra.champions||[])[0]||[];
  if(!year)return null;
  const wrong=[runnerUp,shuffled(unique(extra.champions.map(row=>row[1])).filter(x=>x!==team&&x!==runnerUp))[0]];
- return question('tiChampion','symbol','🏆',tr(`Какая команда выиграла The International ${year}?`,`Which team won The International ${year}?`),tr('Чемпионы The International','The International Champions'),team,wrong,{subject:'ti:'+year});
+ return question('tiChampion','symbol','🏆',tr(`Какая команда выиграла The International ${year}?`,`Which team won The International ${year}?`),tr('Чемпионы The International','The International Champions'),team,wrong,{subject:'ti:'+year,statement:statement(a=>`The International ${year} выиграла команда ${a}.`,a=>`${a} won The International ${year}.`)});
 }
 const itemFamily=id=>/^dagon(?:_[2-5])?$/.test(id)?'dagon':id;
 function priceComparison(used){
@@ -108,7 +111,8 @@ function priceComparison(used){
  chosen.forEach(([id])=>used.add(id));
  const [winner,...others]=chosen;
  const prices=chosen.map(([,name,n])=>name+': '+visibleMagnitude(n)+tr(' золота',' gold')).join(' · ');
- return question('comparePrice','symbol','◈',tr('Какой из этих предметов стоит дороже всего?','Which of these items costs the most?'),tr('Сравнение цен','Compare Item Prices'),winner[1],others.map(row=>row[1]),{subject:'compare:'+winner[0],optionItems:Object.fromEntries(chosen.map(([id,name])=>[name,id])),explanation:prices+'.'});
+ const entries=shuffled(chosen).map(([,name])=>'«'+name+'»').join(', ');
+ return question('comparePrice','symbol','◈',tr('Какой из этих предметов стоит дороже всего?','Which of these items costs the most?'),tr('Сравнение цен','Compare Item Prices'),winner[1],others.map(row=>row[1]),{subject:'compare:'+winner[0],statement:statement(a=>`«${a}» стоит дороже всего среди этих предметов: ${entries}.`,a=>`${a} costs the most among these items: ${entries}.`),optionItems:Object.fromEntries(chosen.map(([id,name])=>[name,id])),explanation:prices+'.'});
 }
 const catalog=window.DOTA_QUIZ_ITEM_META||{};
 const meta=catalog.items||{}, catNames=catalog.labels||{};
@@ -144,7 +148,7 @@ function addedQuestions(exclude){
   const uniqueOwner=shuffled(spells.filter(([id,spell])=>byAbility.get(id)?.size===1&&bySpellName.get(nameKey(spell))?.size===1))[0];
   if(!uniqueOwner)return null;
   const [id,spell]=uniqueOwner;
-  return question('abilityOwner','ability',id,tr(`Какому герою принадлежит способность «${spell}»?`,`Which hero has the ability “${spell}”?`),tr('Принадлежность способности','Ability Owner'),name,twoOther(name,heroes.map(h=>h[1])));
+  return question('abilityOwner','ability',id,tr(`Какому герою принадлежит способность «${spell}»?`,`Which hero has the ability “${spell}”?`),tr('Принадлежность способности','Ability Owner'),name,twoOther(name,heroes.map(h=>h[1])),{statement:statement(a=>`Способность «${spell}» принадлежит герою ${a}.`,a=>`The ability “${spell}” belongs to ${a}.`)});
  });
  take(heroes,([slug,name,,,spells])=>{
   // A shared innate badge isn't unique enough for an image-recognition question.
@@ -153,14 +157,14 @@ function addedQuestions(exclude){
   if(!chosen)return null;
   const [id,answer]=chosen,own=new Set(spells.map(row=>nameKey(row[1])));
   const wrong=shuffled(unique(spellNames.filter(n=>!own.has(nameKey(n))))).slice(0,2);
-  return question('picturedAbility','ability',id,tr('Как называется способность на картинке?','What is the ability shown in the picture?'),tr('Угадай способность','Guess the Ability'),answer,wrong,{clue:tr(`Какая из этих способностей принадлежит герою ${name}?`,`Which of these abilities belongs to ${name}?`)});
+  return question('picturedAbility','ability',id,tr('Как называется способность на картинке?','What is the ability shown in the picture?'),tr('Угадай способность','Guess the Ability'),answer,wrong,{statement:statement(a=>`На картинке способность «${a}».`,a=>`The picture shows the ability “${a}”.`),statementClue:statement(a=>`«${a}» — способность героя ${name}.`,a=>`“${a}” is an ability of ${name}.`),clue:tr(`Какая из этих способностей принадлежит герою ${name}?`,`Which of these abilities belongs to ${name}?`)});
  });
  take(shop.filter(([id])=>meta[id]),([id,name,price])=>{
   const [group,cat]=meta[id], category=categoryOf([group,cat]);
   const wrong=twoOther(name,shop.filter(([other,,cost])=>cost!==price&&other!==id&&itemFamily(other)!==itemFamily(id)).map(row=>row[1]));
   const gold=visibleMagnitude(price);
   const clue=tr(`Какой из этих предметов стоит ${gold} золота и относится к разделу «${category}»?`,`Which of these items costs ${gold} gold and is in “${category}”?`);
-  return question('picturedItem','item',id,tr('Как называется предмет на картинке?','What is the item shown in the picture?'),tr('Угадай предмет','Guess the Item'),name,wrong,{clue});
+  return question('picturedItem','item',id,tr('Как называется предмет на картинке?','What is the item shown in the picture?'),tr('Угадай предмет','Guess the Item'),name,wrong,{clue,statement:statement(a=>`На картинке предмет «${a}».`,a=>`The picture shows the item ${a}.`),statementClue:statement(a=>`«${a}» стоит ${gold} золота и относится к разделу «${category}».`,a=>`${a} costs ${gold} gold and is in “${category}”.`)});
  });
  for(const isMana of [true,false]){
   const i=isMana?3:4,typ=isMana?'itemMana':'itemCooldown';
@@ -171,13 +175,15 @@ function addedQuestions(exclude){
    const nearby=unique(pool.map(([v])=>meta[v][i])).filter(x=>x!==n).sort((a,b)=>Math.abs(a-n)-Math.abs(b-n)).slice(0,6);
    const label=isMana?tr('Манакост предмета','Item Mana Cost'):tr('Перезарядка предмета','Item Cooldown');
    const prompt=isMana?tr(`Сколько маны нужно для применения «${name}»?`,`How much mana does ${name} cost to use?`):tr(`Сколько секунд составляет базовая перезарядка «${name}»?`,`What is the base cooldown of ${name}?`);
-   return question(typ,'item',id,prompt,label,answer,shuffled(nearby).slice(0,2).map(display));
+   return question(typ,'item',id,prompt,label,answer,shuffled(nearby).slice(0,2).map(display),{statement:isMana
+    ?statement(a=>`Для применения предмета «${name}» нужно ${a}.`,a=>`Using ${name} costs ${a}.`)
+    :statement(a=>`Базовая перезарядка предмета «${name}» — ${a}`,a=>`The base cooldown of ${name} is ${a}`)});
   });
  }
  take(shop.filter(([id])=>meta[id]),([id,name])=>{
   const entry=meta[id], answer=categoryOf(entry);
   const wrong=twoOther(answer,shop.filter(([i])=>meta[i]?.[0]===entry[0]).map(([i])=>categoryOf(meta[i])));
-  return question('itemSubcategory','item',id,tr(`В какой подкатегории магазина находится «${name}»?`,`Which shop subcategory contains ${name}?`),tr('Подкатегория предмета','Item Subcategory'),answer,wrong);
+  return question('itemSubcategory','item',id,tr(`В какой подкатегории магазина находится «${name}»?`,`Which shop subcategory contains ${name}?`),tr('Подкатегория предмета','Item Subcategory'),answer,wrong,{statement:statement(a=>`Предмет «${name}» находится в магазине в разделе «${a}».`,a=>`${name} is in the “${a}” shop subcategory.`)});
  });
  take(shop.filter(([id])=>meta[id]?.[5].some(nameOf)),([id,name])=>{
   const parts=meta[id][5].filter(nameOf), correct=shuffled(parts)[0];
@@ -188,14 +194,14 @@ function addedQuestions(exclude){
    if(key===id||parts.includes(key)||used.has(nameKey(value))||itemFamily(key)===itemFamily(id))continue;
    used.add(nameKey(value));wrong.push([key,value]);if(wrong.length===2)break;
   }
-  return question('itemComponent','item',id,tr(`Какой из этих предметов входит в рецепт «${name}»?`,`Which of these items is a direct component of ${name}?`),tr('Компонент рецепта','Recipe Component'),answer,wrong.map(r=>r[1]),{optionItems:Object.fromEntries([[answer,correct],...wrong.map(([key,value])=>[value,key])])});
+  return question('itemComponent','item',id,tr(`Какой из этих предметов входит в рецепт «${name}»?`,`Which of these items is a direct component of ${name}?`),tr('Компонент рецепта','Recipe Component'),answer,wrong.map(r=>r[1]),{statement:statement(a=>`Предмет «${a}» входит в рецепт «${name}» напрямую.`,a=>`${a} is a direct component of ${name}.`),optionItems:Object.fromEntries([[answer,correct],...wrong.map(([key,value])=>[value,key])])});
  });
  take(neutralOnly,([id,name,tier])=>{
   const wrong=twoOther(name,neutralOnly.filter(row=>row[2]!==tier).map(row=>row[1]));
-  return question('picturedNeutral','item',id,tr('Как называется нейтральный предмет на картинке?','What is the neutral item shown in the picture?'),tr('Угадай нейтральный предмет','Guess the Neutral Item'),name,wrong,{clue:tr(`Какой из этих нейтральных предметов относится к уровню ${tier}?`,`Which of these neutral items belongs to Tier ${tier}?`)});
+  return question('picturedNeutral','item',id,tr('Как называется нейтральный предмет на картинке?','What is the neutral item shown in the picture?'),tr('Угадай нейтральный предмет','Guess the Neutral Item'),name,wrong,{statement:statement(a=>`На картинке нейтральный предмет «${a}».`,a=>`The picture shows the neutral item ${a}.`),statementClue:statement(a=>`«${a}» — нейтральный предмет уровня ${tier}.`,a=>`${a} is a Tier ${tier} neutral item.`),clue:tr(`Какой из этих нейтральных предметов относится к уровню ${tier}?`,`Which of these neutral items belongs to Tier ${tier}?`)});
  });
  const [spell,keys]=shuffled(sphereSpells)[0], names=Array.from(keys,k=>orbs[k]).join(' + ');
- added.push(question('invokeFromOrbs','symbol','',tr(`Какая способность Инвокера вызывается сферами ${names}?`,`Which Invoker ability is invoked with ${names}?`),tr('Сферы Инвокера','Invoker’s Orbs'),spell,twoOther(spell,sphereSpells.map(r=>r[0])),{subject:'invoke:'+keys,orbsVisual:keys}));
+ added.push(question('invokeFromOrbs','symbol','',tr(`Какая способность Инвокера вызывается сферами ${names}?`,`Which Invoker ability is invoked with ${names}?`),tr('Сферы Инвокера','Invoker’s Orbs'),spell,twoOther(spell,sphereSpells.map(r=>r[0])),{subject:'invoke:'+keys,orbsVisual:keys,statement:statement(a=>`Комбинация сфер ${names} вызывает способность Инвокера «${a}».`,a=>`The combination ${names} invokes Invoker’s “${a}”.`)}));
  return added;
 }
 function legacyParty(){
@@ -212,19 +218,19 @@ function legacyParty(){
  };
  const portraits=pick(1,'hero',([slug,name,attr,speed],t)=>{
   const decoys=shuffled(heroes.filter(h=>h[1]!==name&&(h[2]!==attr||h[3]!==speed))).slice(0,2).map(h=>h[1]);
-  return question(t,'hero',slug,tr("Кто изображён на картинке?","Who is shown in the picture?"),tr("Угадай героя","Guess the Hero"),name,decoys,{clue:tr(`У кого из этих героев базовая скорость ${speed} и основной атрибут «${ATTRS[attr]}»?`,`Which hero has ${speed} base movement speed and ${ATTRS[attr]} as their primary attribute?`)});
+  return question(t,'hero',slug,tr("Кто изображён на картинке?","Who is shown in the picture?"),tr("Угадай героя","Guess the Hero"),name,decoys,{statement:statement(a=>`На картинке герой ${a}.`,a=>`The picture shows ${a}.`),statementClue:statement(a=>`Базовая скорость героя ${a} — ${speed}, а основной атрибут — ${ATTRS[attr].toLowerCase()}.`,a=>`${a} has ${speed} base movement speed and ${ATTRS[attr]} as their primary attribute.`),clue:tr(`У кого из этих героев базовая скорость ${speed} и основной атрибут «${ATTRS[attr]}»?`,`Which hero has ${speed} base movement speed and ${ATTRS[attr]} as their primary attribute?`)});
  });
  const speed=pick(1,'speed',([slug,name,_,ms],t)=>{
   const answer=visibleMagnitude(ms);
-  return question(t,'hero',slug,tr(`Какая базовая скорость передвижения у героя ${name}?`,`What is the base movement speed of ${name}?`),tr("Скорость передвижения","Movement Speed"),answer,twoOther(answer,[ms-10,ms-5,ms+5,ms+10].map(visibleMagnitude)));
+  return question(t,'hero',slug,tr(`Какая базовая скорость передвижения у героя ${name}?`,`What is the base movement speed of ${name}?`),tr("Скорость передвижения","Movement Speed"),answer,twoOther(answer,[ms-10,ms-5,ms+5,ms+10].map(visibleMagnitude)),{statement:statement(a=>`Базовая скорость передвижения героя ${name} — ${a}.`,a=>`${name} has a base movement speed of ${a}.`)});
  });
  const attributes=pick(1,'attribute',([slug,name,attr],t)=>{
-  const answer=ATTRS[attr];return question(t,'hero',slug,tr(`Какой основной атрибут у героя ${name}?`,`What is the primary attribute of ${name}?`),tr("Основной атрибут","Primary Attribute"),answer,twoOther(answer,ATTRS));
+  const answer=ATTRS[attr];return question(t,'hero',slug,tr(`Какой основной атрибут у героя ${name}?`,`What is the primary attribute of ${name}?`),tr("Основной атрибут","Primary Attribute"),answer,twoOther(answer,ATTRS),{statement:statement(a=>`Основной атрибут героя ${name} — ${a.toLowerCase()}.`,a=>`${name}’s primary attribute is ${a}.`)});
  });
  const names=pick(1,'abilityName',([_,name,__,___,spells],t)=>{
   const [image,answer]=shuffled(spells)[0];
-  const own=new Set(spells.map(x=>x[1])); const wrong=shuffled(spellNames.filter(n=>!own.has(n))).slice(0,2);
-  return question(t,'ability',image,tr(`Как называется эта способность героя ${name}?`,`What is the name of this ${name} ability?`),tr("Название способности","Ability Name"),answer,wrong,{clue:tr(`Какую из перечисленных способностей использует ${name}?`,`Which of these abilities belongs to ${name}?`)});
+  const own=new Set(spells.map(x=>nameKey(x[1]))); const wrong=shuffled(spellNames.filter(n=>!own.has(nameKey(n)))).slice(0,2);
+  return question(t,'ability',image,tr(`Как называется эта способность героя ${name}?`,`What is the name of this ${name} ability?`),tr("Название способности","Ability Name"),answer,wrong,{statement:statement(a=>`На картинке способность героя ${name} под названием «${a}».`,a=>`The picture shows ${name}’s ability “${a}”.`),statementClue:statement(a=>`У героя ${name} есть способность «${a}».`,a=>`${name} has the ability “${a}”.`),clue:tr(`Какую из перечисленных способностей использует ${name}?`,`Which of these abilities belongs to ${name}?`)});
  });
  const metric=(t,idx,count=1)=>{
   const mana=t==='mana'; const label=mana?tr("Расход маны","Mana Cost"):tr("Перезарядка","Cooldown");
@@ -233,7 +239,9 @@ function legacyParty(){
    const [image,spell]=a;
    const [answer,wrong]=sequenceChoices(a[idx],mana);
    const prompt=mana?tr(`Сколько маны стоит способность «${spell}» у героя ${heroName}?`,`How much mana does ${heroName}’s ${spell} cost?`):tr(`Сколько секунд перезаряжается способность «${spell}» у героя ${heroName}?`,`How many seconds is the cooldown of ${heroName}’s ${spell}?`);
-   return question(t,'ability',image,prompt,label,answer,wrong,{levelSeries:true,explanation:label+tr(" по уровням: "," by level: ")+answer+'.'});
+   return question(t,'ability',image,prompt,label,answer,wrong,{levelSeries:true,statement:mana
+    ?statement(a=>`Расход маны способности «${spell}» у героя ${heroName} по уровням с 1-го по 4-й: ${a}.`,a=>`${heroName}’s ${spell} costs ${a} at levels 1 to 4, respectively.`)
+    :statement(a=>`Базовая перезарядка способности «${spell}» у героя ${heroName} по уровням с 1-го по 4-й: ${a}`,a=>`The base cooldown of ${heroName}’s ${spell} at levels 1 to 4, respectively, is ${a}`),explanation:label+tr(" по уровням: "," by level: ")+answer+'.'});
   });
  };
  const cooldown=metric('cooldown',2),mana=metric('mana',3);
@@ -242,7 +250,7 @@ function legacyParty(){
   if(!choices.length)return null;
   const [image,spell]=shuffled(choices)[0];
   const answer=damageTypes[extra.damage[image]];
-  return question(t,'ability',image,tr(`Какой тип урона указан у способности «${spell}» героя ${name}?`,`What damage type is listed for ${name}’s ${spell}?`),tr('Тип урона','Damage Type'),answer,twoOther(answer,Object.values(damageTypes)));
+  return question(t,'ability',image,tr(`Какой тип урона указан у способности «${spell}» героя ${name}?`,`What damage type is listed for ${name}’s ${spell}?`),tr('Тип урона','Damage Type'),answer,twoOther(answer,Object.values(damageTypes)),{statement:statement(a=>`Для способности «${spell}» героя ${name} указан ${a.toLowerCase()} тип урона.`,a=>`The listed damage type of ${name}’s ${spell} is ${a}.`)});
  });
  const innate=pick(1,'innateName',([slug,name,__,___,spells],t)=>{
   const entries=extra.innates?.[slug];
@@ -251,19 +259,19 @@ function legacyParty(){
   const own=new Set([...spells.map(a=>a[1]),...entries.map(([,r,e])=>tr(r,e))].map(x=>x.toLowerCase()));
   const wrong=shuffled(innateNames.filter(x=>!own.has(x.toLowerCase()))).slice(0,2);
   if(wrong.length!==2)return null;
-  return question(t,'ability',image,tr(`Как называется врождённая способность героя ${name}?`,`What is the name of ${name}’s innate ability?`),tr('Врождённая способность','Innate Ability'),answer,wrong,{innate:true});
+  return question(t,'ability',image,tr(`Как называется врождённая способность героя ${name}?`,`What is the name of ${name}’s innate ability?`),tr('Врождённая способность','Innate Ability'),answer,wrong,{innate:true,statement:statement(a=>`«${a}» — врождённая способность героя ${name}.`,a=>`“${a}” is an innate ability of ${name}.`)});
  });
  const compare=priceComparison(usedItems);
  const fromShop=shuffled(shop.filter(([id])=>!usedItems.has(id))).slice(0,1).map(([id,name,price])=>{
   const answer=visibleMagnitude(price)+tr(" золота"," gold");
   const near=shopPrices.filter(n=>n!==price).sort((a,b)=>Math.abs(a-price)-Math.abs(b-price)).slice(0,7);
   const wrong=shuffled(near).slice(0,2).map(n=>visibleMagnitude(n)+tr(" золота"," gold"));
-  return question('shop','item',id,tr(`Сколько золота стоит «${name}»?`,`How much gold does ${name} cost?`),tr("Цена предмета","Item Price"),answer,wrong,{subject:id});
+  return question('shop','item',id,tr(`Сколько золота стоит «${name}»?`,`How much gold does ${name} cost?`),tr("Цена предмета","Item Price"),answer,wrong,{subject:id,statement:statement(a=>`Цена предмета «${name}» — ${a}.`,a=>`${name} costs ${a}.`)});
  });
  const [id,name,tier]=shuffled(neutral.filter(([id])=>!usedItems.has(id)))[0];
  const nonShop=Array.isArray(tier)
-  ?question('enchantment','item',id,tr(`На каких уровнях нейтральных предметов доступно зачарование «${name}»?`,`Which neutral item tiers offer the ${name} enchantment?`),tr("Зачарование","Enchantment"),tier.join(', '),twoOther(tier.join(', '),tierSets),{subject:id})
-  :question('neutral','item',id,tr(`К какому уровню относится «${name}»?`,`Which tier does ${name} belong to?`),tr("Нейтральный предмет","Neutral Item"),tr("Уровень ","Tier ")+tier,twoOther(tr("Уровень ","Tier ")+tier,[1,2,3,4].map(n=>tr("Уровень ","Tier ")+n)),{subject:id});
+  ?question('enchantment','item',id,tr(`На каких уровнях нейтральных предметов доступно зачарование «${name}»?`,`Which neutral item tiers offer the ${name} enchantment?`),tr("Зачарование","Enchantment"),tier.join(', '),twoOther(tier.join(', '),tierSets),{subject:id,statement:statement(a=>`Зачарование «${name}» доступно только на следующих уровнях нейтральных предметов: ${a}.`,a=>`The ${name} enchantment is available only in the following neutral item tiers: ${a}.`)})
+  :question('neutral','item',id,tr(`К какому уровню относится «${name}»?`,`Which tier does ${name} belong to?`),tr("Нейтральный предмет","Neutral Item"),tr("Уровень ","Tier ")+tier,twoOther(tr("Уровень ","Tier ")+tier,[1,2,3,4].map(n=>tr("Уровень ","Tier ")+n)),{subject:id,statement:statement(a=>`Нейтральный предмет «${name}» относится к категории «${a}».`,a=>`${name} is a ${a} neutral item.`)});
  const deck=[...portraits,...speed,...attributes,...names,...cooldown,...mana,...fromShop,nonShop,...powers,...damage,...innate,runeQuestion(),championQuestion(),compare].filter(Boolean);
  // If a supporting asset could not load, keep the full game playable.
  if(deck.length<15)deck.push(...metric('cooldown',2,15-deck.length));
