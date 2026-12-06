@@ -76,6 +76,12 @@ h1,h2{font-size:clamp(27px,4vw,43px);line-height:1.04;letter-spacing:-.05em;marg
 .option .price-option-icon{width:37px;height:28px;flex:0 0 37px;border-radius:4px;object-fit:cover}
 .question-symbol.spheres{display:flex;justify-content:center;align-items:center;gap:8px;width:auto;aspect-ratio:auto;padding:12px}.question-symbol.spheres .orb-gem{position:relative;width:clamp(42px,8vw,60px);height:clamp(42px,8vw,60px);flex:none;border-radius:8px;overflow:hidden}
 .art .question-symbol .quiz-orb-icon{position:static;inset:auto;transform:none;width:100%;height:100%;max-width:none;object-fit:cover;border-radius:0;box-shadow:none}
+.test-ad{width:min(440px,calc(100% - 28px));max-height:calc(100% - 28px);border:1px solid #e6d9cd;border-radius:22px;padding:clamp(18px,5vw,36px);background:#fffaf3;color:var(--ink);box-shadow:0 24px 80px #23100b45;text-align:center;overflow:auto;overscroll-behavior:contain}
+.test-ad::backdrop{background:#211a18d9}.test-ad h2{margin:12px 0 6px;font-size:clamp(24px,6vw,32px);line-height:1.15}.test-ad p{margin:0 0 20px;color:var(--muted)}
+.test-ad-label{display:inline-block;margin-bottom:12px;padding:4px 9px;border-radius:999px;background:#eddcd1;color:#78352b;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.test-ad-art{min-height:clamp(104px,22vh,170px);display:grid;place-items:center;overflow:hidden;border-radius:16px;background:repeating-linear-gradient(135deg,#a5362b 0 16px,#962e25 16px 32px);color:#fff3dd;font-size:clamp(39px,12vw,70px);font-weight:900;letter-spacing:.12em;text-indent:.12em}
+.test-ad .action{width:100%;min-height:48px}.test-ad .action:focus-visible{outline:2px solid #9a3025;outline-offset:3px}
+body:has(.test-ad[open]){overflow:hidden}
 </style>
 </head>
 <body>
@@ -155,6 +161,13 @@ h1,h2{font-size:clamp(27px,4vw,43px);line-height:1.04;letter-spacing:-.05em;marg
 </section>
 <footer>Неофициальная фан-викторина · изображения и данные: Valve</footer>
 </main>
+<dialog class="test-ad" id="testAd" aria-labelledby="testAdTitle" aria-describedby="testAdCopy">
+ <span class="test-ad-label" id="testAdLabel"></span>
+ <div class="test-ad-art" aria-hidden="true">DOTA 2</div>
+ <h2 id="testAdTitle"></h2><p id="testAdCopy"></p>
+ <form method="dialog"><button class="action" id="testAdClose" type="submit" autofocus></button></form>
+</dialog>
+
 <script src="./item-abilities.js?v=1"></script>
 <script src="./guide/items-en.js?v=1"></script>
 <script src="./quiz-data-en.js?v=1"></script>
@@ -478,6 +491,27 @@ function resolve(k){
  advance.textContent=!lives||i===questions.length-1?t("Результат","Results"):t("Дальше","Next");advance.hidden=false;
  advance.focus({preventScroll:true});
 }
+const testAd=$('testAd');
+const testAdInterval=3*60*1000;
+const testAdKey='dotaQuiz.testAdLastShown.v1';
+let testAdLast=0;
+$('testAdLabel').textContent=t("Тестовая реклама","Test ad");
+$('testAdTitle').textContent=t("Пауза между партиями","Between matches");
+$('testAdCopy').textContent=t("Это макет. Рекламная сеть не подключена.","This is a mock ad. No ad network is connected.");
+$('testAdClose').textContent=t("Закрыть рекламу","Close ad");
+testAd.addEventListener('close',()=>{if(state==='finished')$('resultTitle').focus({preventScroll:true});});
+function maybeShowTestAd(){
+ if(typeof testAd.showModal!=='function'||testAd.open)return;
+ const now=Date.now();
+ try{
+  const saved=Number(localStorage.getItem(testAdKey));
+  if(Number.isFinite(saved)&&saved<=now)testAdLast=Math.max(testAdLast,saved);
+ }catch{}
+ if(testAdLast&&now-testAdLast<testAdInterval)return;
+ try{testAd.showModal();}catch{return;}
+ testAdLast=now;
+ try{localStorage.setItem(testAdKey,String(now));}catch{}
+}
 advance.addEventListener('click',()=>{
  if(state==='idle'){start();return}
  if(state!=='answered')return;
@@ -486,6 +520,7 @@ advance.addEventListener('click',()=>{
  $('resultTitle').textContent=lives?t("Викторина пройдена!","Quiz complete!"):t("Жизни закончились","Out of lives");
  $('score').textContent=t("Правильных ответов: ","Correct answers: ")+points+t(" из "," of ")+questions.length;
  $('resultTitle').focus({preventScroll:true});
+ maybeShowTestAd();
 });
 function begin(selected){
  const next=modeDecks[selected]();
