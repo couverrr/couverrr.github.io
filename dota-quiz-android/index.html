@@ -1,0 +1,597 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<script src="./locale.js?v=1"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f2f5fc">
+<title>Dota 2 Quiz · Android</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2248%22%20height%3D%2248%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%2211%22%20fill%3D%22%23932d24%22%2F%3E%3Cpath%20d%3D%22M8%2016C9%209%2015%205%2024%205c10%200%2017%206%2017%2014%200%206-4%209-10%2012-2%201-3%202-3%205h-8c0-6%203-9%207-11%205-2%207-4%207-7%200-4-4-7-10-7-4%200-7%202-8%205l5-1-8%209Z%22%20fill%3D%22%23f3e7d8%22%20stroke%3D%22%23311b1a%22%20stroke-width%3D%221.7%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M12%2013c3-4%207-5%2012-5%208%200%2013%204%2014%209%22%20fill%3D%22none%22%20stroke%3D%22%23fff9ee%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22m22%2032%206%201m-7%202%206%201%22%20stroke%3D%22%23b37c55%22%20stroke-width%3D%221.4%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2241.5%22%20r%3D%223.15%22%20fill%3D%22none%22%20stroke%3D%22%23f6ddbb%22%20stroke-width%3D%222.5%22%2F%3E%3C%2Fsvg%3E">
+<style>
+*{box-sizing:border-box} :root{color-scheme:light;--ink:#221e1c;--muted:#625b55;--line:#e6e0d9;--red:#a52f25;--paper:#fffdf9}
+body{margin:0;background:#f1f0eb;color:var(--ink);font:16px/1.5 system-ui,-apple-system,sans-serif}
+[hidden]{display:none!important}.shell{width:min(936px,calc(100% - 44px));margin:clamp(24px,6vh,76px) auto 24px}
+.mast{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;gap:12px}
+.brand{font-weight:900;letter-spacing:-.04em;font-size:22px;display:flex;align-items:center;gap:10px}
+.mark{width:30px;height:30px;display:grid;place-items:center;background:var(--red);color:white;border-radius:8px;font-size:17px}
+.tag,.label,.kicker,.chapter{font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+.tag{color:var(--muted);white-space:nowrap}.board{border:1px solid var(--line);border-radius:24px;overflow:hidden;background:var(--paper);box-shadow:0 12px 48px #30201009}
+.stats{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center;padding:15px 25px;border-bottom:1px solid var(--line);gap:10px}
+.stats>div:nth-child(2){text-align:center}.stats>div:last-child{text-align:right}.label{display:block;color:var(--muted);margin-bottom:1px}
+.value{font-size:19px;font-weight:850;font-variant-numeric:tabular-nums;white-space:nowrap}.hearts{color:var(--red);letter-spacing:.14em}.warn{color:var(--red)}
+.track{height:4px;background:#eee7df}.track b{display:block;height:100%;width:100%;background:#c64635;transform-origin:left;transition:transform .1s linear}
+.play{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,1fr);gap:clamp(22px,4vw,40px);padding:26px}
+.art{margin:0;position:relative;min-width:0;align-self:center;height:388px;overflow:hidden;isolation:isolate;border-radius:16px;background:radial-gradient(ellipse at 60% 24%,#7e5141,#332922 68%,#24201c);color:#fff3e7}
+.art img{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);width:auto;height:clamp(88px,13vw,121px);max-width:calc(100% - 24px);object-fit:contain;object-position:center;border-radius:10px;box-shadow:0 12px 30px #0e162866;z-index:1}
+.art:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#160f0cbb,transparent 34%);pointer-events:none}
+.chapter{position:absolute;bottom:15px;left:15px;z-index:1;padding:5px 9px;background:#1f1816d9;border:1px solid #ffffff4d;border-radius:6px;color:#fff4ea}
+.fallback{display:grid;place-items:center;position:absolute;inset:0;padding:26px;text-align:center;font-weight:650}
+.panel{align-self:center;min-width:0}.kicker{color:var(--red);margin:0 0 6px}
+h1,h2{font-size:clamp(27px,4vw,43px);line-height:1.04;letter-spacing:-.05em;margin:0 0 16px}
+.answers{display:grid;gap:8px}button{font:inherit;cursor:pointer}button:focus-visible{outline:3px solid #375da8;outline-offset:3px}
+.option{width:100%;display:flex;gap:12px;align-items:center;text-align:left;background:#fff;border:1px solid var(--line);border-radius:11px;min-height:48px;color:var(--ink);padding:7px 10px;font-weight:700}
+.option:not(:disabled):hover{background:#f9eee8;border-color:#bf897a}
+.option:disabled{cursor:default;color:var(--ink);opacity:1}.letter{display:grid;place-items:center;flex:0 0 28px;height:28px;background:#f2eee9;border-radius:6px;color:#65564d;font-size:13px;font-weight:850}
+.option.correct{background:#e8f4eb;border-color:#7dad8b}.option.wrong{background:#faeae6;border-color:#c77d71}
+.actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px;min-height:41px}
+#notice{margin:0;color:var(--muted);font-size:13px;font-weight:650;flex:1;min-width:110px}
+.action{background:#26211f;color:white;border:0;border-radius:9px;padding:8px 15px;min-height:40px;font-weight:750;font-size:14px}
+.action:hover{background:#53423a}.result{text-align:center;padding:clamp(40px,8vw,82px) 25px}.result p{margin:0 0 18px;color:var(--muted)}footer{margin-top:13px;text-align:right;font-size:11px;color:var(--muted)}
+@media(max-width:680px){.shell{width:calc(100% - 24px);margin:16px auto}.mast{margin:0 2px 10px}.brand{font-size:19px}.tag{font-size:9px}.board{border-radius:18px}.stats{padding:10px 13px}.value{font-size:17px}.play{grid-template-columns:1fr;padding:12px;gap:13px}.art{width:100%;height:88px;border-radius:12px}.art img{height:54px}.chapter{left:8px;bottom:8px;font-size:9px}.panel{padding:0 2px 3px}h1{margin-bottom:12px}.actions{margin-top:9px}}
+@media(prefers-reduced-motion:reduce){.track b{transition:none}}
+.art.ability{background:radial-gradient(ellipse at 50% 40%,#80503c,#3a2a23 62%,#24201c)}.chapter{max-width:calc(100% - 30px)}
+.mode-menu{padding:clamp(22px,6vw,54px)}.mode-menu h1{margin-bottom:8px}.menu-intro{color:var(--muted);margin:0 0 24px}.mode-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.mode-card{display:flex;align-items:flex-start;flex-direction:column;gap:9px;text-align:left;padding:clamp(15px,3vw,26px);border:1px solid #e8cabe;background:#fbefe9;color:var(--ink);border-radius:16px;min-height:188px;transition:background .15s,border-color .15s}.mode-card:hover{background:#f6e2d7;border-color:#c99584}.mode-card strong{font-size:clamp(18px,2.4vw,25px);line-height:1.16;letter-spacing:-.03em}.mode-card>span:not(.mode-symbol):not(.mode-go){color:var(--muted);font-size:14px}.truth-card{background:#edf3eb;border-color:#cddcc9}.truth-card:hover{background:#e3eddf;border-color:#8aab83}.mode-symbol{font-size:13px;font-weight:850;letter-spacing:.11em;border-radius:8px;padding:5px 8px;background:#a52f25;color:#fff}.truth-card .mode-symbol{background:#3a633e}.mode-go{margin-top:auto;font-size:13px;font-weight:800}.mode-go span{margin-left:3px}.gamebar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 25px;border-bottom:1px solid var(--line)}.gamebar .label{margin:0;text-align:right}.menu-back{padding:5px 8px;border:0;border-radius:6px;color:var(--ink);background:#f1ece6;font-weight:750;font-size:13px}.menu-back:hover{background:#e8dfd5}.answers.binary{grid-template-columns:1fr 1fr}.binary .option{min-height:64px;justify-content:center;text-align:center}.binary .option:first-child:not(.wrong):not(.correct){background:#edf3eb;border-color:#cddcc9}.binary .option:last-child:not(.wrong):not(.correct){background:#fbefe9;border-color:#e8cabe}.binary .option:first-child .letter{background:#dcebdd;color:#305735}.binary .option:last-child .letter{background:#f4ddd3;color:#8d2d23}.binary .option:not(:disabled):hover{filter:brightness(.95)}
+@media(max-width:570px){.mode-grid{grid-template-columns:1fr;gap:10px}.mode-card{min-height:143px}.menu-intro{margin-bottom:16px}.gamebar{padding:6px 13px}.binary .option{min-height:56px}}
+.mode-grid.three-modes{grid-template-columns:repeat(3,minmax(0,1fr))}.talent-card{background:#f5efd9;border-color:#e3d3a6}.talent-card:hover{background:#f0e5c4;border-color:#bca16a}.talent-card .mode-symbol{background:#695021}.talent-level{position:relative;text-align:center;padding:1px 0 16px}.talent-level span{position:relative;z-index:1;display:inline-block;background:#6c5126;color:#fff4db;border-radius:20px;padding:3px 11px;font-size:12px;font-weight:800}.talent-level:before{content:"";position:absolute;top:17px;left:50%;width:1px;height:13px;background:#a98d54}.talent-level:after{content:"";position:absolute;bottom:0;left:25%;right:25%;height:13px;border:1px solid #a98d54;border-bottom:0;border-radius:10px 10px 0 0}.answers.branches{grid-template-columns:repeat(2,minmax(0,1fr))}.branches .option{align-items:flex-start;flex-direction:column;gap:6px;min-height:75px;overflow-wrap:anywhere;line-height:1.28;font-size:14px}.branches .letter{flex:0 0 auto;height:22px;width:24px;color:#604921;background:#f3e7cb}.branches .option:not(.wrong):not(.correct){background:#fbf4e3;border-color:#e5d6b3}.branches .option:not(:disabled):hover{background:#f5e8ca;border-color:#bca16a}
+@media(max-width:680px){.mode-grid.three-modes{grid-template-columns:1fr}}
+.menu-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.profile-button{display:flex;align-items:center;gap:8px;white-space:nowrap;border:1px solid var(--line);border-radius:11px;background:#fff;color:var(--ink);padding:6px 9px;font-size:13px}.profile-button:hover{background:#f6eee7;border-color:#bc9f8c}.avatar{display:grid;place-items:center;flex:none;width:29px;height:29px;border-radius:8px;color:#fff4ec;background:#813f2e;font-weight:850;font-size:13px}.daily{margin-top:24px;padding-top:22px;border-top:1px solid var(--line)}.subhead{display:flex;align-items:center;justify-content:space-between;gap:10px}.daily h2,.records h2{font-size:clamp(20px,3vw,26px);line-height:1.15;margin:0;letter-spacing:-.03em}.summary{font-size:12px;font-weight:800;white-space:nowrap;color:#59432e;background:#f1e7db;border-radius:12px;padding:4px 9px}.subcopy{font-size:13px;color:var(--muted);margin:7px 0 13px}.quest-list{list-style:none;padding:0;margin:0;display:grid;gap:7px}.quest{display:grid;grid-template-columns:1fr auto;gap:5px 9px;border:1px solid var(--line);border-radius:10px;padding:9px 11px;background:#fff}.quest strong,.quest-count{font-size:13px}.quest-count{white-space:nowrap;color:var(--muted);font-variant-numeric:tabular-nums}.quest.done .quest-count{color:#2e6038;font-weight:800}.quest progress{grid-column:1 / -1;width:100%;height:6px;border:0;border-radius:10px;overflow:hidden;background:#ece4dc;accent-color:#87563d}.quest progress::-webkit-progress-bar{background:#ece4dc}.quest progress::-webkit-progress-value{background:#87563d}.quest.done progress::-webkit-progress-value{background:#4b8157}.profile{padding:clamp(20px,5vw,45px)}.profile-heading{display:flex;align-items:center;gap:14px;margin:22px 0 16px}.big-avatar{width:53px;height:53px;border-radius:13px;font-size:23px}.profile-heading h1{margin:0;overflow-wrap:anywhere}.name-form label{display:block;color:var(--muted);font-size:13px;font-weight:700;margin-bottom:4px}.name-form>div{display:flex;gap:8px;align-items:center}.name-form input{font:inherit;min-width:0;width:min(100%,290px);border:1px solid #d5c6b8;border-radius:9px;padding:7px 10px;color:var(--ink);background:#fff}.name-form [role=status]{margin:4px 0 12px;color:#35623c;font-size:12px;min-height:18px}.stats-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.stats-grid>div{background:#f6efe6;border-radius:10px;padding:10px;display:grid;gap:1px}.stats-grid strong{font-size:21px;font-variant-numeric:tabular-nums}.stats-grid span{font-size:12px;color:var(--muted)}.records{margin-top:24px}.records dl{margin:8px 0}.records dl>div{display:flex;justify-content:space-between;gap:8px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}.records dd{margin:0;white-space:nowrap;font-weight:750}.profile>.subcopy{margin:14px 0 0}.profile :focus-visible{outline-offset:3px}
+@media(max-width:570px){.menu-heading{gap:8px}.profile-button{gap:5px;padding:4px 6px;font-size:12px}.profile-button .avatar{width:22px;height:22px}.daily{margin-top:19px;padding-top:16px}.stats-grid>div{padding:7px}}
+.workshop{margin-top:22px;border-top:1px solid var(--line);padding-top:17px}.build-card:hover{background:#e4edf6;border-color:#9bb2cb}.build-play .art{background:radial-gradient(ellipse at 56% 40%,#4a6779,#293747 68%,#242c37)}.build-play h1{margin-bottom:6px}.build-hint{margin:0 0 12px;font-size:13px;color:var(--muted)}.answers.item-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.item-choice{gap:7px;min-height:42px;padding:4px 6px;font-size:13px;line-height:1.16;overflow-wrap:anywhere}.item-choice img{width:29px;height:22px;object-fit:contain;flex:0 0 29px;border-radius:3px;background:#333d48}.item-choice[aria-pressed=true]:not(.correct):not(.wrong){background:#e6f0fb;border-color:#769abd;box-shadow:inset 0 0 0 1px #769abd}.action:disabled{opacity:.52;cursor:default}
+@media(max-width:680px){.item-choice{font-size:12px}.item-choice img{width:24px;flex-basis:24px}}
+.build-card{background:#edf2f7;border-color:#d2dde9}.build-card .mode-symbol{background:#395c81}.invoke-card{background:#f1edf8;border-color:#ded5ec}.invoke-card:hover{background:#eae0f5;border-color:#a88dc2}.invoke-card .mode-symbol{background:#5e427c}.orb-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 11px}.orb-slots{display:flex;gap:7px}.orb-slot,.orb-gem{display:grid;place-items:center;border-radius:50%;font-weight:900}.orb-slot{width:37px;height:37px;border:1px dashed #b6a8a0;background:#f3eee9;color:#746760}.orb-slot.filled{border-style:solid}.orb-gem{width:24px;height:24px;flex:0 0 24px;font-size:12px}.orb-Q{background:#dceffc;color:#175681;border-color:#98c4de}.orb-W{background:#eee3fc;color:#61438b;border-color:#c3a9df}.orb-E{background:#fae3d5;color:#8a391f;border-color:#d8aa97}.answers.orb-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.orb-option{justify-content:center;flex-direction:column;gap:4px;padding:5px 3px;min-height:57px;font-size:12px}.orb-option:disabled:not(.correct):not(.wrong),#undoOrb:disabled{opacity:.57}.orb-slots.correct .orb-slot{box-shadow:0 0 0 1px #61876a}.orb-slots.wrong .orb-slot{box-shadow:0 0 0 1px #bb6b60}
+@media(max-width:680px){.mode-grid.workshop{grid-template-columns:1fr}}
+.brand .mark{flex:none;width:36px;height:36px;background:none;border-radius:0}.brand .mark svg{display:block;width:100%;height:100%}
+
+.time-picker{border:0;padding:0;min-width:0;margin:0 0 15px}.time-picker legend{padding:0;margin-bottom:6px;color:var(--muted);font-size:13px;font-weight:750}.time-options{display:flex;flex-wrap:wrap;gap:5px}.time-options label{position:relative;cursor:pointer}.time-options input{position:absolute;width:1px;height:1px;opacity:0}.time-options span{display:grid;place-items:center;min-height:44px;padding:5px 9px;border-radius:8px;border:1px solid var(--line);background:#fff;font-size:13px;font-weight:700;white-space:nowrap}.time-options label:hover span{border-color:#b58d7b}.time-options input:checked+span{color:#fff;background:var(--red);border-color:var(--red)}.time-options input:focus-visible+span{outline:2px solid #375da8;outline-offset:2px}
+.menu-links{display:grid;grid-template-columns:repeat(2,auto);gap:6px;flex:none}.guide-link{text-decoration:none}.guide-link .avatar{background:#465b48}@media(max-width:680px){
+.mode-menu .menu-heading{flex-direction:column;align-items:stretch;gap:12px}
+.mode-menu .menu-heading .menu-intro{margin-bottom:0}
+.mode-menu .menu-heading + .time-picker{margin-top:16px}
+.mode-menu .menu-links{grid-template-columns:minmax(0,1fr);width:100%;gap:8px}
+.mode-menu .menu-links .profile-button{box-sizing:border-box;width:100%;min-height:44px;padding:8px 11px;gap:9px;text-align:left;font-size:14px}
+.mode-menu .menu-links .avatar{width:26px;height:26px;flex-shrink:0}
+.mode-menu .menu-links .profile-button>span:last-child{margin-left:auto}
+}
+
+#levelSeriesHint{margin:-4px 0 10px;color:var(--muted);font-size:13px;font-weight:650}
+.answers.level-series .option{font-variant-numeric:tabular-nums}
+#standardStatus{margin:8px 0 0;color:var(--muted);font-size:13px}
+.mast-aside{display:flex;align-items:center;gap:8px;flex-shrink:0}@media(max-width:480px){.mast-aside .tag{display:none}}
+/* During a touch game, keep scroll and pinch zoom but suppress double-tap zoom. */
+@media (any-pointer: coarse) {
+ #game, #game button { touch-action: manipulation; }
+}
+.question-symbol{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);z-index:1;display:grid;place-items:center;width:clamp(74px,12vw,98px);aspect-ratio:1;border:1px solid #f3cda87a;border-radius:20px;background:#1f1316aa;color:#ffe4ad;font-size:clamp(38px,7vw,53px);line-height:1;text-shadow:0 3px 12px #29171299}
+.option .price-option-icon{width:37px;height:28px;flex:0 0 37px;border-radius:4px;object-fit:cover}
+.question-symbol.spheres{display:flex;justify-content:center;align-items:center;gap:8px;width:auto;aspect-ratio:auto;padding:12px}.question-symbol.spheres .orb-gem{position:relative;width:clamp(42px,8vw,60px);height:clamp(42px,8vw,60px);flex:none;border-radius:8px;overflow:hidden}
+.art .question-symbol .quiz-orb-icon{position:static;inset:auto;transform:none;width:100%;height:100%;max-width:none;object-fit:cover;border-radius:0;box-shadow:none}
+.test-ad{width:min(440px,calc(100% - 28px));max-height:calc(100% - 28px);border:1px solid #e6d9cd;border-radius:22px;padding:clamp(18px,5vw,36px);background:#fffaf3;color:var(--ink);box-shadow:0 24px 80px #23100b45;text-align:center;overflow:auto;overscroll-behavior:contain}
+.test-ad::backdrop{background:#211a18d9}.test-ad h2{margin:12px 0 6px;font-size:clamp(24px,6vw,32px);line-height:1.15}.test-ad p{margin:0 0 20px;color:var(--muted)}
+.test-ad-label{display:inline-block;margin-bottom:12px;padding:4px 9px;border-radius:999px;background:#eddcd1;color:#78352b;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.test-ad-art{min-height:clamp(104px,22vh,170px);display:grid;place-items:center;overflow:hidden;border-radius:16px;background:repeating-linear-gradient(135deg,#a5362b 0 16px,#962e25 16px 32px);color:#fff3dd;font-size:clamp(39px,12vw,70px);font-weight:900;letter-spacing:.12em;text-indent:.12em}
+.test-ad .action{width:100%;min-height:48px}.test-ad .action:focus-visible{outline:2px solid #9a3025;outline-offset:3px}
+body:has(.test-ad[open]){overflow:hidden}
+</style>
+<link rel="stylesheet" href="./android.css?v=1">
+</head>
+<body class="app-quiz">
+<main class="shell">
+<header class="mast"><div class="brand"><span class="mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48"><rect width="48" height="48" rx="11" fill="#3158dd"/><path d="M8 16C9 9 15 5 24 5c10 0 17 6 17 14 0 6-4 9-10 12-2 1-3 2-3 5h-8c0-6 3-9 7-11 5-2 7-4 7-7 0-4-4-7-10-7-4 0-7 2-8 5l5-1-8 9Z" fill="#f3e7d8" stroke="#311b1a" stroke-width="1.7" stroke-linejoin="round"/><path d="M12 13c3-4 7-5 12-5 8 0 13 4 14 9" fill="none" stroke="#fff9ee" stroke-width="1.5" stroke-linecap="round"/><path d="m22 32 6 1m-7 2 6 1" stroke="#b37c55" stroke-width="1.4" stroke-linecap="round"/><circle cx="24" cy="41.5" r="3.15" fill="none" stroke="#f6ddbb" stroke-width="2.5"/></svg></span><span>Dota 2 Quiz<small>Android · макет</small></span></div><div class="mast-aside" id="mastAside"><span class="tag" id="modeTag">Выбор режима</span></div></header>
+<section class="board" aria-label="Викторина по Dota 2">
+<section class="mode-menu" id="modeMenu" aria-labelledby="menuTitle">
+<div class="menu-heading"><div class="app-intro">
+<p class="kicker">Тренировка знаний</p>
+<h1 id="menuTitle" tabindex="-1">Выбери режим</h1>
+<p class="menu-intro">До 15 раундов и 3 жизни.</p><svg class="app-sigil" viewBox="0 0 128 115" aria-hidden="true"><rect x="34" y="13" width="70" height="90" rx="14" transform="rotate(13 69 58)" fill="#a5bbff"/><rect x="28" y="13" width="70" height="90" rx="14" transform="rotate(-10 63 58)" fill="currentColor"/><path d="M56 57c0-7 14-9 14-18a11 11 0 0 0-22 0m8 31h.05" fill="none" stroke="#f4f7ff" stroke-width="7" stroke-linecap="round"/><path d="M108 11v16m-8-8h16M15 76v12m-6-6h12" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+</div><div class="menu-links"><a class="profile-button guide-link" href="./guide/"><span class="avatar" aria-hidden="true">▤</span><strong>Справочник</strong><span aria-hidden="true">›</span></a><button class="profile-button" id="openProfile" type="button"><span class="avatar" id="menuAvatar" aria-hidden="true">И</span><strong>Профиль</strong><span aria-hidden="true">›</span></button></div></div>
+<fieldset class="time-picker">
+<legend>Время на ответ</legend>
+<div class="time-options">
+<label><input name="roundTime" type="radio" value="15" checked><span>15 сек.</span></label>
+<label><input name="roundTime" type="radio" value="20"><span>20 сек.</span></label>
+<label><input name="roundTime" type="radio" value="25"><span>25 сек.</span></label>
+<label><input name="roundTime" type="radio" value="30"><span>30 сек.</span></label>
+<label><input name="roundTime" type="radio" value="0"><span>Без времени</span></label>
+</div>
+</fieldset>
+<p id="standardStatus" role="status" hidden></p>
+<h2 class="app-section-title">Режимы игры</h2>
+<div class="mode-grid three-modes">
+<button class="mode-card standard-card" id="chooseStandard" type="button"><span class="mode-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14v14H5zM9 10h6m-6 4h6"/></svg></span><strong>Стандартная викторина</strong><span>Герои, способности и предметы. Три варианта ответа.</span><span class="mode-go">Играть <span aria-hidden="true">›</span></span></button>
+<button class="mode-card truth-card" id="chooseTruth" type="button"><span class="mode-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 3 3 5-6m3 3 6 6m0-6-6 6"/></svg></span><strong>Правда / ложь</strong><span>Оцени утверждение. Правда слева, ложь справа.</span><span class="mode-go">Играть <span aria-hidden="true">›</span></span></button>
+<button class="mode-card talent-card" id="chooseTalent" type="button"><span class="mode-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19v-5m0 1-6-6m6 6 6-6"/><circle cx="6" cy="7" r="2"/><circle cx="18" cy="7" r="2"/><circle cx="12" cy="20" r="1"/></svg></span><strong>Дерево талантов</strong><span>Какой из двух талантов принадлежит этому герою?</span><span class="mode-go">Играть <span aria-hidden="true">›</span></span></button>
+</div>
+<section class="daily" aria-labelledby="dailyTitle">
+<div class="subhead"><h2 id="dailyTitle">Ежедневные задания</h2><span id="dailySummary" class="summary">0 / 3</span></div>
+<p class="subcopy">Прогресс обновляется в полночь по местному времени.</p>
+<ul class="quest-list" id="dailyList"></ul>
+</section>
+<h2 class="app-section-title">Тренировка</h2>
+<div class="mode-grid workshop">
+<button class="mode-card build-card" id="chooseBuild" type="button"><span class="mode-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h6v6H4zm10 0h6v6h-6zM4 14h6v6H4zm10 0h6v6h-6z"/></svg></span><strong>Сборка предметов</strong><span>Отметь нужные компоненты из 10 предметов.</span><span class="mode-go">Играть <span aria-hidden="true">›</span></span></button>
+<button class="mode-card invoke-card" id="chooseInvoke" type="button"><span class="mode-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="15" r="3"/><circle cx="17" cy="15" r="3"/><circle cx="12" cy="7" r="3"/></svg></span><strong>Invoke</strong><span>Собери заклинание Инвокера из трёх сфер.</span><span class="mode-go">Играть <span aria-hidden="true">›</span></span></button>
+</div>
+</section>
+<section class="profile" id="profileScreen" aria-labelledby="profileTitle" hidden>
+<button class="menu-back" id="closeProfile" type="button"><span aria-hidden="true">←</span> В меню</button>
+<div class="profile-heading"><span class="avatar big-avatar" id="profileAvatar" aria-hidden="true">И</span><div><p class="kicker">Профиль игрока</p><h1 id="profileTitle" tabindex="-1">Игрок</h1></div></div>
+<form id="nameForm" class="name-form"><label for="playerName">Никнейм</label><div><input id="playerName" name="playerName" type="text" maxlength="24" placeholder="Игрок" autocomplete="off"><button type="submit" class="action">Сохранить</button></div><p id="nameStatus" role="status"></p></form>
+<div class="stats-grid">
+<div><strong id="playedTotal">0</strong><span>Партий завершено</span></div>
+<div><strong id="correctTotal">0</strong><span>Правильных ответов</span></div>
+<div><strong id="profileDaily">0 / 3</strong><span>Заданий сегодня</span></div>
+</div>
+<section class="records" aria-labelledby="recordsTitle"><h2 id="recordsTitle">Лучшие результаты</h2><dl id="bestScores"></dl></section>
+<p class="subcopy">Профиль и прогресс хранятся в этом браузере.</p>
+</section>
+<div id="game" hidden>
+<div class="gamebar"><button class="menu-back" id="backToMenu" type="button"><span aria-hidden="true">←</span> Режимы</button><span class="label" id="gameMode"></span></div>
+<div class="stats">
+<div><span class="label">Раунд</span><span class="value" id="round">01 / 15</span></div>
+<div><span class="label">Время</span><span class="value" id="clock">00:15</span></div>
+<div><span class="label">Жизни</span><span class="value hearts" id="hearts" role="img" aria-label="3 из 3 жизней">♥♥♥</span></div>
+</div>
+<div class="track" id="timerTrack" aria-hidden="true"><b id="fill"></b></div>
+<div class="play" id="play">
+<figure class="art" id="art"><div class="fallback" id="fallback" hidden></div><span id="questionSymbol" class="question-symbol" aria-hidden="true" hidden></span><img id="portrait" alt="Портрет загаданного героя"><figcaption class="chapter" id="chapter">Герои Dota 2</figcaption></figure>
+<section class="panel" aria-labelledby="question">
+<p class="kicker" id="promptType">Вопрос</p>
+<h1 id="question">Кто изображён на картинке?</h1>
+<p id="levelSeriesHint" hidden>Базовые значения: уровни 1 → 4</p>
+<div id="talentLevel" class="talent-level" hidden><span id="talentLevelText"></span></div>
+<p id="buildHint" class="build-hint" hidden>Выбери все прямые компоненты. Свитки-рецепты не учитываются.</p>
+<div id="invokeControls" hidden>
+<p class="build-hint">Выбери три сферы. Порядок не важен.</p>
+<div class="orb-bar"><div class="orb-slots" id="orbSlots" role="group" aria-label="Выбранные сферы"></div><button class="menu-back" id="undoOrb" type="button" disabled>Убрать последнюю</button></div>
+</div>
+<div class="answers" id="answers"></div>
+<div class="actions"><p id="notice" role="status">15 секунд на ответ</p><button class="action" id="checkBuild" type="button" disabled hidden>Проверить сборку</button><button class="action" id="castInvoke" type="button" disabled hidden>Вызвать</button><button class="action" id="advance" type="button">Начать</button></div>
+</section>
+</div>
+<section class="result" id="result" hidden><h2 id="resultTitle" tabindex="-1"></h2><p id="score"></p><button type="button" class="action" id="restart">Сыграть заново</button></section>
+</div>
+</section>
+<footer>Неофициальная фан-викторина · изображения и данные: Valve</footer>
+</main>
+<dialog class="test-ad" id="testAd" aria-labelledby="testAdTitle" aria-describedby="testAdCopy">
+ <span class="test-ad-label" id="testAdLabel"></span>
+ <div class="test-ad-art" aria-hidden="true">DOTA 2</div>
+ <h2 id="testAdTitle"></h2><p id="testAdCopy"></p>
+ <form method="dialog"><button class="action" id="testAdClose" type="submit" autofocus></button></form>
+</dialog>
+
+<script src="./item-abilities.js?v=1"></script>
+<script src="./guide/items-en.js?v=1"></script>
+<script src="./quiz-data-en.js?v=1"></script>
+<script src="./standard-extra.js?v=1"></script>
+<script src="./quiz-item-meta.js?v=no-enchantments"></script>
+<script src="./standard-quiz.js?v=no-enchantments"></script>
+ <script src="./true-false.js?v=1"></script>
+ <script src="./talent-all.js?v=1"></script>
+<script>
+const L=window.DOTA_LOCALE;
+const {t}=L;
+const strings={"Android · макет":"Android · concept","Режимы игры":"Game modes","Тренировка":"Practice","Викторина по Dota 2":"Dota 2 Quiz","Выбор режима":"Choose a mode","Тренировка знаний":"Test your knowledge","Выбери режим":"Choose a mode","До 15 раундов и 3 жизни.":"Up to 15 rounds and 3 lives.","Справочник":"Guide","Профиль":"Profile","Время на ответ":"Time per round","Без времени":"No timer","15 сек.":"15 sec.","20 сек.":"20 sec.","25 сек.":"25 sec.","30 сек.":"30 sec.","Стандартная викторина":"Standard Quiz","Герои, способности и предметы. Три варианта ответа.":"Heroes, abilities and items. Three choices per question.","Играть":"Play","Правда / ложь":"True / False","Оцени утверждение. Правда слева, ложь справа.":"Decide if the statement is true (left) or false (right).","Дерево талантов":"Talent Tree","Какой из двух талантов принадлежит этому герою?":"Which of these two talents belongs to this hero?","Ежедневные задания":"Daily Challenges","Прогресс обновляется в полночь по местному времени.":"Progress resets at midnight local time.","Сборка предметов":"Item Builds","Отметь нужные компоненты из 10 предметов.":"Pick the required components from 10 items.","Собери заклинание Инвокера из трёх сфер.":"Combine three orbs to create an Invoker spell.","В меню":"Back to menu","Профиль игрока":"Player Profile","Игрок":"Player","И":"P","Никнейм":"Nickname","Сохранить":"Save","Партий завершено":"Games completed","Правильных ответов":"Correct answers","Заданий сегодня":"Challenges today","Лучшие результаты":"Best Scores","Профиль и прогресс хранятся в этом браузере.":"Your profile and progress are stored in this browser.","Режимы":"Modes","Раунд":"Round","Время":"Time","Жизни":"Lives","3 из 3 жизней":"3 of 3 lives","Портрет загаданного героя":"Hero portrait","Герои Dota 2":"Dota 2 Heroes","Вопрос":"Question","Кто изображён на картинке?":"Who is shown in the picture?","Базовые значения: уровни 1 → 4":"Base values: levels 1 → 4","Выбери все прямые компоненты. Свитки-рецепты не учитываются.":"Pick all direct components. Recipe scrolls do not count.","Выбери три сферы. Порядок не важен.":"Choose three orbs. Order does not matter.","Выбранные сферы":"Selected orbs","Убрать последнюю":"Remove last orb","15 секунд на ответ":"15 seconds to answer","Проверить сборку":"Check build","Вызвать":"Invoke","Начать":"Start","Сыграть заново":"Play again","Неофициальная фан-викторина · изображения и данные: Valve":"Unofficial fan quiz · images and game data: Valve"};
+if(L.isEnglish){
+ const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{
+  acceptNode:node=>node.parentElement.closest('script,style')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT
+ });
+ while(walker.nextNode()){
+  const node=walker.currentNode,v=node.nodeValue,localized=strings[v.trim()];
+  if(localized)node.nodeValue=v.replace(v.trim(),localized);
+ }
+ for(const attr of ['aria-label','placeholder','alt']){
+  for(const node of document.querySelectorAll('['+attr+']')){
+   const localized=strings[node.getAttribute(attr)];if(localized)node.setAttribute(attr,localized);
+  }
+ }
+ document.title='Dota 2 Quiz · Android';
+}
+L.mount(document.getElementById('mastAside'));
+document.querySelector('.guide-link').href=L.url(document.querySelector('.guide-link').getAttribute('href'));
+const ROUND_LIMIT=15;
+function shuffled(items){
+ const copy=[...items];
+ for(let j=copy.length-1;j>0;j--){
+  const k=Math.floor(Math.random()*(j+1));
+  [copy[j],copy[k]]=[copy[k],copy[j]];
+ }
+ return copy;
+}
+function makeParty(){return window.DOTA_STANDARD_QUIZ?.makeParty()??[];}
+function makeTruthParty(){return window.DOTA_TRUE_FALSE?.makeParty()??[];}
+ function makeTalentParty(){return window.DOTA_TALENT_ALL?.makeParty(L.isEnglish?'en':'ru',ROUND_LIMIT)??[];}
+ // Direct components from Valve's item feed, checked 2026-12-04; recipe scrolls omitted.
+const itemNamesRu={"bracer":"Bracer","circlet":"Circlet","gauntlets":"Gauntlets of Strength","wraith_band":"Wraith Band","slippers":"Slippers of Agility","null_talisman":"Null Talisman","mantle":"Mantle of Intelligence","phase_boots":"Phase Boots","boots":"Boots of Speed","chainmail":"Chainmail","blades_of_attack":"Blades of Attack","arcane_boots":"Arcane Boots","ring_of_basilius":"Ring of Basilius","wizard_hat":"Wizard Hat","tranquil_boots":"Tranquil Boots","wind_lace":"Wind Lace","ring_of_regen":"Ring of Regen","spirit_vessel":"Spirit Vessel","urn_of_shadows":"Urn of Shadows","diadem":"Diadem","force_staff":"Force Staff","staff_of_wizardry":"Staff of Wizardry","fluffy_hat":"Fluffy Hat","hurricane_pike":"Hurricane Pike","dragon_lance":"Dragon Lance","lotus_orb":"Lotus Orb","pers":"Perseverance","platemail":"Platemail","energy_booster":"Energy Booster","black_king_bar":"Black King Bar","mithril_hammer":"Mithril Hammer","ogre_axe":"Ogre Axe","manta":"Manta Style","yasha":"Yasha","sphere":"Linken's Sphere","ultimate_orb":"Ultimate Orb","sange":"Sange","belt_of_strength":"Belt of Strength","blade_of_alacrity":"Blade of Alacrity","boots_of_elves":"Band of Elvenskin","kaya":"Kaya","robe":"Robe of the Magi","cyclone":"Eul's Scepter of Divinity","void_stone":"Void Stone","ultimate_scepter":"Aghanim's Scepter","point_booster":"Point Booster","aether_lens":"Aether Lens","veil_of_discord":"Veil of Discord","voodoo_mask":"Voodoo Mask","blade_mail":"Blade Mail","broadsword":"Broadsword","splintmail":"Splintmail","maelstrom":"Maelstrom","gloves":"Gloves of Haste","mjollnir":"Mjollnir","hyperstone":"Hyperstone","radiance":"Radiance","relic":"Sacred Relic","talisman_of_evasion":"Talisman of Evasion","vladmir":"Vladmir's Offering","buckler":"Buckler","lifesteal":"Morbid Mask","assault":"Assault Cuirass","heart":"Heart of Tarrasque","reaver":"Reaver","ring_of_tarrasque":"Ring of Tarrasque","sheepstick":"Scythe of Vyse","mystic_staff":"Mystic Staff","tiara_of_selemene":"Tiara of Selemene","orchid":"Orchid Malevolence","oblivion_staff":"Oblivion Staff","claymore":"Claymore"};
+const itemNames=L.isEnglish?{...itemNamesRu,...window.DOTA_ITEMS_EN?.names}:itemNamesRu;
+const itemRecipes=[["bracer",["circlet","gauntlets"]],["wraith_band",["circlet","slippers"]],["null_talisman",["circlet","mantle"]],["phase_boots",["boots","chainmail","blades_of_attack"]],["arcane_boots",["boots","ring_of_basilius","wizard_hat"]],["tranquil_boots",["boots","wind_lace","ring_of_regen"]],["spirit_vessel",["urn_of_shadows","diadem"]],["force_staff",["staff_of_wizardry","fluffy_hat"]],["hurricane_pike",["force_staff","dragon_lance"]],["lotus_orb",["pers","platemail","energy_booster"]],["black_king_bar",["mithril_hammer","ogre_axe"]],["manta",["yasha","diadem"]],["sphere",["pers","ultimate_orb"]],["sange",["ogre_axe","belt_of_strength"]],["yasha",["blade_of_alacrity","boots_of_elves"]],["kaya",["staff_of_wizardry","robe"]],["cyclone",["staff_of_wizardry","void_stone","wind_lace"]],["ultimate_scepter",["point_booster","staff_of_wizardry","ogre_axe","blade_of_alacrity"]],["dragon_lance",["blade_of_alacrity","belt_of_strength"]],["aether_lens",["energy_booster","void_stone"]],["veil_of_discord",["voodoo_mask","robe","fluffy_hat"]],["blade_mail",["broadsword","splintmail"]],["maelstrom",["mithril_hammer","gloves"]],["mjollnir",["maelstrom","hyperstone"]],["radiance",["relic","talisman_of_evasion"]],["vladmir",["buckler","ring_of_basilius","lifesteal","blades_of_attack"]],["assault",["buckler","hyperstone","platemail"]],["heart",["reaver","ring_of_tarrasque"]],["sheepstick",["mystic_staff","tiara_of_selemene"]],["orchid",["oblivion_staff","claymore"]]];
+const componentPool=[...new Set(itemRecipes.flatMap(([,parts])=>parts))];
+const itemAnswerCount=10;
+function makeBuildParty(){
+ return shuffled(itemRecipes).slice(0,ROUND_LIMIT).map(([image,parts])=>{
+  const decoys=shuffled(componentPool.filter(x=>x!==image&&!parts.includes(x)&&itemNames[x]!==itemNames[image]&&!parts.some(y=>itemNames[y]===itemNames[x])));
+  const options=[...parts];
+  for(const decoy of decoys){
+   if(options.length===itemAnswerCount)break;
+   if(!options.some(x=>itemNames[x]===itemNames[decoy]))options.push(decoy);
+  }
+  return {image,parts,options:shuffled(options),kind:'item',label:t("Целевой предмет","Target item"),prompt:itemNames[image]};
+ });
+}
+const orbNames={Q:'Quas',W:'Wex',E:'Exort'};
+// Each unique three-orb recipe for Invoker; press order is irrelevant.
+const invokeSpells=[
+ ['cold_snap','Cold Snap','QQQ'],['ghost_walk','Ghost Walk','QQW'],
+ ['ice_wall','Ice Wall','QQE'],['tornado','Tornado','QWW'],
+ ['deafening_blast','Deafening Blast','QWE'],['forge_spirit','Forge Spirit','QEE'],
+ ['emp','E.M.P.','WWW'],['alacrity','Alacrity','WWE'],
+ ['chaos_meteor','Chaos Meteor','WEE'],['sun_strike','Sun Strike','EEE']
+];
+function makeInvokeParty(){
+ return shuffled(invokeSpells).map(([id,prompt,orbs])=>({image:'invoker_'+id,prompt,orbs,options:Object.keys(orbNames),kind:'ability',label:t("Заклинание Инвокера","Invoker spell")}));
+}
+const modeRoundLimit=key=>key==='invoke'?invokeSpells.length:ROUND_LIMIT;
+const modeNames={standard:t("Стандартная викторина","Standard Quiz"),truth:t("Правда / ложь","True / False"),talent:t("Дерево талантов","Talent Tree"),build:t("Сборка предметов","Item Builds"),invoke:'Invoke'};
+const modeDecks={standard:makeParty,truth:makeTruthParty,talent:makeTalentParty,build:makeBuildParty,invoke:makeInvokeParty};
+let mode='standard', questions=[], chosenItems=new Set(), chosenOrbs=[];
+
+const asset='https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/';
+const itemImage=id=>asset+'items/'+id+'.png';
+const imageFor=q=>q.kind==='item'?itemImage(q.image):asset+(q.kind==='ability'?'abilities/':'heroes/')+q.image+'.png';
+const innateIcon=asset+'icons/innate_icon.png';
+const innateIds=new Set(Object.values(window.DOTA_QUIZ_EXTRA?.innates||{}).flat().map(x=>x[0]));
+function preload(){for(const q of questions.slice(1))if(q.kind!=='symbol')new Image().src=imageFor(q)}
+const $=id=>document.getElementById(id);
+let sec=15;
+const clock=$('clock'), portrait=$('portrait'), advance=$('advance'), answers=$('answers');
+let i=0, lives=3, points=0, state='menu', timer, deadline, timed=true;
+function stats(){
+ $('round').textContent=String(i+1).padStart(2,'0')+' / '+String(questions.length).padStart(2,'0');
+ $('hearts').textContent='♥'.repeat(lives)+'♡'.repeat(3-lives);
+ $('hearts').setAttribute('aria-label',lives+t(" из 3 жизней"," of 3 lives"));
+}
+function displayTime(ms){
+ const n=Math.ceil(ms/1000);
+ clock.textContent='00:'+String(n).padStart(2,'0');
+ clock.classList.toggle('warn',n<=5);
+ $('fill').style.transform='scaleX('+ms/(sec*1000)+')';
+}
+function fallback(on){
+ const q=questions[i];
+ if(!q||state==='menu')return;
+ const symbol=q.kind==='symbol';
+ portrait.hidden=on||symbol;
+ $('questionSymbol').hidden=!symbol;
+ $('questionSymbol').textContent=symbol?q.image:'';
+ $('questionSymbol').classList.toggle('spheres',!!q.orbsVisual);
+ if(q.orbsVisual){
+  for(const key of q.orbsVisual){
+   const gem=document.createElement('span');gem.className='orb-gem orb-'+key;
+   const icon=document.createElement('img');icon.className='quiz-orb-icon';icon.alt=orbNames[key];
+   icon.onerror=()=>{icon.hidden=true;};
+   icon.src=asset+'abilities/invoker_'+orbNames[key].toLowerCase()+'.png';
+   gem.append(icon);$('questionSymbol').append(gem);
+  }
+ }
+ $('fallback').hidden=!on||symbol;
+ $('question').textContent=on?(q.clue||q.prompt):q.prompt;
+ $('fallback').textContent=on?t("Изображение недоступно. Можно ответить по тексту.","Image unavailable. You can answer using the text clue."):'';
+}
+function show(){
+ clearInterval(timer); state='idle'; stats();
+ $('timerTrack').hidden=!timed;
+ if(timed){clock.removeAttribute('aria-label');displayTime(sec*1000)}
+ else{clock.textContent='∞';clock.setAttribute('aria-label',t("Без ограничения по времени","No time limit"));clock.classList.toggle('warn',false)}
+ $('play').hidden=false; $('result').hidden=true;
+ $('notice').textContent=timed?sec+t(" сек. на ответ"," sec. to answer"):t("Без ограничения по времени","No time limit"); advance.hidden=false; advance.textContent=t("Начать","Start");
+ const q=questions[i];
+ const talent=mode==='talent', build=mode==='build', invoke=mode==='invoke';
+ chosenItems=new Set();chosenOrbs=[];
+ $('invokeControls').hidden=!invoke;
+ $('castInvoke').hidden=true;$('castInvoke').disabled=true;
+ $('orbSlots').classList.remove('correct','wrong');
+ answers.classList.toggle('orb-grid',invoke);
+ if(invoke)renderOrbs();
+ $('play').classList.toggle('build-play',build);
+ $('buildHint').hidden=!build;
+ $('checkBuild').hidden=true;$('checkBuild').disabled=true;
+ answers.classList.toggle('item-grid',build);
+ $('promptType').textContent=mode==='truth'?t("Утверждение","Statement"):talent?t("Дерево талантов","Talent Tree"):build?t("Из чего собирается?","What builds this item?"):invoke?t("Какие сферы вызывают?","Which orbs invoke this spell?"):t("Вопрос","Question");
+ $('talentLevel').hidden=!talent;
+ if(talent)$('talentLevelText').textContent=t("Уровень ","Level ")+q.level;
+ answers.classList.toggle('branches',talent);
+ answers.classList.toggle('binary',mode==='truth');
+ $('levelSeriesHint').hidden=!q.levelSeries;
+ answers.classList.toggle('level-series',!!q.levelSeries);
+ $('art').classList.toggle('ability',q.kind==='ability');
+ $('chapter').textContent=q.label;
+ portrait.alt=q.kind==='ability'?t("Иконка способности","Ability icon"):q.kind==='item'?t("Иконка предмета","Item icon"):t("Портрет героя","Hero portrait");
+ fallback(false);
+ if(q.kind==='symbol')portrait.removeAttribute('src');else portrait.src=imageFor(q);
+ answers.replaceChildren(...q.options.map((name,k)=>{
+  const button=document.createElement('button'), letter=document.createElement('span');
+  button.type='button';button.className='option';button.disabled=true;
+  if(invoke){
+   const gem=document.createElement('span');gem.className='orb-gem orb-'+name;gem.textContent=name;gem.setAttribute('aria-hidden','true');
+   button.className='option orb-option';button.append(gem,orbNames[name]);button.onclick=()=>addOrb(name);return button;
+  }
+  if(build){
+   const icon=document.createElement('img');icon.src=itemImage(name);icon.alt='';
+   const caption=document.createElement('span');caption.textContent=itemNames[name];
+   button.className='option item-choice';button.setAttribute('aria-pressed','false');
+   button.append(icon,caption);button.onclick=()=>{
+    if(state!=='active')return;
+    if(chosenItems.has(name))chosenItems.delete(name);else chosenItems.add(name);
+    button.setAttribute('aria-pressed',String(chosenItems.has(name)));
+    $('checkBuild').disabled=!chosenItems.size;
+    $('notice').textContent=t("Выбрано: ","Selected: ")+chosenItems.size;
+   };
+   return button;
+  }
+  letter.className='letter';letter.textContent=mode==='truth'?(k===0?'✓':'×'):String.fromCharCode(65+k);
+  letter.setAttribute('aria-hidden','true');
+  button.append(letter);
+  if(q.optionItems?.[name]){
+   const icon=document.createElement('img');icon.src=itemImage(q.optionItems[name]);icon.alt='';icon.className='price-option-icon';
+   icon.onerror=()=>icon.remove();button.append(icon);
+  }
+  button.append(name);button.onclick=()=>resolve(k);return button;
+ }));
+}
+portrait.addEventListener('error',()=>{
+ const q=questions[i];
+ if(!q||q.kind==='symbol'||state==='menu')return;
+ if(q.kind==='ability'&&(q.innate||innateIds.has(q.image))&&portrait.src!==innateIcon){
+  portrait.src=innateIcon;return;
+ }
+ fallback(true);
+});
+portrait.addEventListener('load',()=>fallback(false));
+function renderOrbs(){
+ $('orbSlots').replaceChildren(...Array.from({length:3},(_,n)=>{
+  const key=chosenOrbs[n],slot=document.createElement('span');
+  slot.className=key?'orb-slot filled orb-'+key:'orb-slot';slot.textContent=key||'·';
+  slot.setAttribute('aria-label',key?orbNames[key]:t("Пусто","Empty"));return slot;
+ }));
+ const full=chosenOrbs.length===3;
+ $('castInvoke').disabled=!full;$('undoOrb').disabled=!chosenOrbs.length;
+ if(state==='active'){
+  for(const button of answers.children)button.disabled=full;
+  $('notice').textContent=t("Сфер выбрано: ","Orbs selected: ")+chosenOrbs.length+' / 3';
+ }
+}
+function addOrb(key){
+ if(mode!=='invoke'||state!=='active'||chosenOrbs.length>=3)return;
+ chosenOrbs.push(key);renderOrbs();
+ if(chosenOrbs.length===3)$('castInvoke').focus({preventScroll:true});
+}
+function start(){
+ state='active';deadline=timed?Date.now()+sec*1000:0;
+ $('notice').textContent=mode==='build'?t("Выбрано: 0","Selected: 0"):mode==='invoke'?t("Сфер выбрано: 0 / 3","Orbs selected: 0 / 3"):t("Выбери один вариант","Choose one answer");advance.hidden=true;
+ $('checkBuild').hidden=mode!=='build';
+ $('castInvoke').hidden=mode!=='invoke';
+ for(const b of answers.children)b.disabled=false;
+ answers.firstElementChild.focus({preventScroll:true});
+ if(!timed)return;
+ timer=setInterval(()=>{
+  const left=Math.max(0,deadline-Date.now());displayTime(left);
+  if(!left)resolve(-1);
+ },80);
+}
+const PROFILE_KEY='happyGoat.dotaQuizAndroid.profile.v1';
+function localDay(){
+ const d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
+}
+function selectedDailyMode(day){
+ return ['standard','truth','talent'][Math.floor(Date.parse(day+'T00:00:00Z')/86400000)%3];
+}
+function newDay(date){return {date,finished:0,correct:0,modeCorrect:0}}
+const freshPlayer=()=>({name:"",played:0,correct:0,best:{standard:0,truth:0,talent:0,build:0,invoke:0},daily:newDay(localDay())});
+function readPlayer(){
+ const base=freshPlayer();
+ try{
+  const a=JSON.parse(localStorage.getItem(PROFILE_KEY)||'null');
+  if(!a||typeof a!=='object')return base;
+  const count=x=>Number.isSafeInteger(x)&&x>=0?x:0;
+  base.name=typeof a.name==='string'?a.name.trim().slice(0,24):base.name;
+  if((base.name==='Игрок'||base.name==='Player')&&!a.customName)base.name='';
+  base.customName=Boolean(a.customName);
+  base.played=count(a.played);base.correct=count(a.correct);
+  for(const key of Object.keys(base.best))base.best[key]=Math.min(modeRoundLimit(key),count(a.best?.[key]));
+  if(a.daily?.date===base.daily.date){
+   for(const key of ['finished','correct','modeCorrect'])base.daily[key]=count(a.daily[key]);
+  }
+ }catch{}
+ return base;
+}
+let player=readPlayer();
+function checkDay(){
+ const today=localDay();
+ if(player.daily.date!==today)player.daily=newDay(today);
+}
+function savePlayer(){
+ try{localStorage.setItem(PROFILE_KEY,JSON.stringify(player));return true}catch{return false}
+}
+function recordAnswer(right,finished){
+ checkDay();
+ if(right){
+  player.correct++;player.daily.correct++;
+  if(mode===selectedDailyMode(player.daily.date))player.daily.modeCorrect++;
+ }
+ if(finished){
+  player.played++;player.daily.finished++;
+  player.best[mode]=Math.max(player.best[mode],points);
+ }
+ savePlayer();
+}
+function element(tag,value,cls){
+ const node=document.createElement(tag); if(value!==undefined)node.textContent=value;if(cls)node.className=cls;return node;
+}
+function dailyTasks(){
+ checkDay();
+ const d=player.daily;
+ const modeTask={standard:t("Дай 3 правильных ответа в стандартной викторине","Get 3 answers right in Standard Quiz"),truth:t("Дай 3 правильных ответа в «Правда / ложь»","Get 3 answers right in True / False"),talent:t("Дай 3 правильных ответа в «Дереве талантов»","Get 3 answers right in Talent Tree")};
+ return [[t("Заверши одну партию","Finish one game"),d.finished,1],[t("Дай 8 правильных ответов в любых режимах","Get 8 answers right in any mode"),d.correct,8],[modeTask[selectedDailyMode(d.date)],d.modeCorrect,3]];
+}
+function renderDaily(){
+ const tasks=dailyTasks();const done=tasks.filter(([,value,target])=>value>=target).length;
+ $('dailySummary').textContent=done+' / '+tasks.length;
+ $('profileDaily').textContent=done+' / '+tasks.length;
+ const avatar=Array.from(player.name||t('Игрок','Player'))[0].toLocaleUpperCase(L.lang);
+ $('menuAvatar').textContent=avatar;$('profileAvatar').textContent=avatar;
+ $('dailyList').replaceChildren(...tasks.map(([label,value,target])=>{
+  const li=element('li',undefined,'quest'+(value>=target?' done':''));
+  const progress=element('progress');progress.max=target;progress.value=Math.min(value,target);progress.setAttribute('aria-label',label);
+  li.append(element('strong',label),element('span',value>=target?t("✓ Готово","✓ Complete"):value+' / '+target,'quest-count'),progress);return li;
+ }));
+}
+function paintProfile(){
+ renderDaily();
+ $('profileTitle').textContent=player.name||t('Игрок','Player');
+ $('playedTotal').textContent=player.played;
+ $('correctTotal').textContent=player.correct;
+ $('bestScores').replaceChildren(...Object.entries(modeNames).map(([key,title])=>{
+  const row=element('div');row.append(element('dt',title),element('dd',player.best[key]+' / '+modeRoundLimit(key)));return row;
+ }));
+}
+function openProfile(){
+ clearInterval(timer);state='profile';
+ $('game').hidden=true;$('modeMenu').hidden=true;$('profileScreen').hidden=false;
+ $('modeTag').textContent=t("Профиль","Profile");
+ $('playerName').value=player.name;$('nameStatus').textContent='';
+ paintProfile();window.scrollTo(0,0);$('profileTitle').focus({preventScroll:true});
+}
+function resolve(k){
+ if(state!=='active')return;
+ if(timed&&Date.now()>=deadline){k=-1;displayTime(0)}
+ state='answered';clearInterval(timer);
+ const q=questions[i], build=mode==='build', invoke=mode==='invoke', good=q.options.indexOf(q.answer);
+ const right=k>=0&&(invoke?[...chosenOrbs].sort().join('')===[...q.orbs].sort().join(''):build?chosenItems.size===q.parts.length&&q.parts.every(x=>chosenItems.has(x)):k===good);
+ if(right)points++;else lives--;
+ recordAnswer(right,!lives||i===questions.length-1);
+ stats();
+ for(const [j,b] of [...answers.children].entries()){
+  b.disabled=true;
+  if(invoke)continue;
+  if(build?q.parts.includes(q.options[j]):j===good)b.classList.add('correct');
+  else if(build?chosenItems.has(q.options[j]):j===k)b.classList.add('wrong');
+ }
+ const verdict=right?t("Верно!","Correct!"):(k<0?t("Время вышло.","Time is up."):t("Неверно.","Incorrect."));
+ $('checkBuild').hidden=true;$('castInvoke').hidden=true;$('undoOrb').disabled=true;
+ if(invoke)$('orbSlots').classList.add(right?'correct':'wrong');
+ $('notice').textContent=verdict+(invoke?t(" Комбинация: "," Combination: ")+[...q.orbs].map(x=>orbNames[x]).join(' · ')+'.':build?t(" Компоненты: "," Components: ")+q.parts.map(x=>itemNames[x]).join(', ')+'.':q.explanation?' '+q.explanation:(right?'':t(" Ответ: "," Answer: ")+q.answer));
+ advance.textContent=!lives||i===questions.length-1?t("Результат","Results"):t("Дальше","Next");advance.hidden=false;
+ advance.focus({preventScroll:true});
+}
+const testAd=$('testAd');
+const testAdInterval=3*60*1000;
+const testAdKey='dotaQuizAndroid.testAdLastShown.v1';
+let testAdLast=0;
+$('testAdLabel').textContent=t("Тестовая реклама","Test ad");
+$('testAdTitle').textContent=t("Пауза между партиями","Between matches");
+$('testAdCopy').textContent=t("Это макет. Рекламная сеть не подключена.","This is a mock ad. No ad network is connected.");
+$('testAdClose').textContent=t("Закрыть рекламу","Close ad");
+testAd.addEventListener('close',()=>{if(state==='finished')$('resultTitle').focus({preventScroll:true});});
+function maybeShowTestAd(){
+ if(typeof testAd.showModal!=='function'||testAd.open)return;
+ const now=Date.now();
+ try{
+  const saved=Number(localStorage.getItem(testAdKey));
+  if(Number.isFinite(saved)&&saved<=now)testAdLast=Math.max(testAdLast,saved);
+ }catch{}
+ if(testAdLast&&now-testAdLast<testAdInterval)return;
+ try{testAd.showModal();}catch{return;}
+ testAdLast=now;
+ try{localStorage.setItem(testAdKey,String(now));}catch{}
+}
+advance.addEventListener('click',()=>{
+ if(state==='idle'){start();return}
+ if(state!=='answered')return;
+ if(lives&&i<questions.length-1){i++;show();start();return}
+ state='finished';$('play').hidden=true;$('result').hidden=false;
+ $('resultTitle').textContent=lives?t("Викторина пройдена!","Quiz complete!"):t("Жизни закончились","Out of lives");
+ $('score').textContent=t("Правильных ответов: ","Correct answers: ")+points+t(" из "," of ")+questions.length;
+ $('resultTitle').focus({preventScroll:true});
+ maybeShowTestAd();
+});
+function begin(selected){
+ const next=modeDecks[selected]();
+ $('standardStatus').hidden=true;
+ if(!next.length){
+  $('standardStatus').textContent=t("Не удалось загрузить вопросы. Обнови страницу и попробуй снова.","Could not load the questions. Refresh and try again.");
+  $('standardStatus').hidden=false;
+  return;
+ }
+ mode=selected;i=0;lives=3;points=0;sec=chosenTime;timed=sec>0;
+ questions=next;
+ $('modeMenu').hidden=true;$('profileScreen').hidden=true;$('game').hidden=false;
+ $('modeTag').textContent=questions.length+t(" раундов"," rounds");
+ $('gameMode').textContent=modeNames[mode];
+ window.scrollTo(0,0);show();preload();start();
+}
+function menu(){
+ clearInterval(timer);state='menu';
+ $('game').hidden=true;$('profileScreen').hidden=true;$('modeMenu').hidden=false;
+ renderDaily();
+ $('modeTag').textContent=t("Выбор режима","Choose a mode");
+ $('menuTitle').focus({preventScroll:true});
+}
+$('chooseStandard').addEventListener('click',()=>begin('standard'));
+$('chooseTruth').addEventListener('click',()=>begin('truth'));
+$('chooseTalent').addEventListener('click',()=>begin('talent'));
+$('chooseBuild').addEventListener('click',()=>begin('build'));
+$('chooseInvoke').addEventListener('click',()=>begin('invoke'));
+$('undoOrb').addEventListener('click',()=>{
+ if(mode!=='invoke'||state!=='active'||!chosenOrbs.length)return;
+ chosenOrbs.pop();renderOrbs();answers.firstElementChild.focus({preventScroll:true});
+});
+$('castInvoke').addEventListener('click',()=>{if(mode==='invoke'&&chosenOrbs.length===3)resolve(0)});
+$('checkBuild').addEventListener('click',()=>{if(mode==='build'&&chosenItems.size)resolve(0)});
+$('backToMenu').addEventListener('click',menu);
+$('restart').addEventListener('click',()=>begin(mode));
+$('openProfile').addEventListener('click',openProfile);
+$('closeProfile').addEventListener('click',menu);
+$('nameForm').addEventListener('submit',event=>{
+ event.preventDefault();
+ player.name=$('playerName').value.replace(/\s+/gu,' ').trim().slice(0,24);
+ player.customName=Boolean(player.name);
+ $('playerName').value=player.name;paintProfile();
+ $('nameStatus').textContent=savePlayer()?t("Никнейм сохранён.","Nickname saved."):t("Не удалось сохранить никнейм в этом браузере.","Could not save your nickname in this browser.");
+});
+const TIMER_KEY='happyGoat.dotaQuizAndroid.timer.v1';
+const timeButtons=[...document.querySelectorAll('input[name="roundTime"]')];
+const timeValues=[15,20,25,30,0];
+let chosenTime=15;
+try{
+ const saved=localStorage.getItem(TIMER_KEY);
+ if(saved==='off')chosenTime=0;
+ else if(saved!==null&&saved!==''&&timeValues.includes(Number(saved)))chosenTime=Number(saved);
+}catch{}
+for(const button of timeButtons){
+ button.checked=Number(button.value)===chosenTime;
+ button.addEventListener('change',()=>{
+  if(!button.checked)return;
+  chosenTime=Number(button.value);
+  try{localStorage.setItem(TIMER_KEY,String(chosenTime))}catch{}
+ });
+}
+document.addEventListener('visibilitychange',()=>{
+ if(document.hidden)return;
+ if(state==='menu')renderDaily();
+ if(state==='profile')paintProfile();
+});
+renderDaily();
+</script>
+</body>
+</html>
