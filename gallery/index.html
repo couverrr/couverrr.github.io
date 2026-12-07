@@ -24,7 +24,7 @@
     main{padding-block:clamp(34px,7vw,72px) 48px}
     h1{margin:0;font-size:clamp(2rem,6.6vw,4rem);line-height:1.04;font-weight:820;letter-spacing:-.055em}
     .intro{margin:10px 0 24px;color:var(--sub)}
-    .tabs{display:flex;gap:4px;width:max-content;max-width:100%;margin-bottom:20px;padding:4px;border:1px solid var(--border);border-radius:13px;background:#eff0f3}
+    .tabs{display:flex;flex-wrap:wrap;gap:4px;width:max-content;max-width:100%;margin-bottom:20px;padding:4px;border:1px solid var(--border);border-radius:13px;background:#eff0f3}
     .tabs button{border:0;border-radius:9px;background:transparent;color:var(--sub);font:inherit;font-size:.94rem;font-weight:700;min-height:44px;padding:.4em 1rem;cursor:pointer}
     .tabs button[aria-selected=true]{background:#fff;color:var(--text);box-shadow:0 1px 3px #26272a18}
     .section-bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin:0 0 14px}
@@ -36,7 +36,8 @@
     button.archive:disabled{opacity:.72;cursor:progress}
     .archive:hover{background:#33374b}
     .archive svg,.individual svg{width:17px;height:17px;flex:none}
-    .status{margin:0;padding:38px 12px;text-align:center;border:1px solid var(--border);border-radius:14px;background:#fff;color:var(--sub)}
+    .status{margin:0 0 14px;padding:38px 12px;text-align:center;border:1px solid var(--border);border-radius:14px;background:#fff;color:var(--sub)}
+    #archive-status{margin:0 0 14px;color:var(--sub);font-size:.875rem}
     .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:0;padding:0;list-style:none}
     .card{min-width:0;background:#fff;border:1px solid var(--border);border-radius:15px;overflow:hidden}
     .preview{display:block;width:100%;border:0;padding:0;aspect-ratio:1;background:#eff0f3;color:var(--sub);cursor:zoom-in}
@@ -70,6 +71,7 @@
     <div class="tabs" role="tablist" aria-label="Коллекции">
       <button type="button" id="tab-all" role="tab" aria-selected="true" aria-controls="gallery" data-filter="all">Все</button>
       <button type="button" id="tab-fortnite" role="tab" aria-selected="false" aria-controls="gallery" tabindex="-1" data-filter="fortnite">Fortnite</button>
+      <button type="button" id="tab-brainrot" role="tab" aria-selected="false" aria-controls="gallery" tabindex="-1" data-filter="brainrot">Brainrot</button>
     </div>
     <section id="gallery" role="tabpanel" aria-labelledby="tab-all" tabindex="0">
       <div class="section-bar">
@@ -80,8 +82,8 @@
         </button>
       </div>
       <p class="status" id="status" role="status">Загружаем галерею…</p>
-      <ul class="grid" id="grid" aria-label="Иллюстрации"></ul>
       <p id="archive-status" role="status" hidden></p>
+      <ul class="grid" id="grid" aria-label="Иллюстрации"></ul>
       <noscript><p>Для просмотра и скачивания коллекции включи JavaScript.</p></noscript>
     </section>
   </main>
@@ -102,69 +104,116 @@
       const archive = byId('archive'), grid = byId('grid'), dialog = byId('lightbox');
       const previewImage = byId('lightbox-image'), previewTitle = byId('lightbox-title');
       const previewDownload = byId('lightbox-download');
-      const collections = { all: 'Все изображения', fortnite: 'Fortnite' };
-      const path = './fortnite/';
-      const images = [];
-      let active;
-      let trigger;
-      let loadState = 'loading';
+      const collections = {
+        fortnite: { title: 'Fortnite', expected: 80, state: 'loading', entries: [] },
+        brainrot: { title: 'Brainrot', expected: 50, state: 'loading', entries: [] }
+      };
+      const keys = Object.keys(collections);
       const archiveLabel = byId('archive-label'), archiveStatus = byId('archive-status');
-      let previousArchiveUrl;
+      const archiveResults = new Map(), archiveUrls = new Set();
+      let active, trigger, archiveJob;
+      const selectedKeys = filter => filter === 'all' ? keys : [filter];
+      const selectedEntries = filter => selectedKeys(filter).flatMap(key => collections[key].entries);
+      const selectedTitle = filter => filter === 'all' ? 'Все изображения' : collections[filter].title;
+      const archiveNameFor = filter => (filter === 'all' ? 'happy-goat-gallery' : filter) + '-512.zip';
+      const archiveReady = filter => selectedKeys(filter).every(key => collections[key].state === 'ready') && selectedEntries(filter).length > 0;
+      const imagePathFor = entry => './' + entry.collection + '/' + entry.filename;
+      const downloadNameFor = entry => entry.collection + '-' + entry.filename;
+
+      function updateArchiveUI() {
+        const ready = archiveReady(active);
+        archive.hidden = !ready;
+        archive.disabled = Boolean(archiveJob);
+        archiveLabel.textContent = !archiveJob ? 'Скачать все'
+          : archiveJob.filter === active ? archiveJob.done + ' / ' + archiveJob.total : 'Готовится другой ZIP…';
+        archive.setAttribute('aria-label', 'Скачать все изображения: ' + selectedTitle(active) + ', ZIP');
+        const result = archiveResults.get(active);
+        archiveStatus.hidden = !(archiveJob?.filter === active || result);
+        if (archiveJob?.filter === active) {
+          archiveStatus.textContent = 'Готовим ZIP…';
+        } else if (result?.url) {
+          const link = element('a', '', 'Скачать ZIP');
+          link.href = result.url;
+          link.download = archiveNameFor(active);
+          archiveStatus.replaceChildren('ZIP готов. ', link);
+        } else {
+          archiveStatus.textContent = result?.error || '';
+        }
+      }
+
       archive.addEventListener('click', async () => {
-        if (archive.disabled || !images.length) return;
-        archive.disabled = true;
-        if (previousArchiveUrl) { URL.revokeObjectURL(previousArchiveUrl); previousArchiveUrl = undefined; }
-        archiveStatus.hidden = false;
-        archiveStatus.textContent = 'Готовим ZIP…';
-        const selected = [...images];
-        const archiveName = active === 'all' ? 'happy-goat-gallery-512.zip' : 'fortnite-512.zip';
+        if (archiveJob || !archiveReady(active)) return;
+        const filter = active;
+        const entries = selectedEntries(filter);
+        const previous = archiveResults.get(filter);
+        if (previous?.url) {
+          URL.revokeObjectURL(previous.url);
+          archiveUrls.delete(previous.url);
+        }
+        archiveResults.delete(filter);
+        archiveJob = { filter, done: 0, total: entries.length };
+        updateArchiveUI();
         try {
           const files = [];
-          for (let i = 0; i < selected.length; i += 8) {
-            files.push(...await Promise.all(selected.slice(i, i + 8).map(async entry => {
-              const response = await fetch(path + entry.filename);
+          for (let i = 0; i < entries.length; i += 8) {
+            files.push(...await Promise.all(entries.slice(i, i + 8).map(async entry => {
+              const response = await fetch(imagePathFor(entry));
               if (!response.ok) throw new Error('Image ' + response.status);
-              return ['fortnite-' + entry.filename, new Uint8Array(await response.arrayBuffer())];
+              const bytes = new Uint8Array(await response.arrayBuffer());
+              if (!bytes.length) throw new Error('Empty image');
+              return [downloadNameFor(entry), bytes];
             })));
-            archiveLabel.textContent = files.length + ' / ' + selected.length;
+            archiveJob.done = files.length;
+            archiveLabel.textContent = archiveJob.filter === active ? files.length + ' / ' + entries.length : 'Готовится другой ZIP…';
           }
           const url = URL.createObjectURL(window.makeGalleryZip(files));
-          previousArchiveUrl = url;
+          archiveUrls.add(url);
+          archiveResults.set(filter, { url });
           const link = document.createElement('a');
           link.href = url;
-          link.download = archiveName;
-          archiveStatus.replaceChildren('ZIP готов. ', link);
-          link.textContent = 'Скачать ZIP';
+          link.download = archiveNameFor(filter);
+          document.body.append(link);
           link.click();
+          link.remove();
         } catch {
-          archiveStatus.textContent = 'Не удалось собрать ZIP. Попробуй ещё раз.';
+          archiveResults.set(filter, { error: 'Не удалось собрать полный ZIP. Попробуй ещё раз.' });
         } finally {
-          archiveLabel.textContent = 'Скачать все';
-          archive.disabled = false;
+          archiveJob = undefined;
+          updateArchiveUI();
         }
       });
       window.addEventListener('pagehide', event => {
-        if (!event.persisted && previousArchiveUrl) URL.revokeObjectURL(previousArchiveUrl);
+        if (!event.persisted) for (const url of archiveUrls) URL.revokeObjectURL(url);
       });
       function updateInfo() {
-        count.hidden = !images.length;
-        archive.hidden = !images.length;
-        count.textContent = images.length + ' шт. · 512 × 512';
-        archive.setAttribute('aria-label', 'Скачать все изображения: ' + collections[active] + ', ZIP');
-        status.hidden = Boolean(images.length);
-        status.textContent = loadState === 'error' ? 'Не удалось загрузить галерею. Обнови страницу, чтобы повторить.'
-          : loadState === 'loaded' ? 'Изображений пока нет.' : 'Загружаем галерею…';
+        const entries = selectedEntries(active);
+        const relevant = selectedKeys(active).map(key => collections[key]);
+        const pending = relevant.filter(collection => collection.state === 'loading');
+        const unavailable = relevant.filter(collection => collection.state === 'error' || collection.state === 'partial');
+        count.hidden = !entries.length;
+        count.textContent = entries.length + ' шт. · 512 × 512';
+        let message = '';
+        if (unavailable.length) {
+          message = 'Не удалось загрузить полностью: ' + unavailable.map(collection => collection.title).join(', ') + '. Обнови страницу, чтобы повторить.';
+        }
+        if (pending.length) {
+          message += (message ? ' ' : '') + 'Загружаем: ' + pending.map(collection => collection.title).join(', ') + '…';
+        }
+        if (!message && !entries.length) message = 'Изображений пока нет.';
+        status.hidden = !message;
+        status.textContent = message;
+        grid.replaceChildren(...entries.map((entry, index) => entry.node || (entry.node = card(entry, index))));
+        updateArchiveUI();
       }
       function select(filter) {
-        active = Object.prototype.hasOwnProperty.call(collections, filter) ? filter : 'all';
+        active = keys.includes(filter) ? filter : 'all';
         const selected = tabs.find(tab => tab.dataset.filter === active);
         tabs.forEach(tab => {
           tab.setAttribute('aria-selected', String(tab === selected));
           tab.tabIndex = tab === selected ? 0 : -1;
         });
         gallery.setAttribute('aria-labelledby', selected.id);
-        byId('collection').textContent = collections[active];
-        // At launch both views contain the same single collection.
+        byId('collection').textContent = selectedTitle(active);
         updateInfo();
       }
       function activate(tab) {
@@ -199,7 +248,7 @@
       }
       function card(entry, index) {
         const item = element('li', 'card');
-        const imagePath = path + entry.filename;
+        const imagePath = imagePathFor(entry);
         const preview = element('button', 'preview');
         preview.type = 'button';
         preview.setAttribute('aria-label', 'Открыть: ' + entry.title);
@@ -216,41 +265,47 @@
           previewImage.alt = entry.title;
           previewTitle.textContent = entry.title;
           previewDownload.href = imagePath;
-          previewDownload.download = 'fortnite-' + entry.filename;
+          previewDownload.download = downloadNameFor(entry);
           dialog.showModal();
         });
         const info = element('div', 'meta');
-        const serial = element('span', 'serial', 'FORTNITE · ' + entry.id);
+        const serial = element('span', 'serial', collections[entry.collection].title.toUpperCase() + ' · ' + entry.id);
         const title = element('h3', '', entry.title);
         const download = element('a', 'individual', '↓ Скачать');
         download.href = imagePath;
-        download.download = 'fortnite-' + entry.filename;
+        download.download = downloadNameFor(entry);
         download.setAttribute('aria-label', 'Скачать: ' + entry.title);
         info.append(serial, title, download);
         item.append(preview, info);
         return item;
       }
-      select(window.location.hash.slice(1));
-      fetch(path + 'manifest.json').then(response => {
-        if (!response.ok) throw new Error('Manifest ' + response.status);
-        return response.json();
-      }).then(entries => {
-        if (!Array.isArray(entries)) throw new Error('Invalid manifest');
-        const seen = new Set();
-        for (const entry of entries) {
-          if (!entry || !/^\d{2,3}$/.test(entry.id) || typeof entry.title !== 'string' || seen.has(entry.id)) continue;
-          const filename = entry.filename || entry.id + '.webp';
-          if (!/^[\w-]+\.(webp|png|jpe?g)$/i.test(filename)) continue;
-          seen.add(entry.id);
-          images.push({ id: String(entry.id), title: entry.title, filename });
+      async function loadCollection(key) {
+        const collection = collections[key];
+        try {
+          const response = await fetch('./' + key + '/manifest.json');
+          if (!response.ok) throw new Error('Manifest ' + response.status);
+          const entries = await response.json();
+          if (!Array.isArray(entries)) throw new Error('Invalid manifest');
+          const ids = new Set(), filenames = new Set();
+          const valid = [];
+          for (const entry of entries) {
+            if (!entry || !/^\d{2,3}$/.test(entry.id) || typeof entry.title !== 'string' || !entry.title.trim()) continue;
+            const id = String(entry.id);
+            const filename = entry.filename || id + '.webp';
+            if (!/^[\w-]+\.(webp|png|jpe?g)$/i.test(filename) || ids.has(id) || filenames.has(filename.toLowerCase())) continue;
+            ids.add(id);
+            filenames.add(filename.toLowerCase());
+            valid.push({ collection: key, id, title: entry.title.trim(), filename });
+          }
+          collection.entries = valid;
+          collection.state = valid.length >= collection.expected && valid.length === entries.length ? 'ready' : 'partial';
+        } catch {
+          collection.state = 'error';
         }
-        grid.replaceChildren(...images.map(card));
-        loadState = 'loaded';
-        updateInfo();
-      }).catch(() => {
-        loadState = 'error';
-        updateInfo();
-      });
+        if (selectedKeys(active).includes(key)) updateInfo();
+      }
+      select(window.location.hash.slice(1));
+      keys.forEach(loadCollection);
     })();
   </script>
 </body>
