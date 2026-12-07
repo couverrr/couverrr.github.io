@@ -23,7 +23,7 @@ if(L.isEnglish){
  for(const el of document.querySelectorAll('[data-en-placeholder]'))el.placeholder=el.dataset.enPlaceholder;
  document.title='Dota 2 Quiz · Android';
 }
-L.mount(document.getElementById('mastAside'));
+if(screen!=='home'&&screen!=='daily')L.mount(document.getElementById('mastAside'));
 const screenTitle=document.querySelector('.activity-title').textContent;
 if(screen!=='home')document.title=screenTitle+' · Dota 2 Quiz';
 
@@ -261,7 +261,7 @@ function recordAnswer(right,finished){
   player.played++;player.daily.finished++;
   player.best[mode]=Math.max(player.best[mode],points);
  }
- savePlayer();
+ if(savePlayer())window.DOTA_TOKENS?.claimDaily(player.daily);
 }
 function element(tag,value,cls){
  const node=document.createElement(tag); if(value!==undefined)node.textContent=value;if(cls)node.className=cls;return node;
@@ -273,7 +273,10 @@ function dailyTasks(){
  return [[t("Заверши одну партию","Finish one game"),d.finished,1],[t("Дай 8 правильных ответов в любых режимах","Get 8 answers right in any mode"),d.correct,8],[modeTask[selectedDailyMode(d.date)],d.modeCorrect,3]];
 }
 function renderDaily(){
- const tasks=dailyTasks();const done=tasks.filter(([,value,target])=>value>=target).length;
+ const tasks=dailyTasks();
+ window.DOTA_TOKENS?.refresh(player.daily.date);
+ window.DOTA_TOKENS?.claimDaily(player.daily).then(()=>window.DOTA_TOKENS.refresh(player.daily.date));
+ const done=tasks.filter(([,value,target])=>value>=target).length;
  for(const id of ['dailySummary','profileDaily','dailyBadge'])if($(id))$(id).textContent=done+' / '+tasks.length;
  $('dailyList')?.replaceChildren(...tasks.map(([label,value,target])=>{
   const li=element('li',undefined,'quest'+(value>=target?' done':''));
@@ -502,6 +505,9 @@ function refreshSaved(){
   for(const button of timeButtons)button.checked=Number(button.value)===chosenTime;
  }
 }
+if(screen==='home'||screen==='daily')addEventListener('storage',ev=>{
+ if(ev.key===PROFILE_KEY||ev.key===null)refreshSaved();
+});
 addEventListener('pageshow',ev=>{
  if(screen==='game'&&ev.persisted){location.reload();return;}
  if(ev.persisted)refreshSaved();

@@ -1,0 +1,15 @@
+.token-pill{display:flex;align-items:center;justify-content:center;gap:4px;padding:4px 9px 4px 6px;min-height:36px;border:1px solid #e8c995;border-radius:20px;background:#fff2d6;color:#6b3f1e;font:750 14px/1 system-ui,sans-serif;cursor:pointer;font-variant-numeric:tabular-nums}
+.token-pill:hover{background:#ffeac0}.token-pill .token-coin{width:24px;height:24px;flex:none}
+.token-daily-note{margin:10px 0 0;font-size:12px;font-weight:690;color:#80501f}
+.token-daily-note.earned{color:#2a674c}
+.token-dialog{box-sizing:border-box;width:min(410px,calc(100% - 24px));max-height:calc(100% - 24px);padding:0;border:1px solid #e6dcd0;border-radius:22px;background:#fffdf9;color:var(--ink,#221e1c);box-shadow:0 12px 60px #2b170d30}
+.token-dialog::backdrop{background:#21171376}
+.token-box{padding:18px}.token-head{display:flex;align-items:center;justify-content:space-between;gap:8px}.token-head h2{margin:0;font-size:23px}
+.token-close{width:44px;height:44px;border:0;border-radius:50%;background:#f4ede7;color:#624838;font:24px/1 system-ui,sans-serif;cursor:pointer}
+.token-total{display:flex;align-items:center;justify-content:center;gap:7px;min-height:62px;margin:12px 0 13px;border-radius:14px;background:#fff1cf;color:#653c19;font-size:30px;font-variant-numeric:tabular-nums}
+.token-total .token-coin{width:33px;height:33px}
+.token-hint{margin:0 0 8px;color:#62544b;font-size:14px;line-height:1.38}
+.token-demo{margin:12px 0 8px;padding:10px 12px;border:1px solid #eadbd0;border-radius:12px;background:#f8f2ed;font-size:14px}.token-demo p{margin:3px 0 6px}.token-demo progress{width:100%;accent-color:#a52f25}
+.token-status{margin:6px 0;font-size:13px;font-weight:700;color:#68472a}.token-status:empty{display:none}
+.token-action{width:100%;min-height:44px;margin-top:8px;padding:8px;border:0;border-radius:12px;background:#a52f25;color:#fff;font:700 14px/1.2 system-ui,sans-serif;cursor:pointer}
+.token-action:disabled{background:#eee5df;color:#65544c;cursor:default}
