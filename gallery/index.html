@@ -11,21 +11,52 @@
   <style>
     :root{color-scheme:light;--text:#26272a;--sub:#56585f;--border:#e2e3e7;--canvas:#fafafb;--accent:#41465c}
     *{box-sizing:border-box}
+    [hidden]{display:none!important}
     body{margin:0;background:var(--canvas);color:var(--text);font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
     .shell{width:min(calc(100% - 48px),1120px);margin-inline:auto}
     header .shell{display:flex;flex-wrap:wrap;min-height:74px;align-items:center;justify-content:space-between;gap:4px 16px;border-bottom:1px solid var(--border)}
     a{color:inherit;text-underline-offset:.2em}
-    a:focus-visible{outline:2px solid #5364aa;outline-offset:3px;border-radius:4px}
-    .brand{display:inline-flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;font-weight:800;letter-spacing:-.03em}
+    :focus-visible{outline:2px solid #5364aa;outline-offset:3px}
+    .brand,.back{display:inline-flex;align-items:center;gap:9px;min-height:44px}
+    .brand{text-decoration:none;font-weight:800;letter-spacing:-.03em}
     .brand img{display:block;width:32px;height:32px;border-radius:9px}
-    .back{display:inline-flex;align-items:center;gap:6px;min-height:44px;color:var(--sub);font-size:.875rem}
-    main{padding-block:clamp(34px,7vw,80px) 48px}
-    h1{margin:0 0 24px;font-size:clamp(2rem,6.6vw,4rem);line-height:1.04;font-weight:820;letter-spacing:-.055em}
-    .empty{display:grid;place-items:center;min-height:clamp(236px,31vw,330px);padding:26px 18px;text-align:center;background:#fff;border:1px solid var(--border);border-radius:20px}
-    .empty svg{display:block;width:52px;height:52px;margin:0 auto 15px;padding:13px;border-radius:15px;background:#eff0f5;color:var(--accent)}
-    .empty h2{margin:0;font-size:1.1rem;letter-spacing:-.015em}
-    .empty p{margin:5px 0 0;color:var(--sub);font-size:.9375rem}
-    @media(max-width:540px){.shell{width:calc(100% - 32px)}header .shell{min-height:62px}h1{margin-bottom:18px}}
+    .back{color:var(--sub);font-size:.875rem}
+    main{padding-block:clamp(34px,7vw,72px) 48px}
+    h1{margin:0;font-size:clamp(2rem,6.6vw,4rem);line-height:1.04;font-weight:820;letter-spacing:-.055em}
+    .intro{margin:10px 0 24px;color:var(--sub)}
+    .tabs{display:flex;gap:4px;width:max-content;max-width:100%;margin-bottom:20px;padding:4px;border:1px solid var(--border);border-radius:13px;background:#eff0f3}
+    .tabs button{border:0;border-radius:9px;background:transparent;color:var(--sub);font:inherit;font-size:.94rem;font-weight:700;min-height:44px;padding:.4em 1rem;cursor:pointer}
+    .tabs button[aria-selected=true]{background:#fff;color:var(--text);box-shadow:0 1px 3px #26272a18}
+    .section-bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin:0 0 14px}
+    .section-bar h2{margin:0;font-size:1.1rem;letter-spacing:-.02em}
+    .section-bar p{margin:2px 0;font-size:.875rem;color:var(--sub)}
+    .archive,.individual,.lightbox-close{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;border-radius:9px;font-weight:700;text-decoration:none}
+    .archive{padding:.52em 1em;color:#fff;background:var(--accent);font-size:.9rem}
+    button.archive{font-family:inherit;cursor:pointer}
+    button.archive:disabled{opacity:.72;cursor:progress}
+    .archive:hover{background:#33374b}
+    .archive svg,.individual svg{width:17px;height:17px;flex:none}
+    .status{margin:0;padding:38px 12px;text-align:center;border:1px solid var(--border);border-radius:14px;background:#fff;color:var(--sub)}
+    .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:0;padding:0;list-style:none}
+    .card{min-width:0;background:#fff;border:1px solid var(--border);border-radius:15px;overflow:hidden}
+    .preview{display:block;width:100%;border:0;padding:0;aspect-ratio:1;background:#eff0f3;color:var(--sub);cursor:zoom-in}
+    .preview:focus-visible{outline-offset:-3px}
+    .preview img{display:block;width:100%;height:100%;object-fit:cover}
+    .meta{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:9px 10px 6px}
+    .meta h3{margin:0;font-size:.92rem;line-height:1.32;overflow-wrap:anywhere}
+    .serial{display:block;font-size:.74rem;font-weight:650;letter-spacing:.03em;color:var(--sub)}
+    .individual{padding:0 7px;margin-left:-7px;color:var(--accent);font-size:.85rem}
+    .individual:hover{background:#eff0f3}
+    dialog{box-sizing:border-box;max-width:min(94vw,590px);max-height:92dvh;border:1px solid var(--border);border-radius:16px;background:#fff;color:var(--text);padding:10px}
+    dialog::backdrop{background:#151725bb}
+    .lightbox-image{display:block;max-width:100%;max-height:68dvh;object-fit:contain;aspect-ratio:1;height:auto;border-radius:9px;margin:auto}
+    .lightbox-bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px 10px;padding:8px 4px 0}
+    .lightbox-bar p{margin:0;font-weight:750}
+    .lightbox-close{border:1px solid var(--border);padding:.35rem .7rem;background:#fff;color:var(--accent);font:inherit;cursor:pointer}
+    @media(max-width:850px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+    @media(max-width:620px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+    @media(max-width:540px){.shell{width:calc(100% - 32px)}header .shell{min-height:62px}.archive{padding-inline:.65em}.individual{font-size:.78rem}}
+    @media(max-width:300px){.grid{grid-template-columns:1fr}}
   </style>
 </head>
 <body>
@@ -35,15 +66,192 @@
   </div></header>
   <main class="shell">
     <h1>Галерея проектов</h1>
-    <section class="empty" aria-labelledby="gallery-empty">
-      <div>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="1.5"/><path d="m3 17 4-4 3 3 4-5 7 7"/>
-        </svg>
-        <h2 id="gallery-empty">Проектов пока нет</h2>
-        <p>Здесь появятся новые проекты Happy Goat.</p>
+    <p class="intro">Иллюстрации для новых игр Happy Goat.</p>
+    <div class="tabs" role="tablist" aria-label="Коллекции">
+      <button type="button" id="tab-all" role="tab" aria-selected="true" aria-controls="gallery" data-filter="all">Все</button>
+      <button type="button" id="tab-fortnite" role="tab" aria-selected="false" aria-controls="gallery" tabindex="-1" data-filter="fortnite">Fortnite</button>
+    </div>
+    <section id="gallery" role="tabpanel" aria-labelledby="tab-all" tabindex="0">
+      <div class="section-bar">
+        <div><h2 id="collection">Все изображения</h2><p id="count" hidden></p></div>
+        <button id="archive" class="archive" type="button" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+          <span id="archive-label">Скачать все</span>
+        </button>
       </div>
+      <p class="status" id="status" role="status">Загружаем галерею…</p>
+      <ul class="grid" id="grid" aria-label="Иллюстрации"></ul>
+      <p id="archive-status" role="status" hidden></p>
+      <noscript><p>Для просмотра и скачивания коллекции включи JavaScript.</p></noscript>
     </section>
   </main>
+  <dialog id="lightbox" aria-labelledby="lightbox-title">
+    <img class="lightbox-image" id="lightbox-image" alt="" width="512" height="512">
+    <div class="lightbox-bar">
+      <p id="lightbox-title"></p>
+      <a id="lightbox-download" class="individual" download>Скачать</a>
+      <form method="dialog"><button class="lightbox-close" autofocus>Закрыть</button></form>
+    </div>
+  </dialog>
+  <script src="./zip.js"></script>
+  <script>
+    (() => {
+      const byId = id => document.getElementById(id);
+      const tabs = [...document.querySelectorAll('[role=tab]')];
+      const gallery = byId('gallery'), count = byId('count'), status = byId('status');
+      const archive = byId('archive'), grid = byId('grid'), dialog = byId('lightbox');
+      const previewImage = byId('lightbox-image'), previewTitle = byId('lightbox-title');
+      const previewDownload = byId('lightbox-download');
+      const collections = { all: 'Все изображения', fortnite: 'Fortnite' };
+      const path = './fortnite/';
+      const images = [];
+      let active;
+      let trigger;
+      let loadState = 'loading';
+      const archiveLabel = byId('archive-label'), archiveStatus = byId('archive-status');
+      let previousArchiveUrl;
+      archive.addEventListener('click', async () => {
+        if (archive.disabled || !images.length) return;
+        archive.disabled = true;
+        if (previousArchiveUrl) { URL.revokeObjectURL(previousArchiveUrl); previousArchiveUrl = undefined; }
+        archiveStatus.hidden = false;
+        archiveStatus.textContent = 'Готовим ZIP…';
+        const selected = [...images];
+        const archiveName = active === 'all' ? 'happy-goat-gallery-512.zip' : 'fortnite-512.zip';
+        try {
+          const files = [];
+          for (let i = 0; i < selected.length; i += 8) {
+            files.push(...await Promise.all(selected.slice(i, i + 8).map(async entry => {
+              const response = await fetch(path + entry.filename);
+              if (!response.ok) throw new Error('Image ' + response.status);
+              return ['fortnite-' + entry.filename, new Uint8Array(await response.arrayBuffer())];
+            })));
+            archiveLabel.textContent = files.length + ' / ' + selected.length;
+          }
+          const url = URL.createObjectURL(window.makeGalleryZip(files));
+          previousArchiveUrl = url;
+          const link = document.createElement('a');
+          link.href = url;
+          link.download = archiveName;
+          archiveStatus.replaceChildren('ZIP готов. ', link);
+          link.textContent = 'Скачать ZIP';
+          link.click();
+        } catch {
+          archiveStatus.textContent = 'Не удалось собрать ZIP. Попробуй ещё раз.';
+        } finally {
+          archiveLabel.textContent = 'Скачать все';
+          archive.disabled = false;
+        }
+      });
+      window.addEventListener('pagehide', event => {
+        if (!event.persisted && previousArchiveUrl) URL.revokeObjectURL(previousArchiveUrl);
+      });
+      function updateInfo() {
+        count.hidden = !images.length;
+        archive.hidden = !images.length;
+        count.textContent = images.length + ' шт. · 512 × 512';
+        archive.setAttribute('aria-label', 'Скачать все изображения: ' + collections[active] + ', ZIP');
+        status.hidden = Boolean(images.length);
+        status.textContent = loadState === 'error' ? 'Не удалось загрузить галерею. Обнови страницу, чтобы повторить.'
+          : loadState === 'loaded' ? 'Изображений пока нет.' : 'Загружаем галерею…';
+      }
+      function select(filter) {
+        active = Object.prototype.hasOwnProperty.call(collections, filter) ? filter : 'all';
+        const selected = tabs.find(tab => tab.dataset.filter === active);
+        tabs.forEach(tab => {
+          tab.setAttribute('aria-selected', String(tab === selected));
+          tab.tabIndex = tab === selected ? 0 : -1;
+        });
+        gallery.setAttribute('aria-labelledby', selected.id);
+        byId('collection').textContent = collections[active];
+        // At launch both views contain the same single collection.
+        updateInfo();
+      }
+      function activate(tab) {
+        const filter = tab.dataset.filter;
+        const hash = filter === 'all' ? '' : '#' + filter;
+        if (window.location.hash !== hash) {
+          window.history.replaceState(null, '', window.location.pathname + window.location.search + hash);
+        }
+        select(filter);
+      }
+      tabs.forEach((tab, index) => {
+        tab.addEventListener('click', () => activate(tab));
+        tab.addEventListener('keydown', event => {
+          const indexByKey = { ArrowRight: (index + 1) % tabs.length, ArrowLeft: (index + tabs.length - 1) % tabs.length, Home: 0, End: tabs.length - 1 };
+          if (!Object.prototype.hasOwnProperty.call(indexByKey, event.key)) return;
+          event.preventDefault();
+          const next = tabs[indexByKey[event.key]];
+          activate(next);
+          next.focus();
+        });
+      });
+      window.addEventListener('hashchange', () => select(window.location.hash.slice(1)));
+      dialog.addEventListener('close', () => {
+        previewImage.removeAttribute('src');
+        if (trigger) trigger.focus({ preventScroll: true });
+      });
+      function element(tag, className, text) {
+        const node = document.createElement(tag);
+        if (className) node.className = className;
+        if (text) node.textContent = text;
+        return node;
+      }
+      function card(entry, index) {
+        const item = element('li', 'card');
+        const imagePath = path + entry.filename;
+        const preview = element('button', 'preview');
+        preview.type = 'button';
+        preview.setAttribute('aria-label', 'Открыть: ' + entry.title);
+        const image = new Image(512, 512);
+        image.alt = '';
+        image.loading = index < 4 ? 'eager' : 'lazy';
+        image.decoding = 'async';
+        image.src = imagePath;
+        preview.append(image);
+        preview.addEventListener('click', () => {
+          if (typeof dialog.showModal !== 'function') { window.location.assign(imagePath); return; }
+          trigger = preview;
+          previewImage.src = imagePath;
+          previewImage.alt = entry.title;
+          previewTitle.textContent = entry.title;
+          previewDownload.href = imagePath;
+          previewDownload.download = 'fortnite-' + entry.filename;
+          dialog.showModal();
+        });
+        const info = element('div', 'meta');
+        const serial = element('span', 'serial', 'FORTNITE · ' + entry.id);
+        const title = element('h3', '', entry.title);
+        const download = element('a', 'individual', '↓ Скачать');
+        download.href = imagePath;
+        download.download = 'fortnite-' + entry.filename;
+        download.setAttribute('aria-label', 'Скачать: ' + entry.title);
+        info.append(serial, title, download);
+        item.append(preview, info);
+        return item;
+      }
+      select(window.location.hash.slice(1));
+      fetch(path + 'manifest.json').then(response => {
+        if (!response.ok) throw new Error('Manifest ' + response.status);
+        return response.json();
+      }).then(entries => {
+        if (!Array.isArray(entries)) throw new Error('Invalid manifest');
+        const seen = new Set();
+        for (const entry of entries) {
+          if (!entry || !/^\d{2,3}$/.test(entry.id) || typeof entry.title !== 'string' || seen.has(entry.id)) continue;
+          const filename = entry.filename || entry.id + '.webp';
+          if (!/^[\w-]+\.(webp|png|jpe?g)$/i.test(filename)) continue;
+          seen.add(entry.id);
+          images.push({ id: String(entry.id), title: entry.title, filename });
+        }
+        grid.replaceChildren(...images.map(card));
+        loadState = 'loaded';
+        updateInfo();
+      }).catch(() => {
+        loadState = 'error';
+        updateInfo();
+      });
+    })();
+  </script>
 </body>
 </html>
