@@ -29,3 +29,9 @@
 .world-sources b{display:block;margin-bottom:5px}
 .world-sources>div{display:flex;align-items:flex-start;gap:6px;flex-wrap:wrap}
 .world-sources a{padding:5px 8px;border-radius:100px;border:1px solid var(--line);background:#fff;text-decoration:none;color:#a24231}
+.world-table+.world-table{margin-top:9px}
+.world-section .world-note{margin:8px 0 0;color:#6b5951;font-size:12px;line-height:1.42}
+.world-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:11px 0 0}
+.world-stats div{padding:7px 8px;border:1px solid #f1e8e1;border-radius:10px;background:#fbf6f1}
+.world-stats dt{color:#67554c;font-size:11px;line-height:1.25}
+.world-stats dd{margin:3px 0 0;color:var(--ink);font-weight:760;font-size:14px;line-height:1.2;font-variant-numeric:tabular-nums}
