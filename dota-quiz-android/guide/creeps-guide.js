@@ -2,7 +2,7 @@
 (()=>{
 "use strict";
 const Activity=window.DOTA_GUIDE_ACTIVITY;
-const section=document.getElementById("creep-page"),list=document.getElementById("creep-results"),find=document.getElementById("creep-search"),tabs=document.getElementById("creep-filters"),status=document.getElementById("creep-count");
+const section=document.getElementById("creep-page"),list=document.getElementById("creep-results"),tabs=document.getElementById("creep-filters"),status=document.getElementById("creep-count");
 if(!section||!list)return;
 const {lang,isEnglish:english,t}=window.DOTA_LOCALE;
 const locale=window.DOTA_CREEPS_EN;
@@ -19,7 +19,6 @@ const blurb={
 };
 const lookup=new Map(CREEPS.map(row=>[row[0],row]));
 const el=(tag,cls,value)=>{const a=document.createElement(tag);if(cls)a.className=cls;if(value!=null)a.textContent=value;return a;};
-const norm=s=>s.toLocaleLowerCase("ru").replace(/ё/g,"е").trim();
 const nf=new Intl.NumberFormat(lang,{maximumFractionDigits:2});
 const fmt=v=>Array.isArray(v)?(v[0]===v[1]?nf.format(v[0]):nf.format(v[0])+"–"+nf.format(v[1])):nf.format(v);
 const routeName=slug=>"#creep-"+slug;
@@ -47,10 +46,10 @@ function makeCard(record){
  const arrow=el("span","creep-arrow","›");arrow.setAttribute("aria-hidden","true");a.append(icon(kind),copy,arrow);return a;
 }
 function render(){
- const q=norm(find.value),frag=document.createDocumentFragment();let count=0;
+ const frag=document.createDocumentFragment();let count=0;
  for(const [kind,name] of Object.entries(kinds)){
   if(active&&kind!==active||type==="lane"&&kind!=="lane"||type==="neutral"&&kind==="lane")continue;
-  const rows=CREEPS.filter(r=>r[3]===kind&&(!q||norm([r[1],r[2],r[4],r[5],localized(r)[1],localized(r)[4],localized(r)[5]].join(" ")).includes(q)));
+  const rows=CREEPS.filter(r=>r[3]===kind);
   if(!rows.length)continue;
   count+=rows.length;
   const part=el("section","item-subgroup"),h=el("h3","item-group-title",name);
@@ -59,7 +58,7 @@ function render(){
  }
  list.replaceChildren(frag);
  if(!count)list.append(el("p","item-empty",t("Крипы не найдены. Проверь название или выбери другой лагерь.","No creeps found. Check the name or try a different camp.")));
- status.textContent=(q?t("Найдено: ","Found: "):t("В разделе: ","In this section: "))+count;
+ status.textContent=t("В разделе: ","In this section: ")+count;
 }
 function filters(){
  const primary=document.getElementById("creep-types");
@@ -127,7 +126,6 @@ function route(){
   if(prev.link.isConnected)prev.link.focus({preventScroll:true});window.scrollTo(0,prev.y);
  });}
 }
-find.addEventListener("input",render);
 list.addEventListener("click",ev=>{
  const a=ev.target.closest(".creep-card");
  if(a&&ev.button===0&&!ev.ctrlKey&&!ev.metaKey&&!ev.shiftKey&&!ev.altKey) last={link:a,y:window.scrollY};

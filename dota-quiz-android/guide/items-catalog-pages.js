@@ -21,27 +21,24 @@ const e=(tag,cls,label)=>{
 };
 const gold=new Intl.NumberFormat(lang);
 const coins=n=>n===0?t("Бесплатно","Free"):gold.format(n)+t(" золота"," gold");
-const norm=s=>s.toLocaleLowerCase("ru").normalize("NFKD").replace(/[’']/g,"").trim();
-const search=document.getElementById("item-search");
 const kinds=document.getElementById("item-kinds");
 const cats=document.getElementById("item-subcats");
 const counter=document.getElementById("item-count");
 const list=document.getElementById("item-results");
-let g=names[Math.max(0,Activity.itemTypes.indexOf(Activity.selection("type")))], sub="", started=false;
+let g=names[Math.max(0,Activity.itemTypes.indexOf(Activity.selection("type")))], sub=Activity.selection("category"), started=false;
+if(!Object.hasOwn(DATA[g],sub))sub=Object.keys(DATA[g])[0];
 function chip(parent,label,selected,action){
  const button=e("button","item-chip",label);button.type="button";button.setAttribute("aria-pressed",String(selected));button.onclick=action;parent.append(button);return button;
 }
 function toggle(){
  kinds.replaceChildren();
- names.forEach(name=>chip(kinds,categoryName(name),name===g,()=>{g=name;Activity.setSelection("type",Activity.itemTypes[names.indexOf(g)]);sub="";search.value="";toggle();contents();[...kinds.children].find(b=>b.textContent===categoryName(name))?.focus();}));
+ names.forEach(name=>chip(kinds,categoryName(name),name===g,()=>{g=name;Activity.setSelection("type",Activity.itemTypes[names.indexOf(g)]);Activity.setSelection("category","");sub=Object.keys(DATA[g])[0];toggle();contents();[...kinds.children].find(b=>b.textContent===categoryName(name))?.focus();}));
  subcats();
 }
 function subcats(){
  cats.replaceChildren();
- if(search.value.trim()){cats.hidden=true;return;}
- cats.hidden=false;
- [["",t("Все","All")],...Object.keys(DATA[g]).map(c=>[c,categoryName(c)])].forEach(([value,label])=>chip(cats,label,value===sub,()=>{
-  sub=value; for(const b of cats.children)b.setAttribute("aria-pressed",String(b.textContent===label));contents();
+ Object.keys(DATA[g]).forEach(value=>chip(cats,categoryName(value),value===sub,()=>{
+  sub=value;Activity.setSelection("category",value);for(const b of cats.children)b.setAttribute("aria-pressed",String(b.textContent===categoryName(value)));contents();
  }));
 }
 function icon(slug,label){
@@ -204,7 +201,7 @@ function enchantmentSection(slug){
  return section;
 }
 function showItem(record){
- const back=e("a","back",t("← Все предметы","← All items"));back.href=Activity.catalogUp("#items",{type:Activity.itemTypes[names.indexOf(record?.group)]});
+ const back=e("a","back",t("← Все предметы","← All items"));back.href=Activity.catalogUp("#items",{type:Activity.itemTypes[names.indexOf(record?.group)],category:record?.category});
  page.replaceChildren(back);
  const title=e("h1","",record?itemName(record.row[0],record.row[1]):t("Предмет не найден","Item not found"));
  title.id="item-page-title";title.tabIndex=-1;
@@ -250,11 +247,11 @@ function showItem(record){
  title.focus({preventScroll:true});window.scrollTo(0,0);
 }
 function contents(){
- const q=norm(search.value), matches=new Map();
+ const matches=new Map();
  for(const r of byName.values()){
-  const {group,category,row}=r;
-  if(q ? !(norm(row[1]+" "+itemName(row[0],row[1])+" "+row[0].replaceAll("_"," ")+" "+category+" "+categoryName(category)).includes(q)) : (group!==g || (sub&&sub!==category)))continue;
-  const label=q?categoryName(group)+" · "+categoryName(category):categoryName(category);
+  const {group,category}=r;
+  if(group!==g||sub!==category)continue;
+  const label=categoryName(category);
   if(!matches.has(label))matches.set(label,[]);
   matches.get(label).push(r);
  }
@@ -266,9 +263,8 @@ function contents(){
  }
  list.replaceChildren(fragment);
  if(!n)list.append(e("p","item-empty",t("Ничего не нашлось. Попробуй другое название.","No items found. Try a different name.")));
- counter.textContent=(q?t("Найдено: ","Found: "):t("В этом разделе: ","In this section: "))+n;
+ counter.textContent=t("В этом разделе: ","In this section: ")+n;
 }
-search.addEventListener("input",()=>{subcats();contents()});
 
 function route(event){
  if(!page)return;

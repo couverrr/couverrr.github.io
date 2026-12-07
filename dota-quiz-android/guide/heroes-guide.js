@@ -4,7 +4,7 @@
 const Activity=window.DOTA_GUIDE_ACTIVITY;
 const page=document.getElementById("hero-page");
 if(!page)return;
-const search=document.getElementById("hero-search"), filters=document.getElementById("hero-attributes"), cards=document.getElementById("hero-results"), total=document.getElementById("hero-count");
+const filters=document.getElementById("hero-attributes"), cards=document.getElementById("hero-results"), total=document.getElementById("hero-count");
 const L=window.DOTA_LOCALE;
 const {lang,isEnglish:en,t}=L;
 const attrs=[t("Сила","Strength"),t("Ловкость","Agility"),t("Интеллект","Intelligence"),t("Универсальные","Universal")];
@@ -19,23 +19,22 @@ const heroMap=new Map(ROSTER.map(r=>[r[0].replaceAll("_","-"),r]));
 const cdn="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/";
 const bundles=new Map(), localizedBundles=new Map(), guideTitle=document.title;
 const suffix=t("Справочник Dota 2","Dota 2 Guide");
-let group=Activity.attributes.indexOf(Activity.selection("attribute")), started=false, seq=0, savedLink=null,savedScroll=null;
+let group=Math.max(0,Activity.attributes.indexOf(Activity.selection("attribute"))), started=false, seq=0, savedLink=null,savedScroll=null;
 const el=(tag,cls,value)=>{const a=document.createElement(tag);if(cls)a.className=cls;if(value!=null)a.textContent=value;return a;};
-const norm=s=>s.toLocaleLowerCase("ru").replace(/ё/g,"е").replace(/[-_]/g," ").trim().replace(/\s+/g," ");
 const nfmt=new Intl.NumberFormat(lang,{maximumFractionDigits:2});
 const format=x=>nfmt.format(x);
 function img(type,key,w,h){const node=el("img");node.width=w;node.height=h;node.alt="";node.decoding="async";node.src=cdn+type+"/"+key+".png";return node;}
 const kind=attack=>attack===2?t("Дальний бой","Ranged"):t("Ближний бой","Melee");
 function filtersInit(){
  filters.replaceChildren();
- [t("Все","All"),...attrs].forEach((label,i)=>{
-  const button=el("button","item-chip",label);button.type="button";button.setAttribute("aria-pressed",String(group===i-1));
-  button.onclick=()=>{group=i-1;Activity.setSelection("attribute",Activity.attributes[group]);for(const b of filters.children)b.setAttribute("aria-pressed",String(b===button));renderCards();};
+ attrs.forEach((label,i)=>{
+  const button=el("button","item-chip",label);button.type="button";button.setAttribute("aria-pressed",String(group===i));
+  button.onclick=()=>{group=i;Activity.setSelection("attribute",Activity.attributes[group]);for(const b of filters.children)b.setAttribute("aria-pressed",String(b===button));renderCards();};
   filters.append(button);
  });
 }
 function renderCards(){
- const query=norm(search.value), matches=ROSTER.filter(([slug,name,attribute])=>(group===-1||attribute===group)&&(!query||norm(name+" "+slug).includes(query)));
+ const matches=ROSTER.filter(entry=>entry[2]===group);
  const frag=document.createDocumentFragment();
  attrs.forEach((attribute,i)=>{
   const found=matches.filter(r=>r[2]===i);if(!found.length)return;
@@ -53,14 +52,13 @@ function renderCards(){
  });
  cards.replaceChildren(frag);
  if(!matches.length)cards.append(el("p","item-empty",t("Герои не найдены. Проверь название или выбери другой атрибут.","No heroes found. Check the name or choose another attribute.")));
- total.textContent=(query?t("Найдено: ","Found: "):t("Героев: ","Heroes: "))+matches.length;
+ total.textContent=t("Героев: ","Heroes: ")+matches.length;
 }
 cards.addEventListener("click",event=>{
  const link=event.target.closest(".hero-card");
  if(!link||event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
  savedLink=link;savedScroll=window.scrollY;
 });
-search.addEventListener("input",renderCards);
 function part(label,id){
  const section=el("section","part");section.setAttribute("aria-labelledby",id);
  const h=el("h2","",label);h.id=id;section.append(h);return section;

@@ -1,4 +1,5 @@
 /* Guide home: swipeable patch deck, global search and small entry tiles. */
+.app-guide .atlas-intro{margin:0 0 15px;max-width:29ch;font-size:clamp(22px,5vw,36px);font-weight:850;line-height:1.13;letter-spacing:-.03em;text-wrap:balance}
 .app-guide .patch-deck{margin:0 0 15px}
 .patch-slides{position:relative;display:grid;grid-auto-columns:100%;grid-auto-flow:column;gap:8px;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x mandatory;border-radius:22px;overscroll-behavior-x:contain}
 .patch-slides::-webkit-scrollbar{display:none}
