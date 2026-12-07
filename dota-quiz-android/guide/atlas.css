@@ -46,3 +46,10 @@
 @media(min-width:620px){.guide-tile-grid{grid-auto-rows:1fr}}
 @media(max-width:350px){.guide-tile strong{padding-inline-start:8px;font-size:12px}}
 .guide-section:first-child .guide-tile-art{object-position:center 13%}
+/* Each patch gets a cover while the version and link remain readable. */
+.patch-card .patch-art{position:absolute;inset:0 0 0 auto;z-index:-2;width:65%;height:100%;object-fit:cover;object-position:58% 47%;pointer-events:none}
+.patch-card:has(.patch-art)::after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#842c24 0%,#842c24 33%,#842c24e0 43%,#842c2420 79%,#571e1500 100%);pointer-events:none}
+.patch-card.patch-base:has(.patch-art)::after{background:linear-gradient(90deg,#463631 0%,#463631 33%,#463631e8 44%,#46363129 80%,#37241a00 100%)}
+.patch-card .patch-tag{position:relative;z-index:1}
+.patch-card:has(.patch-art) small{text-shadow:0 1px 3px #241510,0 1px 9px #241510}
+.guide-tile-art[src$="agility-antimage.webp"]{object-position:center 5%}
