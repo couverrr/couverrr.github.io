@@ -19,7 +19,7 @@ const heroMap=new Map(ROSTER.map(r=>[r[0].replaceAll("_","-"),r]));
 const cdn="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/";
 const bundles=new Map(), localizedBundles=new Map(), guideTitle=document.title;
 const suffix=t("Справочник Dota 2","Dota 2 Guide");
-let group=-1, started=false, seq=0, savedLink=null,savedScroll=null;
+let group=Activity.attributes.indexOf(Activity.selection("attribute")), started=false, seq=0, savedLink=null,savedScroll=null;
 const el=(tag,cls,value)=>{const a=document.createElement(tag);if(cls)a.className=cls;if(value!=null)a.textContent=value;return a;};
 const norm=s=>s.toLocaleLowerCase("ru").replace(/ё/g,"е").replace(/[-_]/g," ").trim().replace(/\s+/g," ");
 const nfmt=new Intl.NumberFormat(lang,{maximumFractionDigits:2});
@@ -30,7 +30,7 @@ function filtersInit(){
  filters.replaceChildren();
  [t("Все","All"),...attrs].forEach((label,i)=>{
   const button=el("button","item-chip",label);button.type="button";button.setAttribute("aria-pressed",String(group===i-1));
-  button.onclick=()=>{group=i-1;for(const b of filters.children)b.setAttribute("aria-pressed",String(b===button));renderCards();};
+  button.onclick=()=>{group=i-1;Activity.setSelection("attribute",Activity.attributes[group]);for(const b of filters.children)b.setAttribute("aria-pressed",String(b===button));renderCards();};
   filters.append(button);
  });
 }
@@ -188,7 +188,7 @@ function openHero(hash,token){
  const entry=heroMap.get(hash==="#sniper"?"sniper":hash.slice(6));
  const title=el("h1","",entry?entry[1]:t("Герой не найден","Hero not found"));
  title.id="hero-page-title";title.tabIndex=-1;
- const back=el("a","back",t("← Все герои","← All heroes"));back.href=Activity.href("#directory");
+ const back=el("a","back",t("← Все герои","← All heroes"));back.href=Activity.catalogUp("#directory",{attribute:Activity.attributes[entry?.[2]]});
  page.replaceChildren(back,title);page.hidden=false;document.body.classList.add("hero-view-open");
  document.title=title.textContent+" · "+suffix;
  title.focus({preventScroll:true});window.scrollTo(0,0);

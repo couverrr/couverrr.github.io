@@ -24,7 +24,7 @@ const nf=new Intl.NumberFormat(lang,{maximumFractionDigits:2});
 const fmt=v=>Array.isArray(v)?(v[0]===v[1]?nf.format(v[0]):nf.format(v[0])+"–"+nf.format(v[1])):nf.format(v);
 const routeName=slug=>"#creep-"+slug;
 const dataLabel=(stats,id)=>fmt(stats[K(id)]??stats[id]);
-let active="",ready=false,last=null;
+let type=["lane","neutral"].includes(Activity.selection("type"))?Activity.selection("type"):"", active="",ready=false,last=null;
 const iconPaths={
  lane:"M6 4l12 12m0-12L6 16m0-2l4 4m4-4l4 4M5 19l2 2m10-2l2 2",
  small:"M5 17c0-6 4-10 14-12-1 9-5 14-11 13m-4 3l10-10",
@@ -49,7 +49,7 @@ function makeCard(record){
 function render(){
  const q=norm(find.value),frag=document.createDocumentFragment();let count=0;
  for(const [kind,name] of Object.entries(kinds)){
-  if(active&&kind!==active)continue;
+  if(active&&kind!==active||type==="lane"&&kind!=="lane"||type==="neutral"&&kind==="lane")continue;
   const rows=CREEPS.filter(r=>r[3]===kind&&(!q||norm([r[1],r[2],r[4],r[5],localized(r)[1],localized(r)[4],localized(r)[5]].join(" ")).includes(q)));
   if(!rows.length)continue;
   count+=rows.length;
@@ -62,11 +62,23 @@ function render(){
  status.textContent=(q?t("Найдено: ","Found: "):t("В разделе: ","In this section: "))+count;
 }
 function filters(){
- [["",t("Все","All")],...Object.entries(kinds)].forEach(([kind,label])=>{
-  const b=el("button","item-chip",label);b.type="button";b.setAttribute("aria-pressed",String(kind===active));
-  b.onclick=()=>{active=kind;for(const button of tabs.children)button.setAttribute("aria-pressed",String(button===b));render();};
-  tabs.append(b);
+ const primary=document.getElementById("creep-types");
+ primary.replaceChildren();tabs.replaceChildren();
+ const button=(parent,label,on,apply)=>{
+  const b=el("button","item-chip",label);b.type="button";b.setAttribute("aria-pressed",String(on));
+  b.onclick=apply;parent.append(b);return b;
+ };
+ const groups=[["",t("Все","All")],["lane",t("Линия","Lane")],["neutral",t("Нейтральные","Neutral")]];
+ for(const [key,label] of groups)button(primary,label,key===type,()=>{
+  type=key;active="";Activity.setSelection("type",key);filters();render();
+  [...primary.children][groups.findIndex(x=>x[0]===key)].focus({preventScroll:true});
  });
+ tabs.hidden=type!=="neutral";
+ if(type==="neutral") for(const [key,label] of [["",t("Все лагеря","All camps")],...Object.entries(kinds).filter(([id])=>id!=="lane")]){
+  let chip;chip=button(tabs,label,key===active,()=>{
+   active=key;for(const b of tabs.children)b.setAttribute("aria-pressed",String(b===chip));render();
+  });
+ }
 }
 function info(label,stats){
  const s=el("section","part");s.append(el("h2","",label));
@@ -78,7 +90,7 @@ function info(label,stats){
  s.append(dl);return s;
 }
 function show(record){
- const back=el("a","back",t("← Все крипы","← All creeps"));back.href=Activity.href("#creeps");
+ const back=el("a","back",t("← Все крипы","← All creeps"));back.href=Activity.catalogUp("#creeps",{type:record?.[3]==="lane"?"lane":record?"neutral":""});
  const h=el("h1","",record?.[1]||t("Крип не найден","Creep not found"));h.id="creep-page-title";h.tabIndex=-1;
  section.replaceChildren(back);
  if(record){

@@ -1,0 +1,40 @@
+/* Guide home: swipeable patch deck, global search and small entry tiles. */
+.app-guide .patch-deck{margin:0 0 15px}
+.patch-slides{position:relative;display:grid;grid-auto-columns:100%;grid-auto-flow:column;gap:8px;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x mandatory;border-radius:22px;overscroll-behavior-x:contain}
+.patch-slides::-webkit-scrollbar{display:none}
+.patch-card{position:relative;isolation:isolate;display:grid;grid-template-columns:1fr;justify-items:start;gap:6px;min-height:145px;overflow:hidden;padding:15px 18px 17px;border-radius:22px;background:linear-gradient(120deg,#243fb4,#5579f1);color:white;text-decoration:none;scroll-snap-align:start}
+.patch-card:hover,.patch-card:active{color:#fff;background:linear-gradient(120deg,#2037a1,#496ce5)}
+.patch-card.patch-base{background:linear-gradient(120deg,#34416d,#627ab4)}
+.patch-card:focus-visible{outline-offset:-4px;outline-color:white}
+.patch-tag{font-size:10px;font-weight:840;letter-spacing:.085em;padding:4px 8px;border-radius:99px;background:#0e1e694d}
+.patch-card strong{z-index:1;font-size:clamp(35px,8vw,56px);line-height:1;letter-spacing:-.06em}
+.patch-card small{z-index:1;font-size:12px;font-weight:650;color:#edf2ff}
+.patch-symbol{position:absolute;z-index:-1;right:13px;top:-30px;font-weight:850;font-size:clamp(130px,35vw,230px);letter-spacing:-.1em;line-height:1.15;color:#ffffff21;transform:rotate(-11deg)}
+.patch-controls{display:flex;justify-content:center;gap:2px;margin:0 auto}
+.patch-dot{display:grid;place-items:center;width:34px;height:34px;cursor:pointer;background:transparent;border:0;border-radius:20px}
+.patch-dot::after{content:'';width:8px;height:8px;border-radius:20px;background:#8192bf}
+.patch-dot[aria-current]::after{width:18px;background:#3158dd}
+.atlas-search label{display:block;font-weight:800;font-size:15px;margin-bottom:6px}
+.atlas-field{display:flex;gap:8px;align-items:center;padding:0 12px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.atlas-field svg{width:21px;height:21px;color:#5271c6;flex:none}
+.atlas-field:focus-within{outline:2px solid #7595f3;outline-offset:1px}
+.app-guide .atlas-field input{width:100%;min-width:0;min-height:46px;padding:7px 0;border:0;background:transparent;color:var(--ink);font:inherit}
+.app-guide .atlas-field input:focus{outline:none}
+.guide-section{margin:19px 0 0}
+.guide-section h2,.global-results h2{margin:0 0 8px;font-size:21px;letter-spacing:-.03em}
+.guide-tile-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.app-guide .guide-tile{display:grid;grid-template-columns:31px minmax(0,1fr) 8px;gap:7px;align-items:center;min-height:55px;padding:8px;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:13px;text-decoration:none}
+.app-guide .guide-tile:hover,.app-guide .atlas-hit:hover{border-color:#9bb2f1;background:#f8faff}
+.guide-tile strong{font-size:clamp(11px,3.35vw,14px);line-height:1.18;overflow-wrap:anywhere;letter-spacing:-.02em}
+.guide-tile-icon{display:grid;place-items:center;width:31px;height:31px;border-radius:10px;background:#e8efff;background:color-mix(in srgb,var(--tile-tone) 11%,white);color:var(--tile-tone)}
+.guide-tile-icon svg{width:20px;height:20px}
+.tile-chevron,.atlas-hit-arrow{justify-self:end;color:#566b9d;font-size:18px}
+.global-results{margin-top:16px}
+.global-results #globalCount{margin:0 0 8px;color:var(--muted);font-size:14px}
+.global-results ul{margin:0 0 9px;padding:0;list-style:none;display:grid;gap:7px}
+.app-guide .atlas-hit{display:grid;grid-template-columns:48px minmax(0,1fr) 10px;gap:9px;align-items:center;min-height:55px;padding:7px 9px;border:1px solid var(--line);border-radius:13px;background:#fff;color:var(--ink);text-decoration:none}
+.atlas-hit-art{position:relative;overflow:hidden;display:grid;place-items:center;height:36px;border-radius:7px;background:#e7eeff;color:#3158bd;font-size:14px;font-weight:800}
+.atlas-hit-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.atlas-hit-copy{display:grid}.atlas-hit-copy b{font-size:14px}.atlas-hit-copy small{color:var(--muted);font-size:11px}
+@media(min-width:620px){.guide-tile-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:415px){.app-guide .guide-tile{grid-template-columns:28px minmax(0,1fr);gap:6px}.guide-tile-icon{width:28px;height:28px}.tile-chevron{display:none}}

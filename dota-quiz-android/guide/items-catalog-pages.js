@@ -27,13 +27,13 @@ const kinds=document.getElementById("item-kinds");
 const cats=document.getElementById("item-subcats");
 const counter=document.getElementById("item-count");
 const list=document.getElementById("item-results");
-let g=names[0], sub="", started=false;
+let g=names[Math.max(0,Activity.itemTypes.indexOf(Activity.selection("type")))], sub="", started=false;
 function chip(parent,label,selected,action){
  const button=e("button","item-chip",label);button.type="button";button.setAttribute("aria-pressed",String(selected));button.onclick=action;parent.append(button);return button;
 }
 function toggle(){
  kinds.replaceChildren();
- names.forEach(name=>chip(kinds,categoryName(name),name===g,()=>{g=name;sub="";search.value="";toggle();contents();[...kinds.children].find(b=>b.textContent===categoryName(name))?.focus();}));
+ names.forEach(name=>chip(kinds,categoryName(name),name===g,()=>{g=name;Activity.setSelection("type",Activity.itemTypes[names.indexOf(g)]);sub="";search.value="";toggle();contents();[...kinds.children].find(b=>b.textContent===categoryName(name))?.focus();}));
  subcats();
 }
 function subcats(){
@@ -204,7 +204,7 @@ function enchantmentSection(slug){
  return section;
 }
 function showItem(record){
- const back=e("a","back",t("← Все предметы","← All items"));back.href=Activity.href("#items");
+ const back=e("a","back",t("← Все предметы","← All items"));back.href=Activity.catalogUp("#items",{type:Activity.itemTypes[names.indexOf(record?.group)]});
  page.replaceChildren(back);
  const title=e("h1","",record?itemName(record.row[0],record.row[1]):t("Предмет не найден","Item not found"));
  title.id="item-page-title";title.tabIndex=-1;

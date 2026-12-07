@@ -1,20 +1,37 @@
-/* Maps the catalog's data IDs to independent, deep-linkable Activity pages. */
+/* Maps catalog IDs to deep-linkable Activity pages. */
 (() => {
  const base='/dota-quiz-android/guide/';
  const L=window.DOTA_LOCALE;
- const categories={directory:'',items:'items/',creeps:'creeps/'};
- function href(hash){
+ const categories={atlas:'',directory:'heroes/',items:'items/',creeps:'creeps/'};
+ const attributes=['strength','agility','intelligence','universal'];
+ const itemTypes=['basic','upgrade','neutral'];
+ function href(hash,params={}){
   const key=hash.replace(/^#/,'');
-  if(Object.hasOwn(categories,key))return L.url(base+categories[key]);
+  const query=new URLSearchParams(Object.entries(params).filter(([,v])=>v));
+  if(Object.hasOwn(categories,key))return L.url(base+categories[key]+(query.size?'?'+query:''));
   const kind=key==='sniper'||key.startsWith('hero-')?'hero':key==='magic-wand'||key.startsWith('item-')?'item':key.startsWith('creep-')?'creep':'';
-  return kind?L.url(base+kind+'/?id='+encodeURIComponent(key)) : L.url(base);
+  if(!kind)return L.url(base);
+  query.set('id',key);
+  return L.url(base+kind+'/?'+query);
+ }
+ function selection(key){return new URLSearchParams(location.search).get(key)||'';}
+ function setSelection(key,value){
+  const next=new URL(location.href);
+  if(value)next.searchParams.set(key,value);else next.searchParams.delete(key);
+  history.replaceState(history.state,'',next);
+  document.querySelectorAll('.hg-language a').forEach(a=>a.href=L.url(location.href,a.hreflang));
  }
  function route(){
   const {guide,detail}=document.body.dataset;
   if(!detail)return '#'+guide;
-  const id=new URLSearchParams(location.search).get('id')||'';
+  const id=selection('id');
   if(detail==='hero'&&id==='sniper'||detail==='item'&&id==='magic-wand'||id.startsWith(detail+'-'))return '#'+id;
   return '#'+detail+'-';
+ }
+ function catalogUp(hash,params){
+  const next=href(hash,params);
+  const a=document.querySelector('.activity-bar .up');if(a)a.href=next;
+  return next;
  }
  function mount(){
   const legacy=location.hash;
@@ -29,5 +46,5 @@
    if(a.closest('.guide-categories')&&'#'+a.dataset.hash===route())a.setAttribute('aria-current','page');
   });
  }
- window.DOTA_GUIDE_ACTIVITY={href,route,mount,base};
+ window.DOTA_GUIDE_ACTIVITY={href,route,mount,base,attributes,itemTypes,selection,setSelection,catalogUp};
 })();
