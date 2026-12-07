@@ -71,5 +71,5 @@ body{background:var(--background);color:var(--ink);font-family:Roboto,system-ui,
 @media(min-width:640px){.app-quiz .play{grid-template-columns:minmax(0,.82fr) minmax(0,1fr);gap:18px}.app-quiz .play .art,.app-quiz .play.build-play .art{height:260px}}
 @media(max-width:539px){.app-quiz .mode-grid.workshop{grid-template-columns:minmax(0,1fr)}.app-quiz .mode-card{min-height:72px}.app-quiz .mode-menu .menu-links .profile-button{font-size:12px}.app-quiz .menu-links .avatar{width:23px;height:23px;flex-basis:23px}.app-guide .nav b{display:none}}
 
-.app-quiz .mode-grid.three-modes{grid-template-columns:minmax(0,1fr)}
+.app-quiz .mode-grid.three-modes{grid-template-columns:minmax(0,1fr);grid-auto-rows:1fr}
 @media(min-width:680px){.app-quiz .mode-grid.three-modes{grid-template-columns:repeat(3,minmax(0,1fr))}}
