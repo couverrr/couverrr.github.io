@@ -1,0 +1,66 @@
+/* Shared Android-inspired scaffolding; each Activity is a real document. */
+:root{--app-gutter:clamp(16px,4vw,28px);--app-width:760px;--nav-bottom:env(safe-area-inset-bottom,0px)}
+body.activity-app{margin:0;display:block;min-height:100vh;min-height:100dvh;background:var(--background);color:var(--ink);font:16px/1.45 Roboto,system-ui,-apple-system,sans-serif}
+.activity-app [hidden]{display:none!important}
+.activity-app .activity-bar{position:sticky;top:0;z-index:10;padding-top:env(safe-area-inset-top,0px);background:#f8faff;border-bottom:1px solid #dfe6f2}
+.bar-inner{min-height:64px;display:flex;align-items:center;gap:10px;width:min(100%,var(--app-width));margin:auto;padding-inline:var(--app-gutter)}
+.activity-title{flex:1;font-size:clamp(16px,4.5vw,20px);font-weight:770;letter-spacing:-.025em;line-height:1.13}
+.activity-app .bar-inner .mark{display:grid;place-items:center}
+.activity-app .toolbar-icon{flex:0 0 42px;min-height:44px;display:grid;place-items:center;color:#2849ab;text-decoration:none;border-radius:100px}
+.activity-app .toolbar-icon:hover,.activity-app .toolbar-icon:active{background:#e5edff}
+.activity-app .toolbar-icon.up{margin-inline-start:-8px}
+.toolbar-icon svg,.activity-nav svg{width:24px;height:24px}
+.activity-app .hg-language a{min-width:31px;min-height:34px}
+.activity-app .activity-content{width:min(100%,var(--app-width));margin:0 auto;padding:16px var(--app-gutter) calc(24px + var(--nav-bottom))}
+.activity-app.has-nav .activity-content{padding-bottom:calc(94px + var(--nav-bottom))}
+.activity-nav{position:fixed;inset:auto 0 0;z-index:12;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));justify-content:center;grid-template-columns:repeat(4,minmax(0,190px));background:#f8faff;border-top:1px solid #dbe3f1;padding:5px 8px calc(5px + var(--nav-bottom));}
+.activity-nav a{min-height:56px;display:grid;justify-items:center;align-content:center;gap:3px;text-decoration:none;text-align:center;color:#435675;font-size:clamp(10px,2.9vw,13px);font-weight:690}
+.activity-nav a svg{box-sizing:content-box;padding:3px 14px;border-radius:20px}
+.activity-nav a[aria-current=page]{color:#1d399c;font-weight:800}
+.activity-nav a[aria-current=page] svg,.activity-nav a:hover svg{background:#dde7ff}
+.activity-app .mode-card{text-decoration:none;touch-action:manipulation}
+.activity-app .app-practice{margin-top:19px}
+.activity-app .menu-heading{margin-bottom:19px}
+.activity-app .mode-card:active,.activity-app .action:active{filter:brightness(.92)}
+.activity-app .mode-card,.activity-app .profile .records,.activity-app .daily{box-shadow:0 1px 2px #223a6f06}
+.activity-app .profile,.activity-app .daily,.activity-app #game,.activity-app .sheet{background:transparent;box-shadow:none;border:0;border-radius:0;padding:0;margin:0}
+.activity-app .profile-heading{padding:18px;border-radius:22px;background:#e3ecff;margin-bottom:18px}
+.activity-app .name-form input{font-size:16px}
+.activity-app .daily>.subhead{min-height:52px;padding:8px 0}
+.activity-app .daily .quest{background:#fff;min-height:64px}
+.activity-app .daily .quest-list{grid-template-columns:1fr}
+.activity-app .settings-panel{padding:16px;border-radius:22px;background:#fff;border:1px solid var(--line)}
+.activity-app .settings-panel h1{margin-top:0;font-size:23px}
+.activity-app .settings-panel .time-picker{margin-bottom:0}
+.activity-app[data-activity=game] .activity-content{padding-top:0}
+.activity-app #game{overflow:visible}
+.activity-app #game .stats{position:sticky;top:calc(65px + env(safe-area-inset-top,0px));z-index:4;padding:9px 5px;background:#f2f5fc;border-bottom:1px solid #e1e9fa;border-radius:0}
+.activity-app #game .track{border-radius:8px}
+.activity-app #game .play{grid-template-columns:minmax(0,1fr);padding:12px 0 0;gap:14px}
+.activity-app #game .art,.activity-app #game .build-play .art{height:clamp(132px,34vw,194px);border-radius:20px}
+.activity-app #game .art #portrait{height:clamp(72px,19vw,122px)}
+.activity-app #game .option{background:#fff}
+.activity-app #game .option.correct{background:#e8f4eb}
+.activity-app #game .option.wrong{background:#fbe9ef}
+.activity-app #game .actions{display:grid;grid-template-columns:1fr;gap:9px}
+.activity-app #game .actions .action{text-align:center;width:100%}
+.activity-app #game .actions #notice{margin:0}
+.activity-app .result{padding:28px 0;text-align:center}
+.activity-app .result h1{margin:12px 0 14px;font-size:clamp(26px,7vw,42px)}
+.activity-app .result .result-glyph{display:grid;place-items:center;width:76px;height:76px;border-radius:26px;margin:15px auto;background:#e1ebff;color:#3158dd;font-size:42px}
+.activity-app .result .result-caption{margin-bottom:0}
+.activity-app .result #score{font-weight:850;font-size:40px;color:#2344b6;margin:0 0 18px;font-variant-numeric:tabular-nums}
+.activity-app .result .action,.activity-app .result-home{display:block;width:min(100%,340px);margin:9px auto;padding:12px;text-align:center;text-decoration:none}
+.activity-app .result-home{color:#2344b6;border:1px solid var(--line);border-radius:12px}
+.activity-app .guide-categories{margin:0 0 18px}
+.activity-app .guide-categories a[aria-current=page]{background:#fff;border-color:var(--line);color:#2446ae}
+.activity-app #directory h1{font-size:27px}
+.activity-app #directory :is(.items-list,.creeps-list,.heroes-list){padding:0;margin:0;border:0}
+.activity-app #directory .item-search input{font-size:16px;background:#fff}
+.activity-app #directory :is(.catalog-card,.hero-card,.item-entry,.creep-card){background:#fff}
+.activity-app[data-detail]:not([data-detail=""]) .sheet>.back{display:none}
+.activity-app[data-detail]:not([data-detail=""]) .activity-content{padding-top:16px}
+@media(min-width:640px){.activity-app[data-activity=game] .activity-content{max-width:620px}}
+@media(max-width:359px){.bar-inner{gap:6px}.activity-title{overflow-wrap:anywhere}.activity-app .toolbar-icon{flex-basis:36px}}
+@media(prefers-reduced-motion:no-preference){.activity-content{animation:activity-enter 170ms ease-out both}@keyframes activity-enter{from{opacity:.5;transform:translateY(7px)}to{opacity:1;transform:none}}}
+.activity-app[data-outcome=ended] .result-glyph{background:#fbe9ef;color:#a23a53}

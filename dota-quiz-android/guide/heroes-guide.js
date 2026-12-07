@@ -1,6 +1,7 @@
 (function(){const ROSTER = [["abaddon","Abaddon",3,1],["alchemist","Alchemist",0,1],["ancient_apparition","Ancient Apparition",2,2],["antimage","Anti-Mage",1,1],["arc_warden","Arc Warden",3,2],["axe","Axe",0,1],["bane","Bane",3,2],["batrider","Batrider",3,2],["beastmaster","Beastmaster",3,1],["bloodseeker","Bloodseeker",1,1],["bounty_hunter","Bounty Hunter",1,1],["brewmaster","Brewmaster",3,1],["bristleback","Bristleback",0,1],["broodmother","Broodmother",1,1],["centaur","Centaur Warrunner",0,1],["chaos_knight","Chaos Knight",0,1],["chen","Chen",2,2],["clinkz","Clinkz",1,2],["rattletrap","Clockwerk",0,1],["crystal_maiden","Crystal Maiden",2,2],["dark_seer","Dark Seer",2,1],["dark_willow","Dark Willow",2,2],["dawnbreaker","Dawnbreaker",0,1],["dazzle","Dazzle",3,2],["death_prophet","Death Prophet",3,2],["disruptor","Disruptor",2,2],["doom_bringer","Doom",0,1],["dragon_knight","Dragon Knight",0,1],["drow_ranger","Drow Ranger",1,2],["earth_spirit","Earth Spirit",0,1],["earthshaker","Earthshaker",0,1],["elder_titan","Elder Titan",0,1],["ember_spirit","Ember Spirit",1,1],["enchantress","Enchantress",2,2],["enigma","Enigma",3,2],["faceless_void","Faceless Void",1,1],["grimstroke","Grimstroke",2,2],["gyrocopter","Gyrocopter",1,2],["hoodwink","Hoodwink",1,2],["huskar","Huskar",0,2],["invoker","Invoker",2,2],["wisp","Io",3,2],["jakiro","Jakiro",2,2],["juggernaut","Juggernaut",1,1],["keeper_of_the_light","Keeper of the Light",2,2],["kez","Kez",1,1],["kunkka","Kunkka",0,1],["largo","Largo",0,1],["legion_commander","Legion Commander",0,1],["leshrac","Leshrac",2,2],["lich","Lich",2,2],["life_stealer","Lifestealer",0,1],["lina","Lina",2,2],["lion","Lion",2,2],["lone_druid","Lone Druid",1,2],["luna","Luna",1,2],["lycan","Lycan",0,1],["magnataur","Magnus",3,1],["marci","Marci",3,1],["mars","Mars",0,1],["medusa","Medusa",1,2],["meepo","Meepo",3,1],["mirana","Mirana",1,2],["monkey_king","Monkey King",1,1],["morphling","Morphling",1,2],["muerta","Muerta",2,2],["naga_siren","Naga Siren",1,1],["furion","Nature's Prophet",3,2],["necrolyte","Necrophos",2,2],["night_stalker","Night Stalker",0,1],["nyx_assassin","Nyx Assassin",3,1],["ogre_magi","Ogre Magi",0,1],["omniknight","Omniknight",0,1],["oracle","Oracle",2,2],["obsidian_destroyer","Outworld Destroyer",2,2],["pangolier","Pangolier",3,1],["phantom_assassin","Phantom Assassin",1,1],["phantom_lancer","Phantom Lancer",1,1],["phoenix","Phoenix",0,2],["primal_beast","Primal Beast",0,1],["puck","Puck",2,2],["pudge","Pudge",0,1],["pugna","Pugna",2,2],["queenofpain","Queen of Pain",2,2],["razor","Razor",1,2],["riki","Riki",1,1],["ringmaster","Ringmaster",2,2],["rubick","Rubick",2,2],["sand_king","Sand King",3,1],["shadow_demon","Shadow Demon",2,2],["nevermore","Shadow Fiend",1,2],["shadow_shaman","Shadow Shaman",2,2],["silencer","Silencer",2,2],["skywrath_mage","Skywrath Mage",2,2],["slardar","Slardar",0,1],["slark","Slark",1,1],["snapfire","Snapfire",3,2],["sniper","Sniper",1,2],["spectre","Spectre",1,1],["spirit_breaker","Spirit Breaker",0,1],["storm_spirit","Storm Spirit",2,2],["sven","Sven",0,1],["techies","Techies",3,2],["templar_assassin","Templar Assassin",1,2],["terrorblade","Terrorblade",1,1],["tidehunter","Tidehunter",0,1],["shredder","Timbersaw",0,1],["tinker","Tinker",2,2],["tiny","Tiny",0,1],["treant","Treant Protector",0,1],["troll_warlord","Troll Warlord",1,2],["tusk","Tusk",0,1],["abyssal_underlord","Underlord",0,1],["undying","Undying",0,1],["ursa","Ursa",1,1],["vengefulspirit","Vengeful Spirit",1,2],["venomancer","Venomancer",3,2],["viper","Viper",1,2],["visage","Visage",3,2],["void_spirit","Void Spirit",3,1],["warlock","Warlock",2,2],["weaver","Weaver",1,2],["windrunner","Windranger",3,2],["winter_wyvern","Winter Wyvern",2,2],["witch_doctor","Witch Doctor",2,2],["skeleton_king","Wraith King",0,1],["zuus","Zeus",2,2]];
 (()=>{
 "use strict";
+const Activity=window.DOTA_GUIDE_ACTIVITY;
 const page=document.getElementById("hero-page");
 if(!page)return;
 const search=document.getElementById("hero-search"), filters=document.getElementById("hero-attributes"), cards=document.getElementById("hero-results"), total=document.getElementById("hero-count");
@@ -43,7 +44,7 @@ function renderCards(){
   const grid=el("div","hero-card-grid");
   for(const [slug,name,attr,attack] of found){
    const link=el("a","catalog-card hero-card");
-   link.href=slug==="sniper"?"#sniper":"#hero-"+slug.replaceAll("_","-");
+   link.href=Activity.href(slug==="sniper"?"#sniper":"#hero-"+slug.replaceAll("_","-"));
    const art=img("heroes",slug,75,46);art.loading="lazy";
    const copy=el("span","hero-card-copy");copy.append(el("b","",name),el("small","",kind(attack)));
    const arrow=el("span","arrow","›");arrow.setAttribute("aria-hidden","true");link.append(art,copy,arrow);grid.append(link);
@@ -173,13 +174,13 @@ function heroContent(entry,record,title,localized,metricLabels){
 }
 function getBundle(attr){
  if(!bundles.has(attr)){
-  bundles.set(attr,fetch("./heroes-"+attr+".json").then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json();}).catch(error=>{bundles.delete(attr);throw error;}));
+  bundles.set(attr,fetch(Activity.base+"heroes-"+attr+".json").then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json();}).catch(error=>{bundles.delete(attr);throw error;}));
  }
  return bundles.get(attr);
 }
 function getLocalBundle(attr){
  if(!localizedBundles.has(attr)){
-  localizedBundles.set(attr,fetch("./heroes-localized-"+attr+".json?v=1").then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json();}).catch(error=>{localizedBundles.delete(attr);throw error;}));
+  localizedBundles.set(attr,fetch(Activity.base+"heroes-localized-"+attr+".json?v=1").then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json();}).catch(error=>{localizedBundles.delete(attr);throw error;}));
  }
  return localizedBundles.get(attr);
 }
@@ -187,7 +188,7 @@ function openHero(hash,token){
  const entry=heroMap.get(hash==="#sniper"?"sniper":hash.slice(6));
  const title=el("h1","",entry?entry[1]:t("Герой не найден","Hero not found"));
  title.id="hero-page-title";title.tabIndex=-1;
- const back=el("a","back",t("← Все герои","← All heroes"));back.href="#directory";
+ const back=el("a","back",t("← Все герои","← All heroes"));back.href=Activity.href("#directory");
  page.replaceChildren(back,title);page.hidden=false;document.body.classList.add("hero-view-open");
  document.title=title.textContent+" · "+suffix;
  title.focus({preventScroll:true});window.scrollTo(0,0);
@@ -205,7 +206,7 @@ function openHero(hash,token){
  });
 }
 function route(){
- const token=++seq,hash=location.hash;
+ const token=++seq,hash=Activity.route();
  if(hash==="#sniper"||hash.startsWith("#hero-")){openHero(hash,token);return;}
  const wasHero=!page.hidden;
  page.hidden=true;document.body.classList.remove("hero-view-open");
@@ -214,7 +215,7 @@ function route(){
   if(!started){started=true;filtersInit();renderCards();}
   if(savedScroll!==null){
    const y=savedScroll,link=savedLink;savedScroll=null;savedLink=null;
-   requestAnimationFrame(()=>{if(location.hash!=="#directory"&&location.hash!=="")return;if(link?.isConnected)link.focus({preventScroll:true});window.scrollTo(0,y);});
+   requestAnimationFrame(()=>{if(Activity.route()!=="#directory"&&Activity.route()!=="")return;if(link?.isConnected)link.focus({preventScroll:true});window.scrollTo(0,y);});
   }
  }
 }
