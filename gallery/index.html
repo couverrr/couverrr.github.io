@@ -72,6 +72,7 @@
       <button type="button" id="tab-all" role="tab" aria-selected="true" aria-controls="gallery" data-filter="all">Все</button>
       <button type="button" id="tab-fortnite" role="tab" aria-selected="false" aria-controls="gallery" tabindex="-1" data-filter="fortnite">Fortnite</button>
       <button type="button" id="tab-brainrot" role="tab" aria-selected="false" aria-controls="gallery" tabindex="-1" data-filter="brainrot">Brainrot</button>
+      <button type="button" id="tab-block-world" role="tab" aria-selected="false" aria-controls="gallery" tabindex="-1" data-filter="block-world">Кубический мир</button>
     </div>
     <section id="gallery" role="tabpanel" aria-labelledby="tab-all" tabindex="0">
       <div class="section-bar">
@@ -106,7 +107,8 @@
       const previewDownload = byId('lightbox-download');
       const collections = {
         fortnite: { title: 'Fortnite', expected: 80, state: 'loading', entries: [] },
-        brainrot: { title: 'Brainrot', expected: 50, state: 'loading', entries: [] }
+        brainrot: { title: 'Brainrot', expected: 50, state: 'loading', entries: [] },
+        'block-world': { title: 'Кубический мир', expected: 80, state: 'loading', entries: [] }
       };
       const keys = Object.keys(collections);
       const archiveLabel = byId('archive-label'), archiveStatus = byId('archive-status');
