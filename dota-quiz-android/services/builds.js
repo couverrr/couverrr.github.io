@@ -4,6 +4,7 @@ const L=window.DOTA_LOCALE;
 const {t}=L;
 const BASE='/dota-quiz-android/', SERVICES=BASE+'services/', CDN='https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/';
 const key='happyGoat.dotaQuizAndroid.builds.v1';
+const viewUrl=id=>L.url(SERVICES+'build/view/?id='+encodeURIComponent(id));
 const [attrs,items,sniperBase]=window.DOTA_BUILD_CATALOG;
 const heroes=window.DOTA_AVATAR_HEROES;
 const roster=new Map(heroes), attrMap=new Map(attrs), itemMap=new Map(items.map(row=>[row[0],row]));
@@ -28,7 +29,7 @@ function dressLibrary(){
   const selected=read().sort((a,b)=>(b.updated||0)-(a.updated||0));
   $('buildEmpty').hidden=selected.length>0;
   library.replaceChildren(...selected.map(row=>{
-   const a=el('a','build-record');a.href=L.url(SERVICES+'build/?id='+encodeURIComponent(row.id));
+   const a=el('a','build-record');a.href=viewUrl(row.id);
    const words=el('span');words.append(el('strong','',row.name),el('small','',roster.get(row.hero)+' · '+roleMap.get(row.role)));
    a.append(thumb('heroes/'+row.hero),words,el('b','','›'));return a;
   }));
@@ -82,16 +83,113 @@ const phaseNames={
 };
 const neutralTier=n=>t('Нейтральные · уровень ','Neutrals · tier ')+n;
 const enchantTier=n=>t('Зачарования · уровень ','Enchantments · tier ')+n;
+
+function buildDetail(){
+ const host=$('buildDetail');
+ if(!host)return;
+ const id=new URLSearchParams(location.search).get('id');
+ const build=read().find(x=>x.id===id);
+ if(!build){
+  const panel=el('section','build-sheet');
+  panel.append(el('h1','',t('Сборка не найдена','Build not found')),el('p','',t('Здесь открываются только сборки, сохранённые в этом браузере.','Only builds saved in this browser can be opened here.')));
+  const back=el('a','',''+t('К моим сборкам','Back to my builds'));back.href=L.url(SERVICES);panel.append(back);
+  host.replaceChildren(panel);return;
+ }
+ document.title=build.name+' · Dota 2 Quiz';
+ const heroName=roster.get(build.hero);
+ const header=el('section','build-sheet build-identity'), info=el('div'), pic=thumb('heroes/'+build.hero);
+ pic.loading='eager';
+ info.append(el('p','',heroName),el('h1','',build.name),el('p','build-role',roleMap.get(build.role)));
+ const editLink=el('a','action',t('Редактировать','Edit build'));
+ editLink.href=L.url(SERVICES+'build/?id='+encodeURIComponent(id)+'&edit=1');
+ header.append(pic,info,editLink);host.replaceChildren(header);
+ function section(label,parent=host){
+  const section=el('section','build-sheet');
+  section.append(el('h2','',label));parent.append(section);
+  return section;
+ }
+ if(typeof build.description==='string'&&build.description.trim()){
+  section(t('Описание','Description')).append(el('p','build-description',build.description.trim()));
+ }
+ const keys=Object.entries(build.skills||{}).filter(([level,ability])=>/^[lb](?:[1-9]|[12]\d|30)$/.test(level)&&typeof ability==='string'&&ability);
+ keys.sort(([a],[b])=>Number(a.slice(1))-Number(b.slice(1))||(a[0]==='l'?-1:1));
+ const selected=tiers.filter(n=>build.talents?.[n]===0||build.talents?.[n]===1);
+ const progression=el('div','build-detail');
+ if(keys.length||selected.length)host.append(progression);
+ function icon(symbol){return el('b','build-view-icon',symbol);}
+ function drawProgression(cfg){
+  progression.replaceChildren();
+  const valid=keys.filter(([,a])=>cfg.abilities.has(a));
+  if(valid.length){
+   const list=el('ol','build-view-skills');
+   for(const [level,id] of valid){
+    const row=el('li'), cell=el('span'), n=level.slice(1);
+    const bonus=level.startsWith('b');
+    if(bonus)row.dataset.extra='true';
+    cell.append(el('small','',t('Ур. ','Lv. ')+n+(bonus?t(' · бонус',' · bonus'):'')),el('strong','',cfg.abilities.get(id).name));
+    row.append(id==='plus'?icon('+'):thumb('abilities/'+id),cell);
+    list.append(row);
+   }
+   section(t('Порядок прокачки','Skill order'),progression).append(list);
+  }
+  if(selected.length){
+   const list=el('ul','build-view-talents');
+   for(const tier of selected){
+    const name=cfg.talents[tiers.indexOf(tier)*2+build.talents[tier]];
+    if(!name)continue;
+    const row=el('li');row.append(el('b','',tier),el('span','',name));list.append(row);
+   }
+   if(list.children.length)section(t('Таланты','Talents'),progression).append(list);
+  }
+ }
+ if(keys.length||selected.length){
+  const attr=attrMap.get(build.hero);
+  const pending=el('p','build-sheet',t('Загрузка способностей и талантов…','Loading abilities and talents…'));pending.setAttribute('role','status');
+  function load(){
+   progression.replaceChildren(pending);
+   Promise.all([build.hero==='sniper'?Promise.resolve({sniper:sniperBase}):bundle('',attr),bundle('-localized',attr).catch(()=>null)])
+   .then(([base,localized])=>drawProgression(catalog(build.hero,base[build.hero],localized?.[build.hero])))
+   .catch(()=>{
+    const error=el('div','build-sheet',t('Не удалось загрузить способности и таланты. ','Could not load abilities and talents. '));
+    error.append(btn(t('Повторить','Retry'),load));progression.replaceChildren(error);
+   });
+  }
+  load();
+ }
+ function drawItems(title,group,defs){
+  const groups=el('div','build-view-groups');
+  for(const [id,label] of defs){
+   const chosen=build.items?.[id];
+   const rows=Array.isArray(chosen)?chosen.map(x=>itemMap.get(x)).filter(row=>row?.[2]===group):[];
+   if(!rows.length)continue;
+   const box=el('div','build-view-group'), list=el(group==='shop'?'ol':'ul','build-view-items');
+   box.append(el('h3','',label),list);
+   for(const [slug,name] of rows){
+    const row=el('li');row.append(group==='enchant'?icon('✦'):thumb('items/'+slug,'build-item-img'),el('span','',name));list.append(row);
+   }
+   groups.append(box);
+  }
+  if(groups.children.length)section(title).append(groups);
+ }
+ drawItems(t('Закуп','Item build'),'shop',Object.entries(phaseNames));
+ drawItems(t('Нейтральные предметы','Neutral items'),'neutral',Array.from({length:4},(_,i)=>['n'+(i+1),t('Уровень ','Tier ')+(i+1)]));
+ drawItems(t('Зачарования','Enchantments'),'enchant',Array.from({length:4},(_,i)=>['e'+(i+1),t('Уровень ','Tier ')+(i+1)]));
+}
 function edit(){
  const form=$('buildForm');
  if(!form)return;
  const query=new URLSearchParams(location.search);
+ if(query.has('id')&&query.get('edit')!=='1'){location.replace(viewUrl(query.get('id')));return;}
  const existing=query.has('id')?read().find(x=>x.id===query.get('id')):null;
  if(query.has('id')&&!existing){
   const p=el('p','build-sheet',t('Сборка не найдена в этом браузере.','This build was not found in this browser.'));
   const a=el('a','',t('К сборкам','Back to builds'));a.href=L.url(SERVICES);p.append(' ',a);form.replaceWith(p);return;
  }
  $('basicsTitle').textContent=existing?t('Редактировать сборку','Edit build'):t('Новая сборка','New build');
+ if(existing){
+  const back=document.querySelector('.toolbar-icon.up');
+  if(back){back.href=viewUrl(existing.id);back.setAttribute('aria-label',t('Назад к сборке','Back to build'));}
+ }
  let plans=new Map(), current='', activeCatalog=null, loadToken=0;
  const plan=()=>{if(!plans.has(current))plans.set(current,{skills:{},talents:{}});return plans.get(current);};
  if(existing)plans.set(existing.hero,{skills:{...existing.skills},talents:{...existing.talents}});
@@ -262,11 +360,11 @@ function edit(){
   const row={id,name,hero:heroField.value,role:roleField.value,description:$('buildDescription').value.trim(),...plan(),items:selections,updated:Date.now()};
   try{
    localStorage.setItem(key,JSON.stringify([row,...list.filter(x=>x.id!==id)]));
-   location.assign(L.url(SERVICES));
+   location.replace(viewUrl(id));
   }catch{
    $('buildStatus').textContent=t('Не удалось сохранить сборку. Проверь доступ к хранилищу браузера.','Could not save your build. Check browser storage.');
   }
  });
 }
-dressLibrary();edit();
+dressLibrary();buildDetail();edit();
 })();
