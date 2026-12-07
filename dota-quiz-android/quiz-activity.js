@@ -18,6 +18,9 @@ if(L.isEnglish){
    const localized=strings[node.getAttribute(attr)];if(localized)node.setAttribute(attr,localized);
   }
  }
+ for(const el of document.querySelectorAll('[data-en]'))el.textContent=el.dataset.en;
+ for(const el of document.querySelectorAll('[data-en-aria]'))el.setAttribute('aria-label',el.dataset.enAria);
+ for(const el of document.querySelectorAll('[data-en-placeholder]'))el.placeholder=el.dataset.enPlaceholder;
  document.title='Dota 2 Quiz · Android';
 }
 L.mount(document.getElementById('mastAside'));
@@ -221,7 +224,7 @@ function selectedDailyMode(day){
  return ['standard','truth','talent'][Math.floor(Date.parse(day+'T00:00:00Z')/86400000)%3];
 }
 function newDay(date){return {date,finished:0,correct:0,modeCorrect:0}}
-const freshPlayer=()=>({name:"",played:0,correct:0,best:{standard:0,truth:0,talent:0,build:0,invoke:0},daily:newDay(localDay())});
+const freshPlayer=()=>({name:"",avatar:'pudge',played:0,correct:0,best:{standard:0,truth:0,talent:0,build:0,invoke:0},daily:newDay(localDay())});
 function readPlayer(){
  const base=freshPlayer();
  try{
@@ -231,6 +234,7 @@ function readPlayer(){
   base.name=typeof a.name==='string'?a.name.trim().slice(0,24):base.name;
   if((base.name==='Игрок'||base.name==='Player')&&!a.customName)base.name='';
   base.customName=Boolean(a.customName);
+  if(typeof a.avatar==='string'&&/^[a-z0-9_]{1,48}$/.test(a.avatar))base.avatar=a.avatar;
   base.played=count(a.played);base.correct=count(a.correct);
   for(const key of Object.keys(base.best))base.best[key]=Math.min(modeRoundLimit(key),count(a.best?.[key]));
   if(a.daily?.date===base.daily.date){
@@ -248,7 +252,7 @@ function savePlayer(){
  try{localStorage.setItem(PROFILE_KEY,JSON.stringify(player));return true}catch{return false}
 }
 function recordAnswer(right,finished){
- checkDay();
+ player=readPlayer();checkDay();
  if(right){
   player.correct++;player.daily.correct++;
   if(mode===selectedDailyMode(player.daily.date))player.daily.modeCorrect++;
@@ -271,8 +275,6 @@ function dailyTasks(){
 function renderDaily(){
  const tasks=dailyTasks();const done=tasks.filter(([,value,target])=>value>=target).length;
  for(const id of ['dailySummary','profileDaily','dailyBadge'])if($(id))$(id).textContent=done+' / '+tasks.length;
- const avatar=Array.from(player.name||t('Игрок','Player'))[0].toLocaleUpperCase(L.lang);
- if($('profileAvatar'))$('profileAvatar').textContent=avatar;
  $('dailyList')?.replaceChildren(...tasks.map(([label,value,target])=>{
   const li=element('li',undefined,'quest'+(value>=target?' done':''));
   const progress=element('progress');progress.max=target;progress.value=Math.min(value,target);progress.setAttribute('aria-label',label);
@@ -280,7 +282,7 @@ function renderDaily(){
  }));
 }
 function paintProfile(){
- renderDaily();
+ paintAvatar($('profileAvatar'),player.avatar,player.name);
  $('profileTitle').textContent=player.name||t('Игрок','Player');
  $('playedTotal').textContent=player.played;
  $('correctTotal').textContent=player.correct;
@@ -362,13 +364,88 @@ $('undoOrb')?.addEventListener('click',()=>{
 });
 $('castInvoke')?.addEventListener('click',()=>{if(mode==='invoke'&&chosenOrbs.length===3)resolve(0)});
 $('checkBuild')?.addEventListener('click',()=>{if(mode==='build'&&chosenItems.size)resolve(0)});
-$('nameForm')?.addEventListener('submit',event=>{
- event.preventDefault();
- player.name=$('playerName').value.replace(/\s+/gu,' ').trim().slice(0,24);
- player.customName=Boolean(player.name);
- $('playerName').value=player.name;paintProfile();
- $('nameStatus').textContent=savePlayer()?t("Никнейм сохранён.","Nickname saved."):t("Не удалось сохранить никнейм в этом браузере.","Could not save your nickname in this browser.");
-});
+const avatarImage=hero=>asset+'heroes/'+hero+'.png';
+function paintAvatar(node,hero,name){
+ const img=element('img');img.alt='';img.src=avatarImage(hero);
+ const letter=element('span',Array.from(name||t('Игрок','Player'))[0].toLocaleUpperCase(L.lang));
+ letter.hidden=true;
+ img.addEventListener('error',()=>{img.hidden=true;letter.hidden=false;});
+ node.replaceChildren(img,letter);
+}
+function setupPersonalization(){
+ const heroes=window.DOTA_AVATAR_HEROES||[];
+ const lookup=new Map(heroes);
+ const form=$('nameForm'),grid=$('avatarGrid'),search=$('avatarSearch'), input=$('playerName');
+ let selected=lookup.has(player.avatar)?player.avatar:'pudge';
+ input.value=player.name;
+ function preview(){
+  $('avatarHeroName').textContent=lookup.get(selected)||'Pudge';
+  paintAvatar($('avatarPreview'),selected,input.value);
+ }
+ function pressed(){
+  for(const button of grid.children)button.setAttribute('aria-pressed',String(button.dataset.hero===selected));
+ }
+ function render(){
+  const q=search.value.trim().toLowerCase();
+  const matches=heroes.filter(([id,name])=>!q||name.toLowerCase().includes(q)||id.replaceAll('_',' ').includes(q));
+  grid.replaceChildren(...matches.map(([id,name])=>{
+   const button=element('button',undefined,'avatar-choice');button.type='button';button.dataset.hero=id;
+   const img=element('img');img.src=avatarImage(id);img.loading='lazy';img.alt='';
+   img.addEventListener('error',()=>img.classList.add('avatar-art-missing'));
+   button.append(img,element('span',name));return button;
+  }));
+  $('avatarEmpty').hidden=matches.length>0;
+  pressed();
+ }
+ grid.addEventListener('click',ev=>{
+  const button=ev.target.closest('button[data-hero]');
+  if(!button)return;
+  selected=button.dataset.hero;pressed();preview();$('nameStatus').textContent='';
+ });
+ search.addEventListener('input',render);
+ input.addEventListener('input',()=>{$('nameStatus').textContent='';});
+ form.addEventListener('submit',event=>{
+  event.preventDefault();
+  player=readPlayer();
+  player.name=input.value.replace(/\s+/gu,' ').trim().slice(0,24);
+  player.customName=Boolean(player.name);
+  player.avatar=selected;
+  input.value=player.name;
+  preview();
+  $('nameStatus').textContent=savePlayer()?t("Никнейм и аватар сохранены.","Nickname and avatar saved."):t("Не удалось сохранить изменения.","Could not save your changes.");
+ });
+ render();preview();
+}
+function setupCalculator(){
+ const choices=$('calculatorChoices'), slots=$('calculatorSlots'), output=$('calculatorResult'), reset=$('calculatorReset');
+ const selected=[];
+ const keyName={Q:'quas',W:'wex',E:'exort'};
+ for(const [key,name] of Object.entries(orbNames)){
+  const b=element('button',undefined,'calc-orb orb-'+key);b.type='button';b.dataset.orb=key;
+  const picture=element('img');picture.alt='';picture.src=asset+'abilities/invoker_'+keyName[key]+'.png';
+  picture.addEventListener('error',()=>{picture.hidden=true;});
+  b.append(picture,element('span',name));choices.append(b);
+  b.addEventListener('click',()=>{if(selected.length<3){selected.push(key);render();}});
+ }
+ reset.addEventListener('click',()=>{selected.length=0;render();choices.firstElementChild.focus({preventScroll:true});});
+ function render(){
+  const count=selected.length;
+  for(const b of choices.children)b.disabled=count===3;
+  reset.disabled=count===0;
+  slots.replaceChildren(...Array.from({length:3},(_,n)=>{
+   const key=selected[n];return element('span',key||'○',key?'orb-'+key:'');
+  }));
+  if(count<3){
+   output.textContent=t("Выбрано сфер: ","Orbs selected: ")+count+' / 3';return;
+  }
+  const normalized=a=>Array.from(a).sort().join('');
+  const [id,name]=invokeSpells.find(([, ,combo])=>normalized(combo)===normalized(selected));
+  const img=element('img');img.alt='';img.src=asset+'abilities/invoker_'+id+'.png';
+  img.addEventListener('error',()=>{img.hidden=true;});
+  output.replaceChildren(img,element('strong',name));
+ }
+ render();
+}
 const TIMER_KEY='happyGoat.dotaQuizAndroid.timer.v1';
 const timeButtons=[...document.querySelectorAll('input[name="roundTime"]')];
 const timeValues=[15,20,25,30,0];
@@ -393,9 +470,13 @@ function paintResult(){
   location.replace(path());return;
  }
  document.body.dataset.outcome=left?'complete':'ended';
- document.querySelector('.result-glyph').textContent=left?'✓':'♡';
- $('resultTitle').textContent=left?t("Викторина пройдена!","Quiz complete!"):t("Жизни закончились","Out of lives");
+ $('resultTitle').textContent=left?t("Викторина пройдена","Quiz complete"):t("Жизни закончились","Out of lives");
+ const missed=left?total-score:3;
+ $('resultSubtitle').textContent=t("Раундов сыграно: ","Rounds played: ")+(score+missed)+' / '+total;
  $('score').textContent=score+' / '+total;
+ $('misses').textContent=missed;
+ $('resultBest').textContent=player.best[key]+' / '+total;
+ $('resultRing').style.setProperty('--score-angle',String(score/total*360)+'deg');
  $('resultMode').textContent=modeNames[key];
  $('restart').href=path('play/'+key+'/');
  $('restart').addEventListener('click',ev=>{
@@ -412,7 +493,7 @@ function paintResult(){
 }
 function refreshSaved(){
  if(screen==='profile'){
-  player=readPlayer();paintProfile();$('playerName').value=player.name;
+  player=readPlayer();paintProfile();
  }else if(screen==='home'||screen==='daily'){
   player=readPlayer();renderDaily();
  }else if(screen==='settings'){
@@ -430,5 +511,7 @@ if(screen==='game'){
  begin(routeMode);
 }else if(screen==='result'){
  state='finished';paintResult();
-}else refreshSaved();
+}else if(screen==='personalization')setupPersonalization();
+else if(screen==='calculator')setupCalculator();
+else refreshSaved();
 
