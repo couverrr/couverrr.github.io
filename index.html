@@ -32,7 +32,11 @@ button,input{font:inherit}a:focus-visible,button:focus-visible,input:focus-visib
 .search input{min-width:0;width:100%;min-height:40px;padding:0 2px;background:none;border:0;color:var(--text);font-size:.875rem}.search input:focus-visible{outline:none}
 .gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .app{min-width:0;display:flex;flex-direction:column;scroll-margin-top:12px}
-.app__tile{min-height:169px;display:grid;place-items:center;background:var(--tile);border:1px solid #e8e8ec;border-radius:12px}
+.app__tile{min-height:169px;display:grid;place-items:center;background:var(--tile);background:var(--app-tile-fill,var(--tile));border:1px solid var(--app-tile-edge,#e8e8ec);border-radius:12px}
+#icebreaker{--app-tile-fill:linear-gradient(145deg,#e1f7ff 4%,#b5e7fb 50%,#75bde6 100%);--app-tile-edge:#a8d5ed}
+#witch{--app-tile-fill:linear-gradient(145deg,#ffe6bc 0%,#eed6f5 44%,#a799e3 100%);--app-tile-edge:#d6c3e8}
+#brawl{--app-tile-fill:linear-gradient(145deg,#fff1ad 0%,#f2d2ff 44%,#d19cf5 100%);--app-tile-edge:#e1c0ee}
+#aprank{--app-tile-fill:linear-gradient(145deg,#e0f9ee 0%,#a8ead1 50%,#62cfaa 100%);--app-tile-edge:#a0ddc9}
 .app__tile img{width:98px;height:98px;border-radius:24px;box-shadow:0 5px 13px #13172425,0 0 0 1px #17182719}
 .app__copy{display:flex;flex:1;flex-direction:column;min-width:0;padding:13px 1px 0}
 .app h2{margin:0;font-size:clamp(1.05rem,2.1vw,1.35rem);line-height:1.16;font-weight:820;letter-spacing:-.032em;overflow-wrap:anywhere}
