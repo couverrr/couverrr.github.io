@@ -37,6 +37,9 @@ button,input{font:inherit}a:focus-visible,button:focus-visible,input:focus-visib
 #witch{--app-tile-fill:linear-gradient(145deg,#ffe6bc 0%,#eed6f5 44%,#a799e3 100%);--app-tile-edge:#d6c3e8}
 #brawl{--app-tile-fill:linear-gradient(145deg,#fff1ad 0%,#f2d2ff 44%,#d19cf5 100%);--app-tile-edge:#e1c0ee}
 #aprank{--app-tile-fill:linear-gradient(145deg,#e0f9ee 0%,#a8ead1 50%,#62cfaa 100%);--app-tile-edge:#a0ddc9}
+#fort-puzzle{--app-tile-fill:linear-gradient(145deg,#e5f4ff 0%,#b1d9fa 50%,#73ace5 100%);--app-tile-edge:#aed0ee}
+#brainrot-puzzle{--app-tile-fill:linear-gradient(145deg,#fff1de 0%,#ffd1b6 50%,#f2a58d 100%);--app-tile-edge:#efc1ae}
+#block-world-puzzle{--app-tile-fill:linear-gradient(145deg,#edf7d9 0%,#c9e6af 50%,#9cca88 100%);--app-tile-edge:#b4d6a5}
 .app__tile img{width:98px;height:98px;border-radius:24px;box-shadow:0 5px 13px #13172425,0 0 0 1px #17182719}
 .app__copy{display:flex;flex:1;flex-direction:column;min-width:0;padding:13px 1px 0}
 .app h2{margin:0;font-size:clamp(1.05rem,2.1vw,1.35rem);line-height:1.16;font-weight:820;letter-spacing:-.032em;overflow-wrap:anywhere}
@@ -72,7 +75,7 @@ a.store:hover{border-color:#9c9fae;background:#f6f7fa}
 <label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><span class="visually-hidden" data-en="Search the catalog">Поиск по каталогу</span><input type="search" placeholder="Поиск по каталогу" data-en-placeholder="Search the catalog"></label></div>
 <div class="gallery"><article class="app" id="icebreaker" data-type="game" aria-labelledby="icebreaker-title">
   <div class="app__tile"><img src="assets/icebreaker-icon.webp" width="112" height="112" alt=""></div>
-  <div class="app__copy"><div class="app__heading"><h2 id="icebreaker-title">Icebreaker</h2><p class="kind" data-en="Arcade">Аркада</p></div><p class="description" data-en="Break Arctic ice, unlock ships, and fill your aquarium with northern fish.">Коли арктический лёд, открывай корабли и собирай рыбок в аквариуме.</p>
+  <div class="app__copy"><div class="app__heading"><h2 id="icebreaker-title" data-en="Icebreaker">Ледокол</h2><p class="kind" data-en="Arcade">Аркада</p></div><p class="description" data-en="Break Arctic ice, unlock ships, and fill your aquarium with northern fish.">Коли арктический лёд, открывай корабли и собирай рыбок в аквариуме.</p>
   <div class="stores"><span class="coming-soon" data-en="Coming soon">Скоро</span></div></div>
 </article>
 <article class="app" id="witch" data-type="game" aria-labelledby="witch-title">
@@ -82,25 +85,40 @@ a.store:hover{border-color:#9c9fae;background:#f6f7fa}
 </article>
 <article class="app" id="brawl" data-type="game" aria-labelledby="brawl-title">
   <div class="app__tile"><img src="assets/brawl_puzzle_logo.png" width="112" height="112" alt=""></div>
-  <div class="app__copy"><div class="app__heading"><h2 id="brawl-title">Brawl Puzzle</h2><p class="kind" data-en="Puzzle">Головоломка</p></div><p class="description" data-en="Put together pictures of your favorite characters, grow your collection, and beat your own records.">Собирай картинки с любимыми героями, пополняй коллекцию и бей собственные рекорды.</p>
-  <div class="stores" role="group" aria-label="Магазины: Brawl Puzzle" data-en-aria="Stores: Brawl Puzzle"><a class="store" href="https://www.rustore.ru/catalog/app/com.example.brawlpuzzle" aria-label="Brawl Puzzle в RuStore" data-en-aria="Brawl Puzzle on RuStore">RuStore</a><a class="store" href="https://play.google.com/store/apps/details?id=com.happygoat.brawlpuzzle" aria-label="Brawl Puzzle в Google Play" data-en-aria="Brawl Puzzle on Google Play">Google Play</a></div></div>
+  <div class="app__copy"><div class="app__heading"><h2 id="brawl-title" data-en="Brawl Puzzle">Бравл Пятнашки</h2><p class="kind" data-en="Puzzle">Головоломка</p></div><p class="description" data-en="Put together pictures of your favorite characters, grow your collection, and beat your own records.">Собирай картинки с любимыми героями, пополняй коллекцию и бей собственные рекорды.</p>
+  <div class="stores" role="group" aria-label="Магазины: Бравл Пятнашки" data-en-aria="Stores: Brawl Puzzle"><a class="store" href="https://www.rustore.ru/catalog/app/com.example.brawlpuzzle" aria-label="Бравл Пятнашки в RuStore" data-en-aria="Brawl Puzzle on RuStore">RuStore</a><a class="store" href="https://play.google.com/store/apps/details?id=com.happygoat.brawlpuzzle" aria-label="Бравл Пятнашки в Google Play" data-en-aria="Brawl Puzzle on Google Play">Google Play</a></div></div>
 </article>
 <article class="app" id="aprank" data-type="utility" aria-labelledby="aprank-title">
   <div class="app__tile"><img src="assets/aprank-pay.jpg" width="112" height="112" alt=""></div>
   <div class="app__copy"><div class="app__heading"><h2 id="aprank-title">APrank Pay</h2><p class="kind" data-en="Entertainment">Развлечения</p></div><p class="description" data-en="A sound prank that simulates a money transfer. For entertainment only, with no real payments.">Звуковой пранк с имитацией перевода. Только для развлечения, без настоящих платежей.</p>
   <div class="stores" role="group" aria-label="Магазины: APrank Pay" data-en-aria="Stores: APrank Pay"><a class="store" href="https://www.rustore.ru/catalog/app/com.vkilinn.apayprank" aria-label="APrank Pay в RuStore" data-en-aria="APrank Pay on RuStore">RuStore</a><a class="store" href="https://play.google.com/store/apps/details?id=com.happygoat.apayprank" aria-label="APrank Pay в Google Play" data-en-aria="APrank Pay on Google Play">Google Play</a></div></div>
+</article>
+<article class="app" id="fort-puzzle" data-type="game" aria-labelledby="fort-puzzle-title">
+  <div class="app__tile"><img src="assets/fort-puzzle-icon.webp" width="112" height="112" alt="" loading="lazy"></div>
+  <div class="app__copy"><div class="app__heading"><h2 id="fort-puzzle-title" data-en="Fort Puzzle">Форт Пятнашки</h2><p class="kind" data-en="Puzzle">Головоломка</p></div><p class="description" data-en="Solve 80 colorful sliding puzzles and beat your own records.">Собирай яркие сюжеты в 80 пятнашках и бей свои рекорды.</p>
+  <div class="stores"><span class="coming-soon" data-en="Coming soon">Скоро</span></div></div>
+</article>
+<article class="app" id="brainrot-puzzle" data-type="game" aria-labelledby="brainrot-puzzle-title">
+  <div class="app__tile"><img src="assets/brainrot-puzzle-icon.webp" width="112" height="112" alt="" loading="lazy"></div>
+  <div class="app__copy"><div class="app__heading"><h2 id="brainrot-puzzle-title" data-en="Braintrot Puzzle">Брейнрот Пятнашки</h2><p class="kind" data-en="Puzzle">Головоломка</p></div><p class="description" data-en="Solve 50 absurd sliding puzzles featuring weird and wonderful characters.">Собери 50 абсурдных сюжетов с причудливыми персонажами.</p>
+  <div class="stores"><span class="coming-soon" data-en="Coming soon">Скоро</span></div></div>
+</article>
+<article class="app" id="block-world-puzzle" data-type="game" aria-labelledby="block-world-puzzle-title">
+  <div class="app__tile"><img src="assets/block-world-puzzle-icon.webp" width="112" height="112" alt="" loading="lazy"></div>
+  <div class="app__copy"><div class="app__heading"><h2 id="block-world-puzzle-title" data-en="Block World Puzzle">Кубический мир: Пятнашки</h2><p class="kind" data-en="Puzzle">Головоломка</p></div><p class="description" data-en="Explore 80 block-built scenes, from mountain peaks to underground worlds, one sliding puzzle at a time.">Собери 80 пятнашек с кубическими мирами, от горных вершин до подземелий.</p>
+  <div class="stores"><span class="coming-soon" data-en="Coming soon">Скоро</span></div></div>
 </article></div><p class="empty" role="status" hidden data-en="No results found.">Ничего не найдено.</p>
 </section>
 <section class="workspace privacy-links" aria-labelledby="privacy-title">
 <h2 id="privacy-title" data-en="Privacy policies">Политики конфиденциальности</h2>
 <ul>
-<li><a href="privacy/brawl-pyatnashki.html">Brawl Puzzle</a></li>
+<li><a href="privacy/brawl-pyatnashki.html" data-en="Brawl Puzzle">Бравл Пятнашки</a></li>
 <li><a href="privacy/aprankpay-privacy.html">APrank Pay</a></li>
 <li><a href="privacy/witchhouse-privacy.html" data-en="Witch House">Домик ведьмочки</a></li>
-<li><a href="privacy/fort-puzzle-privacy.html">Fort Puzzle</a></li>
-<li><a href="privacy/brainrot-puzzle-privacy.html">Braintrot Puzzle</a></li>
-<li><a href="privacy/block-world-puzzle-privacy.html">Block World Puzzle</a></li>
-<li><a href="privacy/icebreaker-privacy.html">Icebreaker</a></li>
+<li><a href="privacy/fort-puzzle-privacy.html" data-en="Fort Puzzle">Форт Пятнашки</a></li>
+<li><a href="privacy/brainrot-puzzle-privacy.html" data-en="Braintrot Puzzle">Брейнрот Пятнашки</a></li>
+<li><a href="privacy/block-world-puzzle-privacy.html" data-en="Block World Puzzle">Кубический мир: Пятнашки</a></li>
+<li><a href="privacy/icebreaker-privacy.html" data-en="Icebreaker">Ледокол</a></li>
 </ul>
 </section></main>
 <footer class="foot"><span>© 2026 Happy Goat</span><nav aria-label="Контакт" data-en-aria="Contact"><a href="mailto:vkilinn.work@gmail.com" data-en="Get in touch">Связаться</a></nav></footer>
