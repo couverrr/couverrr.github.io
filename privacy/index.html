@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>Happy Goat · Политики конфиденциальности</title>
+<link rel="canonical" href="https://couverrr.github.io/privacy/">
+<link rel="icon" type="image/png" href="/assets/favicon.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<style>
+:root{color-scheme:light;--text:#26272a;--sub:#56585f;--border:#e2e3e7;--canvas:#fafafb;--white:#fff;--tile:#f0f1f3;--accent:#41465c}
+*,*::before,*::after{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--canvas);color:var(--text);font:16px/1.53 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+img{display:block;max-width:100%;object-fit:cover}a{color:inherit;text-underline-offset:.2em}
+button,input{font:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #5364aa;outline-offset:3px}
+.shell{width:min(calc(100% - 64px),1120px);margin-inline:auto}
+.top{display:grid;grid-template-columns:minmax(0,1fr) max-content max-content;align-items:center;column-gap:18px;min-height:77px;border-bottom:1px solid var(--border)}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:820;letter-spacing:-.035em;font-size:1.04rem}
+.brand img{width:33px;height:33px;border-radius:9px}
+.nav{display:flex;gap:18px;flex-wrap:wrap;color:var(--sub);font-size:.875rem;font-weight:650}
+.top-language{display:flex;justify-self:end}.top-language:empty{display:none}.top:has(.top-language:empty){grid-template-columns:minmax(0,1fr) max-content}
+.nav a{height:44px;display:inline-flex;align-items:center;text-decoration:none}.nav a:hover{text-decoration:underline}
+.mast{padding:clamp(23px,5vw,47px) 0 22px}
+.mast h1{margin:0;font-size:clamp(2rem,4.7vw,3.55rem);line-height:1;font-weight:850;letter-spacing:-.075em}
+.mast p{margin:9px 0 0;color:var(--sub)}
+.platform{display:inline-block;margin-bottom:12px;padding:4px 9px;border:1px solid var(--border);border-radius:8px;background:var(--white);font-size:.82rem;font-weight:720;color:var(--sub)}
+.workspace{background:var(--white);border:1px solid var(--border);border-radius:18px;padding:20px 21px 23px}
+.tools{display:flex;justify-content:space-between;gap:10px 18px;flex-wrap:wrap;align-items:center;padding-bottom:15px;margin-bottom:17px;border-bottom:1px solid var(--border)}
+.tabs{display:flex;gap:4px;flex-wrap:wrap}
+.tabs button{min-height:44px;padding:6px 12px;color:var(--sub);border:1px solid transparent;border-radius:8px;background:transparent;font-size:.9rem;font-weight:700;cursor:pointer}
+.tabs button:hover{background:#f5f5f7}.tabs button[aria-pressed=true]{color:var(--text);background:var(--tile);border-color:#e4e5e9}
+.search{display:flex;align-items:center;gap:7px;min-height:44px;width:min(100%,264px);padding:0 10px;background:#fafafb;border:1px solid var(--border);border-radius:9px;color:var(--sub)}
+.search svg{flex:none}.search:focus-within{border-color:#707998;outline:1px solid #707998}
+.search input{min-width:0;width:100%;min-height:40px;padding:0 2px;background:none;border:0;color:var(--text);font-size:.875rem}.search input:focus-visible{outline:none}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.app{min-width:0;display:flex;flex-direction:column;scroll-margin-top:12px}
+.app__tile{min-height:169px;display:grid;place-items:center;background:var(--tile);background:var(--app-tile-fill,var(--tile));border:1px solid var(--app-tile-edge,#e8e8ec);border-radius:12px}
+#icebreaker{--app-tile-fill:linear-gradient(145deg,#e1f7ff 4%,#b5e7fb 50%,#75bde6 100%);--app-tile-edge:#a8d5ed}
+#witch{--app-tile-fill:linear-gradient(145deg,#ffe6bc 0%,#eed6f5 44%,#a799e3 100%);--app-tile-edge:#d6c3e8}
+#brawl{--app-tile-fill:linear-gradient(145deg,#fff1ad 0%,#f2d2ff 44%,#d19cf5 100%);--app-tile-edge:#e1c0ee}
+#aprank{--app-tile-fill:linear-gradient(145deg,#e0f9ee 0%,#a8ead1 50%,#62cfaa 100%);--app-tile-edge:#a0ddc9}
+#fort-puzzle{--app-tile-fill:linear-gradient(145deg,#e5f4ff 0%,#b1d9fa 50%,#73ace5 100%);--app-tile-edge:#aed0ee}
+#brainrot-puzzle{--app-tile-fill:linear-gradient(145deg,#fff1de 0%,#ffd1b6 50%,#f2a58d 100%);--app-tile-edge:#efc1ae}
+#block-world-puzzle{--app-tile-fill:linear-gradient(145deg,#edf7d9 0%,#c9e6af 50%,#9cca88 100%);--app-tile-edge:#b4d6a5}
+.app__tile img{width:98px;height:98px;border-radius:24px;box-shadow:0 5px 13px #13172425,0 0 0 1px #17182719}
+.app__copy{display:flex;flex:1;flex-direction:column;min-width:0;padding:13px 1px 0}
+.app h2{margin:0;font-size:clamp(1.05rem,2.1vw,1.35rem);line-height:1.16;font-weight:820;letter-spacing:-.032em;overflow-wrap:anywhere}
+.kind{margin:4px 0 0;font-size:.81rem;font-weight:610;color:var(--sub)}
+.description{margin:10px 0 13px;color:var(--sub);font-size:.9rem}
+.stores{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+.store{min-height:44px;display:inline-flex;align-items:center;padding:6px 10px;border:1px solid #d7d9de;border-radius:8px;background:var(--white);color:var(--accent);font-size:.83rem;font-weight:730;text-decoration:none}
+.coming-soon{display:inline-flex;align-items:center;min-height:28px;padding:3px 11px;border:1px solid #e8def4;border-radius:999px;background:#f6effc;color:#644382;font-size:.81rem;font-weight:730}
+a.store:hover{border-color:#9c9fae;background:#f6f7fa}
+.store.inactive{background:#f5f5f6;border-color:#eeeeef;color:#606168;cursor:default}
+.empty{margin:4px 0;padding:22px;border-radius:10px;text-align:center;background:#f7f7f8;color:var(--sub)}
+.foot{margin:16px 0 24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 18px;color:var(--sub);font-size:.84rem}
+.foot nav{display:flex;gap:13px;flex-wrap:wrap}.foot a{padding:4px 0}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:850px){.shell{width:calc(100% - 36px)}.gallery{gap:12px}.workspace{padding:15px}.app__tile{min-height:145px}}
+@media(max-width:665px){.shell{width:calc(100% - 26px)}.top{min-height:62px;column-gap:10px}.mast{padding-block:18px 14px}.platform{margin-bottom:9px}.gallery{grid-template-columns:1fr;gap:0}.workspace{padding:12px;border-radius:13px}.tools{margin-bottom:0;padding-bottom:9px;gap:7px}.search{width:100%}.app{display:grid;grid-template-columns:clamp(72px,23vw,110px) minmax(0,1fr);gap:10px;padding-block:12px}.app+.app{border-top:1px solid var(--border)}.app__tile{align-self:start;min-height:0;aspect-ratio:1}.app__tile img{width:56px;height:56px;border-radius:14px}.app__copy{padding:0}.description{margin:6px 0 8px}.store{padding-inline:7px}.nav{gap:9px}}
+@media(max-width:410px){
+ .top,.top:has(.top-language:empty){grid-template-columns:minmax(0,1fr) max-content;grid-template-areas:"brand language" "stores stores";gap:0 10px;padding-block:6px 2px}
+ .top .brand{grid-area:brand}
+ .top .top-language{grid-area:language}
+ .top .nav{grid-area:stores;gap:14px}
+}
+.privacy-links{margin-top:16px}.privacy-links h2{margin:0 0 9px;font-size:1.04rem;letter-spacing:-.02em}
+.privacy-links ul{display:flex;flex-wrap:wrap;gap:7px 10px;list-style:none;padding:0;margin:0}
+.privacy-links a{display:inline-flex;align-items:center;min-height:44px;padding:4px 11px;border:1px solid var(--border);border-radius:8px;color:var(--sub);font-size:.875rem;font-weight:650;text-decoration:none}
+.privacy-links a:hover{color:var(--text);background:var(--tile);text-decoration:underline}
+
+.privacy-links{margin-top:0}.privacy-links ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px}.privacy-links a{display:flex;height:100%}
+</style></head>
+<body><div class="shell">
+<header class="top"><div class="brand"><img src="/assets/happy-goat.webp" width="33" height="33" alt="">Happy Goat</div><div class="top-language" id="site-language"></div><nav class="nav"><a href="/" data-en="Home">Главная</a></nav></header>
+<main><header class="mast"><h1 data-en="Privacy policies">Политики конфиденциальности</h1><p data-en="Choose a Happy Goat app.">Выберите приложение Happy Goat.</p></header>
+<section class="workspace privacy-links" aria-label="Приложения Happy Goat" data-en-aria="Happy Goat apps"><ul>
+<li><a href="/privacy/brawl-pyatnashki.html" data-en="Brawl Puzzle">Бравл Пятнашки</a></li>
+<li><a href="/privacy/aprankpay-privacy.html">APrank Pay</a></li>
+<li><a href="/privacy/witchhouse-privacy.html" data-en="Witch House">Домик ведьмочки</a></li>
+<li><a href="/privacy/fort-puzzle-privacy.html" data-en="Fort Puzzle">Форт Пятнашки</a></li>
+<li><a href="/privacy/brainrot-puzzle-privacy.html" data-en="Braintrot Puzzle">Брейнрот Пятнашки</a></li>
+<li><a href="/privacy/block-world-puzzle-privacy.html" data-en="Block World Puzzle">Кубический мир: Пятнашки</a></li>
+<li><a href="/privacy/icebreaker-privacy.html" data-en="Icebreaker">Ледокол</a></li>
+<li><a href="/privacy/last-stand-privacy.html" data-en="Last Stand">Последний рубеж</a></li>
+<li><a href="/privacy/dota-quiz-privacy.html">Dota 2 Quiz</a></li>
+</ul>
+</section>
+</main>
+<footer class="foot"><span>© 2026 Happy Goat</span><nav aria-label="Контакт" data-en-aria="Contact"><a href="mailto:vkilinn.work@gmail.com" data-en="Get in touch">Связаться</a></nav></footer>
+</div><script src="/dota-quiz/locale.js?v=1"></script><script>
+(() => {
+ const locale = window.DOTA_LOCALE;
+ if (!locale) return;
+ locale.mount(document.getElementById('site-language'));
+ document.documentElement.lang = locale.lang;
+ if (!locale.isEnglish) return;
+ document.title = 'Happy Goat · Privacy Policies';
+ document.querySelectorAll('[data-en]').forEach(node => { node.textContent = node.dataset.en; });
+ document.querySelectorAll('[data-en-aria]').forEach(node => { node.setAttribute('aria-label', node.dataset.enAria); });
+})();
+</script></body></html>
