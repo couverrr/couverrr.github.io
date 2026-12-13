@@ -13,7 +13,8 @@ img{display:block;max-width:100%;object-fit:cover}a{color:inherit;text-underline
 button,input{font:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #5364aa;outline-offset:3px}
 .shell{width:min(calc(100% - 64px),1120px);margin-inline:auto}
 .top{display:grid;grid-template-columns:minmax(0,1fr) max-content max-content;align-items:center;column-gap:18px;min-height:77px;border-bottom:1px solid var(--border)}
-.brand{display:inline-flex;align-items:center;gap:10px;font-weight:820;letter-spacing:-.035em;font-size:1.04rem}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:820;letter-spacing:-.035em;font-size:1.04rem;justify-self:start;text-decoration:none}
+.brand:hover{text-decoration:underline}
 .brand img{width:33px;height:33px;border-radius:9px}
 .nav{display:flex;gap:18px;flex-wrap:wrap;color:var(--sub);font-size:.875rem;font-weight:650}
 .top-language{display:flex;justify-self:end}.top-language:empty{display:none}.top:has(.top-language:empty){grid-template-columns:minmax(0,1fr) max-content}
@@ -70,7 +71,7 @@ a.store:hover{border-color:#9c9fae;background:#f6f7fa}
 .privacy-links{margin-top:0}.privacy-links ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px}.privacy-links a{display:flex;height:100%}
 </style></head>
 <body><div class="shell">
-<header class="top"><div class="brand"><img src="/assets/happy-goat.webp" width="33" height="33" alt="">Happy Goat</div><div class="top-language" id="site-language"></div><nav class="nav"><a href="/" data-en="Home">Главная</a></nav></header>
+<header class="top"><a class="brand" href="/"><img src="/assets/happy-goat.webp" width="33" height="33" alt="">Happy Goat</a><div class="top-language" id="site-language"></div><nav class="nav"><a href="/" data-en="Home">Главная</a></nav></header>
 <main><header class="mast"><h1 data-en="Privacy policies">Политики конфиденциальности</h1><p data-en="Choose a Happy Goat app.">Выберите приложение Happy Goat.</p></header>
 <section class="workspace privacy-links" aria-label="Приложения Happy Goat" data-en-aria="Happy Goat apps"><ul>
 <li><a href="/privacy/brawl-pyatnashki.html" data-en="Brawl Puzzle">Бравл Пятнашки</a></li>
