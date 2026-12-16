@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <title>Политика конфиденциальности — Tails TD | Happy Goat</title>
+  <link rel="canonical" href="https://couverrr.github.io/privacy/tails-td-google-play-privacy.html">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../styles.css">
+  <style>.policy-language{display:flex;justify-content:flex-end;margin-bottom:16px}.policy-document code{overflow-wrap:anywhere}</style>
+</head>
+<body>
+<main class="site policy-document">
+<div class="policy-language" id="site-language"></div>
+<div id="policy-content">
+<h1>Политика конфиденциальности</h1><p class="app">приложения «Хвостики TD» · Google Play</p>
+<p>Дата обновления: 16 декабря 2026 года. Разработчик: Happy Goat (Килин Вячеслав). Пакет Android: <code>com.happygoat.tails</code>.</p>
+<h2>1. Игра и локальные данные</h2><p>Версия для Google Play не требует аккаунта и работает без интернета. Прогресс, коллекция бойцов и настройки звука хранятся на устройстве. Игра не отправляет эти сведения разработчику или другим компаниям. Если вы разрешите уведомления Android, напоминания создаются на устройстве. Их можно отключить в настройках Android.</p>
+<h2>2. Реклама, аналитика и данные детей</h2><p>В версии для Google Play нет рекламы, рекламных SDK, сторонней аналитики и покупок. Игра не запрашивает местоположение, рекламный идентификатор или дату рождения. Она не собирает и не передаёт персональные данные детей или других игроков.</p>
+<h2>3. Поддержка и удаление данных</h2><p id="contact">Очистка хранилища приложения или удаление игры стирает локальные сохранения и настройки. Если вы или ваш родитель напишете на <a href="mailto:vkilinn.work@gmail.com">vkilinn.work@gmail.com</a>, мы используем адрес отправителя и содержание письма только для ответа и обработки обращения. Переписка хранится столько, сколько нужно для обработки обращения или выполнения требований закона. По этому же адресу можно запросить доступ, исправление или удаление данных, которые есть у разработчика.</p>
+</div>
+</main>
+<template id="policy-en" data-title="Privacy Policy — Tails TD | Happy Goat">
+<h1>Privacy Policy</h1><p class="app">for Tails TD · Google Play</p>
+<p>Last updated: December 16, 2026. Developer: Happy Goat (Vyacheslav Kilin). Android package: <code>com.happygoat.tails</code>.</p>
+<h2>1. The game and local data</h2><p>The Google Play version works offline and does not require an account. Progress, your fighter collection, and sound settings stay on your device. The game does not send this information to the developer or other companies. If you grant Android notification permission, reminders are generated on the device. You can turn them off in Android settings.</p>
+<h2>2. Ads, analytics and children's data</h2><p>The Google Play version has no ads, ad SDKs, third-party analytics, or purchases. The game does not request location, an advertising ID, or a date of birth. It does not collect or transmit personal data about children or other players.</p>
+<h2>3. Support and deletion</h2><p id="contact">Clearing app storage or uninstalling the game removes local progress and settings. If you or your parent emails <a href="mailto:vkilinn.work@gmail.com">vkilinn.work@gmail.com</a>, we use the sender's address and message only to respond and handle the request. We keep support correspondence for as long as needed for that request or as required by law. You can use the same address to ask for access, correction, or deletion of data held by the developer.</p>
+</template>
+<script src="../dota-quiz/locale.js?v=1"></script>
+<script>
+(() => {
+  const locale = window.DOTA_LOCALE;
+  if (!locale) return;
+  document.documentElement.lang = locale.lang;
+  locale.mount(document.getElementById('site-language'));
+  if (!locale.isEnglish) return;
+  const translation = document.getElementById('policy-en');
+  document.title = translation.dataset.title;
+  document.getElementById('policy-content').replaceChildren(translation.content.cloneNode(true));
+  if (location.hash === '#contact') document.getElementById('contact')?.scrollIntoView();
+})();
+</script>
+</body>
+</html>
