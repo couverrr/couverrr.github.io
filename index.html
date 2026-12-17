@@ -27,6 +27,9 @@ button,input{font:inherit}a:focus-visible,button:focus-visible,input:focus-visib
 .tabs{display:flex;gap:4px;flex-wrap:wrap}
 .tabs button{min-height:44px;padding:6px 12px;color:var(--sub);border:1px solid transparent;border-radius:8px;background:transparent;font-size:.9rem;font-weight:700;cursor:pointer}
 .tabs button:hover{background:#f5f5f7}.tabs button[aria-pressed=true]{color:var(--text);background:var(--tile);border-color:#e4e5e9}
+.tabs button{display:inline-flex;align-items:center;gap:6px}
+.tab-count{display:inline-grid;place-items:center;min-width:1.55em;height:1.55em;padding-inline:.18em;border-radius:999px;background:#dfe3ed;color:#41465c;font-size:.81em;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+@media(max-width:365px){.tabs button{padding-inline:7px;gap:4px}}
 .search{display:flex;align-items:center;gap:7px;min-height:44px;width:min(100%,264px);padding:0 10px;background:#fafafb;border:1px solid var(--border);border-radius:9px;color:var(--sub)}
 .search svg{flex:none}.search:focus-within{border-color:#707998;outline:1px solid #707998}
 .search input{min-width:0;width:100%;min-height:40px;padding:0 2px;background:none;border:0;color:var(--text);font-size:.875rem}.search input:focus-visible{outline:none}
@@ -81,7 +84,7 @@ a.store:hover{border-color:#9c9fae;background:#f6f7fa}
 <header class="top"><div class="brand"><img src="assets/happy-goat.webp" width="33" height="33" alt="">Happy Goat</div><div class="top-language" id="site-language"></div><nav class="nav" aria-label="Магазины разработчика" data-en-aria="Developer stores"><a href="https://www.rustore.ru/catalog/developer/qk1e7p">RuStore</a><a href="https://play.google.com/store/apps/dev?id=5971500010617913584">Google Play</a></nav></header>
 <main><header class="mast"><span class="platform">Android</span><h1 data-en="Games and apps">Игры и приложения</h1><p data-en="A catalog from independent developer Happy Goat.">Каталог независимого разработчика Happy Goat.</p></header>
 <section class="workspace" aria-label="Каталог приложений" data-en-aria="App catalog">
-<div class="tools" hidden><div class="tabs" role="group" aria-label="Категории" data-en-aria="Categories"><button type="button" data-filter="all" aria-pressed="true" data-en="All">Все</button><button type="button" data-filter="game" aria-pressed="false" data-en="Games">Игры</button><button type="button" data-filter="utility" aria-pressed="false" data-en="Apps">Приложения</button></div>
+<div class="tools" hidden><div class="tabs" role="group" aria-label="Категории" data-en-aria="Categories"><button type="button" data-filter="all" aria-pressed="true"><span data-en="All">Все</span><span class="tab-count" hidden></span></button><button type="button" data-filter="game" aria-pressed="false"><span data-en="Games">Игры</span><span class="tab-count" hidden></span></button><button type="button" data-filter="utility" aria-pressed="false"><span data-en="Apps">Приложения</span><span class="tab-count" hidden></span></button></div>
 <label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><span class="visually-hidden" data-en="Search the catalog">Поиск по каталогу</span><input type="search" placeholder="Поиск по каталогу" data-en-placeholder="Search the catalog"></label></div>
 <div class="gallery"><article class="app" id="witch" data-type="game" aria-labelledby="witch-title">
   <div class="app__tile"><img src="assets/witch-house.jpg" width="112" height="112" alt=""></div>
@@ -216,6 +219,12 @@ a.store:hover{border-color:#9c9fae;background:#f6f7fa}
    if (!card.hidden) visible++;
   });
   empty.hidden = visible !== 0;
+  buttons.forEach(button => {
+   const count = button.querySelector('.tab-count');
+   const active = button.dataset.filter === selected;
+   count.hidden = !active;
+   if (active) count.textContent = String(visible);
+  });
  }
  buttons.forEach(button => button.addEventListener('click', () => {
   selected = button.dataset.filter;
@@ -223,6 +232,7 @@ a.store:hover{border-color:#9c9fae;background:#f6f7fa}
   render();
  }));
  field.addEventListener('input',render);
+ render();
  tools.hidden = false;
 })();
 </script></body></html>
