@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <title>Политика конфиденциальности — Фокус | Happy Goat</title>
+  <link rel="canonical" href="https://couverrr.github.io/privacy/focus-privacy.html">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../styles.css">
+  <style>.policy-language{display:flex;justify-content:flex-end;margin-bottom:16px}</style>
+</head>
+<body>
+<main class="site policy-document">
+<div class="policy-language" id="site-language"></div>
+<div id="policy-content">
+<h1>Политика конфиденциальности</h1><p class="app">приложения «Фокус» (Focus) для Android</p>
+<p>Дата обновления: 18 декабря 2026 года. Разработчик: Happy Goat (Килин Вячеслав).</p>
+<h2>1. Игровые данные и настройки</h2>
+<p>«Фокус» не требует регистрации. Результаты мини-игр, статистика, личные рекорды, тема, настройки анимации и открытые цвета хранятся на устройстве. Happy Goat не получает эти данные и не синхронизирует их через свой сервер. В мини-игры можно играть без подключения к интернету.</p>
+<h2>2. Реклама</h2>
+<p>Версии с рекламой используют Yandex Mobile Ads SDK (Рекламная сеть Яндекса) для межстраничных объявлений и рекламы с наградой. Наградную рекламу можно запустить по желанию, чтобы открыть новый акцентный цвет. Для загрузки рекламы нужен интернет. SDK связывается с Яндексом и может передавать технические сведения о запросах и показах, а также доступные идентификаторы устройства, чтобы подбирать и показывать объявления и измерять их эффективность. По сведениям Яндекса, данные SDK защищены при передаче с помощью HTTPS/TLS.</p>
+<p>Приложение не запрашивает доступ к рекламному идентификатору Android или к точному либо приблизительному местоположению и отключает отслеживание местоположения и отправку отчётов об аналитике приложения в SDK. Результаты мини-игр, рекорды и настройки не передаются Яндексу. Подробности: <a href="https://ads.yandex.com/helpcenter/ru/dev/android/app-privacy-android">сведения о данных рекламного SDK</a> и <a href="https://yandex.ru/legal/confidential/">политика конфиденциальности Яндекса</a>.</p>
+<h2>3. Хранение и удаление</h2>
+<p>Очистка хранилища «Фокуса» в настройках Android или удаление приложения стирает локальные настройки, рекорды и открытые цвета из текущей установки. Автоматическое резервное копирование Android отключено. Удаление приложения не стирает данные, ранее обработанные Яндексом. Инструкции по запросам об этих данных приведены в политике Яндекса.</p>
+<h2>4. Поддержка и запросы о данных</h2>
+<p id="contact">Если вы напишете на <a href="mailto:vkilinn.work@gmail.com">vkilinn.work@gmail.com</a>, разработчик использует ваш адрес и содержание письма, чтобы ответить на обращение. Доступ к переписке ограничен разработчиком и его почтовым сервисом. Письма хранятся столько, сколько нужно для обработки обращения или выполнения требований закона. По тому же адресу можно запросить доступ к данным, которые есть у разработчика, их исправление или удаление.</p>
+</div>
+</main>
+<template id="policy-en" data-title="Privacy Policy — Focus | Happy Goat">
+<h1>Privacy Policy</h1><p class="app">for Focus (Фокус) on Android</p>
+<p>Last updated: December 18, 2026. Developer: Happy Goat (Vyacheslav Kilin).</p>
+<h2>1. Game data and settings</h2>
+<p>Focus does not require an account. Mini-game results, statistics, personal bests, theme and animation preferences, and unlocked colors are stored on your device. Happy Goat does not receive this information or sync it through a developer server. You can play the mini-games offline.</p>
+<h2>2. Advertising</h2>
+<p>Versions with ads use the Yandex Mobile Ads SDK (Yandex Advertising Network) for interstitial and rewarded ads. You can choose to watch a rewarded ad to unlock a new accent color. Loading ads requires an internet connection. The SDK connects to Yandex and may transmit technical information about ad requests and impressions, as well as available device identifiers, to select and deliver ads and measure their performance. Yandex states that SDK data is encrypted in transit using HTTPS/TLS.</p>
+<p>Focus does not request access to the Android advertising ID or to precise or approximate location. It disables SDK location tracking and app ad analytics reporting. Mini-game results, personal bests, and preferences are not sent to Yandex. See the <a href="https://ads.yandex.com/helpcenter/en/dev/android/app-privacy-android">Yandex SDK data disclosure</a> and the <a href="https://yandex.com/legal/confidential/en/">Yandex Privacy Policy</a> for details.</p>
+<h2>3. Retention and deletion</h2>
+<p>Clearing Focus storage in Android settings or uninstalling Focus removes local preferences, personal bests, and unlocked colors from the current installation. Android automatic backup is disabled. Uninstalling the app does not erase data already processed by Yandex. See the Yandex Privacy Policy for instructions on requests about that data.</p>
+<h2>4. Support and data requests</h2>
+<p id="contact">If you email <a href="mailto:vkilinn.work@gmail.com">vkilinn.work@gmail.com</a>, the developer uses your address and what you send to handle the request. Access is limited to the developer and their email provider. Messages are kept for as long as needed to handle the request or as required by law. Use the same address to request access to, correction of, or deletion of data held by the developer.</p>
+</template>
+<script src="../dota-quiz/locale.js?v=1"></script>
+<script>
+(() => {
+  const locale = window.DOTA_LOCALE;
+  if (!locale) return;
+  document.documentElement.lang = locale.lang;
+  locale.mount(document.getElementById('site-language'));
+  if (!locale.isEnglish) return;
+  const translation = document.getElementById('policy-en');
+  document.title = translation.dataset.title;
+  document.getElementById('policy-content').replaceChildren(translation.content.cloneNode(true));
+  if (location.hash === '#contact') document.getElementById('contact')?.scrollIntoView();
+})();
+</script>
+</body>
+</html>
