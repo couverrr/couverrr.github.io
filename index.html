@@ -132,6 +132,11 @@ a.store:hover{border-color:#9c9fae;background:#f6f7fa}
   <div class="app__copy"><div class="app__heading"><h2 id="words-finder-nile-chronicles-title" data-en="Words Finder: Nile Chronicles">Words Finder: Хроники Нила</h2><p class="kind" data-en="Word puzzle">Поиск слов</p></div><p class="description" data-en="Link letters, unlock ancient seals, and collect treasures from Egypt.">Соединяй буквы, открывай древние печати и собирай экспонаты Египта.</p>
   <div class="stores" role="group" aria-label="Магазины: Words Finder: Хроники Нила" data-en-aria="Stores: Words Finder: Nile Chronicles"><a class="store" href="https://play.google.com/store/apps/details?id=com.happygoat.wordsfinder.nilechronicles" aria-label="Words Finder: Хроники Нила в Google Play" data-en-aria="Words Finder: Nile Chronicles on Google Play">Google Play</a></div></div>
 </article>
+<article class="app" id="aprank" data-type="utility" aria-labelledby="aprank-title">
+  <div class="app__tile"><img src="assets/aprank-pay.jpg" width="112" height="112" alt=""></div>
+  <div class="app__copy"><div class="app__heading"><h2 id="aprank-title">APrank Pay</h2><p class="kind" data-en="Entertainment">Развлечения</p></div><p class="description" data-en="A sound prank that simulates a money transfer. For entertainment only, with no real payments.">Звуковой пранк с имитацией перевода. Только для развлечения, без настоящих платежей.</p>
+  <div class="stores" role="group" aria-label="Магазины: APrank Pay" data-en-aria="Stores: APrank Pay"><a class="store" href="https://www.rustore.ru/catalog/app/com.vkilinn.apayprank" aria-label="APrank Pay в RuStore" data-en-aria="APrank Pay on RuStore">RuStore</a><a class="store" href="https://play.google.com/store/apps/details?id=com.happygoat.apayprank" aria-label="APrank Pay в Google Play" data-en-aria="APrank Pay on Google Play">Google Play</a></div></div>
+</article>
 <article class="app" id="cubic-world" data-type="game" aria-labelledby="cubic-world-title">
   <div class="app__tile"><img src="assets/cubic-world-icon.png" width="112" height="112" alt="" loading="lazy"></div>
   <div class="app__copy"><div class="app__heading"><h2 id="cubic-world-title" data-en="Cubic World">Кубический мир</h2><p class="kind" data-en="Sandbox">Песочница</p></div><p class="description" data-en="Mine resources, craft tools, build your home block by block, and explore the world beyond the portal.">Добывай ресурсы, создавай инструменты, строй дом по блоку и исследуй мир за порталом.</p>
@@ -186,11 +191,6 @@ a.store:hover{border-color:#9c9fae;background:#f6f7fa}
   <div class="app__tile"><img src="assets/snowbell-village-icon.webp" width="112" height="112" alt="" loading="lazy"></div>
   <div class="app__copy"><div class="app__heading"><h2 id="snowbell-village-title" data-en="Snowbell Village">Snowbell Village</h2><p class="kind" data-en="Puzzle &amp; village building">Головоломка и строительство</p></div><p class="description" data-en="Solve block puzzles, earn stars, and expand your snowy village.">Решай головоломки с блоками, зарабатывай звёзды и расширяй снежную деревню.</p>
   <div class="stores"><span class="coming-soon" data-en="Coming soon">Скоро</span></div></div>
-</article>
-<article class="app" id="aprank" data-type="utility" aria-labelledby="aprank-title">
-  <div class="app__tile"><img src="assets/aprank-pay.jpg" width="112" height="112" alt=""></div>
-  <div class="app__copy"><div class="app__heading"><h2 id="aprank-title">APrank Pay</h2><p class="kind" data-en="Entertainment">Развлечения</p></div><p class="description" data-en="A sound prank that simulates a money transfer. For entertainment only, with no real payments.">Звуковой пранк с имитацией перевода. Только для развлечения, без настоящих платежей.</p>
-  <div class="stores" role="group" aria-label="Магазины: APrank Pay" data-en-aria="Stores: APrank Pay"><a class="store" href="https://www.rustore.ru/catalog/app/com.vkilinn.apayprank" aria-label="APrank Pay в RuStore" data-en-aria="APrank Pay on RuStore">RuStore</a><a class="store" href="https://play.google.com/store/apps/details?id=com.happygoat.apayprank" aria-label="APrank Pay в Google Play" data-en-aria="APrank Pay on Google Play">Google Play</a></div></div>
 </article></div><p class="empty" role="status" hidden data-en="No results found.">Ничего не найдено.</p>
 </section>
 </main>
@@ -215,6 +215,24 @@ a.store:hover{border-color:#9c9fae;background:#f6f7fa}
    document.querySelectorAll('[data-en-placeholder]').forEach(node => { node.placeholder = node.dataset.enPlaceholder; });
   }
  }
+ // Published store cards always precede upcoming cards, including after future edits.
+ const gallery = document.querySelector('.gallery');
+ const hasStore = card => [...card.querySelectorAll('.stores a.store[href]')].some(link => {
+  const url = new URL(link.href, location.href);
+  return url.protocol === 'https:' && (
+   (url.hostname === 'play.google.com' && url.pathname === '/store/apps/details' && url.searchParams.has('id')) ||
+   ((url.hostname === 'www.rustore.ru' || url.hostname === 'rustore.ru') && url.pathname.startsWith('/catalog/app/'))
+  );
+ });
+ function publishedFirst() {
+  const before = [...gallery.children].filter(card => card.matches('.app'));
+  const ready = [], upcoming = [];
+  before.forEach(card => (hasStore(card) ? ready : upcoming).push(card));
+  const after = ready.concat(upcoming);
+  if (after.some((card, index) => card !== before[index])) gallery.append(...after);
+ }
+ publishedFirst();
+ new MutationObserver(publishedFirst).observe(gallery,{childList:true,subtree:true,attributes:true,attributeFilter:['href']});
  const tools = document.querySelector('.tools');
  const field = tools.querySelector('input');
  const buttons = [...tools.querySelectorAll('button')];
