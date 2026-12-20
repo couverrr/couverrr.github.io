@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <title>Политика конфиденциальности — Лапки и порядок | Happy Goat</title>
+  <link rel="canonical" href="https://couverrr.github.io/privacy/tidy-paws-privacy.html">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../styles.css">
+  <style>.policy-language{display:flex;justify-content:flex-end;margin-bottom:16px}</style>
+</head>
+<body>
+<main class="site policy-document">
+<div class="policy-language" id="site-language"></div>
+<div id="policy-content">
+<h1>Политика конфиденциальности</h1><p class="app">игры «Лапки и порядок» (Tidy Paws) для Android</p>
+<p>Дата обновления: 20 декабря 2026 года. Разработчик: Happy Goat (Килин Вячеслав). Пакет приложения: <code>com.happygoat.tidypaws</code>.</p>
+<h2>1. Игровые данные и настройки</h2>
+<p>Для игры не нужен аккаунт. Прогресс кампании и задания дня, собранные комнаты, запас магнитов и настройки звука хранятся на устройстве. Happy Goat не получает игровые сохранения и не синхронизирует их через свой сервер.</p>
+<h2>2. Реклама и выбор пользователя</h2>
+<p>В версиях с рекламой используется Yandex Mobile Ads SDK (Рекламная сеть Яндекса). Он нужен для межстраничных объявлений и добровольного просмотра видео, за которое можно получить игровой магнит. При включении рекламы сетевые и технические данные, связанные с запросом объявления, устройством и показом, передаются непосредственно Яндексу для подбора и показа рекламы и измерения её эффективности. Яндекс указывает, что данные SDK шифруются при передаче по HTTPS/TLS. Игровые сохранения не передаются рекламной сети.</p>
+<p>В сборке Google Play, если реклама доступна, её можно не включать и продолжить играть. Выбор сохраняется на устройстве; его можно изменить в настройках игры. Отзыв согласия не отменяет обработку, которая уже произошла. Подробности: <a href="https://ads.yandex.com/helpcenter/ru/dev/android/app-privacy-android">сведения о данных рекламного SDK</a> и <a href="https://yandex.ru/legal/confidential/">политика конфиденциальности Яндекса</a>.</p>
+<h2>3. Хранение и удаление</h2>
+<p>Очистка хранилища игры в настройках Android или её удаление стирает прогресс и настройки из текущей установки. Это не удаляет сведения, которые ранее обработал Яндекс. Сроки и порядок обработки запросов об этих данных описаны в политике Яндекса.</p>
+<h2>4. Поддержка и запросы о данных</h2>
+<p id="contact">Если вы напишете на <a href="mailto:vkilinn.work@gmail.com">vkilinn.work@gmail.com</a>, Happy Goat использует ваш адрес и содержание письма, чтобы ответить. Переписка хранится столько, сколько нужно для обработки обращения или выполнения требований закона. По тому же адресу можно запросить доступ к данным, которые есть у разработчика, их исправление или удаление.</p>
+</div>
+</main>
+<template id="policy-en" data-title="Privacy Policy — Tidy Paws | Happy Goat">
+<h1>Privacy Policy</h1><p class="app">for Tidy Paws (Лапки и порядок) on Android</p>
+<p>Last updated: December 20, 2026. Developer: Happy Goat (Vyacheslav Kilin). App package: <code>com.happygoat.tidypaws</code>.</p>
+<h2>1. Game data and settings</h2>
+<p>No account is required to play. Campaign and daily challenge progress, collected rooms, your magnet balance, and sound settings are stored on your device. Happy Goat does not receive your saved game data or sync it through a developer server.</p>
+<h2>2. Advertising and your choices</h2>
+<p>Versions with ads use the Yandex Mobile Ads SDK (Yandex Advertising Network) for interstitial ads and optional rewarded videos. You can choose to watch a rewarded video to earn an in-game magnet. If you enable ads, technical and network information related to the device, ad requests, and impressions is sent directly to Yandex to select and serve ads and measure their performance. Yandex states that SDK data is encrypted in transit over HTTPS/TLS. Saved game data is not sent to the ad network.</p>
+<p>In the Google Play build, where ads are available, you can leave them off and keep playing. Your choice is saved on your device and can be changed in the game settings. Withdrawing consent does not undo earlier processing. See <a href="https://ads.yandex.com/helpcenter/en/dev/android/app-privacy-android">Yandex’s SDK data disclosure</a> and the <a href="https://yandex.com/legal/confidential/en/">Yandex Privacy Policy</a> for details.</p>
+<h2>3. Retention and deletion</h2>
+<p>Clearing the game’s storage in Android settings or uninstalling it removes progress and preferences from the current installation. This does not erase information already processed by Yandex. The Yandex Privacy Policy explains its retention practices and how to make a request about that data.</p>
+<h2>4. Support and data requests</h2>
+<p id="contact">If you email <a href="mailto:vkilinn.work@gmail.com">vkilinn.work@gmail.com</a>, Happy Goat uses your address and what you send to respond. Messages are kept for as long as needed to handle your request or meet legal requirements. Use the same address to request access to, correction of, or deletion of data held by the developer.</p>
+</template>
+<script src="../dota-quiz/locale.js?v=1"></script>
+<script>
+(() => {
+  const locale = window.DOTA_LOCALE;
+  if (!locale) return;
+  document.documentElement.lang = locale.lang;
+  locale.mount(document.getElementById('site-language'));
+  if (!locale.isEnglish) return;
+  const translation = document.getElementById('policy-en');
+  document.title = translation.dataset.title;
+  document.getElementById('policy-content').replaceChildren(translation.content.cloneNode(true));
+  if (location.hash === '#contact') document.getElementById('contact')?.scrollIntoView();
+})();
+</script>
+</body>
+</html>
