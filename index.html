@@ -57,6 +57,9 @@ button,input{font:inherit}a:focus-visible,button:focus-visible,input:focus-visib
 #sunberry-village{--app-tile-fill:linear-gradient(145deg,#fff3c9 4%,#d1eb96 48%,#8bcfbb 100%);--app-tile-edge:#b2d8ab}
 #focus{--app-tile-fill:linear-gradient(145deg,#eff9de 4%,#d5f7a2 50%,#a7c983 100%);--app-tile-edge:#b2ca91}
 #repeat-it{--app-tile-fill:linear-gradient(145deg,#effbff 4%,#c2e9ff 50%,#96b8f5 100%);--app-tile-edge:#b3caee}
+#tidy-paws{--app-tile-fill:radial-gradient(ellipse at 29% 14%,#fff5dc 0%,transparent 55%),linear-gradient(145deg,#ffe8c8 2%,#efc8b3 52%,#cf9e8a 100%);--app-tile-edge:#e2bcaa}
+#lost-found-desk{--app-tile-fill:radial-gradient(ellipse at 20% 12%,#fce2ad 0%,transparent 50%),linear-gradient(145deg,#e7c090 0%,#8abeb1 55%,#3d817e 100%);--app-tile-edge:#91b8a9}
+#pour-it{--app-tile-fill:radial-gradient(ellipse at 76% 8%,#fff1c8 0%,transparent 49%),linear-gradient(145deg,#e1faff 0%,#a7e9ef 49%,#83cbd4 100%);--app-tile-edge:#a9dce1}
 .app__tile img{width:98px;height:98px;border-radius:24px;box-shadow:0 5px 13px #13172425,0 0 0 1px #17182719}
 .app__copy{display:flex;flex:1;flex-direction:column;min-width:0;padding:13px 1px 0}
 .app h2{margin:0;font-size:clamp(1.05rem,2.1vw,1.35rem);line-height:1.16;font-weight:820;letter-spacing:-.032em;overflow-wrap:anywhere}
@@ -195,17 +198,17 @@ a.store:hover{border-color:#9c9fae;background:#f6f7fa}
   <div class="app__copy"><div class="app__heading"><h2 id="tails-td-title" data-en="Tails TD">Хвостики</h2><p class="kind" data-en="Tower defense">Защита башен</p></div><p class="description" data-en="Build a team of furry defenders and stop waves of enemies with their special abilities.">Собирай команду пушистых защитников и отбивай волны врагов с помощью их особых способностей.</p>
   <div class="stores"><span class="coming-soon" data-en="Coming soon">Скоро</span></div></div>
 </article>
-<article class="app" id="tidy-paws" data-type="game" aria-labelledby="tidy-paws-title">
+<article class="app" id="tidy-paws" data-type="game" data-promote-on-release="true" aria-labelledby="tidy-paws-title">
   <div class="app__tile"><img src="assets/tidy-paws-icon.svg" width="112" height="112" alt="" loading="lazy"></div>
   <div class="app__copy"><div class="app__heading"><h2 id="tidy-paws-title" data-en="Tidy Paws">Лапки и порядок</h2><p class="kind" data-en="Cleaning &amp; sorting">Уборка и сортировка</p></div><p class="description" data-en="Tidy cozy rooms and put each object back where it belongs.">Наводи порядок в уютных комнатах и раскладывай вещи по местам.</p>
   <div class="stores"><span class="coming-soon" data-en="Coming soon">Скоро</span></div></div>
 </article>
-<article class="app" id="lost-found-desk" data-type="game" aria-labelledby="lost-found-desk-title">
+<article class="app" id="lost-found-desk" data-type="game" data-promote-on-release="true" aria-labelledby="lost-found-desk-title">
   <div class="app__tile"><img src="assets/lost-found-desk-icon.svg" width="112" height="112" alt="" loading="lazy"></div>
   <div class="app__copy"><div class="app__heading"><h2 id="lost-found-desk-title" data-en="Lost &amp; Found Desk">Бюро находок</h2><p class="kind" data-en="Detective puzzle">Детективная головоломка</p></div><p class="description" data-en="Inspect lost items, match clues, and return each item to its owner.">Осматривай вещи, сопоставляй улики и возвращай находки владельцам.</p>
   <div class="stores"><span class="coming-soon" data-en="Coming soon">Скоро</span></div></div>
 </article>
-<article class="app" id="pour-it" data-type="game" aria-labelledby="pour-it-title">
+<article class="app" id="pour-it" data-type="game" data-promote-on-release="true" aria-labelledby="pour-it-title">
   <div class="app__tile"><img src="assets/pour-it-icon.svg" width="112" height="112" alt="" loading="lazy"></div>
   <div class="app__copy"><div class="app__heading"><h2 id="pour-it-title" data-en="Pour It!">Переливай!</h2><p class="kind" data-en="Water sort puzzle">Сортировка цветов</p></div><p class="description" data-en="Pour liquids between tubes until each tube holds just one color.">Переливай цветные жидкости между колбами, пока в каждой не останется один цвет.</p>
   <div class="stores"><span class="coming-soon" data-en="Coming soon">Скоро</span></div></div>
@@ -251,7 +254,12 @@ a.store:hover{border-color:#9c9fae;background:#f6f7fa}
   const before = [...gallery.children].filter(card => card.matches('.app'));
   const ready = [], upcoming = [];
   before.forEach(card => (hasStore(card) ? ready : upcoming).push(card));
-  const after = ready.concat(upcoming);
+  // Keep the existing featured games first. Move only marked releases after them.
+  const featuredIds = new Set(['snow-business','planet-cleaner','icebreaker']);
+  const featured = ready.filter(card => featuredIds.has(card.id));
+  const recent = ready.filter(card => card.dataset.promoteOnRelease === 'true' && !featuredIds.has(card.id));
+  const other = ready.filter(card => !featuredIds.has(card.id) && card.dataset.promoteOnRelease !== 'true');
+  const after = featured.concat(recent,other,upcoming);
   if (after.some((card, index) => card !== before[index])) gallery.append(...after);
  }
  publishedFirst();
