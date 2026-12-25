@@ -79,7 +79,7 @@ h2.section{margin:27px 0 3px;font-size:1.4rem;line-height:1.2;font-weight:830;le
 <div class="app-list" id="apps"></div>
 <p class="hint" data-en="Impressions and viewable impressions are separate measures in the Yandex report; their counts may differ. Country totals include all reported ad events for each listed app.">Показы и видимые показы — разные метрики отчёта РСЯ, их количество может различаться. География включает все события приложения за день.</p>
 </div>
-<p id="status" class="empty" role="status" data-en="Loading verified data…">Загружаем проверенные данные…</p>
+<p id="status" class="empty" role="status" data-en="Private statistics. Secure access is being prepared.">Статистика закрыта. Защищённый доступ настраивается.</p>
 <noscript><p class="empty">Для отображения статистики включите JavaScript. / Enable JavaScript to display the statistics.</p></noscript>
 </section>
 </main><footer class="foot layout">© 2026 Happy Goat</footer></div>
@@ -137,7 +137,7 @@ if(!apps.length)host.append(el('p','empty',t('Сегодня пока нет п�
 apps.forEach((app,i)=>{
  const info=appInfo(app.label),card=el('article','app-card'),head=el('div','app-head'),label=el('div','app-name'),copy=el('div');
  if(info.icon){const im=el('img');im.src=info.icon;im.alt='';im.width=43;im.height=43;im.loading='lazy';im.addEventListener('error',()=>im.remove(),{once:true});label.append(im)}
- copy.append(el('strong','',info.name));if(info.store)copy.append(el('small','',info.store));label.append(copy);
+ copy.append(el('strong','',info.name));label.append(copy);
  const revenue=el('div','earning',amount(app.total.revenueRub));revenue.append(el('small','',t('Доход','Revenue')));
  head.append(el('span','rank','#'+(i+1)),label,revenue);card.append(head);
  const m=el('div','app-metrics');metrics(m,app.total);card.append(m);
@@ -148,6 +148,6 @@ apps.forEach((app,i)=>{
 $('dash').hidden=false;$('status').hidden=true;shown=true;
 }
 function refreshIndicator(){const fresh=lastUpdate&&Date.now()-lastUpdate.getTime()<90*60*1000;$('freshness').classList.toggle('fresh',!!fresh)}
-async function load(){try{const r=await fetch('./data.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('Network');const d=await r.json();render(d)}catch{if(!shown){$('status').hidden=false;$('status').textContent=t('Не удалось загрузить данные. Попробуйте обновить страницу.','Could not load data. Please reload the page.')}else{refreshIndicator()}}}
+async function load(){try{const r=await fetch('./data.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('Network');const d=await r.json();if(d.access==='private-pending'){ $('dash').hidden=true; $('status').hidden=false; $('status').textContent=t('Статистика закрыта. Защищённый доступ настраивается.','Private statistics. Secure access is being prepared.'); return; }render(d)}catch{if(!shown){$('status').hidden=false;$('status').textContent=t('Не удалось загрузить данные. Попробуйте обновить страницу.','Could not load data. Please reload the page.')}else{refreshIndicator()}}}
 load();setInterval(load,60000);
 })();</script></body></html>
