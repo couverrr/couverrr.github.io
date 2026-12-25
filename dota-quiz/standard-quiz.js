@@ -278,8 +278,8 @@ function makeParty(){
  const original=legacyParty();
  const added=addedQuestions(new Set(original.map(q=>q.subject)));
  const old=shuffled(original);
- return shuffled([...added,...old.slice(0,15-added.length)]);
+ return shuffled([...added,...old]).slice(0,15);
 }
-window.DOTA_STANDARD_QUIZ={makeParty};
+window.DOTA_STANDARD_QUIZ={makeParty,questionTypes:Object.freeze(["hero","speed","attribute","abilityName","cooldown","mana","shop","neutral","itemActive","itemPassive","damageType","innateName","runeDuration","tiChampion","comparePrice","abilityOwner","picturedAbility","picturedItem","itemMana","itemCooldown","itemSubcategory","itemComponent","picturedNeutral","invokeFromOrbs"])};
 
 })();
