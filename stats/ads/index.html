@@ -57,97 +57,14 @@ h2.section{margin:27px 0 3px;font-size:1.4rem;line-height:1.2;font-weight:830;le
 @media(max-width:850px){.shell{width:calc(100% - 36px)}}
 @media(max-width:665px){.shell{width:calc(100% - 26px)}.top{min-height:62px}.mast{padding-bottom:16px}.panel{border-radius:13px}.kpis{gap:6px}.kpi{padding:9px}.kpi h2{font-size:.74rem}.kpi .amount{font-size:clamp(1rem,4.55vw,1.66rem)}.kpi .period{font-size:.64rem}.earning{font-size:1.05rem}.app-head{gap:7px;padding:10px}.app-name{gap:7px}.app-name img{width:36px;height:36px}.app-name strong{font-size:.9rem}.geo{margin-inline:9px}.geo-table{font-size:.72rem}.geo-table th{font-size:.65rem}}
 @media(max-width:350px){.app-name img{display:none}.kpi h2{font-size:.69rem}.kpi .amount{font-size:.94rem}.geo-table td,.geo-table th{padding-inline:1px}}
+
+.private-card{padding:clamp(20px,5vw,36px);max-width:560px}.private-card h2{margin:0 0 8px;font-size:1.55rem;font-weight:840;letter-spacing:-.03em}.private-card p{color:var(--sub);margin:0 0 18px;font-size:.95rem}.private-button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:var(--ink);color:#fff;font-size:.94rem;font-weight:750;border-radius:10px;padding:12px 18px;text-decoration:none}
 </style></head>
 <body><div class="shell">
 <header class="top"><a class="brand same-site" href="/"><img src="/assets/happy-goat.webp" width="33" height="33" alt="">Happy Goat</a><div class="top-language" id="site-language"></div></header>
-<main class="layout"><header class="mast">
-<a class="back same-site" href="/"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 5-7 7 7 7M4 12h16"/></svg><span data-en="Catalog">В каталог</span></a>
+<main class="layout"><header class="mast"><a class="back same-site" href="/"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 5-7 7 7 7M4 12h16"/></svg><span data-en="Catalog">В каталог</span></a>
 <h1 data-en="Ad statistics">Статистика РСЯ</h1><p data-en="Ad revenue and impressions for Happy Goat apps.">Доход и показы рекламы в приложениях Happy Goat.</p></header>
 <nav class="tabs" aria-label="Статистика"><a class="same-site" href="/stats/" data-en="Downloads">Скачивания</a><a class="same-site" href="/stats/ads/" aria-current="page" data-en="Ad revenue">Доход РСЯ</a></nav>
-<section class="panel" aria-labelledby="revenueHeading">
-<div id="dash" hidden>
-<div class="kpis" id="kpis">
- <article class="kpi"><h2 id="revenueHeading" data-en="Today">Сегодня</h2><p id="today" class="amount">—</p><p id="today-period" class="period"></p></article>
- <article class="kpi"><h2 data-en="Yesterday">Вчера</h2><p id="yesterday" class="amount">—</p><p id="yesterday-period" class="period"></p></article>
- <article class="kpi"><h2 data-en="This month">За месяц</h2><p id="month" class="amount">—</p><p id="month-period" class="period"></p></article>
-</div>
-<div class="updated"><span><span id="freshness" class="dot" aria-hidden="true"></span><span id="updated"></span></span><span class="source" data-en="Source: Yandex Advertising Network">Источник: Рекламная сеть Яндекса</span></div>
-<p class="hint" data-en="Revenue is the reported ad reward. Calendar periods follow the network's Moscow time (UTC+3); the update time is shown in Tyumen time (UTC+5). Today's data can change.">Доход — вознаграждение в отчёте. Периоды считаются по Москве (UTC+3); время обновления показано по Тюмени (UTC+5). Данные за сегодня могут меняться.</p>
-<h2 class="section" data-en="Top apps today">ТОП приложений за сегодня</h2>
-<p class="hint" data-en="Only apps with reported positive revenue, sorted by revenue. Figures below are ad events, not unique viewers.">Только приложения, принёсшие доход; по убыванию. Ниже — рекламные события, а не уникальные зрители.</p>
-<div class="statsline" id="allmetrics"></div>
-<div class="app-list" id="apps"></div>
-<p class="hint" data-en="Impressions and viewable impressions are separate measures in the Yandex report; their counts may differ. Country totals include all reported ad events for each listed app.">Показы и видимые показы — разные метрики отчёта РСЯ, их количество может различаться. География включает все события приложения за день.</p>
-</div>
-<p id="status" class="empty" role="status" data-en="Private statistics. Secure access is being prepared.">Статистика закрыта. Защищённый доступ настраивается.</p>
-<noscript><p class="empty">Для отображения статистики включите JavaScript. / Enable JavaScript to display the statistics.</p></noscript>
-</section>
+<section class="panel private-card"><h2 data-en="Private access only">Закрытая статистика</h2><p data-en="Revenue data is no longer available publicly. Sign in with the owner's account and enter the PIN to view the private report.">Данные о доходах не публикуются в открытом доступе. Войдите в аккаунт владельца и введите PIN-код для просмотра отчёта.</p><a id="open-report" class="private-button" rel="noreferrer" href="https://happy-goat-rsya-private.fabled-pin-5552.chatgpt.site" data-en="Open private report">Открыть закрытый отчёт</a></section>
 </main><footer class="foot layout">© 2026 Happy Goat</footer></div>
-<script src="/dota-quiz/locale.js?v=1"></script><script>
-(()=>{'use strict';
-const locale=window.DOTA_LOCALE,en=locale?.lang==='en',lang=en?'en-US':'ru-RU',t=(ru,eng)=>en?eng:ru,$=id=>document.getElementById(id);
-if(locale){locale.mount($('site-language'));document.querySelectorAll('a.same-site').forEach(a=>a.href=locale.url(a.getAttribute('href')))}
-if(en){document.title='Happy Goat · Ad statistics';document.documentElement.lang='en';document.querySelectorAll('[data-en]').forEach(x=>x.textContent=x.dataset.en)}
-const fmt=new Intl.NumberFormat(lang),currency=new Intl.NumberFormat(lang,{style:'currency',currency:'RUB',minimumFractionDigits:2}),valid=x=>typeof x==='number'&&Number.isFinite(x)&&x>=0;
-const amount=n=>valid(n)?currency.format(n):'—',count=n=>valid(n)?fmt.format(n):'—';
-const localDay=x=>new Intl.DateTimeFormat(lang,{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}).format(new Date(x+'T12:00:00Z'));
-const period=p=>p.start===p.end?localDay(p.start):localDay(p.start)+' – '+localDay(p.end);
-const safeDate=x=>typeof x==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x)&&Number.isFinite(Date.parse(x));
-const catalog={
-'APrank Pay':['APrank Pay','APrank Pay','/assets/aprank-pay.jpg'],
-'Brawl Puzzle':['Бравл Пятнашки','Brawl Puzzle','/assets/brawl_puzzle_logo.png'],
-'Brainrot Puzzle':['Брейнрот Пятнашки','Brainrot Puzzle','/assets/brainrot-puzzle-icon.webp'],
-'Snow Business':['Снежный переполох','Snow Business','/assets/snow-business-icon.webp'],
-'Последний рубеж':['Последний рубеж','Last Stand','/assets/last-stand-icon.webp'],
-'Planet Cleaner':['Чистильщик планет','Planet Cleaner','/assets/planet-cleaner-icon.webp'],
-'Dota 2 Quiz':['Dota 2 Quiz','Dota 2 Quiz','/assets/dota-2-quiz-icon.webp'],
-'Icebreaker':['Ледокол','Icebreaker','/assets/icebreaker-icon.webp'],
-'Цвет за цветом':['Цвет за цветом','Color by Color','/assets/color-by-color-icon.webp'],
-'Домик Ведьмочки':['Домик Ведьмочки','Witch House','/assets/witch-house.jpg'],
-'Focus':['Фокус','Focus','/assets/focus-icon.png'],
-'Repeat It':['Repeat It','Repeat It','/assets/repeat-it-icon.png?v=2'],
-'Build Village':['Снежная деревня','Snowbell Village','/assets/snowbell-village-icon.webp'],
-'Witch House':['Домик Ведьмочки','Witch House','/assets/witch-house.jpg']};
-const countries={'Россия':'RU','США':'US','Италия':'IT','Аргентина':'AR','Филиппины':'PH','Кыргызстан':'KG','Казахстан':'KZ','Беларусь':'BY','Молдова':'MD','Мексика':'MX','Франция':'FR','Канада':'CA','Германия':'DE','Великобритания':'GB','Индия':'IN','Индонезия':'ID','Испания':'ES','Кения':'KE','Не определено':null,'Неопределено':null};
-const regions=new Intl.DisplayNames([lang],{type:'region'});
-function countryName(name){if(name==='Не определено'||name==='Неопределено')return t('Не определено','Unknown');return countries[name]?regions.of(countries[name]):name}
-const el=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=txt;return n};
-const metricLabels=[t('Запросы','Requests'),t('Показы','Impressions'),t('Видимые показы','Viewable impressions')],keys=['requests','impressions','visibleImpressions'];
-const metrics=(target,obj)=>{target.replaceChildren();keys.forEach((key,i)=>{const box=el('div');box.append(el('strong','',count(obj[key])),el('span','',metricLabels[i]));target.append(box)})};
-const aggregate=(rows)=>rows.reduce((a,r)=>{a.revenueRub=Math.round((a.revenueRub+r.revenueRub)*100)/100;for(const k of keys)a[k]+=r[k];return a},{revenueRub:0,requests:0,impressions:0,visibleImpressions:0});
-function appInfo(label){const p=label.match(/^(GP|RuStore)\s*\|\s*(.+)$/),key=p?p[2]:label,store=p?p[1]==='GP'?'Google Play':'RuStore':'';const info=catalog[key];return {name:info?info[en?1:0]:key,icon:info?.[2],store}}
-let shown=false,lastUpdate=null;
-function render(d){
-if(d.schemaVersion!==1||d.currency!=='RUB'||!Array.isArray(d.todayRows)||!d.periods||!Number.isFinite(Date.parse(d.updatedAt)))throw Error('Invalid snapshot');
-for(const k of ['today','yesterday','month']){
-const p=d.periods[k];if(!p||!safeDate(p.start)||!safeDate(p.end)||!valid(p.revenueRub)||!keys.every(x=>valid(p[x])))throw Error('Invalid period');
-}
-const rows=d.todayRows;
-if(rows.some(r=>!r||typeof r.app!=='string'||typeof r.country!=='string'||!valid(r.revenueRub)||!keys.every(k=>valid(r[k]))))throw Error('Invalid rows');
-for(const k of ['today','yesterday','month']){$(k).textContent=amount(d.periods[k].revenueRub);$(k+'-period').textContent=period(d.periods[k])}
-const dt=new Date(d.updatedAt),time=new Intl.DateTimeFormat(lang,{dateStyle:'medium',timeStyle:'short',timeZone:'Asia/Yekaterinburg'}).format(dt);
-$('updated').textContent=t('Обновлено: ','Updated: ')+time+' (UTC+5)';
-lastUpdate=dt;refreshIndicator();
-metrics($('allmetrics'),d.periods.today);
-const grouped=new Map;
-for(const r of rows){if(!grouped.has(r.app))grouped.set(r.app,[]);grouped.get(r.app).push(r)}
-const apps=[...grouped].map(([label,rows])=>({label,rows,total:aggregate(rows)})).filter(a=>a.total.revenueRub>0).sort((a,b)=>b.total.revenueRub-a.total.revenueRub||a.label.localeCompare(b.label));
-const host=$('apps');host.replaceChildren();
-if(!apps.length)host.append(el('p','empty',t('Сегодня пока нет приложений с доходом.','No app has earned revenue today yet.')));
-apps.forEach((app,i)=>{
- const info=appInfo(app.label),card=el('article','app-card'),head=el('div','app-head'),label=el('div','app-name'),copy=el('div');
- if(info.icon){const im=el('img');im.src=info.icon;im.alt='';im.width=43;im.height=43;im.loading='lazy';im.addEventListener('error',()=>im.remove(),{once:true});label.append(im)}
- copy.append(el('strong','',info.name));label.append(copy);
- const revenue=el('div','earning',amount(app.total.revenueRub));revenue.append(el('small','',t('Доход','Revenue')));
- head.append(el('span','rank','#'+(i+1)),label,revenue);card.append(head);
- const m=el('div','app-metrics');metrics(m,app.total);card.append(m);
- const geo=el('details','geo');geo.open=true;geo.append(el('summary','',t('География показов','Impressions by country')+' · '+app.rows.length));
- const table=el('table','geo-table'),thead=el('thead'),tr=el('tr');[t('Страна','Country'),t('Запр.','Req.'),t('Показы','Impr.'),t('Видимые','Viewable'),t('Доход','Revenue')].forEach(x=>{const th=el('th','',x);th.scope='col';tr.append(th)});thead.append(tr);table.append(thead);
- const body=el('tbody');app.rows.sort((a,b)=>b.impressions-a.impressions||b.revenueRub-a.revenueRub||a.country.localeCompare(b.country)).forEach(r=>{const tr=el('tr');[countryName(r.country),...keys.map(k=>count(r[k])),amount(r.revenueRub)].forEach(x=>tr.append(el('td','',x)));body.append(tr)});table.append(body);geo.append(table);card.append(geo);host.append(card)
-});
-$('dash').hidden=false;$('status').hidden=true;shown=true;
-}
-function refreshIndicator(){const fresh=lastUpdate&&Date.now()-lastUpdate.getTime()<90*60*1000;$('freshness').classList.toggle('fresh',!!fresh)}
-async function load(){try{const r=await fetch('./data.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('Network');const d=await r.json();if(d.access==='private-pending'){ $('dash').hidden=true; $('status').hidden=false; $('status').textContent=t('Статистика закрыта. Защищённый доступ настраивается.','Private statistics. Secure access is being prepared.'); return; }render(d)}catch{if(!shown){$('status').hidden=false;$('status').textContent=t('Не удалось загрузить данные. Попробуйте обновить страницу.','Could not load data. Please reload the page.')}else{refreshIndicator()}}}
-load();setInterval(load,60000);
-})();</script></body></html>
+<script src="/dota-quiz/locale.js?v=1"></script><script>(()=>{const locale=window.DOTA_LOCALE;if(!locale)return;locale.mount(document.getElementById('site-language'));if(locale.lang==='en'){document.title='Happy Goat · Ad statistics';document.documentElement.lang='en';document.querySelectorAll('[data-en]').forEach(x=>x.textContent=x.dataset.en);document.getElementById('open-report').href='https://happy-goat-rsya-private.fabled-pin-5552.chatgpt.site/?lang=en'}document.querySelectorAll('a.same-site').forEach(a=>a.href=locale.url(a.getAttribute('href')))})();</script></body></html>
