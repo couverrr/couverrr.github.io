@@ -27,6 +27,9 @@ a:focus-visible{outline:2px solid #5364aa;outline-offset:3px}
 .back:hover{text-decoration:underline}
 .mast h1{margin:3px 0 0;font-size:clamp(1.85rem,5.25vw,3.55rem);line-height:1.06;font-weight:850;letter-spacing:-.065em;overflow-wrap:break-word}
 .mast p{margin:10px 0 0;color:var(--sub);font-size:.94rem}
+.tabs{display:flex;gap:4px;padding:4px;border:1px solid var(--border);border-radius:11px;background:#f0f1f3;width:fit-content;max-width:100%;margin:1px 0 16px}
+.tabs a{padding:8px 13px;border-radius:8px;color:var(--sub);font-size:.86rem;font-weight:700;text-decoration:none;text-align:center}
+.tabs a[aria-current]{background:#fff;color:var(--ink);box-shadow:0 1px 3px #0001}
 .panel{background:var(--white);border:1px solid var(--border);border-radius:18px;padding:clamp(10px,2.7vw,23px)}
 .summary{display:flex;align-items:end;justify-content:space-between;gap:12px 22px;flex-wrap:wrap;background:linear-gradient(155deg,#f0f1fb 0%,#f6f7fc 60%,#f8f9fd 100%);border:1px solid #e3e5f2;border-radius:13px;padding:clamp(13px,3vw,21px)}
 .summary h2{margin:0 0 1px;font-size:.875rem;font-weight:730;color:#424f83}
@@ -81,6 +84,7 @@ th,td{padding-inline:4px}thead th{font-size:.7rem}.app{gap:7px}.app-icon{height:
 <h1 data-en="Download statistics">Статистика скачиваний</h1>
 <p data-en="Games and apps by Happy Goat on Google Play.">Игры и приложения Happy Goat в Google Play.</p>
 </header>
+<nav class="tabs" aria-label="Статистика"><a class="same-site" href="/stats/" aria-current="page" data-en="Downloads">Скачивания</a><a class="same-site" href="/stats/ads/" data-en="Ad revenue">Доход РСЯ</a></nav>
 <section class="panel" aria-labelledby="total-heading">
 <div class="summary">
 <div><h2 id="total-heading" data-en="Total downloads">Общее количество скачиваний</h2><p id="total" class="total">—</p></div>
