@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "source": "РСЯ • статистика по мобильным приложениям",
+  "timezone": "Europe/Moscow",
+  "updatedAt": "2026-12-25T12:47:21Z",
+  "currency": "RUB",
+  "periods": {
+    "today": {
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "revenueRub": 12.76,
+      "requests": 42,
+      "impressions": 21,
+      "visibleImpressions": 21
+    },
+    "yesterday": {
+      "start": "2026-12-24",
+      "end": "2026-12-24",
+      "revenueRub": 9.17,
+      "requests": 55,
+      "impressions": 17,
+      "visibleImpressions": 17
+    },
+    "month": {
+      "start": "2026-12-01",
+      "end": "2026-12-25",
+      "revenueRub": 323.53,
+      "requests": 1206,
+      "impressions": 551,
+      "visibleImpressions": 559
+    }
+  },
+  "todayRows": [
+    {
+      "app": "RuStore | APrank Pay",
+      "country": "Россия",
+      "revenueRub": 11.43,
+      "requests": 11,
+      "impressions": 8,
+      "visibleImpressions": 8
+    },
+    {
+      "app": "RuStore | APrank Pay",
+      "country": "Не определено",
+      "revenueRub": 0.26,
+      "requests": 2,
+      "impressions": 1,
+      "visibleImpressions": 1
+    },
+    {
+      "app": "RuStore | APrank Pay",
+      "country": "Кыргызстан",
+      "revenueRub": 0,
+      "requests": 1,
+      "impressions": 0,
+      "visibleImpressions": 0
+    },
+    {
+      "app": "GP | Brawl Puzzle",
+      "country": "Россия",
+      "revenueRub": 0.57,
+      "requests": 3,
+      "impressions": 1,
+      "visibleImpressions": 1
+    },
+    {
+      "app": "GP | Brawl Puzzle",
+      "country": "Аргентина",
+      "revenueRub": 0.03,
+      "requests": 5,
+      "impressions": 1,
+      "visibleImpressions": 1
+    },
+    {
+      "app": "GP | Brawl Puzzle",
+      "country": "Италия",
+      "revenueRub": 0.03,
+      "requests": 5,
+      "impressions": 1,
+      "visibleImpressions": 1
+    },
+    {
+      "app": "GP | Brawl Puzzle",
+      "country": "Филиппины",
+      "revenueRub": 0.03,
+      "requests": 5,
+      "impressions": 2,
+      "visibleImpressions": 2
+    },
+    {
+      "app": "Snow Business",
+      "country": "Россия",
+      "revenueRub": 0.2,
+      "requests": 4,
+      "impressions": 2,
+      "visibleImpressions": 2
+    },
+    {
+      "app": "Последний рубеж",
+      "country": "Италия",
+      "revenueRub": 0.11,
+      "requests": 4,
+      "impressions": 3,
+      "visibleImpressions": 3
+    },
+    {
+      "app": "Brainrot Puzzle",
+      "country": "США",
+      "revenueRub": 0.1,
+      "requests": 2,
+      "impressions": 2,
+      "visibleImpressions": 2
+    }
+  ]
+}
