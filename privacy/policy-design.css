@@ -1,0 +1,161 @@
+/* Happy Goat · Privacy documents. Scope: /privacy/ only. */
+:root{
+  color-scheme:light;
+  --privacy-bg:#f5f6f8;
+  --privacy-surface:#fff;
+  --privacy-text:#282e3b;
+  --privacy-heading:#1b2434;
+  --privacy-muted:#5d6674;
+  --privacy-border:#dfe4eb;
+  --privacy-link:#285b9f;
+}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+body.hg-privacy{
+  margin:0;
+  min-height:100vh;
+  background:var(--privacy-bg);
+  color:var(--privacy-text);
+  font:16px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  -webkit-text-size-adjust:100%;
+}
+.hg-privacy main.policy-document{
+  width:min(100% - 48px,820px);
+  margin:48px auto;
+  padding:clamp(28px,5vw,54px);
+  background:var(--privacy-surface);
+  border:1px solid var(--privacy-border);
+  border-radius:22px;
+  box-shadow:0 12px 36px rgb(29 42 64 / 6%);
+  overflow-wrap:break-word;
+}
+.hg-privacy .policy-language{
+  display:flex;
+  justify-content:flex-end;
+  margin:0 0 22px;
+}
+.hg-privacy .policy-language:empty{display:none}
+.hg-privacy .policy-document h1{
+  margin:0 0 12px;
+  color:var(--privacy-heading);
+  font-size:clamp(28px,4.3vw,40px);
+  line-height:1.13;
+  letter-spacing:-.045em;
+  font-weight:800;
+  text-wrap:balance;
+}
+.hg-privacy .policy-document .app{
+  margin:0 0 24px;
+  color:var(--privacy-muted);
+  font-size:clamp(17px,2.2vw,21px);
+  line-height:1.4;
+  font-weight:650;
+}
+.hg-privacy .policy-document p{
+  margin:10px 0 15px;
+}
+.hg-privacy .policy-document h1+p:not(.app),.hg-privacy .policy-document .app+p{
+  color:var(--privacy-muted);
+}
+.hg-privacy .policy-document h2{
+  color:var(--privacy-heading);
+  font-size:clamp(19px,2.5vw,23px);
+  font-weight:730;
+  line-height:1.35;
+  letter-spacing:-.018em;
+  border-top:1px solid var(--privacy-border);
+  padding-top:26px;
+  margin:30px 0 12px;
+}
+.hg-privacy .policy-document h3{
+  color:var(--privacy-heading);
+  font-size:18px;
+  line-height:1.35;
+  font-weight:720;
+  margin:24px 0 8px;
+}
+.hg-privacy .policy-document section{
+  margin:0;
+  padding:0;
+}
+.hg-privacy .policy-document section:first-of-type h2:first-child{margin-top:28px}
+.hg-privacy .policy-document section+section{
+  border-top:1px solid var(--privacy-border);
+  margin-top:38px;
+  padding-top:6px;
+}
+.hg-privacy .policy-document section+section h2:first-child{border:0;padding-top:14px}
+.hg-privacy .policy-document ul,.hg-privacy .policy-document ol{padding-inline-start:1.35rem;margin:10px 0 18px}
+.hg-privacy .policy-document li{margin-block:5px}
+.hg-privacy .policy-document a{
+  color:var(--privacy-link);
+  text-decoration:underline;
+  text-decoration-thickness:1px;
+  text-underline-offset:3px;
+  overflow-wrap:anywhere;
+}
+.hg-privacy .policy-document a:hover{color:#173f77}
+.hg-privacy .policy-document code{
+  font:0.91em/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;
+  color:#394454;
+  background:#f1f4f7;
+  border-radius:5px;
+  padding:2px 5px;
+  overflow-wrap:anywhere;
+  box-decoration-break:clone;
+  -webkit-box-decoration-break:clone;
+}
+.hg-privacy .policy-document a:focus-visible,.hg-privacy-index a:focus-visible{
+  outline:3px solid #427bc3;
+  outline-offset:4px;
+  border-radius:3px;
+}
+.hg-privacy .policy-document a[href="#ru"]{
+  display:inline-flex;
+  align-items:center;
+  min-height:34px;
+  padding:2px 11px;
+  border:1px solid var(--privacy-border);
+  border-radius:9px;
+  text-decoration:none;
+  background:#f3f6fa;
+  color:var(--privacy-link);
+  font-size:.88em;
+  font-weight:650;
+}
+.hg-privacy .policy-document a[href="#ru"]:hover{background:#eaf0f8}
+.hg-privacy .policy-document [id]{scroll-margin-top:20px}
+.hg-privacy .policy-document .hg-language a{color:inherit;text-decoration:none;overflow-wrap:normal}
+.hg-privacy .policy-document .hg-language a[aria-current="true"]{color:white}
+.hg-privacy .policy-document p:last-child{margin-bottom:0}
+body.hg-privacy-index{
+  --text:var(--privacy-text);--sub:var(--privacy-muted);
+  --border:var(--privacy-border);--canvas:var(--privacy-bg);
+  --white:var(--privacy-surface);--tile:#edf1f6;--accent:var(--privacy-link);
+  background:var(--privacy-bg);
+}
+.hg-privacy-index .mast h1{color:var(--privacy-heading);letter-spacing:-.045em;line-height:1.12}
+.hg-privacy-index .workspace{border-radius:22px;box-shadow:0 12px 36px rgb(29 42 64 / 6%)}
+.hg-privacy-index .privacy-links a{background:#f8f9fb;color:var(--privacy-text);border-radius:10px}
+.hg-privacy-index .privacy-links a:hover{background:#edf2f9;color:var(--privacy-link)}
+@media(max-width:600px){
+  .hg-privacy main.policy-document{
+    width:calc(100% - 24px);
+    margin:18px auto 24px;
+    border-radius:16px;
+    padding:24px 20px 30px;
+  }
+  .hg-privacy .policy-language{margin-bottom:18px}
+  .hg-privacy .policy-document h2{padding-top:21px;margin-top:25px}
+  .hg-privacy .policy-document section+section{margin-top:29px}
+  .hg-privacy-index .workspace{border-radius:16px}
+}
+@media(max-width:360px){
+  .hg-privacy main.policy-document{padding-inline:16px}
+}
+@media print{
+  body.hg-privacy{background:white}
+  .hg-privacy main.policy-document{border:0;box-shadow:none;width:100%;margin:0;padding:0}
+  .hg-privacy .policy-language{display:none}
+  .hg-privacy .policy-document h2,.hg-privacy .policy-document h3{break-after:avoid}
+}
